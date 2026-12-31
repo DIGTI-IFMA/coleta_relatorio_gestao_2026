@@ -165,3 +165,31 @@ nav .apar button[aria-pressed=true]{background:#fff;color:var(--marca-900)}
 }
 /* coluna fixa das tabelas acompanha o fundo da página */
 .nt .name{background:var(--fundo)}
+/* ---------- login com Google */
+#login{position:fixed;inset:0;z-index:20;background:linear-gradient(160deg,var(--marca-900),#06200f);display:grid;place-items:center;padding:20px;overflow:auto}
+#login .lcx{background:var(--bg);color:var(--ink);border-radius:18px;padding:32px 28px;max-width:440px;width:100%;display:grid;gap:14px;justify-items:center;text-align:center;box-shadow:0 20px 60px #0006}
+#login img{width:240px;height:auto}
+#login h1{font-size:26px;margin:4px 0 0}
+#login #gbtn{min-height:44px}
+#login .lmsg{background:var(--orbg);border-left:4px solid var(--ouro);padding:10px 12px;border-radius:0 8px 8px 0;text-align:left;font-size:15px}
+body.semlogin{overflow:hidden}
+/* nome vem do Google: campo só de leitura */
+input[readonly]{background:var(--pale);border-style:dashed}
+body:not(.login) .eu .sair,body:not(.login) #euem{display:none}
+#euem::before{content:'· '}
+.eu .sair{margin-left:0}
+/* foco no próprio setor */
+body.foco nav .fora,body.foco nav a.fora+.sm,body.foco nav a.fora+.sub{display:none!important}
+body.foco #t-res,body.foco #t-own,body.foco #filt,body.foco #tabs{display:none!important}
+nav .vertudo{width:100%;margin:6px 0 2px;min-height:38px;font-size:14px;background:#ffffff14;color:#fff;border:1px dashed #ffffff60}
+@media(max-width:940px){body:not(.mn) nav>.vertudo{display:none}}
+/* tela de acesso */
+.acc{display:grid;gap:14px;max-width:760px}
+.acc fieldset{border:1px solid var(--line);border-radius:12px;padding:10px 14px 14px;margin:0}
+.acc legend{font-size:14px;font-weight:600;padding:0 6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.chip{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-weight:400;font-size:15px;cursor:pointer;background:var(--bg)}
+.chip input{width:18px;min-height:18px;margin:0}
+.chip:has(input:checked){background:var(--btn);color:var(--btnink);border-color:var(--btn)}
+.chip.adm{border-radius:12px}
+.prev{background:var(--pale);border-radius:12px;padding:4px 14px 12px;font-size:14px}

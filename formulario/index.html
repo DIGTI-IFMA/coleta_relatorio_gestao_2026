@@ -18,6 +18,7 @@
 <a class="marca" href="./" title="PROPLADI – Pró-Reitoria de Planejamento e Desenvolvimento Institucional"><img src="img/propladi.png" alt="PROPLADI – Pró-Reitoria de Planejamento e Desenvolvimento Institucional" width="520" height="214"></a>
 <div class="tn"><div><b>Relatório de Gestão 2026</b><small>Coleta de dados das unidades</small></div><button data-mn>Abrir menu</button></div>
 <div class="apar"><select id="tema" aria-label="Aparência"><option value="auto">Aparência: automática</option><option value="light">Claro</option><option value="dark">Escuro</option><option value="contraste">Alto contraste</option></select><button id="grande" data-ui="grande" aria-pressed="false" title="Aumentar o tamanho do texto">A+</button></div>
+<button id="vertudo" class="vertudo" hidden>Ver todo o relatório</button>
 <details><summary>Partes pré-textuais</summary><a href="#capa-dirigentes-e-siglas">Capa, dirigentes e siglas</a><a href="#mensagem-do-reitor">Mensagem do Reitor</a></details>
 <details open><summary>Capítulo 1. Visão geral da organização e ambiente externo</summary>
 <a href="#identificacao">Identificação</a>
@@ -32,13 +33,18 @@
 <div class="foot"><p id="stat"></p><button id="irs" data-mn>Menu e sumário</button><button id="prox" data-ui="prox">Próximo pendente</button><button data-act="save">Salvar</button><button id="bres" data-act="jsonp">Baixar respostas</button><button class="main" id="fim" data-act="fim">Concluir minha parte</button></div>
 <h1 id="ttl">Identificação</h1>
 <p id="intro">Confira cada informação do Relatório 2025. Marque <b>Mantém</b> se ela continua igual em 2026, <b>Muda</b> para escrever como fica ou <b>Retirar</b> se não deve mais constar. O histórico não é apagado.</p>
-<div class="tabs" id="tabs"><button id="t-fill" data-view="fill">Preencher</button><button id="t-res" data-view="res">Resultado 2026</button><button id="t-own" data-view="own">Setores responsáveis</button><button id="t-pan" data-view="pan">Painel</button></div>
-<div class="who"><label>Seu nome (obrigatório)<input id="nome" autocomplete="name" required></label><label>Seu setor (obrigatório)<select id="setor" required></select></label><div class="eu" id="eu"><span class="av" id="euav" aria-hidden="true"></span><div><b id="eunm"></b><br><span class="st" id="eust"></span></div><button data-ui="troca">Trocar</button></div><button class="pronto main" data-ui="pronto" hidden>Continuar</button><p id="mode">Carregando as respostas já salvas…</p></div>
+<div class="tabs" id="tabs"><button id="t-fill" data-view="fill">Preencher</button><button id="t-res" data-view="res">Resultado 2026</button><button id="t-own" data-view="own">Setores responsáveis</button><button id="t-pan" data-view="pan">Painel</button><button id="t-acc" data-view="acc" hidden>Acesso</button></div>
+<div class="who"><label>Seu nome (obrigatório)<input id="nome" autocomplete="name" required></label><label>Seu setor (obrigatório)<select id="setor" required></select></label><div class="eu" id="eu"><span class="av" id="euav" aria-hidden="true"></span><div><b id="eunm"></b><br><span class="st" id="eust"></span> <span class="st" id="euem"></span></div><button data-ui="troca">Trocar</button><button data-ui="sair" class="sair">Sair</button></div><button class="pronto main" data-ui="pronto" hidden>Continuar</button><p id="mode">Carregando as respostas já salvas…</p></div>
 <div class="tabs" id="filt"><button data-act="filt" data-f="meus">Itens do meu setor</button><button data-act="filt" data-f="todos">Todos os itens</button></div>
 <div class="bar"><i id="prog" style="width:0"></i></div><p id="progt" class="old"></p>
-<div id="fill"></div><div id="res" hidden></div><div id="own" hidden></div><div id="pan" hidden></div><div id="contabeis" hidden></div>
+<div id="fill"></div><div id="res" hidden></div><div id="own" hidden></div><div id="pan" hidden></div><div id="acc" hidden></div><div id="contabeis" hidden></div>
 
 </main></div>
+<div id="login" hidden role="dialog" aria-modal="true" aria-labelledby="ltit"><div class="lcx">
+<img src="img/propladi.png" alt="PROPLADI – Pró-Reitoria de Planejamento e Desenvolvimento Institucional" width="520" height="214">
+<h1 id="ltit">Relatório de Gestão 2026</h1><p>Coleta de dados das unidades do IFMA. Entre com a sua conta institucional <b>@ifma.edu.br</b>.</p>
+<div id="gbtn"></div><p id="lmsg" class="lmsg" role="alert" hidden></p><button id="lsair" hidden>Sair e entrar com outra conta</button>
+<p class="old">Responsável: PROPLADI. Dúvidas: propladi@ifma.edu.br</p></div></div>
 <div id="toast" role="status"></div>
 <input type="file" id="arqw" accept=".docx,application/vnd.openxmlformats-officedocument.wordprocessingml.document" aria-label="Escolher arquivo Word" hidden>
 <input type="file" id="arqi" accept="image/png,image/jpeg,image/webp,image/gif,image/bmp,image/svg+xml" aria-label="Escolher imagem" hidden>
@@ -50,7 +56,9 @@
 <script src="js/05-graficos.js"></script>
 <script src="js/06-partes-resultado-word.js"></script>
 <script src="js/planilha.js"></script>
+<script src="js/login.js"></script>
 <script src="js/painel.js"></script>
+<script src="js/acesso.js"></script>
 <script src="js/07-eventos-e-inicio.js"></script>
 <script src="js/aparencia.js"></script>
 </body></html>

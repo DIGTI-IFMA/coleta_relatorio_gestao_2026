@@ -11,7 +11,7 @@ const totId=()=>Object.keys(F).length+UG.length+BLOCOS.reduce((s,b)=>s+adds(b.id
 const parteDe=k=>k.startsWith('n-')?capDe(k):'id';
 const nomeR=k=>{const r=R[k]||{};if(/^n-fim-/.test(k))return'Concluiu a parte';if(/^fim-/.test(k))return'Concluiu a Identificação';if(/^val-/.test(k))return'Validação';if(/^dec-/.test(k))return'Decisão de divergência';if(/^resp-/.test(k))return'Mudança de responsável';
  return TX[k]?.l||F[k]?.l||U[k]?.n||TAB.find(t=>k.startsWith('n-'+t.id+'-'))?.t||r.nome||k};
-function drawPan(){sincT();
+function drawPan(){if(typeof LOGIN==='function'&&LOGIN()&&!EU?.admin){$('pan').innerHTML='<section><p>Somente administradores veem o Painel.</p></section>';return}sincT();
  const ult={},quem={},nP={};
  for(const[k,r]of Object.entries(R)){if(!r?.em)continue;const p=parteDe(k);if(!ult[p]||r.em>ult[p])ult[p]=r.em;
   if(r.setor){(quem[r.setor]??=new Set).add((r.por||'').trim().toLowerCase());if(!ult['s:'+r.setor]||r.em>ult['s:'+r.setor])ult['s:'+r.setor]=r.em}}

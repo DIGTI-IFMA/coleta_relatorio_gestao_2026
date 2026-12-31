@@ -16,7 +16,9 @@ formulario/                 versão atual, funcionando
   js/05-graficos.js                  gráficos
   js/06-partes-resultado-word.js     menu, partes, resultado, Word, imagens, recebimento
   js/planilha.js                     envio e recebimento das respostas pela planilha do Google
-  js/painel.js                       painel de acompanhamento (andamento por setor e por parte)
+  js/painel.js                       painel de acompanhamento (andamento por setor e por parte), só admin
+  js/login.js                        login com Google, perfil (admin e setores), foco no próprio setor
+  js/acesso.js                       tela Acesso: admin libera e-mails e setores
   js/aparencia.js                    tema, texto maior, identificação compacta, próximo pendente
   js/07-eventos-e-inicio.js          cliques, digitação, início
 apps-script/                código do Google Apps Script que a planilha usa (Codigo.gs)
