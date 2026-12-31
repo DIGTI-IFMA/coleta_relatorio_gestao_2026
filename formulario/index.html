@@ -24,11 +24,11 @@
 <main id="identificacao">
 <h1 id="ttl">Identificação</h1>
 <p id="intro">Confira cada informação do Relatório 2025. Marque <b>Mantém</b> se ela continua igual em 2026, <b>Muda</b> para escrever como fica ou <b>Retirar</b> se não deve mais constar. O histórico não é apagado.</p>
-<div class="tabs" id="tabs"><button id="t-fill" data-view="fill">Preencher</button><button id="t-res" data-view="res">Resultado 2026</button><button id="t-own" data-view="own">Setores responsáveis</button></div>
+<div class="tabs" id="tabs"><button id="t-fill" data-view="fill">Preencher</button><button id="t-res" data-view="res">Resultado 2026</button><button id="t-own" data-view="own">Setores responsáveis</button><button id="t-pan" data-view="pan">Painel</button></div>
 <div class="who"><label>Seu nome (obrigatório)<input id="nome" autocomplete="name" required></label><label>Seu setor (obrigatório)<select id="setor" required></select></label><p id="mode">Carregando as respostas já salvas…</p></div>
 <div class="tabs" id="filt"><button data-act="filt" data-f="meus">Itens do meu setor</button><button data-act="filt" data-f="todos">Todos os itens</button></div>
 <div class="bar"><i id="prog" style="width:0"></i></div><p id="progt" class="old"></p>
-<div id="fill"></div><div id="res" hidden></div><div id="own" hidden></div><div id="contabeis" hidden></div>
+<div id="fill"></div><div id="res" hidden></div><div id="own" hidden></div><div id="pan" hidden></div><div id="contabeis" hidden></div>
 <div class="foot"><p id="stat"></p><button id="irs" data-mn>Menu e sumário</button><button data-act="save">Salvar e voltar depois</button><button id="bres" data-act="jsonp">Baixar respostas</button><button class="main" id="fim" data-act="fim">Concluir minha parte</button></div>
 </main></div>
 <div id="toast" role="status"></div>
@@ -42,5 +42,6 @@
 <script src="js/05-graficos.js"></script>
 <script src="js/06-partes-resultado-word.js"></script>
 <script src="js/planilha.js"></script>
+<script src="js/painel.js"></script>
 <script src="js/07-eventos-e-inicio.js"></script>
 </body></html>

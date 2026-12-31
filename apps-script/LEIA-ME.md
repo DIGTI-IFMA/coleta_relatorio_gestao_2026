@@ -31,8 +31,17 @@ Abra o formulário, escolha o setor e escreva uma resposta. Em alguns segundos, 
 Uma linha por resposta. Colunas A a F são para leitura: `id`, `setor`, `por` (nome), `em` (data e hora), `st` e `texto`. Os pedaços `json1`, `json2`... guardam a resposta completa, com tabelas e imagens. **Não edite nem apague estas colunas**, nem o `id`: o formulário lê delas.
 Filtros e ordenação funcionam normalmente. Para análise, copie a aba para outra planilha.
 
+## Painel na planilha
+1. Recarregue a planilha. Aparece o menu **Coleta RG 2026** ao lado de "Ajuda".
+2. Clique em **Coleta RG 2026 > Criar ou refazer o painel**. Na primeira vez, o Google pede autorização de novo.
+3. A aba **painel** mostra o total de respostas e de pessoas, as respostas por setor, Mantém/Muda/Retirar por setor, quem respondeu, as respostas por dia e as conclusões. As fórmulas se atualizam sozinhas.
+
+A planilha não sabe quantos itens faltam: isso só o formulário calcula. Para ver pendências e percentual, use a aba **Painel** do formulário.
+
+Só vê a planilha quem você compartilhar nela (botão Compartilhar). Ela continua privada mesmo com o script publicado.
+
 ## Ao mudar o script
-Depois de qualquer mudança em `Codigo.gs`, use **Implantar > Gerenciar implantações > editar > Nova versão**. O endereço continua o mesmo.
+Depois de qualquer mudança em `Codigo.gs`: cole o arquivo novo no editor, **mantendo a sua chave na linha `const CHAVE`**, salve e use **Implantar > Gerenciar implantações**, clique no lápis, escolha **Nova versão** em "Versão" e clique em **Implantar**. O endereço continua o mesmo. Sem a nova versão, o site continua usando o código antigo.
 
 ## Limites e cuidados
 - A chave fica visível para quem abrir o código da página. Ela evita envio por engano, mas não impede alguém que queira atrapalhar. Não é login.
