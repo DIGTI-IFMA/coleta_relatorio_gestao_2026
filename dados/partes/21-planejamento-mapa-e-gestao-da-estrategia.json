@@ -1,0 +1,416 @@
+{
+ "id": "g3p",
+ "item_do_sumario": "p-planej",
+ "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+ "titulo": "Planejamento, mapa e gestão da estratégia",
+ "paginas_relatorio_2025": "57–59",
+ "alinea_do_sumario": "b",
+ "setor": {
+  "responde": "PROPLADI",
+  "validam": []
+ },
+ "descricao": "Traz as páginas 57 a 59 do Relatório 2025, na mesma ordem.",
+ "topicos": [
+  {
+   "titulo_do_slide": "PLANEJAMENTO ESTRATÉGICO",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-g3p-fig57",
+     "titulo": "Fotos e linha do tempo do planejamento estratégico",
+     "arquivo_2025": "imagens/g3p-fig57.jpg",
+     "pagina_2025": 57,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3p-pe0",
+     "titulo": "Subtítulo",
+     "relatorio_2024": null,
+     "relatorio_2025": "Transição dos Ciclos de Planejamento Estratégico: Encerramento do Ciclo 2016–2025 e Início do Ciclo 2026–2030",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3p-pe1",
+     "titulo": "2008: criação do Instituto Federal",
+     "relatorio_2024": null,
+     "relatorio_2025": "Com a criação da Rede Federal, Lei 11.892, de 29 de dezembro de 2008, o Plano de Desenvolvimento Institucional (PDI) ganha força e status de principal modelo, sendo, desde então, utilizado como ferramenta de Planejamento Estratégico.",
+     "dica": "O relatório traz “modelo de sendo”. Corrigi a frase."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3p-pe2",
+     "titulo": "2016–2020: primeiro ciclo estruturado",
+     "relatorio_2024": null,
+     "relatorio_2025": "O IFMA contratou uma empresa de consultoria de renome nacional (Contrato Nº 65/2016),a GD – Gestão e Desenvolvimento Empresarial LTDA, objetivando auxiliar nos trabalhos de elaboração e implementação do seu Planejamento Estratégico, considerando o Desenvolvimento Institucional e o Planejamento Estratégico, como ferramentas distintas, porém complementares."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3p-pe3",
+     "titulo": "2023: extensão da validade",
+     "relatorio_2024": "Em 2023 o Conselho Superior aprovou a Resolução N° 94/2023 de 3 de agosto de 2023 (https: /portal.ifma.edu.br/ documentos/?id=16908) a prorrogação da vigência por mais 02 (dois) anos, estendendo sua validade até o ano de 2025, dos seguintes documentos do Instituto Federal de Educação, Ciência e Tecnologia do Maranhão:",
+     "relatorio_2025": "O Conselho Superior aprovou a Resolução N° 94/2023 de 3 de agosto de 2023 (https:/portal.ifma.edu.br/ documentos/?id=16908) com a prorrogação da vigência por mais 02 (dois) anos, estendendo sua validade até o ano de 2025.",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3p-pe4",
+     "titulo": "2024–2025: processo de revisão institucional",
+     "relatorio_2024": null,
+     "relatorio_2025": "O Conselho Superior (CONSUP) aprovou a alteração da normativa, resultando na Resolução CONSUP nº 67/2024."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3p-pe5",
+     "titulo": "Metodologia da revisão",
+     "relatorio_2024": null,
+     "relatorio_2025": "A Pró-Reitoria de Planejamento e Desenvolvimento Institucional foi responsável por estruturar a metodologia da revisão, garantindo um processo democrático e participativo. Foram realizadas consultas públicas e revisão do SWOT, Missão, Visão, Valores, Cadeia de Valor, Mapa Estratégico, Modelo de Negócio, Metas e Indicadores."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3p-pe6",
+     "titulo": "2026–2030: novo ciclo",
+     "relatorio_2024": null,
+     "relatorio_2025": "Aprovação do novo Planejamento Estratégico pelo Conselho Superior, ciclo 2026-2030.",
+     "dica": "Acrescente a resolução do CONSUP que aprovou o ciclo 2026–2030."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3p-pe7",
+     "titulo": "Link",
+     "relatorio_2024": null,
+     "relatorio_2025": "https://planejamentoestrategico.ifma.edu.br/"
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "MAPA ESTRATÉGICO",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-g3p-fig58",
+     "titulo": "Mapa estratégico",
+     "arquivo_2025": "imagens/g3p-fig58.jpg",
+     "pagina_2025": 58,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3p-ma1",
+     "titulo": "Introdução",
+     "relatorio_2024": "No Mapa Estratégico, ilustrado na Figura abaixo, constam as informações da Missão, da Visão, dos Valores e os Objetivos Estratégicos do Instituto Federal do Maranhão, organizados e alinhados com o modelo de negócio do IFMA.",
+     "relatorio_2025": "No Mapa Estratégico, ilustrado na Figura abaixo, constam as informações da Missão, da Visão, dos Valores e os Objetivos Estratégicos do Instituto Federal do Maranhão, organizados e alinhados com o modelo de negócio do IFMA."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3p-ma2",
+     "titulo": "Missão",
+     "relatorio_2024": null,
+     "relatorio_2025": "Promover educação profissional científica e tecnológica comprometida com a formação cidadã para o desenvolvimento sustentável",
+     "dica": "Item do mapa do ciclo 2016–2025. Se o mapa 2026–2030 trouxer outro, marque Muda ou Retirar."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3p-ma3",
+     "titulo": "Visão",
+     "relatorio_2024": null,
+     "relatorio_2025": "Ser uma instituição de excelência em ensino, pesquisa e extensão, de referência nacional e internacional, indutora do desenvolvimento do Estado do Maranhão",
+     "dica": "Item do mapa do ciclo 2016–2025. Se o mapa 2026–2030 trouxer outro, marque Muda ou Retirar."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3p-ma4",
+     "titulo": "Valores",
+     "relatorio_2024": null,
+     "relatorio_2025": "Ética; Inclusão social; Cooperação; Gestão Democrática e Participativa; Inovação",
+     "dica": "Item do mapa do ciclo 2016–2025. Se o mapa 2026–2030 trouxer outro, marque Muda ou Retirar."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3p-mr1",
+     "titulo": "Objetivo de resultados institucionais 1",
+     "relatorio_2024": null,
+     "relatorio_2025": "Desenvolvimento sócio econômico e cultural do Estado",
+     "dica": "Item do mapa do ciclo 2016–2025. Se o mapa 2026–2030 trouxer outro, marque Muda ou Retirar."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3p-mr2",
+     "titulo": "Objetivo de resultados institucionais 2",
+     "relatorio_2024": null,
+     "relatorio_2025": "Cidadãos críticos e qualificados para o mundo do trabalho",
+     "dica": "Item do mapa do ciclo 2016–2025. Se o mapa 2026–2030 trouxer outro, marque Muda ou Retirar."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3p-mr3",
+     "titulo": "Objetivo de resultados institucionais 3",
+     "relatorio_2024": "Contribuições inovadoras para o avanço científico, tecnológico e produtivo",
+     "relatorio_2025": "Contribuições inovadoras para o avanço científico, tecnológico e produtivo",
+     "dica": "Item do mapa do ciclo 2016–2025. Se o mapa 2026–2030 trouxer outro, marque Muda ou Retirar."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3p-mi1",
+     "titulo": "Objetivo de processos internos 1",
+     "relatorio_2024": null,
+     "relatorio_2025": "Implantar e desenvolver a gestão do conhecimento",
+     "dica": "Item do mapa do ciclo 2016–2025. Se o mapa 2026–2030 trouxer outro, marque Muda ou Retirar."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3p-mi2",
+     "titulo": "Objetivo de processos internos 2",
+     "relatorio_2024": null,
+     "relatorio_2025": "Mapear e simplificar processos de trabalho",
+     "dica": "Item do mapa do ciclo 2016–2025. Se o mapa 2026–2030 trouxer outro, marque Muda ou Retirar."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3p-mi3",
+     "titulo": "Objetivo de processos internos 3",
+     "relatorio_2024": "Fortalecer e ampliar programas e projetos voltados aos arranjos produtivos locais",
+     "relatorio_2025": "Fortalecer e ampliar programas e projetos voltados aos arranjos locais",
+     "dica": "Item do mapa do ciclo 2016–2025. Se o mapa 2026–2030 trouxer outro, marque Muda ou Retirar."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3p-mi4",
+     "titulo": "Objetivo de processos internos 4",
+     "relatorio_2024": "Intensificar o uso de tecnologias e metodologias inovadoras no processo educacional",
+     "relatorio_2025": "Intensificar o uso de tecnologias e metodologias inovadoras no processo educacional",
+     "dica": "Item do mapa do ciclo 2016–2025. Se o mapa 2026–2030 trouxer outro, marque Muda ou Retirar."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3p-mi5",
+     "titulo": "Objetivo de processos internos 5",
+     "relatorio_2024": null,
+     "relatorio_2025": "Ampliar e integrar ensino, pesquisa e extensão",
+     "dica": "Item do mapa do ciclo 2016–2025. Se o mapa 2026–2030 trouxer outro, marque Muda ou Retirar."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3p-mi6",
+     "titulo": "Objetivo de processos internos 6",
+     "relatorio_2024": "Objetivo estratégico – Integrar e otimizar as ações de planejamento e gestão.",
+     "relatorio_2025": "Integrar e otimizar as ações de planejamento e gestão",
+     "dica": "Item do mapa do ciclo 2016–2025. Se o mapa 2026–2030 trouxer outro, marque Muda ou Retirar."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3p-mi7",
+     "titulo": "Objetivo de processos internos 7",
+     "relatorio_2024": "Desenvolver parcerias com o setor produtivo e instituições de ensino e pesquisa nacionais e internacionais",
+     "relatorio_2025": "Desenvolver parcerias com o setor produtivo e instituições de ensino e pesquisa nacionais e internacionais",
+     "dica": "Item do mapa do ciclo 2016–2025. Se o mapa 2026–2030 trouxer outro, marque Muda ou Retirar."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3p-mi8",
+     "titulo": "Objetivo de processos internos 8",
+     "relatorio_2024": "Ampliar e diversificar as atividades voltadas à educação inclusiva e à distância",
+     "relatorio_2025": "Ampliar e diversificar as atividades voltadas à educação inclusiva e à distância",
+     "dica": "Item do mapa do ciclo 2016–2025. Se o mapa 2026–2030 trouxer outro, marque Muda ou Retirar."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3p-mi9",
+     "titulo": "Objetivo de processos internos 9",
+     "relatorio_2024": null,
+     "relatorio_2025": "Fortalecer a imagem institucional",
+     "dica": "Item do mapa do ciclo 2016–2025. Se o mapa 2026–2030 trouxer outro, marque Muda ou Retirar."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3p-mi10",
+     "titulo": "Objetivo de processos internos 10",
+     "relatorio_2024": null,
+     "relatorio_2025": "Aprimorar a comunicação interna e externa",
+     "dica": "Item do mapa do ciclo 2016–2025. Se o mapa 2026–2030 trouxer outro, marque Muda ou Retirar."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3p-mg1",
+     "titulo": "Objetivo de gestão de pessoas e infraestrutura 1",
+     "relatorio_2024": "Objetivo estratégico – Promover formação continuada e adequada aos interesses institucionais.",
+     "relatorio_2025": "Promover formação continuada e adequada aos interesses institucionais",
+     "dica": "Item do mapa do ciclo 2016–2025. Se o mapa 2026–2030 trouxer outro, marque Muda ou Retirar."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3p-mg2",
+     "titulo": "Objetivo de gestão de pessoas e infraestrutura 2",
+     "relatorio_2024": null,
+     "relatorio_2025": "Desenvolver cultura orientada para resultados",
+     "dica": "Item do mapa do ciclo 2016–2025. Se o mapa 2026–2030 trouxer outro, marque Muda ou Retirar."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3p-mg3",
+     "titulo": "Objetivo de gestão de pessoas e infraestrutura 3",
+     "relatorio_2024": "Adequar e consolidar a infraestrutura acadêmica, administrativa e tecnológica",
+     "relatorio_2025": "Adequar e consolidar a infraestrutura acadêmica, administrativa e tecnológica",
+     "dica": "Item do mapa do ciclo 2016–2025. Se o mapa 2026–2030 trouxer outro, marque Muda ou Retirar."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3p-mo1",
+     "titulo": "Objetivo de orçamento",
+     "relatorio_2024": "Otimizar a aplicação de recursos orçamentários e captar recursos externos",
+     "relatorio_2025": "Otimizar a aplicação de recursos orçamentários e captar recursos externos",
+     "dica": "Item do mapa do ciclo 2016–2025. Se o mapa 2026–2030 trouxer outro, marque Muda ou Retirar."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "PROJETOS ESTRATÉGICOS",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-g3p-fig58b",
+     "titulo": "Figura dos projetos estratégicos",
+     "arquivo_2025": "imagens/g3p-fig58b.jpg",
+     "pagina_2025": 58,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3p-pj1",
+     "titulo": "O que é o portfólio",
+     "relatorio_2024": "O Portfólio de projetos estratégicos corresponde a um conjunto de ações organizadas, estruturadas e alinhadas para a concretização dos resultados institucionais com base nas diretrizes estratégicas.",
+     "relatorio_2025": "O Portfólio de projetos estratégicos corresponde a um conjunto de ações organizadas, estruturadas e alinhadas para a concretização dos resultados institucionais com base nas diretrizes estratégicas."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3p-pj2",
+     "titulo": "Projetos do portfólio",
+     "relatorio_2024": null,
+     "relatorio_2025": "Intranet; Polo Digital; SUAP Edu; Processo Eletrônico; Rádio IFMA; Memorial IFMA; Campus Referência; Gestão do Conhecimento; Gestão de Tarefas; Centro de Formação de Servidores; IFMA Sustentável; IFMA Digital; IFMA Afirmativo; Laboratórios Inteligentes; IFMA no Mundo; Catálogo de Projetos de Ensino; Fábrica de Inovação; Observatório de APLs; Empreende; IFMA Amazônia; TV IFMA; Coworking; Instituto Cidadão; IFMA Livre de Violência de Gênero; Escritório de Processos",
+     "dica": "No relatório os projetos aparecem só como logomarcas. Escrevi os nomes lendo as logomarcas: confira a lista e informe os projetos de 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3p-pj3",
+     "titulo": "Fonte",
+     "relatorio_2024": "Fonte: https://planejamentoestrategico.ifma.edu.br/projetos-estrategicos-ifma/",
+     "relatorio_2025": "https://planejamentoestrategico.ifma.edu.br/projetos-estrategicos-ifma/"
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "GESTÃO DA ESTRATÉGIA",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-g3p-fig59",
+     "titulo": "Figura da gestão da estratégia",
+     "arquivo_2025": "imagens/g3p-fig59.jpg",
+     "pagina_2025": 59,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3p-ge1",
+     "titulo": "Alinhamento organizacional",
+     "relatorio_2024": "O alinhamento organizacional é obtido pelo desdobramento da estratégia que possibilita a integração das atividades (finalísticas e meio) da instituição sob a ótica do plano estratégico, focando esforços e possibilitando a priorização de iniciativas e processos de trabalho de cada unidade.",
+     "relatorio_2025": "O alinhamento organizacional é obtido pelo desdobramento da estratégia que possibilita a integração das atividades (finalísticas e meio) da instituição sob a ótica do plano estratégico, focando esforços e possibilitando a priorização de iniciativas e processos de trabalho de cada unidade."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3p-ge2",
+     "titulo": "Dois princípios",
+     "relatorio_2024": "Dois princípios fundamentais da gestão estratégica são garantidos com o desdobramento da estratégia, conforme apresentado na figura abaixo:",
+     "relatorio_2025": "Dois princípios fundamentais da gestão estratégica são garantidos com o desdobramento da estratégia, conforme apresentado na figura abaixo:"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3p-gf1",
+     "titulo": "Integração total de atividades",
+     "relatorio_2024": null,
+     "relatorio_2025": "Conecta as áreas finalísticas e de apoio sob a ótica de um plano único.",
+     "dica": "Texto lido de dentro da figura."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3p-gf2",
+     "titulo": "Foco e priorização de esforços",
+     "relatorio_2024": null,
+     "relatorio_2025": "Permite identificar quais iniciativas e processos de trabalho devem ser tratados como prioridade."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3p-gf3",
+     "titulo": "Alinhamento e responsabilização",
+     "relatorio_2024": null,
+     "relatorio_2025": "O desdobramento da estratégia garante que todos os níveis sejam responsáveis pelos resultados."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3p-gf4",
+     "titulo": "Coordenação de partes interessadas",
+     "relatorio_2024": null,
+     "relatorio_2025": "Assegura que pessoas e stakeholders ajam em harmonia com as diretrizes institucionais."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3p-gf5",
+     "titulo": "Capacitação de multiplicadores",
+     "relatorio_2024": null,
+     "relatorio_2025": "Treinar novos líderes para disseminar a estratégia de forma consciente em toda a organização."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3p-gf6",
+     "titulo": "Compromisso coletivo",
+     "relatorio_2024": null,
+     "relatorio_2025": "Fomenta o apoio mútuo nos processos de gestão e na aprendizagem contínua."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3p-ai1",
+     "titulo": "Avanços",
+     "relatorio_2024": null,
+     "relatorio_2025": "A análise dos indicadores estratégicos do IFMA evidencia avanços na estruturação do modelo de monitoramento institucional, com definição de metas e vinculação aos objetivos estratégicos."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3p-ai2",
+     "titulo": "Limitações",
+     "relatorio_2024": null,
+     "relatorio_2025": "Observa-se, contudo, que parte dos indicadores ainda apresenta limitações quanto à mensuração, seja em razão da dependência de bases externas ou da necessidade de aprimoramento metodológico."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3p-ai3",
+     "titulo": "Governança de dados",
+     "relatorio_2024": null,
+     "relatorio_2025": "Esse cenário indica a necessidade de fortalecimento da governança de dados institucionais, com vistas a assegurar maior confiabilidade, comparabilidade e tempestividade na avaliação do desempenho."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3p-ai4",
+     "titulo": "Dependência da PNP",
+     "relatorio_2024": null,
+     "relatorio_2025": "No exercício de 2025, parte dos indicadores institucionais depende da consolidação de bases externas, especialmente da Plataforma Nilo Peçanha (PNP), cuja disponibilização ocorre após o encerramento do ciclo de coleta e validação nacional.",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3p-ai5",
+     "titulo": "O que o relatório apresenta",
+     "relatorio_2024": null,
+     "relatorio_2025": "Com o objetivo de garantir a transparência e a continuidade da prestação de contas, o IFMA apresenta, neste relatório:\nAnálise qualitativa do desempenho institucional; \nAcompanhamento das metas com base em informações parciais e séries históricas; \nAvaliação estratégica realizada no âmbito das Reuniões de Avaliação da Estratégia (RAE)."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3p-ai6",
+     "titulo": "Aprimoramento da governança de dados",
+     "relatorio_2024": null,
+     "relatorio_2025": "Adicionalmente, a instituição iniciou ações de aprimoramento da governança de dados, com foco na integração dos sistemas institucionais e na disponibilização tempestiva dos indicadores nos próximos ciclos, em alinhamento aos princípios da IN TCU nº 84/2020."
+    }
+   ]
+  }
+ ]
+}

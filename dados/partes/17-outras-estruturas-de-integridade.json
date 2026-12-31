@@ -1,0 +1,73 @@
+{
+ "id": "r2e",
+ "item_do_sumario": "p-estruturas",
+ "capitulo": "Capítulo 2. Riscos, oportunidades e perspectivas",
+ "titulo": "Outras estruturas de integridade",
+ "paginas_relatorio_2025": "49",
+ "alinea_do_sumario": "a a d",
+ "setor": {
+  "responde": "PROPLADI",
+  "validam": [
+   "UGI"
+  ],
+  "a_confirmar": "A página cita também Ética, Auditoria, Ouvidoria, ASCOM e Corregedoria."
+ },
+ "descricao": "Traz a página 49 do Relatório 2025.",
+ "topicos": [
+  {
+   "titulo_do_slide": "OUTRAS ESTRUTURAS DO IFMA RELATIVAS À INTEGRIDADE",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-r2e-fig49",
+     "titulo": "Figura das outras estruturas de integridade",
+     "arquivo_2025": "imagens/r2e-fig49.jpg",
+     "pagina_2025": 49,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2e-es1",
+     "titulo": "Estrutura 1",
+     "relatorio_2024": null,
+     "relatorio_2025": "PROPLADI"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2e-es2",
+     "titulo": "Estrutura 2",
+     "relatorio_2024": null,
+     "relatorio_2025": "Comitê de Ética"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2e-es3",
+     "titulo": "Estrutura 3",
+     "relatorio_2024": null,
+     "relatorio_2025": "Auditoria Institucional"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2e-es4",
+     "titulo": "Estrutura 4",
+     "relatorio_2024": null,
+     "relatorio_2025": "Ouvidoria Institucional"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2e-es5",
+     "titulo": "Estrutura 5",
+     "relatorio_2024": null,
+     "relatorio_2025": "Assessoria de Comunicação"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2e-es6",
+     "titulo": "Estrutura 6",
+     "relatorio_2024": null,
+     "relatorio_2025": "Corregedoria Institucional"
+    }
+   ]
+  }
+ ]
+}

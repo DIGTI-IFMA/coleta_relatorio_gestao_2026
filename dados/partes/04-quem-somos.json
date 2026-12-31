@@ -1,0 +1,114 @@
+{
+ "id": "c1q",
+ "item_do_sumario": "p-quem",
+ "capitulo": "Capítulo 1. Visão geral da organização e ambiente externo",
+ "titulo": "Quem somos",
+ "paginas_relatorio_2025": "12",
+ "alinea_do_sumario": "a",
+ "setor": {
+  "responde": "PROPLADI",
+  "validam": []
+ },
+ "descricao": "Traz a página 12 do Relatório 2025, na mesma ordem.",
+ "topicos": [
+  {
+   "titulo_do_slide": "QUEM SOMOS",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-c1q-criacao",
+     "titulo": "Criação",
+     "relatorio_2024": null,
+     "relatorio_2025": "O Instituto Federal de Educação, Ciência e Tecnologia do Maranhão (IFMA) foi criado pela Lei nº 11.892, de 29 de dezembro de 2008, por meio da integração do Centro Federal de Educação Tecnológica do Maranhão e das Escolas Agrotécnicas Federais de Codó, São Luís e São Raimundo das Mangabeiras, anteriormente existentes."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1q-expansao",
+     "titulo": "Expansão da Rede Federal",
+     "relatorio_2024": null,
+     "relatorio_2025": "A expansão da Rede Federal de Educação Profissional, Científica e Tecnológica possibilitou ao IFMA a criação, por meio de fases de implantação, de 22 novos campi e 3 campi avançados. A estruturação dessas unidades ocorreu em conformidade com as Leis nº 11.534/07 e nº 11.740/08 , que estabeleceram o quantitativo de cargos para essas instituições e autorizaram seu funcionamento. Mais informações podem ser acessadas no link: https://portal.ifma.edu.br/documentos/?id=12869"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1q-nova",
+     "titulo": "A Nova Expansão",
+     "relatorio_2024": null,
+     "relatorio_2025": "Atualmente o Instituto Federal de Educação, Ciência e Tecnologia do Maranhão (IFMA) vive um novo capítulo – A Nova Expansão. Com a criação de seis novos campi - Amarante do Maranhão, Balsas, Chapadinha, Colinas, Mirinzal e Vitorino Freire, a instituição alcança, em 2025, a marca de 35 unidades espalhadas por todo o estado, consolidando-se como uma das maiores redes de educação pública do Nordeste. https://www.gov.br/mec/pt-br/100-novos-ifs/documentos",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1q-estatuto",
+     "titulo": "Estatuto",
+     "relatorio_2024": null,
+     "relatorio_2025": "Os princípios, características e objetivos do IFMA estão detalhados em seu Estatuto, aprovado pela Resolução CONSUP nº 68/2020, de 18/11/2020. O documento completo pode ser consultado no link: https://portal.ifma.edu.br/documentos/?id=14160"
+    },
+    {
+     "tipo": "figura",
+     "id": "n-c1q-fig12",
+     "titulo": "Figura das unidades no mapa do Maranhão",
+     "arquivo_2025": "imagens/c1q-fig12.jpg",
+     "pagina_2025": 12,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1q-natureza",
+     "titulo": "Natureza institucional",
+     "relatorio_2024": null,
+     "relatorio_2025": "O IFMA é uma instituição de educação superior, básica e profissional, pluricurricular, multicampi e descentralizada, especializada na oferta de educação profissional e tecnológica em diversas modalidades de ensino. Sua atuação é baseada na integração entre conhecimentos técnicos, tecnológicos e práticas pedagógicas. De natureza jurídica autárquica, a instituição está vinculada ao Ministério da Educação (MEC) e possui autonomia administrativa, patrimonial, financeira, didático-pedagógica e disciplinar."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1q-unidades",
+     "titulo": "Unidades",
+     "relatorio_2024": null,
+     "relatorio_2025": "35",
+     "dica": "O número de unidades também aparece em “A Nova Expansão” e em “Onde estamos”."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1q-alunos",
+     "titulo": "Alunos",
+     "relatorio_2024": null,
+     "relatorio_2025": "+ 30 mil"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1q-servidores",
+     "titulo": "Servidores",
+     "relatorio_2024": null,
+     "relatorio_2025": "+ 3 mil"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1q-missao",
+     "titulo": "Missão",
+     "relatorio_2024": null,
+     "relatorio_2025": "Promover educação profissional, científica e tecnológica comprometida com a formação cidadã para o desenvolvimento sustentável."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1q-visao",
+     "titulo": "Visão",
+     "relatorio_2024": null,
+     "relatorio_2025": "Ser uma instituição de excelência em ensino, pesquisa e extensão, de referência nacional e internacional, indutora do desenvolvimento do Estado do Maranhão."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1q-valores",
+     "titulo": "Valores",
+     "relatorio_2024": null,
+     "relatorio_2025": "Ética, Inclusão Social, Cooperação, Gestão Democrática e Participativa, Inovação."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1q-geracao",
+     "titulo": "Geração de valor público",
+     "relatorio_2024": null,
+     "relatorio_2025": "A atuação institucional do IFMA, orientada por sua missão, visão e valores, materializa-se na geração de valor público por meio da ampliação do acesso à educação profissional e tecnológica, da formação de capital humano qualificado e do fortalecimento do desenvolvimento regional. Nesse contexto, a instituição desempenha papel estratégico na redução das desigualdades sociais e territoriais, especialmente em regiões com menor oferta de serviços educacionais especializados."
+    }
+   ]
+  }
+ ]
+}

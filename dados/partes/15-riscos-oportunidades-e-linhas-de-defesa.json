@@ -1,0 +1,591 @@
+{
+ "id": "r2r",
+ "item_do_sumario": "p-riscos",
+ "capitulo": "Capítulo 2. Riscos, oportunidades e perspectivas",
+ "titulo": "Riscos, oportunidades e linhas de defesa",
+ "paginas_relatorio_2025": "42–46",
+ "alinea_do_sumario": "a a d",
+ "setor": {
+  "responde": "PROPLADI",
+  "validam": [
+   "UGI"
+  ],
+  "a_confirmar": "O Sumário traz PROPLADI/UGI. Quem responde e quem valida?"
+ },
+ "descricao": "Traz as páginas 42 a 46 do Relatório 2025, na mesma ordem.",
+ "topicos": [
+  {
+   "titulo_do_slide": "RISCOS, OPORTUNIDADES QUE PODEM IMPACTAR A CAPACIDADE DO IFMA DE GERAR VALOR",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-r2r-fig42",
+     "titulo": "Figura dos riscos, oportunidades e tratamento",
+     "arquivo_2025": "imagens/r2r-fig42.jpg",
+     "pagina_2025": 42,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-pv1",
+     "titulo": "Proposta de valor 1",
+     "relatorio_2024": null,
+     "relatorio_2025": "Formação cidadã integral"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-pv2",
+     "titulo": "Proposta de valor 2",
+     "relatorio_2024": null,
+     "relatorio_2025": "Educação profissional pública, gratuita e de qualidade"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-pv3",
+     "titulo": "Proposta de valor 3",
+     "relatorio_2024": null,
+     "relatorio_2025": "Pesquisa e inovação para o desenvolvimento regional"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-pv4",
+     "titulo": "Proposta de valor 4",
+     "relatorio_2024": null,
+     "relatorio_2025": "Interiorização da educação tecnológica"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-pv5",
+     "titulo": "Proposta de valor 5",
+     "relatorio_2024": null,
+     "relatorio_2025": "Promoção do desenvolvimento social e difusão cultural"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-ri1",
+     "titulo": "Risco estratégico 1",
+     "relatorio_2024": null,
+     "relatorio_2025": "Instabilidade orçamentária"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-ri2",
+     "titulo": "Risco estratégico 2",
+     "relatorio_2024": null,
+     "relatorio_2025": "Mudanças regulatórias educacionais"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-ri3",
+     "titulo": "Risco estratégico 3",
+     "relatorio_2024": null,
+     "relatorio_2025": "Defasagem tecnológica"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-ri4",
+     "titulo": "Risco estratégico 4",
+     "relatorio_2024": null,
+     "relatorio_2025": "Evasão estudantil"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-ri5",
+     "titulo": "Risco estratégico 5",
+     "relatorio_2024": null,
+     "relatorio_2025": "Baixa interação com o setor produtivo"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-ri6",
+     "titulo": "Risco estratégico 6",
+     "relatorio_2024": null,
+     "relatorio_2025": "Baixa transferência de tecnologia para o setor produtivo",
+     "dica": "No Relatório 2025 este risco saiu duas vezes na página 42. Ficou uma vez só aqui."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-ri7",
+     "titulo": "Risco estratégico 7",
+     "relatorio_2024": null,
+     "relatorio_2025": "Consolidação dos campi existentes"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-op1",
+     "titulo": "Oportunidade 1",
+     "relatorio_2024": null,
+     "relatorio_2025": "Expansão de metodologias ativas de aprendizagem"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-op2",
+     "titulo": "Oportunidade 2",
+     "relatorio_2024": null,
+     "relatorio_2025": "Fortalecimento dos projetos de extensão"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-op3",
+     "titulo": "Oportunidade 3",
+     "relatorio_2024": null,
+     "relatorio_2025": "Transformação digital"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-op4",
+     "titulo": "Oportunidade 4",
+     "relatorio_2024": null,
+     "relatorio_2025": "Integração com os arranjos produtivos locais"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-op5",
+     "titulo": "Oportunidade 5",
+     "relatorio_2024": null,
+     "relatorio_2025": "Captação de recursos externos"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-op6",
+     "titulo": "Oportunidade 6",
+     "relatorio_2024": null,
+     "relatorio_2025": "Internacionalização"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-op7",
+     "titulo": "Oportunidade 7",
+     "relatorio_2024": null,
+     "relatorio_2025": "Ecossistema de inovação"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-op8",
+     "titulo": "Oportunidade 8",
+     "relatorio_2024": null,
+     "relatorio_2025": "Plataformas institucionais de educação"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-tr1",
+     "titulo": "Tratamento 1",
+     "relatorio_2024": null,
+     "relatorio_2025": "Fortalecimento dos núcleos temáticos"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-tr2",
+     "titulo": "Tratamento 2",
+     "relatorio_2024": null,
+     "relatorio_2025": "Revisões curriculares"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-tr3",
+     "titulo": "Tratamento 3",
+     "relatorio_2024": null,
+     "relatorio_2025": "Parcerias com empresas e startups"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-tr4",
+     "titulo": "Tratamento 4",
+     "relatorio_2024": null,
+     "relatorio_2025": "Captação de recursos externos"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-tr5",
+     "titulo": "Tratamento 5",
+     "relatorio_2024": null,
+     "relatorio_2025": "Integração entre ensino, pesquisa e extensão"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-tr6",
+     "titulo": "Tratamento 6",
+     "relatorio_2024": null,
+     "relatorio_2025": "Fortalecimento da governança institucional"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-tr7",
+     "titulo": "Tratamento 7",
+     "relatorio_2024": null,
+     "relatorio_2025": "Otimização dos recursos orçamentários"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-tr8",
+     "titulo": "Tratamento 8",
+     "relatorio_2024": null,
+     "relatorio_2025": "Fortalecimento dos projetos estratégicos"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-tr9",
+     "titulo": "Tratamento 9",
+     "relatorio_2024": null,
+     "relatorio_2025": "Criação do polo de inovação"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-me1",
+     "titulo": "Base da gestão de riscos",
+     "relatorio_2024": null,
+     "relatorio_2025": "A gestão de riscos do IFMA, no exercício de 2025, foi conduzida com base nos princípios da Política de Gestão de Riscos e Controles Internos (PGRCI), contemplando as etapas de identificação, análise, avaliação e tratamento dos riscos institucionais.",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-me2",
+     "titulo": "Classificação e avaliação",
+     "relatorio_2024": null,
+     "relatorio_2025": "Os riscos foram classificados quanto à sua natureza (estratégicos, operacionais e externos) e avaliados considerando critérios de probabilidade de ocorrência e impacto potencial sobre os objetivos institucionais."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-me3",
+     "titulo": "Uso na gestão",
+     "relatorio_2024": null,
+     "relatorio_2025": "Esse processo permite o direcionamento das ações de gestão para os riscos mais relevantes, contribuindo para o fortalecimento da governança institucional e para a tomada de decisão baseada em evidências."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-me4",
+     "titulo": "Ligação com o modelo de negócio",
+     "relatorio_2024": "Na figura na página 24, o modelo de negócios do IFMA define uma proposta de valor que é condicionada ao cumprimento dos resultados institucionais. Nesse sentido, listamos abaixo os riscos e oportunidades (internos e/ou externos) que podem impactar a capacidade do IFMA de criar valor e lidar com esses riscos.",
+     "relatorio_2025": "O modelo de negócios do IFMA define uma proposta de valor que é condicionada ao cumprimento dos resultados institucionais. Nesse sentido, listamos a seguir os riscos e oportunidades (internos e/ou externos) que podem impactar a capacidade do IFMA de criar valor e lidar com esses riscos."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-cr0",
+     "titulo": "Introdução",
+     "relatorio_2024": null,
+     "relatorio_2025": "A partir da análise dos riscos identificados, foram priorizados aqueles com maior potencial de impacto sobre a capacidade institucional de gerar valor público.\nDestacam-se como riscos críticos:"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-cr1",
+     "titulo": "Risco crítico 1",
+     "relatorio_2024": null,
+     "relatorio_2025": "Instabilidade orçamentária, com impacto direto na continuidade das ações institucionais;"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-cr2",
+     "titulo": "Risco crítico 2",
+     "relatorio_2024": null,
+     "relatorio_2025": "Evasão estudantil, afetando a eficiência acadêmica e os resultados educacionais;"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-cr3",
+     "titulo": "Risco crítico 3",
+     "relatorio_2024": null,
+     "relatorio_2025": "Defasagem tecnológica, comprometendo a inovação e a qualidade do ensino;"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-cr4",
+     "titulo": "Risco crítico 4",
+     "relatorio_2024": null,
+     "relatorio_2025": "Baixa interação com o setor produtivo, limitando a inserção dos egressos e a transferência de conhecimento."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-cr9",
+     "titulo": "Fechamento",
+     "relatorio_2024": null,
+     "relatorio_2025": "A priorização desses riscos orienta a atuação da gestão, permitindo maior foco e efetividade na implementação de medidas de mitigação."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-oi0",
+     "titulo": "Introdução",
+     "relatorio_2024": null,
+     "relatorio_2025": "Oportunidades identificadas no ambiente interno e externo foram consideradas na definição das estratégias institucionais, com destaque para:",
+     "dica": "No Relatório 2025 este trecho saiu com o título “Riscos críticos” repetido. O texto é sobre oportunidades."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-oi1",
+     "titulo": "Oportunidade priorizada 1",
+     "relatorio_2024": null,
+     "relatorio_2025": "Expansão da oferta educacional;"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-oi2",
+     "titulo": "Oportunidade priorizada 2",
+     "relatorio_2024": null,
+     "relatorio_2025": "Fortalecimento da inovação e da transformação digital;"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-oi3",
+     "titulo": "Oportunidade priorizada 3",
+     "relatorio_2024": null,
+     "relatorio_2025": "Ampliação de parcerias com o setor produtivo;"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-oi4",
+     "titulo": "Oportunidade priorizada 4",
+     "relatorio_2024": null,
+     "relatorio_2025": "Captação de recursos externos."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-oi9",
+     "titulo": "Fechamento",
+     "relatorio_2024": null,
+     "relatorio_2025": "Essas oportunidades contribuem para potencializar a geração de valor público, ampliando o impacto das ações institucionais e fortalecendo o papel do IFMA no desenvolvimento regional."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-ti0",
+     "titulo": "Introdução",
+     "relatorio_2024": null,
+     "relatorio_2025": "Para os riscos priorizados, o IFMA definiu ações de tratamento voltadas à mitigação de impactos e ao aumento da capacidade de resposta institucional, destacando-se:"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-ti1",
+     "titulo": "Ação de tratamento 1",
+     "relatorio_2024": null,
+     "relatorio_2025": "Otimização da execução orçamentária e busca por fontes alternativas de financiamento;"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-ti2",
+     "titulo": "Ação de tratamento 2",
+     "relatorio_2024": null,
+     "relatorio_2025": "Fortalecimento das políticas de permanência estudantil;"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-ti3",
+     "titulo": "Ação de tratamento 3",
+     "relatorio_2024": null,
+     "relatorio_2025": "Investimentos em infraestrutura tecnológica e digitalização de processos;"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-ti4",
+     "titulo": "Ação de tratamento 4",
+     "relatorio_2024": null,
+     "relatorio_2025": "Ampliação da integração com arranjos produtivos locais e parceiros institucionais."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-ti9",
+     "titulo": "Acompanhamento",
+     "relatorio_2024": null,
+     "relatorio_2025": "O acompanhamento dessas ações ocorre de forma contínua, com apoio das instâncias de governança e integração ao processo de planejamento estratégico."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "RISCOS QUE PODEM COMPROMETER:",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-r2r-fig44",
+     "titulo": "Figura dos riscos que comprometem os objetivos estratégicos",
+     "arquivo_2025": "imagens/r2r-fig44.jpg",
+     "pagina_2025": 44,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-ob0",
+     "titulo": "Frase de abertura",
+     "relatorio_2024": null,
+     "relatorio_2025": "Uma visão holística para o planejamento de mitigação, diferenciando fatores internos controláveis de pressões externas"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-ob1",
+     "titulo": "Riscos internos: pilares estratégicos e governança",
+     "relatorio_2024": null,
+     "relatorio_2025": "Engloba o planejamento estratégico, ética, valores e relacionamento com os stakeholders"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-ob2",
+     "titulo": "Riscos internos: continuidade operacional",
+     "relatorio_2024": null,
+     "relatorio_2025": "Foca no acesso aos serviços, processos internos e na capacidade de resposta a emergências"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-ob3",
+     "titulo": "Riscos internos: recursos facilitadores",
+     "relatorio_2024": null,
+     "relatorio_2025": "Gerencia a infraestrutura, tecnologia, finanças e o corpo de servidores da instituição"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-ob4",
+     "titulo": "Riscos externos: sociedade e contexto político",
+     "relatorio_2024": null,
+     "relatorio_2025": "Avalia riscos provenientes das demandas da sociedade e da estabilidade sócio-política"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-ob5",
+     "titulo": "Riscos externos: cenário regulatório e econômico",
+     "relatorio_2024": null,
+     "relatorio_2025": "Monitora as mudanças em leis e as oscilações constantes da economia global e local"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-ob6",
+     "titulo": "Riscos externos: fatores ambientais",
+     "relatorio_2024": null,
+     "relatorio_2025": "Considera os impactos e riscos gerados pelo meio ambiente."
+    },
+    {
+     "tipo": "figura",
+     "id": "n-r2r-fig45",
+     "titulo": "Figura dos macroprocessos",
+     "arquivo_2025": "imagens/r2r-fig45.jpg",
+     "pagina_2025": 45,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-mp1",
+     "titulo": "Macroprocessos finalísticos e de apoio",
+     "relatorio_2024": null,
+     "relatorio_2025": "Divisão estratégica que organiza o modelo de negócio e unidades do IFMA."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-mp2",
+     "titulo": "Mapeamento e identificação",
+     "relatorio_2024": null,
+     "relatorio_2025": "Identificação de processos críticos e unidades responsáveis por cada dimensão estratégica."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-mp3",
+     "titulo": "Implementação eletrônica no SUAP",
+     "relatorio_2024": null,
+     "relatorio_2025": "Padronização dos processos mapeados em formato digital através do SUAP."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-mp4",
+     "titulo": "Identificação de riscos",
+     "relatorio_2024": null,
+     "relatorio_2025": "Vinculação de tipos de risco específico a cada processo mapeado e implementado, em implementação"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-mp5",
+     "titulo": "Comitê de Governança",
+     "relatorio_2024": null,
+     "relatorio_2025": "Órgão responsável pelas tratativas finais de controle e estratégias de gerenciamento de riscos"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-mp6",
+     "titulo": "Mapeamento dos processos",
+     "relatorio_2024": "A continuação deste trabalho, garante a padronização dessa ação no âmbito do IFMA, e no link: https://suap.ifma.edu.br/conteudoportal/categoria_documento_simples/29/ se apresenta a descrição dos processos mapeados em cada macroprocesso do modelo de negócios do IFMA, com a identificação das unidades responsáveis, status de implementação do processo na forma eletrônica e os riscos identificados.",
+     "relatorio_2025": "O mapeamento dos processos, garante a padronização dessa ação no âmbito do IFMA, e no link: https://suap.ifma.edu.br/conteudoportal/categoria_documento_simples/29/ se apresenta a descrição dos processos mapeados em cada macroprocesso do modelo de negócios do IFMA, com a identificação das unidades responsáveis, status de implementação do processo na forma eletrônica e os riscos identificados"
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "LINHAS DE DEFESA",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-r2r-fig46",
+     "titulo": "Figura das linhas de defesa",
+     "arquivo_2025": "imagens/r2r-fig46.jpg",
+     "pagina_2025": 46,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-ld0",
+     "titulo": "Introdução",
+     "relatorio_2024": "Para coordenar os papéis dos atores envolvidos na gestão de riscos, fortalecer o sistema de controle interno e contribuir para que a Instituição possa atingir seus objetivos estratégicos, o IFMA utiliza um modelo de três linhas de defesa, conforme proposto pelo The Institute of Internal Auditors (IIA) da seguinte forma: Figura abaixo:",
+     "relatorio_2025": "Para coordenar os papéis dos atores envolvidos na gestão de riscos, fortalecer o sistema de controle interno e contribuir para que a Instituição possa atingir seus objetivos estratégicos, o IFMA utiliza um modelo de três linhas de defesa, conforme proposto pelo The Institute of Internal Auditors (IIA) da seguinte forma: Figura abaixo:"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-ld1",
+     "titulo": "1ª linha de defesa: gestores e tomadores de decisão operacional",
+     "relatorio_2024": "Executa os controles internos da gestão por serem agentes públicos responsáveis pela condução de atividades e tarefas, no âmbito dos macroprocessos finalísticos e de apoio do IFMA",
+     "relatorio_2025": "Executa os controles internos da gestão. São agentes públicos responsáveis pela condução de atividades e tarefas, no âmbito dos macroprocessos finalísticos e de apoio do IFMA"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-ld2",
+     "titulo": "2ª linha de defesa: Comitê de Governança, Gestão de Riscos e Controles Internos",
+     "relatorio_2024": "Define a estratégia, diretrizes e política de gestão de riscos do IFMA, além do gerenciamento de riscos críticos;",
+     "relatorio_2025": "Define a estratégia, diretrizes e política de gestão de riscos do IFMA, além do gerenciamento de riscos críticos;"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-ld3",
+     "titulo": "3ª linha de defesa: Auditoria Interna",
+     "relatorio_2024": "3º Linha de defesa\nAvaliação da operacionalização da 1ª e 2º Linha de Defesa\nVinculada ao CONSUP, é constituída pela Unidade de Auditoria Interna (AUDINT)",
+     "relatorio_2025": "Avaliação da operacionalização da 1ª e 2º Linha de Defesa\nVinculada ao CONSUP, é constituída pela Unidade de Auditoria Interna (AUDINT)"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-an1",
+     "titulo": "Ambiente de riscos",
+     "relatorio_2024": null,
+     "relatorio_2025": "A análise dos riscos e oportunidades evidencia que o IFMA opera em um ambiente dinâmico, marcado por restrições orçamentárias, avanços tecnológicos e demandas crescentes por educação de qualidade."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-an2",
+     "titulo": "Riscos que pedem atenção",
+     "relatorio_2024": null,
+     "relatorio_2025": "Os riscos identificados, especialmente aqueles relacionados à sustentabilidade financeira e à permanência estudantil, demandam atenção contínua da gestão, enquanto as oportunidades associadas à inovação, à expansão e à integração com o setor produtivo apresentam potencial relevante para o fortalecimento institucional."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-an3",
+     "titulo": "Integração da gestão de riscos",
+     "relatorio_2024": null,
+     "relatorio_2025": "Observa-se, portanto, a necessidade de consolidação de uma abordagem cada vez mais integrada entre gestão de riscos, planejamento estratégico e avaliação de desempenho, de modo a ampliar a capacidade institucional de geração de valor público."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "AUDITORIA INTERNA",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-r2r-au1",
+     "titulo": "O que é a AUDIN",
+     "relatorio_2024": null,
+     "relatorio_2025": "A Auditoria Interna (AUDIN) do Instituto Federal de Educação, Ciência e Tecnologia do Maranhão (IFMA) é uma unidade técnica de controle, que se configura como a terceira linha de defesa da Instituição e presta serviços de avaliação e de consultoria mediante um conjunto de procedimentos, tecnicamente normatizados com base nos pressupostos de independência e objetividade, auxiliando à estruturação e ao funcionamento da primeira e da segunda linhas de defesa do IFMA."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-au2",
+     "titulo": "Missão da AUDIN",
+     "relatorio_2024": null,
+     "relatorio_2025": "A AUDIN tem por missão básica auxiliar o IFMA no intuito de adicionar valor e melhorar as operações da Instituição na realização de seus objetivos, a partir da aplicação de uma abordagem sistemática e disciplinada para avaliar e melhorar a eficácia dos processos de governança, de gerenciamento de riscos e de controles internos."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2r-au3",
+     "titulo": "Norma da AUDIN",
+     "relatorio_2024": null,
+     "relatorio_2025": "Resolução nº 062: Estatuto da Auditoria Interna do IFMA"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3838 @@
+{
+ "id": "cont",
+ "item_do_sumario": "p-contabil",
+ "capitulo": "Capítulo 4. Informações orçamentárias, financeiras e contábeis",
+ "titulo": "Dados contábeis",
+ "paginas_relatorio_2025": "241–250",
+ "alinea_do_sumario": "a a f",
+ "setor": {
+  "responde": "PROAD",
+  "validam": []
+ },
+ "descricao": "Traz as páginas 241 a 250 do Relatório 2025, na mesma ordem: 19 tabelas, quatro gráficos e todos os textos. O que se repete em outra tabela é preenchido uma vez só.",
+ "topicos": [
+  {
+   "titulo_do_slide": "Apresentação",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-tx-apres1",
+     "titulo": "Natureza jurídica",
+     "relatorio_2024": "O Instituto Federal do Maranhão (IFMA) possui natureza jurídica de autarquia, com atuação no Estado do Maranhão, sendo detentor de autonomia administrativa, patrimonial, financeira, didático-pedagógica e disciplinar, conforme Lei nº 11.892/2008.",
+     "relatorio_2025": "O Instituto Federal do Maranhão (IFMA) possui natureza jurídica de autarquia, com atuação no Estado do Maranhão, sendo detentor de autonomia administrativa, patrimonial, financeira, didático-pedagógica e disciplinar, conforme Lei nº 11.892/2008.",
+     "dica": "Confira se o texto continua valendo em 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-tx-apres2",
+     "titulo": "Unidades gestoras executoras",
+     "relatorio_2024": "As informações orçamentárias, financeiras, contábeis e patrimoniais aqui apresentadas correspondem aos dados das 29 unidades gestoras executoras do orçamento, distribuídas no Estado do MA, e têm subsídio nos demonstrativos contábeis, divulgados no sítio da UPC no endereço https://portal.ifma.edu.br/prestacao-de-contas/.",
+     "relatorio_2025": "As informações orçamentárias, financeiras, contábeis e patrimoniais aqui apresentadas correspondem aos dados das 29 unidades gestoras executoras do orçamento, distribuídas no Estado do MA, e têm subsídio nos demonstrativos contábeis, divulgados no sítio da UPC no endereço https://portal.ifma.edu.br/prestacao-de-contas/.",
+     "dica": "O texto fala em 29 unidades gestoras. Confira o número em 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-tx-apres3",
+     "titulo": "Normas aplicadas",
+     "relatorio_2024": "As demonstrações contábeis são elaboradas em consonância com a Lei nº 4.320/1964, as Normas Brasileiras de Contabilidade Técnicas do Setor Público (NBC TSP) editadas pelo Conselho Federal de Contabilidade, o Manual de Contabilidade Aplicada ao Setor Público (MCASP), o Manual do Sistema Integrado de Administração Financeira do Governo Federal (Siafi), a Lei Complementar nº 101/2000 (LRF), o Acórdão TCU nº 1338/2014-P, a IN-TCU nº 84/2020 e DN–TCU nº 198/2022.",
+     "relatorio_2025": "As demonstrações contábeis são elaboradas em consonância com a Lei nº 4.320/1964, as Normas Brasileiras de Contabilidade Técnicas do Setor Público (NBC TSP) editadas pelo Conselho Federal de Contabilidade, o Manual de Contabilidade Aplicada ao Setor Público (MCASP), o Manual do Sistema Integrado de Administração Financeira do Governo Federal (Siafi), a Lei Complementar nº 101/2000 (LRF), o Acórdão TCU nº 1338/2014-P, a IN-TCU nº 84/2020 e DN–TCU nº 198/2022.",
+     "dica": "Confira se as normas continuam as mesmas em 2026."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "Despesas orçamentárias",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-tx-situacao",
+     "titulo": "Situação orçamentária, financeira e contábil",
+     "relatorio_2024": "A UPC recebeu R$864,8 milhões, tendo as despesas de pessoal e de encargos alcançado quase 70% do total orçado. A emissão de empenhos foi de R$978 milhões, estes acrescidos de R$119,33 de descentralizações externas.",
+     "relatorio_2025": "A UPC foi autorizada a efetuar gastos em 2025 de um pouco mais de R$1,1 bilhão. O maior percentual de empenhos foi em despesas correntes e investimentos. No entanto, em relação ao montante autorizado, as despesas com pessoal têm maior relevância orçamentária/financeira, com 67% do valor que execução.",
+     "dica": "Este texto cita números de 2025. Marque Muda e atualize com os valores de 2026."
+    },
+    {
+     "tipo": "tabela",
+     "id": "desp",
+     "titulo": "Despesas orçamentárias",
+     "referencia_no_relatorio": "Tabela 01",
+     "unidade": "R$ mil",
+     "fonte": "Tesouro Gerencial",
+     "titulo_da_primeira_coluna": "Grupo da despesa",
+     "colunas": [
+      "Dotação atualizada",
+      "Despesas empenhadas",
+      "Exec. %"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "rotulos_das_colunas": [
+      "Dotação",
+      "Empenhada"
+     ],
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "r1",
+       "nome": "1 - Pessoal e encargos sociais",
+       "valores": {
+        "2024": {
+         "Dotação atualizada": 685550,
+         "Despesas empenhadas": 680330,
+         "Exec. %": 99.24
+        },
+        "2025": {
+         "Dotação atualizada": 796735,
+         "Despesas empenhadas": 798268,
+         "Exec. %": 100.19
+        }
+       }
+      },
+      {
+       "id": "r3",
+       "nome": "3 - Outras despesas correntes",
+       "valores": {
+        "2024": {
+         "Dotação atualizada": 157580,
+         "Despesas empenhadas": 231600,
+         "Exec. %": 146.97
+        },
+        "2025": {
+         "Dotação atualizada": 185826,
+         "Despesas empenhadas": 362208,
+         "Exec. %": 194.92
+        }
+       }
+      },
+      {
+       "id": "r4",
+       "nome": "4 - Investimentos",
+       "valores": {
+        "2024": {
+         "Dotação atualizada": 21700,
+         "Despesas empenhadas": 66310,
+         "Exec. %": 305.51
+        },
+        "2025": {
+         "Dotação atualizada": 18174,
+         "Despesas empenhadas": 25552,
+         "Exec. %": 140.6
+        }
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": {
+        "Dotação atualizada": 864830,
+        "Despesas empenhadas": 978240,
+        "Exec. %": 113.11
+       },
+       "2025": {
+        "Dotação atualizada": 1000735,
+        "Despesas empenhadas": 1186028,
+        "Exec. %": 113.11
+       }
+      }
+     },
+     "regras": {
+      "coluna_calculada": {
+       "nome": "Exec. %",
+       "formula": "segunda coluna ÷ primeira coluna × 100"
+      },
+      "acrescentar_linha": "sim",
+      "mostra_participacao_percentual": true
+     },
+     "conferir_no_relatorio_2025": "O Relatório 2025 traz 113,11% de execução no total, o mesmo número de 2024. Pelos valores da própria tabela, seria 118,52%."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-tx-empenhos",
+     "titulo": "Empenhos com TED e emendas",
+     "relatorio_2024": null,
+     "relatorio_2025": "Ao final do exercício, foram emitidos aproximadamente R$387,8 milhões em empenhos com recursos de TED e emendas, correspondentes à categoria C e D (outras despesas correntes e investimentos). As descentralizações somam um pouco mais de R$186,78 milhões.",
+     "dica": "Este texto cita números de 2025. Marque Muda e atualize com os valores de 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-tx-ploa",
+     "titulo": "Chamada para a Tabela 02",
+     "relatorio_2024": "A seguir, relacionamos o total das despesas fixadas por programas e ações, do qual se extrai que as despesas da UPC foram orçadas em R$865 milhões, aproximadamente.",
+     "relatorio_2025": "A seguir, relacionamos o total das despesas fixadas no PLOA 2025, por ações e categorias, do qual se extrai o total autorizado e empenhado.",
+     "dica": "Apresenta a Tabela 02. Marque Muda e atualize o ano."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "Execução do PLOA",
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "id": "ploa",
+     "titulo": "Execução do PLOA",
+     "referencia_no_relatorio": "Tabela 02",
+     "unidade": "R$ mil",
+     "fonte": "Tesouro Gerencial",
+     "titulo_da_primeira_coluna": "Categoria, programa ou ação",
+     "colunas": [
+      "PLOA",
+      "Dotação atual",
+      "Empenho"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "ka",
+       "nome": "A - Pessoal e encargos sociais",
+       "papel": "subtotal_do_grupo",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": 681603,
+         "Dotação atual": 796735,
+         "Empenho": 798268
+        }
+       }
+      },
+      {
+       "id": "ka00s6",
+       "nome": "00S6 - Benefício especial - LEI N. 12.618, DE 2012",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": 13,
+         "Dotação atual": 13,
+         "Empenho": 0
+        }
+       }
+      },
+      {
+       "id": "ka0181",
+       "nome": "0181 - Aposentadorias e pensões civis da União",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": 61914,
+         "Dotação atual": 71541,
+         "Empenho": 71541
+        }
+       }
+      },
+      {
+       "id": "ka09hb",
+       "nome": "09HB - Contribuição da União, Autarquias e Fundações",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": 99175,
+         "Dotação atual": 111703,
+         "Empenho": 111756
+        }
+       }
+      },
+      {
+       "id": "ka20tp",
+       "nome": "20TP - Ativos civis da União",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": 520501,
+         "Dotação atual": 613478,
+         "Empenho": 614971
+        }
+       }
+      },
+      {
+       "id": "kc",
+       "nome": "C - Outras despesas correntes",
+       "papel": "subtotal_do_grupo",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": 186125,
+         "Dotação atual": 185826,
+         "Empenho": 362208
+        }
+       }
+      },
+      {
+       "id": "kc00pi",
+       "nome": "00PI - Apoio ao programa nacional de Alimentação-PNAE",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": null,
+         "Dotação atual": null,
+         "Empenho": 1714
+        }
+       }
+      },
+      {
+       "id": "kc00pw",
+       "nome": "00PW - Contribuições regulares a entidades e org. nacionais",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": 168,
+         "Dotação atual": 164,
+         "Empenho": 164
+        }
+       }
+      },
+      {
+       "id": "kc0487",
+       "nome": "0487 - Concessão de bolsas de estudo do nível superior",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": null,
+         "Dotação atual": null,
+         "Empenho": 50
+        }
+       }
+      },
+      {
+       "id": "kc2000",
+       "nome": "2000 - Administração da unidade",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": null,
+         "Dotação atual": null,
+         "Empenho": 27372
+        }
+       }
+      },
+      {
+       "id": "kc2004",
+       "nome": "2004 - Assist. médica e odontológica aos serv. civis",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": 8812,
+         "Dotação atual": 8812,
+         "Empenho": 8097
+        }
+       }
+      },
+      {
+       "id": "kc20jp",
+       "nome": "20JP - Desenvolvimento de ativ. de apoio a programas e eventos",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": null,
+         "Dotação atual": null,
+         "Empenho": 5735
+        }
+       }
+      },
+      {
+       "id": "kc20rg",
+       "nome": "20RG - Reestruturação e Modernização das Inst. Rede Federal",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": null,
+         "Dotação atual": null,
+         "Empenho": 500
+        }
+       }
+      },
+      {
+       "id": "kc20rj",
+       "nome": "20RJ - Apoio à capacitação e formação inicial e continuada",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": null,
+         "Dotação atual": null,
+         "Empenho": 2752
+        }
+       }
+      },
+      {
+       "id": "kc20rk",
+       "nome": "20RK - Funcionamento de Inst. federais de ensino superior",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": null,
+         "Dotação atual": null,
+         "Empenho": 15
+        }
+       }
+      },
+      {
+       "id": "kc20rl",
+       "nome": "20RL - Funcionamento da IFE",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": 93925,
+         "Dotação atual": 96297,
+         "Empenho": 96520
+        }
+       }
+      },
+      {
+       "id": "kc20uf",
+       "nome": "20UF - Regularização fundiária",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": null,
+         "Dotação atual": null,
+         "Empenho": 4000
+        }
+       }
+      },
+      {
+       "id": "kc20wq",
+       "nome": "20WQ - Gestão de políticas pública",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": null,
+         "Dotação atual": null,
+         "Empenho": 3000
+        }
+       }
+      },
+      {
+       "id": "kc20zg",
+       "nome": "20ZG - Formulação e gestão da política cultural",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": null,
+         "Dotação atual": null,
+         "Empenho": 2234
+        }
+       }
+      },
+      {
+       "id": "kc210t",
+       "nome": "210T - Promoção da educação e cultura do campo",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": null,
+         "Dotação atual": null,
+         "Empenho": 1989
+        }
+       }
+      },
+      {
+       "id": "kc210x",
+       "nome": "210X - Apoio ao desenv. territorial sustentável à inclusão",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": null,
+         "Dotação atual": null,
+         "Empenho": 200
+        }
+       }
+      },
+      {
+       "id": "kc212b",
+       "nome": "212B - Benefícios obrigatórios aos servidores civis",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": 48477,
+         "Dotação atual": 48477,
+         "Empenho": 47781
+        }
+       }
+      },
+      {
+       "id": "kc215i",
+       "nome": "215I - Consolidação do sistema nacional de segurança",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": null,
+         "Dotação atual": null,
+         "Empenho": 864
+        }
+       }
+      },
+      {
+       "id": "kc216h",
+       "nome": "216H - Ajuda de custo para moradia ou auxílio-moradia",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": 132,
+         "Dotação atual": 132,
+         "Empenho": 132
+        }
+       }
+      },
+      {
+       "id": "kc219e",
+       "nome": "219E - Cofinanciamento da proteção social básica",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": null,
+         "Dotação atual": null,
+         "Empenho": 5000
+        }
+       }
+      },
+      {
+       "id": "kc219f",
+       "nome": "219F - Cofinanciamento da proteção social especial",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": null,
+         "Dotação atual": null,
+         "Empenho": 5000
+        }
+       }
+      },
+      {
+       "id": "kc21b3",
+       "nome": "21B3 - Fomento às ações de ensino, pesq., ext. e Inovação",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": 1500,
+         "Dotação atual": 2489,
+         "Empenho": 2488
+        }
+       }
+      },
+      {
+       "id": "kc21b4",
+       "nome": "21B4 - Fomento ao desenv. modernização dos sist. de ensino",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": null,
+         "Dotação atual": null,
+         "Empenho": 4654
+        }
+       }
+      },
+      {
+       "id": "kc21b6",
+       "nome": "21B6 - Assistência técnica e extensão rural",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": null,
+         "Dotação atual": null,
+         "Empenho": 6500
+        }
+       }
+      },
+      {
+       "id": "kc21bo",
+       "nome": "21BO - Direitos Pluriétnicos culturais e sociais do povo indígena",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": null,
+         "Dotação atual": null,
+         "Empenho": 27551
+        }
+       }
+      },
+      {
+       "id": "kc21fe",
+       "nome": "21FE - Apoio e implementação de políticas para quilombolas",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": null,
+         "Dotação atual": null,
+         "Empenho": 6262
+        }
+       }
+      },
+      {
+       "id": "kc21fn",
+       "nome": "21FN - Qualidade, sustentabilidade e ações climáticas no turismo",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": null,
+         "Dotação atual": null,
+         "Empenho": 12500
+        }
+       }
+      },
+      {
+       "id": "kc21fo",
+       "nome": "21FO - Planejamento, inteligência, inovação e competitividade",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": null,
+         "Dotação atual": null,
+         "Empenho": 7879
+        }
+       }
+      },
+      {
+       "id": "kc21fq",
+       "nome": "21FQ - Apoio à formulação e gestão da política nac. de cuidados",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": null,
+         "Dotação atual": null,
+         "Empenho": 2149
+        }
+       }
+      },
+      {
+       "id": "kc21gj",
+       "nome": "21GJ - Apoio às iniciativas de prevenção, acesso à justiça",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": null,
+         "Dotação atual": null,
+         "Empenho": 2443
+        }
+       }
+      },
+      {
+       "id": "kc21h0",
+       "nome": "21H0 - Proteção socioassistencial em emergências e calamidades",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": null,
+         "Dotação atual": null,
+         "Empenho": 2500
+        }
+       }
+      },
+      {
+       "id": "kc21hd",
+       "nome": "21HD - Geologia para mineração e desenv sustentável",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": null,
+         "Dotação atual": null,
+         "Empenho": 460
+        }
+       }
+      },
+      {
+       "id": "kc21he",
+       "nome": "21HE - Pesquisa mineral- novo PAC",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": null,
+         "Dotação atual": null,
+         "Empenho": 201
+        }
+       }
+      },
+      {
+       "id": "kc21hw",
+       "nome": "21HW - Prot. aos povos e terras indígenas. ADPFS 709/743/760",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": null,
+         "Dotação atual": null,
+         "Empenho": 35000
+        }
+       }
+      },
+      {
+       "id": "kc21in",
+       "nome": "21IN - Articulação da política pública sobre drogas",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": null,
+         "Dotação atual": null,
+         "Empenho": 7229
+        }
+       }
+      },
+      {
+       "id": "kc2994",
+       "nome": "2994 - Assist. aos estudantes da rede federal",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": 30610,
+         "Dotação atual": 27825,
+         "Empenho": 27850
+        }
+       }
+      },
+      {
+       "id": "kc4572",
+       "nome": "4572 - Capacitação de servidores públicos federais",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": 2500,
+         "Dotação atual": 1129,
+         "Empenho": 1129
+        }
+       }
+      },
+      {
+       "id": "kc6067",
+       "nome": "6067 - Apoio e fomento a projetos de defesa de direitos difusos",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": null,
+         "Dotação atual": null,
+         "Empenho": 397
+        }
+       }
+      },
+      {
+       "id": "kc6702",
+       "nome": "6702 - Apoio a projetos e eventos de educ., divulgação e popular",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": null,
+         "Dotação atual": null,
+         "Empenho": 1300
+        }
+       }
+      },
+      {
+       "id": "kd",
+       "nome": "D - Investimento",
+       "papel": "subtotal_do_grupo",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": 6175,
+         "Dotação atual": 18174,
+         "Empenho": 25552
+        }
+       }
+      },
+      {
+       "id": "kd20rg",
+       "nome": "20RG - Reestruturação e modernização das IFES",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": 600,
+         "Dotação atual": 13058,
+         "Empenho": 13057
+        }
+       }
+      },
+      {
+       "id": "kd20rl",
+       "nome": "20RL - Funcionamento das IFES",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": 4075,
+         "Dotação atual": 5116,
+         "Empenho": 5116
+        }
+       }
+      },
+      {
+       "id": "kd21b3",
+       "nome": "21B3 - Fomento às ações de ensino, pesq., ext. e Inovação",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": 500,
+         "Dotação atual": 0,
+         "Empenho": 500
+        }
+       }
+      },
+      {
+       "id": "kd21fe",
+       "nome": "21FE - Apoio à implementação de políticas para quilombolas",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": null,
+         "Dotação atual": null,
+         "Empenho": 3697
+        }
+       }
+      },
+      {
+       "id": "kd21fq",
+       "nome": "21FQ - Apoio à formulação e gestão da política nac. de cuidados",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": null,
+         "Dotação atual": null,
+         "Empenho": 25
+        }
+       }
+      },
+      {
+       "id": "kd21hc",
+       "nome": "21HC - Mapeamentos, monitoramentos e alertas voltados à Prevenção",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": null,
+         "Dotação atual": null,
+         "Empenho": 48
+        }
+       }
+      },
+      {
+       "id": "kd21he",
+       "nome": "21HE - Pesquisa Mineral – NOVO PAC",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": null,
+         "Dotação atual": null,
+         "Empenho": 156
+        }
+       }
+      },
+      {
+       "id": "kd21hf",
+       "nome": "21HF - Recuperação ambiental da bacia carbonífera de Santa Catarina",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": null,
+         "Dotação atual": null,
+         "Empenho": 32
+        }
+       }
+      },
+      {
+       "id": "kd21in",
+       "nome": "21IN - Articulação de política pública sobre drogas",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": null,
+         "Dotação atual": null,
+         "Empenho": 131
+        }
+       }
+      },
+      {
+       "id": "kd2994",
+       "nome": "2994 - Assistência aos estudantes da Rede federal",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": 1000,
+         "Dotação atual": 0,
+         "Empenho": 0
+        }
+       }
+      },
+      {
+       "id": "kd6702",
+       "nome": "6702 - Apoio a projetos e eventos de educ., divulgação e popular",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "PLOA": null,
+         "Dotação atual": null,
+         "Empenho": 200
+        }
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": null,
+       "2025": {
+        "PLOA": 873903,
+        "Dotação atual": 1000735,
+        "Empenho": 1186029
+       }
+      }
+     },
+     "regras": {
+      "acrescentar_linha": "dentro de cada grupo",
+      "em_branco_vale_zero": true,
+      "coluna_2024_fechada_ate_abrir": true
+     },
+     "conferir_no_relatorio_2025": "As linhas somam menos que os subtotais publicados: em outras despesas correntes, R$ 501 mil na dotação e R$ 597 mil no empenho; em investimento, R$ 2.590 mil no empenho."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "Dotação atualizada por programa e ação de governo",
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "id": "prog",
+     "titulo": "Dotação atualizada por programa e ação de governo",
+     "referencia_no_relatorio": "Tabela 03",
+     "unidade": "R$ mil",
+     "fonte": "Tesouro Gerencial",
+     "titulo_da_primeira_coluna": "Programa e ação",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k0032",
+       "nome": "0032 - Programa de gestão e manutenção do Poder Executivo",
+       "papel": "subtotal_do_grupo",
+       "valores": {
+        "2024": null,
+        "2025": 855272
+       }
+      },
+      {
+       "id": "k00320181",
+       "nome": "0181",
+       "valores": {
+        "2024": null,
+        "2025": 71541
+       }
+      },
+      {
+       "id": "k003209hb",
+       "nome": "09HB",
+       "valores": {
+        "2024": null,
+        "2025": 111703
+       }
+      },
+      {
+       "id": "k00322004",
+       "nome": "2004",
+       "valores": {
+        "2024": null,
+        "2025": 8812
+       }
+      },
+      {
+       "id": "k003220tp",
+       "nome": "20TP",
+       "valores": {
+        "2024": null,
+        "2025": 613478
+       }
+      },
+      {
+       "id": "k0032212b",
+       "nome": "212B",
+       "valores": {
+        "2024": null,
+        "2025": 48477
+       }
+      },
+      {
+       "id": "k0032216h",
+       "nome": "216H",
+       "valores": {
+        "2024": null,
+        "2025": 132
+       }
+      },
+      {
+       "id": "k00324572",
+       "nome": "4572",
+       "valores": {
+        "2024": null,
+        "2025": 1129
+       }
+      },
+      {
+       "id": "k0909",
+       "nome": "0909 - Operações especiais: outros encargos especiais",
+       "papel": "subtotal_do_grupo",
+       "valores": {
+        "2024": null,
+        "2025": 13
+       }
+      },
+      {
+       "id": "k090900s6",
+       "nome": "00S6",
+       "valores": {
+        "2024": null,
+        "2025": 13
+       }
+      },
+      {
+       "id": "k0910",
+       "nome": "0910 - Operações especiais: outros encargos especiais",
+       "papel": "subtotal_do_grupo",
+       "valores": {
+        "2024": null,
+        "2025": 164
+       }
+      },
+      {
+       "id": "k091000pw",
+       "nome": "00PW",
+       "valores": {
+        "2024": null,
+        "2025": 164
+       }
+      },
+      {
+       "id": "k5112",
+       "nome": "5112 - Educação profissional e tecnológica que transforma",
+       "papel": "subtotal_do_grupo",
+       "valores": {
+        "2024": null,
+        "2025": 145286
+       }
+      },
+      {
+       "id": "k511220rg",
+       "nome": "20RG",
+       "valores": {
+        "2024": null,
+        "2025": 13558
+       }
+      },
+      {
+       "id": "k511220rl",
+       "nome": "20RL",
+       "valores": {
+        "2024": null,
+        "2025": 101414
+       }
+      },
+      {
+       "id": "k511221b3",
+       "nome": "21B3",
+       "valores": {
+        "2024": null,
+        "2025": 2489
+       }
+      },
+      {
+       "id": "k51122994",
+       "nome": "2994",
+       "valores": {
+        "2024": null,
+        "2025": 27825
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": null,
+       "2025": 1000735
+      }
+     },
+     "regras": {
+      "acrescentar_linha": "dentro de cada grupo",
+      "em_branco_vale_zero": true,
+      "coluna_2024_fechada_ate_abrir": true
+     }
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "Transferências financeiras",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-tx-movfin",
+     "titulo": "Movimentação financeira",
+     "relatorio_2024": "Quanto ao aspecto financeiro, o extrato da movimentação, a seguir, traz os recursos recebidos por repasse e sub-repasse, sendo o maior volume provenientes de receitas da união, notadamente de impostos.",
+     "relatorio_2025": "No âmbito financeiro, o extrato da movimentação traz os repasses e sub-repasses recebidos, com acréscimo em 25% de repasses do Tesouro da União em relação ao exercício anterior.",
+     "dica": "Este texto cita números de 2025. Marque Muda e atualize com os valores de 2026."
+    },
+    {
+     "tipo": "tabela",
+     "id": "tfin",
+     "titulo": "Transferências financeiras",
+     "referencia_no_relatorio": "Tabela 04",
+     "unidade": "R$ mil",
+     "fonte": "Tesouro Gerencial",
+     "titulo_da_primeira_coluna": "Conta ou unidade orçamentária",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "krr",
+       "nome": "Repasse recebido",
+       "papel": "subtotal_do_grupo",
+       "valores": {
+        "2024": 855564,
+        "2025": 1069704
+       }
+      },
+      {
+       "id": "krr1",
+       "nome": "Receita do Tesouro da União",
+       "valores": {
+        "2024": 846824,
+        "2025": 1058167
+       }
+      },
+      {
+       "id": "krr2",
+       "nome": "Ministério do Turismo",
+       "valores": {
+        "2024": null,
+        "2025": 7151
+       }
+      },
+      {
+       "id": "krr3",
+       "nome": "Companhia de Pesquisas e Recursos Minerais",
+       "valores": {
+        "2024": 1727,
+        "2025": 1361
+       }
+      },
+      {
+       "id": "krr4",
+       "nome": "Ministério da Educação",
+       "valores": {
+        "2024": 6266,
+        "2025": 1203
+       }
+      },
+      {
+       "id": "krr5",
+       "nome": "Instituto Nacional de Colonização e Reforma Agrária",
+       "valores": {
+        "2024": null,
+        "2025": 1188
+       }
+      },
+      {
+       "id": "krr6",
+       "nome": "Fundo Nacional de Desenvolvimento da Educação",
+       "valores": {
+        "2024": 300,
+        "2025": 600
+       }
+      },
+      {
+       "id": "krr7",
+       "nome": "Fundo Nacional do Idoso-FNI",
+       "valores": {
+        "2024": 446,
+        "2025": null
+       }
+      },
+      {
+       "id": "krr8",
+       "nome": "Fundação Universidade do Maranhão",
+       "valores": {
+        "2024": 1,
+        "2025": 5
+       }
+      },
+      {
+       "id": "krr9",
+       "nome": "Fundação Universidade Federal do Piauí",
+       "valores": {
+        "2024": null,
+        "2025": 6
+       }
+      },
+      {
+       "id": "krr10",
+       "nome": "Instituto Federal de Educ., Ciência e Tecnologia da Bahia",
+       "valores": {
+        "2024": 1,
+        "2025": null
+       }
+      },
+      {
+       "id": "ksc",
+       "nome": "Sub-repasse concedido",
+       "papel": "subtotal_do_grupo",
+       "valores": {
+        "2024": 80142,
+        "2025": 76877
+       }
+      },
+      {
+       "id": "ksc1",
+       "nome": "Ministério da Educação",
+       "valores": {
+        "2024": 4151,
+        "2025": null
+       }
+      },
+      {
+       "id": "ksc2",
+       "nome": "Fundo Nacional de Desenvolvimento da Educação",
+       "valores": {
+        "2024": 415,
+        "2025": 364
+       }
+      },
+      {
+       "id": "ksc3",
+       "nome": "Instituto Federal de Educ., Ciência e Tecnologia do MA.",
+       "valores": {
+        "2024": 364,
+        "2025": 17
+       }
+      },
+      {
+       "id": "ksc4",
+       "nome": "Instituto Nacional de Colonização e Reforma Agrária",
+       "valores": {
+        "2024": 440,
+        "2025": 1071
+       }
+      },
+      {
+       "id": "ksc5",
+       "nome": "Receita sob supervisão do ME – Dívida Pública Federal",
+       "valores": {
+        "2024": 6,
+        "2025": null
+       }
+      },
+      {
+       "id": "ksc6",
+       "nome": "Receita do Tesouro da União",
+       "valores": {
+        "2024": 74766,
+        "2025": 75424
+       }
+      },
+      {
+       "id": "ksr",
+       "nome": "Sub-repasse recebido",
+       "papel": "subtotal_do_grupo",
+       "valores": {
+        "2024": 80142,
+        "2025": 76877
+       }
+      },
+      {
+       "id": "ksr1",
+       "nome": "Ministério da Educação",
+       "valores": {
+        "2024": 4151,
+        "2025": null
+       }
+      },
+      {
+       "id": "ksr2",
+       "nome": "Fundo Nacional de Desenvolvimento da Educação",
+       "valores": {
+        "2024": 415,
+        "2025": 364
+       }
+      },
+      {
+       "id": "ksr3",
+       "nome": "Instituto Federal de Educ., Ciência e Tecnologia do MA.",
+       "valores": {
+        "2024": 364,
+        "2025": 17
+       }
+      },
+      {
+       "id": "ksr4",
+       "nome": "Instituto Nacional de Colonização e Reforma Agrária",
+       "valores": {
+        "2024": 440,
+        "2025": 1071
+       }
+      },
+      {
+       "id": "ksr5",
+       "nome": "Receita sob supervisão do ME – Dívida Pública Federal",
+       "valores": {
+        "2024": 6,
+        "2025": null
+       }
+      },
+      {
+       "id": "ksr6",
+       "nome": "Receita do Tesouro da União",
+       "valores": {
+        "2024": 74766,
+        "2025": 75424
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": 1015848,
+       "2025": 1223457
+      }
+     },
+     "regras": {
+      "acrescentar_linha": "dentro de cada grupo",
+      "em_branco_vale_zero": true
+     },
+     "conferir_no_relatorio_2025": "As linhas de repasse recebido em 2025 somam R$ 23 mil a menos que o subtotal publicado."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "Transferências externas (TED)",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-tx-ted",
+     "titulo": "Recursos de TED",
+     "relatorio_2024": "Adicionalmente, houve acréscimos de recursos recebidos por descentralização externa – TED, incluindo os para pagamento de restos a pagar, totalizando R$120,69 milhões.",
+     "relatorio_2025": "Adicionalmente, houve um repasse de R$212,5 milhões de recursos recebidos por descentralização externa – TED, incluindo àqueles direcionados ao pagamento de restos a pagar. Em relação a 2024, esses recursos aumentaram em 50,6%.",
+     "dica": "Este texto cita números de 2025. Marque Muda e atualize com os valores de 2026."
+    },
+    {
+     "tipo": "tabela",
+     "id": "ted",
+     "titulo": "Transferências externas (TED)",
+     "referencia_no_relatorio": "Tabela 05",
+     "unidade": "R$ mil",
+     "fonte": "Tesouro Gerencial",
+     "titulo_da_primeira_coluna": "Conta contábil",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k822221204",
+       "nome": "822221204 - Repasse Recebido – Desc. Externa",
+       "valores": {
+        "2021": 694,
+        "2022": 3036,
+        "2023": 43409,
+        "2024": 60312,
+        "2025": 151169
+       }
+      },
+      {
+       "id": "k822241000",
+       "nome": "822241000 - Repasse para Restos a pagar",
+       "valores": {
+        "2021": 6764,
+        "2022": 9896,
+        "2023": 11918,
+        "2024": 60379,
+        "2025": 61386
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2021": 7458,
+       "2022": 12932,
+       "2023": 55327,
+       "2024": 120691,
+       "2025": 212555
+      }
+     },
+     "regras": {
+      "acrescentar_linha": "sim"
+     },
+     "conferir_no_relatorio_2025": "O repasse para restos a pagar de 2023 saiu como 11.9192. Usei 11.918, que fecha com o total. O texto fala em aumento de 50,6% sobre 2024, mas pela tabela seria 76,1%."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "Transferências e delegações recebidas",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-tx-repasses",
+     "titulo": "Evolução dos repasses",
+     "relatorio_2024": "A evolução dos repasses de recursos para custeio da PLOA pode ser observada na tabela 5, inclusive dos recursos para pagamento de restos a pagar que aumentaram em mais de 50%. Conclui-se pelo aumento no volume de transferências.",
+     "relatorio_2025": "A seguir, observa-se a evolução dos repasses de recursos para custeio da PLOA e conclui-se pelo aumento das transferências ao longo dos últimos anos.",
+     "dica": "Confira se a conclusão continua valendo com os valores de 2026."
+    },
+    {
+     "tipo": "tabela",
+     "id": "transf",
+     "titulo": "Transferências e delegações recebidas",
+     "referencia_no_relatorio": "Tabela 06",
+     "unidade": "R$ mil",
+     "fonte": "Tesouro Gerencial",
+     "titulo_da_primeira_coluna": "Conta contábil",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "repasse",
+       "nome": "Repasse recebido",
+       "valores": {
+        "2020": 599921,
+        "2021": 631084,
+        "2022": 667246,
+        "2023": 776963,
+        "2024": 855564,
+        "2025": 1069704
+       }
+      },
+      {
+       "id": "sub",
+       "nome": "Sub-repasse recebido",
+       "valores": {
+        "2020": 47590,
+        "2021": 39677,
+        "2022": 59724,
+        "2023": 76255,
+        "2024": 80142,
+        "2025": 76877
+       }
+      },
+      {
+       "id": "rp",
+       "nome": "Pagamento de restos a pagar",
+       "valores": {
+        "2020": 34783,
+        "2021": 60106,
+        "2022": 84715,
+        "2023": 84371,
+        "2024": 128199,
+        "2025": 110372
+       }
+      },
+      {
+       "id": "saldos",
+       "nome": "Saldos patrimoniais",
+       "valores": {
+        "2020": 1618,
+        "2021": 2655,
+        "2022": 2761,
+        "2023": 3236,
+        "2024": 23946,
+        "2025": 24881
+       }
+      },
+      {
+       "id": "doacoes",
+       "nome": "Doações recebidas",
+       "valores": {
+        "2020": 3478,
+        "2021": 3315,
+        "2022": 4431,
+        "2023": 8009,
+        "2024": 12018,
+        "2025": 7834
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2020": 687391,
+       "2021": 736837,
+       "2022": 818892,
+       "2023": 948835,
+       "2024": 1099883,
+       "2025": 1289669
+      }
+     },
+     "regras": {
+      "acrescentar_linha": "sim"
+     },
+     "conferir_no_relatorio_2025": "A soma das linhas fica abaixo do total publicado em 2022 (R$ 15 mil) e em 2024 (R$ 14 mil)."
+    },
+    {
+     "tipo": "grafico",
+     "id": "repasses",
+     "titulo": "Evolução dos repasses",
+     "tabela": "transf",
+     "forma": "colunas",
+     "unidade": "em R$ milhões",
+     "eixo": [
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Repasse",
+       "valores": [
+        599.921,
+        631.084,
+        667.246,
+        776.963,
+        855.564,
+        1069.704,
+        null
+       ]
+      },
+      {
+       "nome": "Sub-repasse",
+       "valores": [
+        47.59,
+        39.677,
+        59.724,
+        76.255,
+        80.142,
+        76.877,
+        null
+       ]
+      },
+      {
+       "nome": "Repasse para pagamento de restos a pagar",
+       "valores": [
+        34.783,
+        60.106,
+        84.715,
+        84.371,
+        128.199,
+        110.372,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "repasses",
+      "t": "transf",
+      "n": "Evolução dos repasses",
+      "un": "em R$ milhões",
+      "d": 1000,
+      "dc": 1,
+      "lab": 1,
+      "s": [
+       [
+        "repasse",
+        "Repasse"
+       ],
+       [
+        "sub",
+        "Sub-repasse"
+       ],
+       [
+        "rp",
+        "Repasse para pagamento de restos a pagar"
+       ]
+      ],
+      "k": "c",
+      "tl": 1,
+      "rv": 1
+     }
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "Investimento por natureza de despesa",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-tx-maiorexec",
+     "titulo": "Maiores execuções",
+     "relatorio_2024": "Sob o aspecto orçamentário e contábil, as maiores execuções em investimentos foram de obras e instalações, com R$38 milhões empenhados.",
+     "relatorio_2025": "As maiores execuções orçamentárias foram em outras despesas correntes (tabela 7), destacando-se outros serviços de terceiros, investimentos, e obras e instalações.",
+     "dica": "Este texto cita números de 2025. Marque Muda e atualize com os valores de 2026."
+    },
+    {
+     "tipo": "tabela",
+     "id": "invnd",
+     "titulo": "Investimento por natureza de despesa",
+     "referencia_no_relatorio": "Tabela 07",
+     "unidade": "R$ mil",
+     "fonte": "Tesouro Gerencial",
+     "titulo_da_primeira_coluna": "Natureza de despesa",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k449051",
+       "nome": "449051 - Obras e Instalações",
+       "valores": {
+        "2024": 29367,
+        "2025": 25693
+       }
+      },
+      {
+       "id": "k445039",
+       "nome": "445039 - Outros Serviços de Terceiros – PJ",
+       "valores": {
+        "2024": 11253,
+        "2025": 10305
+       }
+      },
+      {
+       "id": "k449052",
+       "nome": "449052 - Equipamentos e Material Permanente",
+       "valores": {
+        "2024": 6073,
+        "2025": 4998
+       }
+      },
+      {
+       "id": "k449020",
+       "nome": "449020 - Auxílio Financeiro a pesquisadores",
+       "valores": {
+        "2024": 2279,
+        "2025": 1931
+       }
+      },
+      {
+       "id": "k449092",
+       "nome": "449092 - Despesas de exercícios anteriores",
+       "valores": {
+        "2024": 51,
+        "2025": 191
+       }
+      },
+      {
+       "id": "k449030",
+       "nome": "449030 - Material de consumo",
+       "valores": {
+        "2024": 3,
+        "2025": 0
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": 49095,
+       "2025": 43117
+      }
+     },
+     "regras": {
+      "acrescentar_linha": "sim"
+     },
+     "conferir_no_relatorio_2025": "O total publicado de 2024 é 49.095, mas as linhas somam 49.026, próximo dos 49.025 da Tabela 13."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "Empenhos em outras despesas correntes",
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "id": "odc",
+     "titulo": "Empenhos em outras despesas correntes",
+     "referencia_no_relatorio": "Tabela 08",
+     "unidade": "R$ mil",
+     "fonte": "Tesouro Gerencial",
+     "titulo_da_primeira_coluna": "Subitem de despesa",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k39",
+       "nome": "39 - Outros Serviços de Terceiros PJ INTRA",
+       "valores": {
+        "2024": 102973,
+        "2025": 217553
+       }
+      },
+      {
+       "id": "k37",
+       "nome": "37 - Locação de Mão de Obra",
+       "valores": {
+        "2024": 38057,
+        "2025": 41457
+       }
+      },
+      {
+       "id": "k46",
+       "nome": "46 - Auxílio Alimentação",
+       "valores": {
+        "2024": 34180,
+        "2025": 38136
+       }
+      },
+      {
+       "id": "k18",
+       "nome": "18 - Auxílio financeiro a estudante",
+       "valores": {
+        "2024": 16842,
+        "2025": 20770
+       }
+      },
+      {
+       "id": "k93",
+       "nome": "93 - Indenizações e Restituições",
+       "valores": {
+        "2024": 7735,
+        "2025": 8400
+       }
+      },
+      {
+       "id": "k48",
+       "nome": "48 - Outros Auxílios a pessoas físicas",
+       "valores": {
+        "2024": 4355,
+        "2025": 5876
+       }
+      },
+      {
+       "id": "k20",
+       "nome": "20 - Auxílios a pesquisadores",
+       "valores": {
+        "2024": 2761,
+        "2025": 4765
+       }
+      },
+      {
+       "id": "k08",
+       "nome": "08 - Outros benefícios assist. do servidor",
+       "valores": {
+        "2024": 3890,
+        "2025": 4157
+       }
+      },
+      {
+       "id": "k14",
+       "nome": "14 - Diárias",
+       "valores": {
+        "2024": 3290,
+        "2025": 3748
+       }
+      },
+      {
+       "id": "k30",
+       "nome": "30 - Material de consumo",
+       "valores": {
+        "2024": 3442,
+        "2025": 3464
+       }
+      },
+      {
+       "id": "k40",
+       "nome": "40 - Serviços de TIC – PJ",
+       "valores": {
+        "2024": 2832,
+        "2025": 3395
+       }
+      },
+      {
+       "id": "k04",
+       "nome": "04 - Contratação por tempo determinado Civil",
+       "valores": {
+        "2024": 2593,
+        "2025": 3142
+       }
+      },
+      {
+       "id": "k13",
+       "nome": "Outros",
+       "valores": {
+        "2024": 8648,
+        "2025": 7346
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": 231599,
+       "2025": 362208
+      }
+     },
+     "regras": {
+      "acrescentar_linha": "sim"
+     }
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "RPNP e RPP por grupo de despesa",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-tx-extra",
+     "titulo": "Recursos extraorçamentários",
+     "relatorio_2024": "Quanto ao aspecto extraorçamentário, os maiores pagamentos foram outros serviços de pessoas jurídicas, com mais de R$54 milhões. Enquanto os restos a pagar processados com maiores execuções ficaram por conta das outras despesas correntes.",
+     "relatorio_2025": "Em relação aos recursos extraorçamentários, o total de inscrições/reinscrições de Restos a Pagar Não Processados soma R$74,76 milhões. Obras e instalações tem o maior valor de inscrição, com saldo a liquidar ao final do exercício de um pouco mais R$8 milhões, aproximadamente.",
+     "dica": "Este texto cita números de 2025. Marque Muda e atualize com os valores de 2026."
+    },
+    {
+     "tipo": "tabela",
+     "id": "rpg",
+     "titulo": "RPNP e RPP por grupo de despesa",
+     "referencia_no_relatorio": "Tabela 09",
+     "unidade": "%",
+     "fonte": "Tesouro Gerencial",
+     "titulo_da_primeira_coluna": "Grupo de despesa",
+     "colunas": [
+      "% RPNP",
+      "% RPP"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Investimentos",
+       "valores": {
+        "2024": {
+         "% RPNP": 54.56,
+         "% RPP": 2.89
+        },
+        "2025": {
+         "% RPNP": 48.26,
+         "% RPP": 3.98
+        }
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Outras despesas correntes",
+       "valores": {
+        "2024": {
+         "% RPNP": 13.2,
+         "% RPP": 14.12
+        },
+        "2025": {
+         "% RPNP": 14.28,
+         "% RPP": 4.24
+        }
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "Pessoal e encargos sociais",
+       "valores": {
+        "2024": {
+         "% RPNP": 0.05,
+         "% RPP": 10.32
+        },
+        "2025": {
+         "% RPNP": 0.06,
+         "% RPP": 12.35
+        }
+       }
+      }
+     ],
+     "regras": {
+      "casas_decimais": 2,
+      "sem_total": true,
+      "acrescentar_linha": "não"
+     }
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "RPNP por natureza de despesa",
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "id": "rpnd",
+     "titulo": "RPNP por natureza de despesa",
+     "referencia_no_relatorio": "Tabela 10",
+     "unidade": "R$ mil",
+     "fonte": "Tesouro Gerencial",
+     "titulo_da_primeira_coluna": "Natureza de despesa",
+     "colunas": [
+      "Inscritos",
+      "Reinscritos",
+      "Cancelados",
+      "Liquidados",
+      "Pagos",
+      "A liquidar"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k44905111",
+       "nome": "44905111",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Inscritos": 21506,
+         "Reinscritos": 4971,
+         "Cancelados": 234,
+         "Liquidados": 18009,
+         "Pagos": 17862,
+         "A liquidar": 8234
+        }
+       }
+      },
+      {
+       "id": "k3390399",
+       "nome": "3390399",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Inscritos": 20087,
+         "Reinscritos": 504,
+         "Cancelados": 190,
+         "Liquidados": 19976,
+         "Pagos": 19949,
+         "A liquidar": 424
+        }
+       }
+      },
+      {
+       "id": "k449039",
+       "nome": "449039",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Inscritos": 10300,
+         "Reinscritos": null,
+         "Cancelados": null,
+         "Liquidados": 10300,
+         "Pagos": 10000,
+         "A liquidar": 0
+        }
+       }
+      },
+      {
+       "id": "k449052",
+       "nome": "449052",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Inscritos": 3696,
+         "Reinscritos": 370,
+         "Cancelados": 241,
+         "Liquidados": 3582,
+         "Pagos": 3536,
+         "A liquidar": 243
+        }
+       }
+      },
+      {
+       "id": "k339037",
+       "nome": "339037",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Inscritos": 3643,
+         "Reinscritos": 86,
+         "Cancelados": 60,
+         "Liquidados": 3603,
+         "Pagos": 3600,
+         "A liquidar": 67
+        }
+       }
+      },
+      {
+       "id": "k339018",
+       "nome": "339018",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Inscritos": 1533,
+         "Reinscritos": 426,
+         "Cancelados": 364,
+         "Liquidados": 1474,
+         "Pagos": 1474,
+         "A liquidar": 121
+        }
+       }
+      },
+      {
+       "id": "k339048",
+       "nome": "339048",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Inscritos": 1386,
+         "Reinscritos": 485,
+         "Cancelados": 183,
+         "Liquidados": 1568,
+         "Pagos": 1568,
+         "A liquidar": 120
+        }
+       }
+      },
+      {
+       "id": "k3390322",
+       "nome": "3390322",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Inscritos": 1288,
+         "Reinscritos": 187,
+         "Cancelados": 128,
+         "Liquidados": 1251,
+         "Pagos": 1251,
+         "A liquidar": 95
+        }
+       }
+      },
+      {
+       "id": "k339030",
+       "nome": "339030",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Inscritos": 1123,
+         "Reinscritos": 86,
+         "Cancelados": 103,
+         "Liquidados": 1000,
+         "Pagos": 980,
+         "A liquidar": 106
+        }
+       }
+      },
+      {
+       "id": "k449020",
+       "nome": "449020",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Inscritos": 676,
+         "Reinscritos": 1,
+         "Cancelados": 1,
+         "Liquidados": 555,
+         "Pagos": 555,
+         "A liquidar": 121
+        }
+       }
+      },
+      {
+       "id": "k339040",
+       "nome": "339040",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Inscritos": 537,
+         "Reinscritos": 37,
+         "Cancelados": 36,
+         "Liquidados": 505,
+         "Pagos": 500,
+         "A liquidar": 32
+        }
+       }
+      },
+      {
+       "id": "k339036",
+       "nome": "339036",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Inscritos": 350,
+         "Reinscritos": 315,
+         "Cancelados": 218,
+         "Liquidados": 338,
+         "Pagos": 338,
+         "A liquidar": 109
+        }
+       }
+      },
+      {
+       "id": "k319113",
+       "nome": "319113",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Inscritos": 325,
+         "Reinscritos": null,
+         "Cancelados": 25,
+         "Liquidados": 300,
+         "Pagos": 300,
+         "A liquidar": 0
+        }
+       }
+      },
+      {
+       "id": "k339020",
+       "nome": "339020",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Inscritos": 304,
+         "Reinscritos": 6,
+         "Cancelados": 17,
+         "Liquidados": 289,
+         "Pagos": 289,
+         "A liquidar": 4
+        }
+       }
+      },
+      {
+       "id": "k339033",
+       "nome": "339033",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Inscritos": 77,
+         "Reinscritos": 6,
+         "Cancelados": 10,
+         "Liquidados": 68,
+         "Pagos": 67,
+         "A liquidar": 5
+        }
+       }
+      },
+      {
+       "id": "kdemais",
+       "nome": "Demais",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Inscritos": 252,
+         "Reinscritos": 197,
+         "Cancelados": 219,
+         "Liquidados": 158,
+         "Pagos": 131,
+         "A liquidar": 72
+        }
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": null,
+       "2025": {
+        "Inscritos": 67084,
+        "Reinscritos": 7676,
+        "Cancelados": 2030,
+        "Liquidados": 62976,
+        "Pagos": 62400,
+        "A liquidar": 9754
+       }
+      }
+     },
+     "regras": {
+      "coluna_calculada": {
+       "nome": "A liquidar",
+       "pesos_das_colunas": [
+        1,
+        1,
+        -1,
+        -1,
+        0
+       ]
+      },
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true,
+      "sem_coluna_de_variacao": true,
+      "coluna_2024_fechada_ate_abrir": true
+     }
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "Evolução de RPP",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-tx-rppagos",
+     "titulo": "Pagamento de restos a pagar",
+     "relatorio_2024": null,
+     "relatorio_2025": "No geral, houve pagamento de R$169.680 milhões em Restos a pagar processados e não processados, com maior volume de pagamentos de inscrições de 2024.",
+     "dica": "Este texto cita números de 2025. Marque Muda e atualize com os valores de 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-tx-rpsaldo",
+     "titulo": "Saldo de restos a pagar",
+     "relatorio_2024": null,
+     "relatorio_2025": "Da evolução a seguir, infere-se que o saldo final de restos a pagar (processados e não processados) oi de R$11.457 milhões, com maior materialidade nos anos de 2016 e 2024. Apesar disso, conclui-se por uma melhor execução financeira de restos a pagar ao longo dos anos.",
+     "dica": "Este texto cita números de 2025. Marque Muda e atualize com os valores de 2026."
+    },
+    {
+     "tipo": "tabela",
+     "id": "rpp",
+     "titulo": "Evolução de RPP",
+     "referencia_no_relatorio": "Tabela 11",
+     "unidade": "R$ mil",
+     "fonte": "Tesouro Gerencial",
+     "titulo_da_primeira_coluna": "Ano de inscrição",
+     "colunas": [
+      "Saldo em 1º/1",
+      "Pagos",
+      "Cancelados",
+      "Saldo a pagar em 31/12"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k2025",
+       "nome": "2025",
+       "valores": {
+        "2024": null,
+        "2025": null
+       }
+      },
+      {
+       "id": "k2024",
+       "nome": "2024",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Saldo em 1º/1": 99400,
+         "Pagos": 99154,
+         "Cancelados": 7,
+         "Saldo a pagar em 31/12": 239
+        }
+       }
+      },
+      {
+       "id": "k2023",
+       "nome": "2023",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Saldo em 1º/1": 8202,
+         "Pagos": 8019,
+         "Cancelados": 0,
+         "Saldo a pagar em 31/12": 183
+        }
+       }
+      },
+      {
+       "id": "k2022",
+       "nome": "2022",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Saldo em 1º/1": 167,
+         "Pagos": 103,
+         "Cancelados": 38,
+         "Saldo a pagar em 31/12": 26
+        }
+       }
+      },
+      {
+       "id": "k2021",
+       "nome": "2021",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Saldo em 1º/1": 13,
+         "Pagos": 4,
+         "Cancelados": 2,
+         "Saldo a pagar em 31/12": 7
+        }
+       }
+      },
+      {
+       "id": "k2020",
+       "nome": "2020",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Saldo em 1º/1": 42,
+         "Pagos": null,
+         "Cancelados": null,
+         "Saldo a pagar em 31/12": 42
+        }
+       }
+      },
+      {
+       "id": "k2019",
+       "nome": "2019",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Saldo em 1º/1": 9,
+         "Pagos": null,
+         "Cancelados": 0,
+         "Saldo a pagar em 31/12": 9
+        }
+       }
+      },
+      {
+       "id": "k2018",
+       "nome": "2018",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Saldo em 1º/1": 59,
+         "Pagos": null,
+         "Cancelados": 28,
+         "Saldo a pagar em 31/12": 31
+        }
+       }
+      },
+      {
+       "id": "k2017",
+       "nome": "2017",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Saldo em 1º/1": 30,
+         "Pagos": null,
+         "Cancelados": 22,
+         "Saldo a pagar em 31/12": 9
+        }
+       }
+      },
+      {
+       "id": "k2016",
+       "nome": "2016",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Saldo em 1º/1": 458,
+         "Pagos": null,
+         "Cancelados": 1,
+         "Saldo a pagar em 31/12": 457
+        }
+       }
+      },
+      {
+       "id": "k2015",
+       "nome": "2015",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Saldo em 1º/1": 28,
+         "Pagos": null,
+         "Cancelados": null,
+         "Saldo a pagar em 31/12": 28
+        }
+       }
+      },
+      {
+       "id": "k2014",
+       "nome": "2014",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Saldo em 1º/1": 27,
+         "Pagos": null,
+         "Cancelados": 2,
+         "Saldo a pagar em 31/12": 25
+        }
+       }
+      },
+      {
+       "id": "k2013",
+       "nome": "2013",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Saldo em 1º/1": 50,
+         "Pagos": null,
+         "Cancelados": null,
+         "Saldo a pagar em 31/12": 50
+        }
+       }
+      },
+      {
+       "id": "k2012",
+       "nome": "2012",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Saldo em 1º/1": 21,
+         "Pagos": null,
+         "Cancelados": null,
+         "Saldo a pagar em 31/12": 21
+        }
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": null,
+       "2025": {
+        "Saldo em 1º/1": 108505,
+        "Pagos": 107280,
+        "Cancelados": 98,
+        "Saldo a pagar em 31/12": 1126
+       }
+      }
+     },
+     "regras": {
+      "coluna_calculada": {
+       "nome": "Saldo a pagar em 31/12",
+       "pesos_das_colunas": [
+        1,
+        -1,
+        -1
+       ]
+      },
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true,
+      "sem_coluna_de_variacao": true,
+      "coluna_2024_fechada_ate_abrir": true
+     }
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "Evolução de RPNP",
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "id": "rpnp",
+     "titulo": "Evolução de RPNP",
+     "referencia_no_relatorio": "Tabela 12",
+     "unidade": "R$ mil",
+     "fonte": "Tesouro Gerencial",
+     "titulo_da_primeira_coluna": "Ano de inscrição",
+     "colunas": [
+      "Saldo em 1º/1",
+      "Liquidados",
+      "Pagos",
+      "Cancelados",
+      "Saldo a pagar em 31/12"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k2025",
+       "nome": "2025",
+       "valores": {
+        "2024": null,
+        "2025": null
+       }
+      },
+      {
+       "id": "k2024",
+       "nome": "2024",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Saldo em 1º/1": 67084,
+         "Liquidados": 59778,
+         "Pagos": 59270,
+         "Cancelados": 497,
+         "Saldo a pagar em 31/12": 7317
+        }
+       }
+      },
+      {
+       "id": "k2023",
+       "nome": "2023",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Saldo em 1º/1": 4661,
+         "Liquidados": 1791,
+         "Pagos": 1743,
+         "Cancelados": 662,
+         "Saldo a pagar em 31/12": 2255
+        }
+       }
+      },
+      {
+       "id": "k2022",
+       "nome": "2022",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Saldo em 1º/1": 2397,
+         "Liquidados": 1406,
+         "Pagos": 1386,
+         "Cancelados": 611,
+         "Saldo a pagar em 31/12": 401
+        }
+       }
+      },
+      {
+       "id": "k2021",
+       "nome": "2021",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Saldo em 1º/1": 518,
+         "Liquidados": 1,
+         "Pagos": 1,
+         "Cancelados": 159,
+         "Saldo a pagar em 31/12": 357
+        }
+       }
+      },
+      {
+       "id": "k2020",
+       "nome": "2020",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Saldo em 1º/1": 1,
+         "Liquidados": null,
+         "Pagos": null,
+         "Cancelados": null,
+         "Saldo a pagar em 31/12": 1
+        }
+       }
+      },
+      {
+       "id": "k2019",
+       "nome": "2019",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Saldo em 1º/1": 97,
+         "Liquidados": null,
+         "Pagos": null,
+         "Cancelados": 97,
+         "Saldo a pagar em 31/12": 0
+        }
+       }
+      },
+      {
+       "id": "k2018",
+       "nome": "2018",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Saldo em 1º/1": 2,
+         "Liquidados": null,
+         "Pagos": null,
+         "Cancelados": 2,
+         "Saldo a pagar em 31/12": 0
+        }
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": null,
+       "2025": {
+        "Saldo em 1º/1": 74760,
+        "Liquidados": 62976,
+        "Pagos": 62400,
+        "Cancelados": 2030,
+        "Saldo a pagar em 31/12": 10331
+       }
+      }
+     },
+     "regras": {
+      "coluna_calculada": {
+       "nome": "Saldo a pagar em 31/12",
+       "pesos_das_colunas": [
+        1,
+        0,
+        -1,
+        -1
+       ]
+      },
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true,
+      "sem_coluna_de_variacao": true,
+      "coluna_2024_fechada_ate_abrir": true
+     }
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "Resultado dos fluxos de caixa",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-tx-caixa",
+     "titulo": "Recursos financeiros em caixa",
+     "relatorio_2024": "Sob o viés dos desembolsos, ao final de 2024 os recursos em caixa (limite de saque) reduziram em 94%, aproximadamente. A geração de caixa reduzida se deu, especialmente, pelo aumento no volume de saídas com investimentos e comprometimento das atividades operacionais (custeio).",
+     "relatorio_2025": "Em relação aos recursos financeiros em caixa, registra-se engessamento de recursos em razão da piora no desempenho no fluxo nas atividades de investimento, que reduziram 12% em relação ao exercício anterior.",
+     "dica": "Este texto cita números de 2025. Marque Muda e atualize com os valores de 2026."
+    },
+    {
+     "tipo": "tabela",
+     "id": "caixa",
+     "titulo": "Resultado dos fluxos de caixa",
+     "referencia_no_relatorio": "Tabela 13",
+     "unidade": "R$ mil",
+     "fonte": "Tesouro Gerencial",
+     "titulo_da_primeira_coluna": "Conta contábil",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "oper",
+       "nome": "Fluxo das atividades operacionais",
+       "valores": {
+        "2023": 51340,
+        "2024": 49774,
+        "2025": 51209
+       }
+      },
+      {
+       "id": "inv",
+       "nome": "Fluxo das atividades de investimento",
+       "papel": "valor_negativo_esperado",
+       "valores": {
+        "2023": -39520,
+        "2024": -49025,
+        "2025": -43117
+       }
+      }
+     ],
+     "total": {
+      "nome": "Geração líquida de caixa",
+      "valores": {
+       "2023": 11820,
+       "2024": 749,
+       "2025": 8092
+      }
+     },
+     "regras": {
+      "acrescentar_linha": "não"
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-tx-desembolsos",
+     "titulo": "Desembolsos de investimentos",
+     "relatorio_2024": "O maior volume de pagamentos se deu em obras e instalações, com R$29 milhões.",
+     "relatorio_2025": "Os maiores desembolsos de investimentos foram em obras e equipamentos e material permanente. Somam um pouco mais de R$30,69 milhões e contemplam empenhos liquidados pagos, RP não processados pagos e RP processados.",
+     "dica": "Apresenta a Tabela 14. Marque Muda e atualize com os valores de 2026."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "Desembolsos em investimentos por natureza de despesa",
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "id": "dinv",
+     "titulo": "Desembolsos em investimentos por natureza de despesa",
+     "referencia_no_relatorio": "Tabela 14",
+     "unidade": "R$ milhões",
+     "fonte": "Tesouro Gerencial",
+     "titulo_da_primeira_coluna": "Natureza de despesa",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k449051",
+       "nome": "449051 - Obras e Instalações",
+       "valores": {
+        "2021": 6.35,
+        "2022": 4.88,
+        "2023": 21.85,
+        "2024": 29.37,
+        "2025": 25.69
+       },
+       "calculo": {
+        "regra": "soma_de_outras_tabelas",
+        "origens": [
+         {
+          "tabela": "invnd",
+          "linha": "k449051",
+          "multiplicador": 0.001
+         }
+        ],
+        "digitavel": false
+       }
+      },
+      {
+       "id": "k449039",
+       "nome": "449039 - Outros Serviços de Terceiros – PJ",
+       "valores": {
+        "2021": 0,
+        "2022": 0,
+        "2023": 0,
+        "2024": 11.25,
+        "2025": 10.3
+       },
+       "calculo": {
+        "regra": "soma_de_outras_tabelas",
+        "origens": [
+         {
+          "tabela": "invnd",
+          "linha": "k445039",
+          "multiplicador": 0.001
+         }
+        ],
+        "digitavel": false
+       }
+      },
+      {
+       "id": "k449052",
+       "nome": "449052 - Equipamentos e Material Permanente",
+       "valores": {
+        "2021": 3.85,
+        "2022": 15.43,
+        "2023": 16.28,
+        "2024": 6.07,
+        "2025": 5
+       },
+       "calculo": {
+        "regra": "soma_de_outras_tabelas",
+        "origens": [
+         {
+          "tabela": "invnd",
+          "linha": "k449052",
+          "multiplicador": 0.001
+         }
+        ],
+        "digitavel": false
+       }
+      },
+      {
+       "id": "k449020",
+       "nome": "449020 - Auxílio Financeiro a Pesquisadores",
+       "valores": {
+        "2021": 0.27,
+        "2022": 1.87,
+        "2023": 1.32,
+        "2024": 2.28,
+        "2025": 1.93
+       },
+       "calculo": {
+        "regra": "soma_de_outras_tabelas",
+        "origens": [
+         {
+          "tabela": "invnd",
+          "linha": "k449020",
+          "multiplicador": 0.001
+         }
+        ],
+        "digitavel": false
+       }
+      },
+      {
+       "id": "k449030",
+       "nome": "449030 - Material de Consumo",
+       "valores": {
+        "2021": 0,
+        "2022": 0,
+        "2023": 0.29,
+        "2024": 0,
+        "2025": 0
+       },
+       "calculo": {
+        "regra": "soma_de_outras_tabelas",
+        "origens": [
+         {
+          "tabela": "invnd",
+          "linha": "k449030",
+          "multiplicador": 0.001
+         }
+        ],
+        "digitavel": false
+       }
+      },
+      {
+       "id": "k449092",
+       "nome": "449092 - Despesas de Exercícios Anteriores",
+       "valores": {
+        "2021": 0.12,
+        "2022": 0.11,
+        "2023": 0.04,
+        "2024": 0.05,
+        "2025": 0.19
+       },
+       "calculo": {
+        "regra": "soma_de_outras_tabelas",
+        "origens": [
+         {
+          "tabela": "invnd",
+          "linha": "k449092",
+          "multiplicador": 0.001
+         }
+        ],
+        "digitavel": false
+       }
+      },
+      {
+       "id": "k449040",
+       "nome": "449040 - Serviços de TIC -PJ",
+       "valores": {
+        "2021": 0.02,
+        "2022": 0.1,
+        "2023": 0.03,
+        "2024": 0,
+        "2025": 0
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2021": 10.61,
+       "2022": 22.69,
+       "2023": 39.52,
+       "2024": 49.03,
+       "2025": 43.12
+      }
+     },
+     "regras": {
+      "casas_decimais": 2,
+      "acrescentar_linha": "sim"
+     },
+     "conferir_no_relatorio_2025": "Material de consumo (0,29) está em 2023, mas no Relatório 2024 estava em 2022. Pelos totais publicados, o ano certo é 2022."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gdinv",
+     "titulo": "Evolução dos dispêndios com investimentos",
+     "tabela": "dinv",
+     "forma": "colunas",
+     "unidade": "em R$ milhões",
+     "eixo": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Obras e instalações",
+       "valores": [
+        6.35,
+        4.88,
+        21.85,
+        29.37,
+        25.69,
+        null
+       ]
+      },
+      {
+       "nome": "Equipamentos e material permanente",
+       "valores": [
+        3.85,
+        15.43,
+        16.28,
+        6.07,
+        5,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gdinv",
+      "t": "dinv",
+      "n": "Evolução dos dispêndios com investimentos",
+      "un": "em R$ milhões",
+      "d": 1,
+      "dc": 2,
+      "lab": 2,
+      "s": [
+       [
+        "k449051",
+        "Obras e instalações"
+       ],
+       [
+        "k449052",
+        "Equipamentos e material permanente"
+       ]
+      ],
+      "k": "c",
+      "tl": 1,
+      "rv": 1
+     }
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "Fluxos de desembolsos das atividades operacionais",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-tx-operac",
+     "titulo": "Desembolsos operacionais",
+     "relatorio_2024": null,
+     "relatorio_2025": "Entretanto, em relação aos desembolsos operacionais, os maiores gastos foram de pessoal que sofreram acréscimos ao longo dos anos.",
+     "dica": "Confira se o texto continua valendo em 2026."
+    },
+    {
+     "tipo": "tabela",
+     "id": "flux",
+     "titulo": "Fluxos de desembolsos das atividades operacionais",
+     "referencia_no_relatorio": "Tabela 15",
+     "unidade": "R$ mil",
+     "fonte": "Tesouro Gerencial",
+     "titulo_da_primeira_coluna": "Grupo",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "1. Pessoal e Encargos Sociais",
+       "papel": "valor_negativo_esperado",
+       "valores": {
+        "2021": -460454,
+        "2022": -492570,
+        "2023": -514470,
+        "2024": -579498,
+        "2025": -662923
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "2. Outras despesas Correntes",
+       "papel": "valor_negativo_esperado",
+       "valores": {
+        "2021": -99618,
+        "2022": -126008,
+        "2023": -175629,
+        "2024": -249170,
+        "2025": -349760
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2021": -560072,
+       "2022": -618578,
+       "2023": -690009,
+       "2024": -828668,
+       "2025": -1013693
+      }
+     },
+     "regras": {
+      "acrescentar_linha": "não"
+     },
+     "conferir_no_relatorio_2025": "O total de 2021 saiu sem o sinal negativo, corrigido aqui. As linhas somam -1.012.683 em 2025 (publicado: -1.013.693) e -690.099 em 2023 (publicado: -690.009)."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "Composição das despesas com pessoal e encargos",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-tx-patrim",
+     "titulo": "Resultado patrimonial",
+     "relatorio_2024": null,
+     "relatorio_2025": "No âmbito patrimonial, houve déficit de R$164 milhões, aproximadamente. As despesas superaram as receitas em 12,41%, sendo os maiores gastos com pessoal e encargos (remuneração), em seguida, o uso de bens, serviços e consumo de capital fixo.",
+     "dica": "Este texto cita números de 2025. Marque Muda e atualize com os valores de 2026."
+    },
+    {
+     "tipo": "tabela",
+     "id": "comp",
+     "titulo": "Composição das despesas com pessoal e encargos",
+     "referencia_no_relatorio": "Tabela 16",
+     "unidade": "R$ mil",
+     "fonte": "Tesouro Gerencial",
+     "titulo_da_primeira_coluna": "Conta contábil por subgrupo",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kg1",
+       "nome": "Remuneração a pessoal",
+       "papel": "subtotal_do_grupo",
+       "valores": {
+        "2024": 511686,
+        "2025": 601316
+       }
+      },
+      {
+       "id": "kg1a",
+       "nome": "Vencimentos e salários",
+       "valores": {
+        "2024": 232229,
+        "2025": 270555
+       }
+      },
+      {
+       "id": "kg1b",
+       "nome": "Gratificações",
+       "valores": {
+        "2024": 185961,
+        "2025": 224571
+       }
+      },
+      {
+       "id": "kg1c",
+       "nome": "Férias - RPPS",
+       "valores": {
+        "2024": 49469,
+        "2025": 47271
+       }
+      },
+      {
+       "id": "kg1d",
+       "nome": "13º Salário - RPPS",
+       "valores": {
+        "2024": 35909,
+        "2025": 45831
+       }
+      },
+      {
+       "id": "kg1e",
+       "nome": "Abonos",
+       "valores": {
+        "2024": 3151,
+        "2025": 2001
+       }
+      },
+      {
+       "id": "kg1f",
+       "nome": "Adicionais",
+       "valores": {
+        "2024": 2444,
+        "2025": 7620
+       }
+      },
+      {
+       "id": "kg1g",
+       "nome": "Férias - RGPS",
+       "valores": {
+        "2024": 2165,
+        "2025": 2809
+       }
+      },
+      {
+       "id": "kg1h",
+       "nome": "Sentenças judiciais – Pessoal ativo RPPS",
+       "valores": {
+        "2024": 359,
+        "2025": 658
+       }
+      },
+      {
+       "id": "kg2",
+       "nome": "Encargos patronais",
+       "papel": "subtotal_do_grupo",
+       "valores": {
+        "2024": 105390,
+        "2025": 119508
+       }
+      },
+      {
+       "id": "kg2a",
+       "nome": "Complementação previdência",
+       "valores": {
+        "2024": 99002,
+        "2025": 111679
+       }
+      },
+      {
+       "id": "kg2b",
+       "nome": "Contribuição patronal RPPS- INTRA",
+       "valores": {
+        "2024": 2764,
+        "2025": 3691
+       }
+      },
+      {
+       "id": "kg2c",
+       "nome": "Contribuição previdenciária - INSS",
+       "valores": {
+        "2024": 3448,
+        "2025": 4111
+       }
+      },
+      {
+       "id": "kg2d",
+       "nome": "FGTS",
+       "valores": {
+        "2024": 176,
+        "2025": 27
+       }
+      },
+      {
+       "id": "kg3",
+       "nome": "Benefícios a pessoal",
+       "papel": "subtotal_do_grupo",
+       "valores": {
+        "2024": 43004,
+        "2025": 47602
+       }
+      },
+      {
+       "id": "kg3a",
+       "nome": "Auxílio Alimentação",
+       "valores": {
+        "2024": 36488,
+        "2025": 40906
+       }
+      },
+      {
+       "id": "kg3b",
+       "nome": "Auxílio creche",
+       "valores": {
+        "2024": 2595,
+        "2025": 2477
+       }
+      },
+      {
+       "id": "kg3c",
+       "nome": "Auxílio moradia - RPPS",
+       "valores": {
+        "2024": 3889,
+        "2025": 939
+       }
+      },
+      {
+       "id": "kg3d",
+       "nome": "Auxílio Transporte",
+       "valores": {
+        "2024": 32,
+        "2025": 3281
+       }
+      },
+      {
+       "id": "kg4",
+       "nome": "Outras VPD - pessoal e encargos",
+       "papel": "subtotal_do_grupo",
+       "valores": {
+        "2024": 1658,
+        "2025": 2193
+       }
+      },
+      {
+       "id": "kg4a",
+       "nome": "Auxílio a participantes de curso e pessoa física",
+       "valores": {
+        "2024": 1658,
+        "2025": 2193
+       }
+      },
+      {
+       "id": "kdesp",
+       "nome": "Total das despesas",
+       "papel": "depois_do_total",
+       "valores": {
+        "2024": 1205591,
+        "2025": 1488578
+       }
+      },
+      {
+       "id": "krec",
+       "nome": "Total das receitas",
+       "papel": "depois_do_total",
+       "valores": {
+        "2024": 1117601,
+        "2025": 1324270
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total das despesas com pessoal e encargos",
+      "valores": {
+       "2024": 662255,
+       "2025": 770619
+      }
+     },
+     "regras": {
+      "acrescentar_linha": "dentro de cada grupo",
+      "mostra_participacao_percentual": {
+       "base": "krec"
+      }
+     },
+     "conferir_no_relatorio_2025": "Outras VPD de 2024 aparece com 1.658 aqui e com 2.176 na Tabela 17; só com 2.176 o total fecha. A coluna AV do total das despesas (12,41%) mostra quanto elas passaram das receitas. Aqui a participação de 2026 é sempre calculada sobre as receitas."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "Evolução das despesas de pessoal e encargos",
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "id": "epes",
+     "titulo": "Evolução das despesas de pessoal e encargos",
+     "referencia_no_relatorio": "Tabela 17",
+     "unidade": "R$ mil",
+     "fonte": "Tesouro Gerencial",
+     "titulo_da_primeira_coluna": "Conta contábil",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Benefícios a pessoal",
+       "valores": {
+        "2019": 25577,
+        "2020": 22158,
+        "2021": 20918,
+        "2022": 23366,
+        "2023": 29327,
+        "2024": 43004,
+        "2025": 47602
+       },
+       "calculo": {
+        "regra": "soma_de_outras_tabelas",
+        "origens": [
+         {
+          "tabela": "comp",
+          "linha": "kg3",
+          "multiplicador": 1
+         }
+        ],
+        "digitavel": false
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Encargos Patronais",
+       "valores": {
+        "2019": 74128,
+        "2020": 82347,
+        "2021": 88040,
+        "2022": 89571,
+        "2023": 97667,
+        "2024": 105390,
+        "2025": 119508
+       },
+       "calculo": {
+        "regra": "soma_de_outras_tabelas",
+        "origens": [
+         {
+          "tabela": "comp",
+          "linha": "kg2",
+          "multiplicador": 1
+         }
+        ],
+        "digitavel": false
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "Outras VPDs e encargos",
+       "valores": {
+        "2019": 650,
+        "2020": 383,
+        "2021": 309,
+        "2022": 1351,
+        "2023": 1658,
+        "2024": 2176,
+        "2025": 2193
+       },
+       "calculo": {
+        "regra": "soma_de_outras_tabelas",
+        "origens": [
+         {
+          "tabela": "comp",
+          "linha": "kg4",
+          "multiplicador": 1
+         }
+        ],
+        "digitavel": false
+       }
+      },
+      {
+       "id": "k4",
+       "nome": "Remuneração",
+       "valores": {
+        "2019": 402372,
+        "2020": 405387,
+        "2021": 413770,
+        "2022": 437941,
+        "2023": 479268,
+        "2024": 511686,
+        "2025": 601316
+       },
+       "calculo": {
+        "regra": "soma_de_outras_tabelas",
+        "origens": [
+         {
+          "tabela": "comp",
+          "linha": "kg1",
+          "multiplicador": 1
+         }
+        ],
+        "digitavel": false
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2019": 502727,
+       "2020": 510275,
+       "2021": 523037,
+       "2022": 552229,
+       "2023": 607920,
+       "2024": 662255,
+       "2025": 770619
+      }
+     },
+     "regras": {
+      "acrescentar_linha": "não"
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gepes",
+     "titulo": "Evolução da remuneração e das despesas com pessoal e encargos",
+     "tabela": "epes",
+     "forma": "colunas",
+     "unidade": "em R$ milhões",
+     "eixo": [
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Remuneração",
+       "valores": [
+        402.372,
+        405.387,
+        413.77,
+        437.941,
+        479.268,
+        511.686,
+        601.316,
+        null
+       ]
+      },
+      {
+       "nome": "Despesa total com pessoal e encargos",
+       "valores": [
+        502.727,
+        510.275,
+        523.037,
+        552.229,
+        607.92,
+        662.255,
+        770.619,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gepes",
+      "t": "epes",
+      "n": "Evolução da remuneração e das despesas com pessoal e encargos",
+      "un": "em R$ milhões",
+      "d": 1000,
+      "dc": 1,
+      "lab": 2,
+      "s": [
+       [
+        "k4",
+        "Remuneração"
+       ],
+       [
+        "tot",
+        "Despesa total com pessoal e encargos"
+       ]
+      ],
+      "k": "c",
+      "tl": 1,
+      "rv": 1
+     }
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "Uso de bens, serviços e consumo de capital fixo",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-tx-servicos",
+     "titulo": "Serviços e uso de bens",
+     "relatorio_2024": null,
+     "relatorio_2025": "Em relação aos serviços, uso de bens e consumo de capital fixo, as maiores despesas têm sido com os serviços de apoio técnico e profissional (PF e PJ), Água, esgoto e energia elétrica e consumo de materiais.",
+     "dica": "Confira se o texto continua valendo em 2026."
+    },
+    {
+     "tipo": "tabela",
+     "id": "bens",
+     "titulo": "Uso de bens, serviços e consumo de capital fixo",
+     "referencia_no_relatorio": "Tabela 18",
+     "unidade": "R$ mil",
+     "fonte": "Tesouro Gerencial",
+     "titulo_da_primeira_coluna": "Conta contábil",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Serviços",
+       "valores": {
+        "2024": 192750,
+        "2025": 237994
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Uso de bens",
+       "valores": {
+        "2024": 3728,
+        "2025": 5583
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "Consumo de capital fixo (depreciação e amortização)",
+       "valores": {
+        "2024": 1218,
+        "2025": 966
+       }
+      },
+      {
+       "id": "kdesp",
+       "nome": "Total das despesas",
+       "papel": "depois_do_total",
+       "valores": {
+        "2024": 1205591,
+        "2025": 1488578
+       },
+       "calculo": {
+        "regra": "soma_de_outras_tabelas",
+        "origens": [
+         {
+          "tabela": "comp",
+          "linha": "kdesp",
+          "multiplicador": 1
+         }
+        ],
+        "digitavel": false
+       }
+      },
+      {
+       "id": "krec",
+       "nome": "Total das receitas",
+       "papel": "depois_do_total",
+       "valores": {
+        "2024": 1117601,
+        "2025": 1324270
+       },
+       "calculo": {
+        "regra": "soma_de_outras_tabelas",
+        "origens": [
+         {
+          "tabela": "comp",
+          "linha": "krec",
+          "multiplicador": 1
+         }
+        ],
+        "digitavel": false
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total de bens, serviços e consumo de capital",
+      "valores": {
+       "2024": 197696,
+       "2025": 244546
+      }
+     },
+     "regras": {
+      "acrescentar_linha": "sim",
+      "mostra_participacao_percentual": {
+       "base": "krec"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "Maiores despesas",
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "id": "maior",
+     "titulo": "Maiores despesas",
+     "referencia_no_relatorio": "Tabela 19",
+     "unidade": "R$ mil",
+     "fonte": "Tesouro Gerencial",
+     "titulo_da_primeira_coluna": "Conta contábil",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Serviços Adm., Apoio téc. e Profissionais",
+       "valores": {
+        "2021": 42873,
+        "2022": 56342,
+        "2023": 97137,
+        "2024": 173317,
+        "2025": 218106
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Água, esgoto e Energia elétrica",
+       "valores": {
+        "2021": 5842,
+        "2022": 9524,
+        "2023": 10075,
+        "2024": 11106,
+        "2025": 13153
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "Consumo de material",
+       "valores": {
+        "2021": 2000,
+        "2022": 5442,
+        "2023": 4950,
+        "2024": 3728,
+        "2025": 5583
+       }
+      },
+      {
+       "id": "k4",
+       "nome": "Diárias",
+       "valores": {
+        "2021": 485,
+        "2022": 2072,
+        "2023": 3439,
+        "2024": 3432,
+        "2025": 3799
+       }
+      },
+      {
+       "id": "k5",
+       "nome": "Conservação/Manut. ativos Infraestrutura",
+       "valores": {
+        "2021": 917,
+        "2022": 2329,
+        "2023": 1937,
+        "2024": 2307,
+        "2025": 2939
+       }
+      },
+      {
+       "id": "k6",
+       "nome": "Depreciação de bens móveis e imóveis",
+       "valores": {
+        "2021": 28327,
+        "2022": 3512,
+        "2023": 765,
+        "2024": 1218,
+        "2025": 966
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total das variações diminutivas",
+      "valores": {
+       "2021": 80789,
+       "2022": 80968,
+       "2023": 121157,
+       "2024": 197696,
+       "2025": 244546
+      }
+     },
+     "regras": {
+      "acrescentar_linha": "sim"
+     },
+     "conferir_no_relatorio_2025": "De 2021 a 2024, o total publicado é maior que a soma das linhas. Em 2025, os dois são iguais."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-tx-apoio",
+     "titulo": "Serviços de apoio técnico",
+     "relatorio_2024": null,
+     "relatorio_2025": "Os serviços de apoio técnico especializado vêm crescendo anualmente com o acréscimo das despesas com manutenção das instalações e de apoio nas atividades contínuas da UPC.",
+     "dica": "Confira se o texto continua valendo em 2026."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gmaior",
+     "titulo": "Evolução dos maiores serviços",
+     "tabela": "maior",
+     "forma": "colunas",
+     "unidade": "em R$ milhões",
+     "eixo": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Serviços administrativos, de apoio técnico e profissionais",
+       "valores": [
+        42.873,
+        56.342,
+        97.137,
+        173.317,
+        218.106,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gmaior",
+      "t": "maior",
+      "fim": 1,
+      "n": "Evolução dos maiores serviços",
+      "un": "em R$ milhões",
+      "d": 1000,
+      "dc": 1,
+      "lab": 1,
+      "s": [
+       [
+        "k1",
+        "Serviços administrativos, de apoio técnico e profissionais"
+       ]
+      ],
+      "k": "c",
+      "tl": 1,
+      "rv": 1
+     }
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "Geração de valor público a partir do orçamento",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-tx-valor1",
+     "titulo": "Análise integrada",
+     "relatorio_2024": null,
+     "relatorio_2025": "A análise integrada da execução orçamentária permite verificar a conversão dos recursos públicos em entregas institucionais e benefícios à sociedade.",
+     "dica": "Confira se o texto continua valendo em 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-tx-valor2",
+     "titulo": "Contribuições dos recursos aplicados",
+     "relatorio_2024": null,
+     "relatorio_2025": "No exercício de 2025, os recursos aplicados contribuíram para:\n• Manutenção e ampliação da oferta de cursos;\n• Melhoria das condições de ensino e infraestrutura;\n• Fortalecimento das políticas de assistência estudantil;\n• Promoção da inclusão social e educacional.",
+     "dica": "Este texto cita o ano de 2025. Marque Muda e atualize, com um item por linha."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-tx-valor3",
+     "titulo": "Conclusão",
+     "relatorio_2024": null,
+     "relatorio_2025": "Dessa forma, observa-se que a execução orçamentária não se limita à realização de despesas, mas se traduz na geração de valor público, por meio da entrega de serviços educacionais de qualidade à sociedade.",
+     "dica": "Confira se o texto continua valendo em 2026."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "Análise das informações contábeis",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-tx-analise",
+     "titulo": "Análise das informações contábeis",
+     "relatorio_2024": null,
+     "relatorio_2025": "As demonstrações contábeis refletem a situação patrimonial, financeira e orçamentária do IFMA, evidenciando a regularidade na execução das despesas e a conformidade com as normas aplicáveis ao setor público. De forma geral, os resultados indicam estabilidade na gestão financeira, com manutenção do equilíbrio entre receitas e despesas e adequada aplicação dos recursos públicos. Destaca-se, contudo, a importância do contínuo aprimoramento dos mecanismos de controle e monitoramento, de modo a fortalecer a transparência e a eficiência da gestão.",
+     "dica": "Confira se o texto continua valendo em 2026."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "Análise conclusiva da gestão orçamentária e financeira",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-tx-conclusiva",
+     "titulo": "Análise conclusiva da gestão orçamentária e financeira",
+     "relatorio_2024": null,
+     "relatorio_2025": "A gestão orçamentária e financeira do IFMA em 2025 demonstra alinhamento com os princípios da legalidade, eficiência e transparência, assegurando a continuidade das atividades institucionais e o atendimento às demandas da sociedade.",
+     "dica": "Este texto cita o ano de 2025. Marque Muda e atualize."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-tx-conclusiva2",
+     "titulo": "Otimização dos recursos",
+     "relatorio_2024": null,
+     "relatorio_2025": "Observa-se que, apesar das limitações orçamentárias, a instituição buscou otimizar a aplicação dos recursos, priorizando ações estratégicas e promovendo melhorias na infraestrutura e nos serviços educacionais.",
+     "dica": "Confira se o texto continua valendo em 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-tx-conclusiva3",
+     "titulo": "Perspectiva",
+     "relatorio_2024": null,
+     "relatorio_2025": "Como perspectiva, destaca-se a necessidade de fortalecer a integração entre planejamento, orçamento e avaliação de resultados, de modo a ampliar a efetividade do gasto público e potencializar a geração de valor institucional.",
+     "dica": "Confira se o texto continua valendo em 2026."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "Principais desafios",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-tx-desafios",
+     "titulo": "Principais desafios",
+     "relatorio_2024": "• Registros contábeis de perdas/ganhos de ativos, que dependem da implantação de procedimentos internos dos gestores de patrimônio e da reorganização da estrutura do órgão no SIORG pela alta administração, este último, indispensável para implantação do SIADS;\n• Nesse quesito, convém relatar que a área contábil/patrimonial está carente de sistemas confiáveis que possam atender a política de controle de bens, obrigatório para a implantação de procedimentos contábeis do setor público.\n• Registros de provisões de passivo, a depender da criação de macroprocessos no órgão, onde as áreas enviarão informações à contabilidade sobre os fatos possíveis/prováveis de ocorrerem, objetivando o registro tempestivo;\n• Incentivos da gestão para a melhoria da estrutura da coordenação de contabilidade, com a criação de um setor fiscal para atender a crescente demanda pós implantação da escrituração fiscal – SPED nos órgãos públicos. Atualmente, a Coordenadoria de Contabilidade executa, em sua maioria, atividades no âmbito fiscal, estando a área contábil carente de maior atenção;\n• A melhoria na estrutura de recursos humanos e reconhecimento da gestão, através de uma política de incentivos, visa agregar a qualidade do capital humano existente em condições adequadas às responsabilidades assumidas.",
+     "relatorio_2025": "• Registros contábeis de perdas/ganhos de ativos, que dependem da implantação de procedimentos internos na área patrimonial e da adoção pelo órgão de um sistema único para controle interno dos bens móveis;\n• Convém relatar que a área contábil/patrimonial está carente de sistemas confiáveis que possam atender a política de controle de bens, item obrigatório com a implantação de procedimentos contábeis do setor público. Nesse sentido, mensalmente, há registro das restrições 640 e 642 na conformidade do órgão que se justifica pela ausência de sistemas confiáveis.\n• Incentivos da gestão para a melhoria da estrutura da coordenação de contabilidade, em face do aumento considerável de atividades de execução contábil de outras unidades, considerando a centralização de processos de pagamentos.\n• A criação de um setor fiscal para atender à crescente demanda pós implantação da escrituração fiscal – SPED nos órgãos públicos e centralização de pagamentos. Atualmente, a Coordenadoria de Contabilidade executa, em sua maioria, atividades no âmbito fiscal, estando a área contábil carente de maior atenção e apoio na implantação de manuais e rotinas de procedimentos internos.",
+     "dica": "Escreva um desafio por linha."
+    }
+   ]
+  }
+ ]
+}

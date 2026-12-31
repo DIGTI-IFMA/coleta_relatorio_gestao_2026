@@ -1,0 +1,3260 @@
+{
+ "id": "ext",
+ "item_do_sumario": "p-extensao",
+ "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+ "titulo": "Extensão, mundo do trabalho e relações internacionais",
+ "paginas_relatorio_2025": "164–176",
+ "alinea_do_sumario": "d.3",
+ "setor": {
+  "responde": "PROEXT",
+  "validam": []
+ },
+ "descricao": "Traz as páginas 164 a 176 do Relatório 2025, na mesma ordem.",
+ "topicos": [
+  {
+   "titulo_do_slide": "PROGRAMAS E PROJETOS DE EXTENSÃO – Apresentação",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-ext-fig164",
+     "titulo": "Figura da Diretoria de Programas e Projetos de Extensão",
+     "arquivo_2025": "imagens/ext-fig164.jpg",
+     "pagina_2025": 164,
+     "opcional": true
+    },
+    {
+     "tipo": "figura",
+     "id": "n-ext-fig165",
+     "titulo": "Figura do fomento e da socialização das ações",
+     "arquivo_2025": "imagens/ext-fig165.jpg",
+     "pagina_2025": 165,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-ext-ap1",
+     "titulo": "Parágrafo 1",
+     "relatorio_2024": null,
+     "relatorio_2025": "A Diretoria de Programas e Projetos de Extensão (DIPPE), vinculada à Pró-Reitoria de Extensão, desempenhou, no exercício analisado, papel estratégico na consolidação, fortalecimento e ampliação das ações extensionistas no âmbito do IFMA. Sua atuação esteve orientada pela promoção da integração entre ensino, pesquisa e extensão, com foco na geração de impacto social, na difusão do conhecimento e no fortalecimento do vínculo institucional com a comunidade."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-ext-ap2",
+     "titulo": "Parágrafo 2",
+     "relatorio_2024": null,
+     "relatorio_2025": "Nesse contexto, a DIPPE estruturou e aperfeiçoou instrumentos normativos e operacionais voltados à gestão da extensão, com destaque para a atualização de manuais, documentos orientativos e fluxos de submissão e acompanhamento de projetos no sistema SUAP, além da implementação de melhorias no módulo de prestação de contas. Essas iniciativas contribuíram para a padronização de processos, maior transparência e eficiência na execução das ações extensionistas, bem como para o fortalecimento da governança institucional da área."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-ext-ap3",
+     "titulo": "Parágrafo 3",
+     "relatorio_2024": null,
+     "relatorio_2025": "Adicionalmente, a Diretoria atuou de forma decisiva na indução e fomento de projetos por meio da publicação de editais estratégicos, incluindo chamadas para ações de extensão, apoio a eventos, registro de iniciativas voluntárias e institucionalização da extensão curricularizada em fluxo contínuo. Paralelamente, promoveu ações de capacitação e orientação técnica junto aos Departamentos de Extensão dos campi (DERI), assegurando suporte contínuo para o monitoramento, execução e prestação de contas dos projetos, reforçando a qualidade e a conformidade das ações desenvolvidas."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-ext-fg1",
+     "titulo": "Gestão e Fortalecimento Institucional: Modernização do Módulo no SUAP",
+     "relatorio_2024": null,
+     "relatorio_2025": "Atualização dos módulos de submissão e prestação de contas para maior transparência.",
+     "dica": "Texto lido de dentro da figura."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-ext-fg2",
+     "titulo": "Gestão e Fortalecimento Institucional: Atuação do Comitê - COEXT",
+     "relatorio_2024": null,
+     "relatorio_2025": "Realização de 6 reuniões consultivas com os chefes de Departamento de Extensão dos campi."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-ext-fg3",
+     "titulo": "Gestão e Fortalecimento Institucional: Apoio Direto aos DERIs",
+     "relatorio_2024": null,
+     "relatorio_2025": "Orientação contínua sobre monitoramento, certificação e repasse de recursos orçamentários."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-ext-fg4",
+     "titulo": "Fomento e Socialização de Ações: Projetos na Mostra de Extensão",
+     "relatorio_2024": null,
+     "relatorio_2025": "64. Produções selecionadas de diversos campi apresentadas e premiadas no Universo IF.",
+     "dica": "Texto lido de dentro da figura."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-ext-fg5",
+     "titulo": "Fomento e Socialização de Ações: Novos Editais de Fomento",
+     "relatorio_2024": null,
+     "relatorio_2025": "Lançamento de editais de fluxo contínuo, eventos de extensão e ações voluntárias."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-ext-fg6",
+     "titulo": "Fomento e Socialização de Ações: Ciclo de Formação e Capacitação",
+     "relatorio_2024": null,
+     "relatorio_2025": "Treinamentos direcionados a servidores e discentes em eventos e semanas pedagógicas."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-ext-fg7",
+     "titulo": "Fomento e Socialização de Ações: Editais",
+     "relatorio_2024": null,
+     "relatorio_2025": "Edital nº 01/2025: Registro de ações voluntárias; Edital nº 03/2025: Fomento de ações de extensão; Edital nº 07/2025: Registro e Gestão de Projetos",
+     "dica": "Troque pelos editais de 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-ext-ap4",
+     "titulo": "Parágrafo 4",
+     "relatorio_2024": null,
+     "relatorio_2025": "Outro eixo relevante da atuação da DIPPE foi a articulação e mobilização da comunidade acadêmica por meio de eventos institucionais, como a Mostra de Extensão e o Universo IFMA, que oportunizaram a socialização de 64 projetos extensionistas, evidenciando a diversidade e o alcance das iniciativas desenvolvidas. Soma-se a isso a realização de reuniões do Comitê de Extensão (COEXT) e a participação em comissões estratégicas, consolidando espaços colegiados de deliberação, planejamento e avaliação das políticas de extensão."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-ext-ap5",
+     "titulo": "Parágrafo 5",
+     "relatorio_2024": null,
+     "relatorio_2025": "Dessa forma, a atuação da DIPPE reafirma seu papel como instância articuladora das políticas de extensão no IFMA, contribuindo para o fortalecimento institucional, a qualificação das ações extensionistas e a ampliação do impacto social da Instituição, em consonância com os objetivos estratégicos e com as diretrizes da educação pública, gratuita e socialmente referenciada."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "RELAÇÕES COM O MUNDO DO TRABALHO – Apresentação",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-ext-fig166",
+     "titulo": "Figura das parcerias com o mundo do trabalho",
+     "arquivo_2025": "imagens/ext-fig166.jpg",
+     "pagina_2025": 166,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-ext-mt1",
+     "titulo": "Parágrafo 1",
+     "relatorio_2024": null,
+     "relatorio_2025": "O Departamento de Relações com o Mundo do Trabalho (DRMT), vinculado à Pró-Reitoria de Extensão, desempenhou papel estratégico no fortalecimento das relações institucionais entre o IFMA, o setor produtivo e a sociedade, atuando como elo fundamental para a promoção da empregabilidade, da inovação e da inserção profissional dos estudantes. Sua atuação concentrou-se na articulação e formalização de parcerias institucionais, contribuindo para a ampliação das oportunidades de estágio, cooperação técnica e desenvolvimento de projetos alinhados às demandas socioeconômicas."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-ext-mt2",
+     "titulo": "Parágrafo 2",
+     "relatorio_2024": null,
+     "relatorio_2025": "No período analisado, destaca-se a consolidação de um expressivo portfólio de parcerias, totalizando 813 instrumentos firmados, com predominância de convênios de estágio, além de acordos de cooperação técnica, parcerias internacionais e outros instrumentos de colaboração. Esse conjunto de iniciativas evidencia a capilaridade e a relevância da atuação do DRMT na promoção da integração entre o IFMA e o mundo do trabalho, fortalecendo a formação profissional dos estudantes e ampliando o impacto institucional junto à comunidade e aos diversos setores produtivos."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-ext-mf1",
+     "titulo": "Parcerias totais",
+     "relatorio_2024": null,
+     "relatorio_2025": "813. Volume expressivo de acordos que conectam estudantes ao ambiente profissional e institucional.",
+     "dica": "Texto lido de dentro da figura. Os números se repetem na tabela abaixo."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-ext-mf2",
+     "titulo": "Foco em Experiência Prática",
+     "relatorio_2024": null,
+     "relatorio_2025": "652 Convênios de Estágio; 56 Convênios de Benefícios; 39 Acordos de Cooperação Técnica"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-ext-mf3",
+     "titulo": "Presença Internacional",
+     "relatorio_2024": null,
+     "relatorio_2025": "20 parcerias internacionais ativas. O IFMA mantém parcerias ativas, expandindo fronteiras acadêmicas."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-ext-mf4",
+     "titulo": "Diversidade de Colaborações: Cooperação Técnica e Social",
+     "relatorio_2024": null,
+     "relatorio_2025": "Diversidade entre benefícios, cooperação técnica e termos de execução descentralizada (TED)."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "CONVÊNIOS E PARCERIAS – Resultados",
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "id": "extpar",
+     "titulo": "Total de Parcerias. Tipos de parcerias Campi e Reitoria",
+     "referencia_no_relatorio": "CONVÊNIOS E PARCERIAS – Resultados",
+     "unidade": null,
+     "fonte": "PROEXT",
+     "titulo_da_primeira_coluna": "Tipo de parceria",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Convênio de estágio",
+       "valores": {
+        "2023": 818,
+        "2024": 719,
+        "2025": 652
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Contrato Jovem Aprendiz",
+       "valores": {
+        "2023": 48,
+        "2024": 16,
+        "2025": 0
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "Acordo de Cooperação Técnica",
+       "valores": {
+        "2023": 50,
+        "2024": 44,
+        "2025": 39
+       }
+      },
+      {
+       "id": "k4",
+       "nome": "Acordo / Parceria Internacional",
+       "valores": {
+        "2023": 4,
+        "2024": 1,
+        "2025": 20
+       }
+      },
+      {
+       "id": "k5",
+       "nome": "Convênio de Benefícios",
+       "valores": {
+        "2023": 82,
+        "2024": 60,
+        "2025": 56
+       }
+      },
+      {
+       "id": "k6",
+       "nome": "Termo de Execução Descentralizada - TED",
+       "valores": {
+        "2023": 16,
+        "2024": 28,
+        "2025": 25
+       }
+      },
+      {
+       "id": "k7",
+       "nome": "Autorização de Fundação",
+       "valores": {
+        "2023": 7,
+        "2024": 7,
+        "2025": 5
+       }
+      },
+      {
+       "id": "k8",
+       "nome": "Convênios",
+       "valores": {
+        "2023": 1,
+        "2024": 3,
+        "2025": 4
+       }
+      },
+      {
+       "id": "k9",
+       "nome": "Acordo de Parcerias para PD&I (com recursos)",
+       "valores": {
+        "2023": 3,
+        "2024": 3,
+        "2025": 2
+       }
+      },
+      {
+       "id": "k10",
+       "nome": "Protocolo de Intenções",
+       "valores": {
+        "2023": 13,
+        "2024": 11,
+        "2025": 10
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2023": 1042,
+       "2024": 892,
+       "2025": 813
+      }
+     },
+     "regras": {
+      "acrescentar_linha": "sim"
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gextpart",
+     "titulo": "Série histórica das parcerias realizadas pelos campi e PROEXT",
+     "tabela": "extpar",
+     "forma": "colunas",
+     "unidade": null,
+     "eixo": [
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Total",
+       "valores": [
+        1042,
+        892,
+        813,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gextpart",
+      "t": "extpar",
+      "n": "Série histórica das parcerias realizadas pelos campi e PROEXT",
+      "d": 1,
+      "dc": 0,
+      "lab": 1,
+      "s": [
+       [
+        "tot",
+        "Total"
+       ]
+      ],
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gextpar",
+     "titulo": "Tipos de parcerias campi e Reitoria",
+     "tabela": "extpar",
+     "forma": "colunas",
+     "unidade": null,
+     "eixo": [
+      "Convênio de estágio",
+      "Contrato Jovem Aprendiz",
+      "Acordo de Cooperação Técnica",
+      "Acordo / Parceria Internacional",
+      "Convênio de Benefícios",
+      "Termo de Execução Descentralizada - TED",
+      "Autorização de Fundação",
+      "Convênios",
+      "Acordo de Parcerias para PD&I (com recursos)",
+      "Protocolo de Intenções"
+     ],
+     "series": [
+      {
+       "nome": "2023",
+       "valores": [
+        818,
+        48,
+        50,
+        4,
+        82,
+        16,
+        7,
+        1,
+        3,
+        13
+       ]
+      },
+      {
+       "nome": "2024",
+       "valores": [
+        719,
+        16,
+        44,
+        1,
+        60,
+        28,
+        7,
+        3,
+        3,
+        11
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        652,
+        0,
+        39,
+        20,
+        56,
+        25,
+        5,
+        4,
+        2,
+        10
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gextpar",
+      "t": "extpar",
+      "cat": 1,
+      "n": "Tipos de parcerias campi e Reitoria",
+      "d": 1,
+      "dc": 0,
+      "lab": 3,
+      "k": "c",
+      "ay": 1
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "extpcm",
+     "titulo": "Parcerias por Reitoria/Campus",
+     "referencia_no_relatorio": "CONVÊNIOS E PARCERIAS – Resultados",
+     "unidade": null,
+     "fonte": "PROEXT",
+     "titulo_da_primeira_coluna": "Unidade",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kaca",
+       "nome": "Açailândia",
+       "valores": {
+        "2024": 30,
+        "2025": 11
+       }
+      },
+      {
+       "id": "kalc",
+       "nome": "Alcântara",
+       "valores": {
+        "2024": 3,
+        "2025": 2
+       }
+      },
+      {
+       "id": "kbac",
+       "nome": "Bacabal",
+       "valores": {
+        "2024": 12,
+        "2025": 13
+       }
+      },
+      {
+       "id": "kbrr",
+       "nome": "Barreirinhas",
+       "valores": {
+        "2024": 2,
+        "2025": null
+       }
+      },
+      {
+       "id": "kbdc",
+       "nome": "Barra do Corda",
+       "valores": {
+        "2024": 22,
+        "2025": 19
+       }
+      },
+      {
+       "id": "kbtc",
+       "nome": "Buriticupu",
+       "valores": {
+        "2024": 8,
+        "2025": 6
+       }
+      },
+      {
+       "id": "kcax",
+       "nome": "Caxias",
+       "valores": {
+        "2024": 49,
+        "2025": 45
+       }
+      },
+      {
+       "id": "kcch",
+       "nome": "Centro Histórico",
+       "valores": {
+        "2024": 29,
+        "2025": 18
+       }
+      },
+      {
+       "id": "kcar",
+       "nome": "Carolina",
+       "valores": {
+        "2024": 2,
+        "2025": null
+       }
+      },
+      {
+       "id": "kcnt",
+       "nome": "Coelho Neto",
+       "valores": {
+        "2024": 5,
+        "2025": 6
+       }
+      },
+      {
+       "id": "kcod",
+       "nome": "Codó",
+       "valores": {
+        "2024": 11,
+        "2025": 15
+       }
+      },
+      {
+       "id": "kgra",
+       "nome": "Grajaú",
+       "valores": {
+        "2024": 9,
+        "2025": 3
+       }
+      },
+      {
+       "id": "kita",
+       "nome": "Itapecuru",
+       "valores": {
+        "2024": 3,
+        "2025": 3
+       }
+      },
+      {
+       "id": "kitz",
+       "nome": "Imperatriz",
+       "valores": {
+        "2024": 93,
+        "2025": 96
+       }
+      },
+      {
+       "id": "kmar",
+       "nome": "Maracanã",
+       "valores": {
+        "2024": 57,
+        "2025": 47
+       }
+      },
+      {
+       "id": "kmtc",
+       "nome": "Monte Castelo",
+       "valores": {
+        "2024": 297,
+        "2025": 280
+       }
+      },
+      {
+       "id": "kpin",
+       "nome": "Pinheiro",
+       "valores": {
+        "2024": 8,
+        "2025": 10
+       }
+      },
+      {
+       "id": "ksin",
+       "nome": "Santa Inês",
+       "valores": {
+        "2024": 22,
+        "2025": 14
+       }
+      },
+      {
+       "id": "ksjp",
+       "nome": "São João dos Patos",
+       "valores": {
+        "2024": 31,
+        "2025": 30
+       }
+      },
+      {
+       "id": "ksjr",
+       "nome": "São José de Ribamar",
+       "valores": {
+        "2024": 2,
+        "2025": 2
+       }
+      },
+      {
+       "id": "ksrm",
+       "nome": "São Raimundo das Mangabeiras",
+       "valores": {
+        "2024": 22,
+        "2025": 20
+       }
+      },
+      {
+       "id": "ktmn",
+       "nome": "Timon",
+       "valores": {
+        "2024": 14,
+        "2025": 10
+       }
+      },
+      {
+       "id": "kvna",
+       "nome": "Viana",
+       "valores": {
+        "2024": 4,
+        "2025": 4
+       }
+      },
+      {
+       "id": "krei",
+       "nome": "Reitoria",
+       "valores": {
+        "2024": 157,
+        "2025": 159
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": 892,
+       "2025": 813
+      }
+     },
+     "regras": {
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true
+     },
+     "conferir_no_relatorio_2025": "No gráfico de 2025, Viana (4) e Reitoria (159 e 157) aparecem duas vezes. Usei uma de cada (Reitoria com 159), e assim a soma bate com o total de 813. Confirme."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gextpcm",
+     "titulo": "Parcerias por Reitoria/Campus",
+     "tabela": "extpcm",
+     "forma": "colunas",
+     "unidade": null,
+     "eixo": [
+      "Açailândia",
+      "Alcântara",
+      "Bacabal",
+      "Barreirinhas",
+      "Barra do Corda",
+      "Buriticupu",
+      "Caxias",
+      "Centro Histórico",
+      "Carolina",
+      "Coelho Neto",
+      "Codó",
+      "Grajaú",
+      "Itapecuru",
+      "Imperatriz",
+      "Maracanã",
+      "Monte Castelo",
+      "Pinheiro",
+      "Santa Inês",
+      "São João dos Patos",
+      "São José de Ribamar",
+      "São Raimundo das Mangabeiras",
+      "Timon",
+      "Viana",
+      "Reitoria"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        30,
+        3,
+        12,
+        2,
+        22,
+        8,
+        49,
+        29,
+        2,
+        5,
+        11,
+        9,
+        3,
+        93,
+        57,
+        297,
+        8,
+        22,
+        31,
+        2,
+        22,
+        14,
+        4,
+        157
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        11,
+        2,
+        13,
+        null,
+        19,
+        6,
+        45,
+        18,
+        null,
+        6,
+        15,
+        3,
+        3,
+        96,
+        47,
+        280,
+        10,
+        14,
+        30,
+        2,
+        20,
+        10,
+        4,
+        159
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gextpcm",
+      "t": "extpcm",
+      "cat": 1,
+      "n": "Parcerias por Reitoria/Campus",
+      "d": 1,
+      "dc": 0,
+      "lab": 3,
+      "k": "c",
+      "o": 1
+     }
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "AÇÕES DE EXTENSÃO – Recursos e resultados",
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "id": "extrec",
+     "titulo": "Recursos destinados às ações de extensão. Detalhamento dos recursos",
+     "referencia_no_relatorio": "AÇÕES DE EXTENSÃO – Recursos e resultados",
+     "unidade": "R$",
+     "fonte": "PROEXT",
+     "titulo_da_primeira_coluna": "Origem",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "PROEXT",
+       "valores": {
+        "2024": 757230.69,
+        "2025": 1029868.98
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Campi",
+       "valores": {
+        "2024": 400504.56,
+        "2025": 344064.5
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "Externa",
+       "valores": {
+        "2024": 79590.99,
+        "2025": 10778778.09
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": 1237326.24,
+       "2025": 12152711.57
+      }
+     },
+     "regras": {
+      "casas_decimais": 2,
+      "acrescentar_linha": "sim",
+      "mostra_participacao_percentual": true
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gextrec",
+     "titulo": "Recursos das ações de extensão",
+     "tabela": "extrec",
+     "forma": "colunas",
+     "unidade": "em R$ milhões",
+     "eixo": [
+      "PROEXT",
+      "Campi",
+      "Externa"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        0.757231,
+        0.400505,
+        0.079591
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        1.029869,
+        0.344065,
+        10.778778
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gextrec",
+      "t": "extrec",
+      "cat": 1,
+      "n": "Recursos das ações de extensão",
+      "d": 1000000,
+      "dc": 2,
+      "lab": 3,
+      "un": "em R$ milhões",
+      "k": "c",
+      "pt": 1
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-ext-re1",
+     "titulo": "Política de Extensão e programas institucionalizados",
+     "relatorio_2024": "As ações de extensão desenvolvidas no IFMA estão regulamentadas a partir da Resolução n° 162, de 06/09/2022 (link), que dispõe sobre a Política de Extensão para o Instituto. Os Programas Institucionalizados integrados com o ensino e a pesquisa são: \n- Observatório APLs;\n- IFMA Sustentável;\n- IFMA no mundo;\n- Programa geral de extensão;\n- Pesca e aquicultura;\n- Instituto Cidadão;\n- Programa de Empreendedorismo;\n- Programa Mulheres Mil.",
+     "relatorio_2025": "As ações de extensão desenvolvidas no IFMA estão regulamentadas a partir da Resolução n° 162, de 06/09/2022 (link), que dispõe sobre a Política de Extensão para o Instituto. Os Programas Institucionalizados integrados com o ensino e a pesquisa são: \n- Observatório APLs;\n- IFMA Sustentável;\n- IFMA no mundo;\n- Programa geral de extensão;\n- Pesca e aquicultura;\n- Instituto Cidadão;\n- Programa de Empreendedorismo;\n- Programa Mulheres Mil."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-ext-re2",
+     "titulo": "Fomento e editais",
+     "relatorio_2024": null,
+     "relatorio_2025": "As ações de extensão são fomentadas no IFMA por meio de editais lançados anualmente pela Pró-Reitoria de Extensão e pelos campi. Tais ações são submetidas e registradas no Sistema Unificado da Administração Pública/SUAP. Foram lançados 31 editais de projetos de extensão no ano de 2025",
+     "dica": "Atualize a quantidade de editais (31 em 2025; a lista da página 172 traz 28)."
+    },
+    {
+     "tipo": "tabela",
+     "id": "extprj",
+     "titulo": "Projetos de extensão",
+     "referencia_no_relatorio": "AÇÕES DE EXTENSÃO – Recursos e resultados",
+     "unidade": null,
+     "fonte": "SUAP",
+     "titulo_da_primeira_coluna": "Situação",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Projetos Submetidos",
+       "valores": {
+        "2024": 362,
+        "2025": 457
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Projetos Aprovados",
+       "valores": {
+        "2024": 321,
+        "2025": 397
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "Projetos Concluídos + em Execução",
+       "valores": {
+        "2024": 405,
+        "2025": 338
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim"
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gextprj",
+     "titulo": "Projetos submetidos, aprovados e concluídos",
+     "tabela": "extprj",
+     "forma": "anéis",
+     "unidade": null,
+     "eixo": [
+      "Projetos Submetidos",
+      "Projetos Aprovados",
+      "Projetos Concluídos + em Execução"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        362,
+        321,
+        405
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        457,
+        397,
+        338
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gextprj",
+      "t": "extprj",
+      "cat": 1,
+      "n": "Projetos submetidos, aprovados e concluídos",
+      "d": 1,
+      "dc": 0,
+      "lab": 3,
+      "k": "rg"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "extmod",
+     "titulo": "Ações por modalidade",
+     "referencia_no_relatorio": "AÇÕES DE EXTENSÃO – Recursos e resultados",
+     "unidade": "nº de ações",
+     "fonte": "SUAP",
+     "titulo_da_primeira_coluna": "Modalidade",
+     "colunas": [
+      "Em execução",
+      "Concluídas",
+      "Canceladas"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Prestação de serviços (PE)",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Em execução": 2,
+         "Concluídas": 3,
+         "Canceladas": 0
+        }
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Projetos de extensão (PRO)",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Em execução": 56,
+         "Concluídas": 142,
+         "Canceladas": 46
+        }
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "Projeto de integração ensino, pesquisa e extensão (PRO-EPE)",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Em execução": 8,
+         "Concluídas": 11,
+         "Canceladas": 7
+        }
+       }
+      },
+      {
+       "id": "k4",
+       "nome": "Cursos Livres de Extensão",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Em execução": 8,
+         "Concluídas": 22,
+         "Canceladas": 1
+        }
+       }
+      },
+      {
+       "id": "k5",
+       "nome": "Eventos",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Em execução": 28,
+         "Concluídas": 42,
+         "Canceladas": 7
+        }
+       }
+      },
+      {
+       "id": "k6",
+       "nome": "Cursos FIC a partir de 160h (FIC)",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Em execução": 1,
+         "Concluídas": 3,
+         "Canceladas": 4
+        }
+       }
+      },
+      {
+       "id": "k7",
+       "nome": "Outros",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Em execução": 1,
+         "Concluídas": 3,
+         "Canceladas": 0
+        }
+       }
+      },
+      {
+       "id": "k8",
+       "nome": "Mobilidade nacional e internacional (MNI)",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Em execução": 0,
+         "Concluídas": 0,
+         "Canceladas": 0
+        }
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "coluna_2024_fechada_ate_abrir": true
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gextmode",
+     "titulo": "Ações por modalidade",
+     "tabela": "extmod",
+     "forma": "colunas",
+     "unidade": null,
+     "eixo": [
+      "Prestação de serviços (PE)",
+      "Projetos de extensão (PRO)",
+      "Projeto de integração ensino, pesquisa e extensão (PRO-EPE)",
+      "Cursos Livres de Extensão",
+      "Eventos",
+      "Cursos FIC a partir de 160h (FIC)",
+      "Outros",
+      "Mobilidade nacional e internacional (MNI)"
+     ],
+     "series": [
+      {
+       "nome": "2025",
+       "valores": [
+        2,
+        56,
+        8,
+        8,
+        28,
+        1,
+        1,
+        0
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gextmode",
+      "t": "extmod",
+      "cat": 1,
+      "n": "Ações por modalidade",
+      "d": 1,
+      "dc": 0,
+      "lab": 3,
+      "m": 0,
+      "k": "c",
+      "mc": [
+       0,
+       1,
+       2
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "AÇÕES DE EXTENSÃO – Servidores participantes",
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "id": "extsrv",
+     "titulo": "Série histórica do nº de participação dos servidores em ações de extensão",
+     "referencia_no_relatorio": "AÇÕES DE EXTENSÃO – Servidores participantes",
+     "unidade": null,
+     "fonte": "SUAP",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "ksrv",
+       "nome": "Servidores participantes",
+       "valores": {
+        "2020": 584,
+        "2021": 856,
+        "2022": 972,
+        "2023": 1355,
+        "2024": 1458,
+        "2025": 1338
+       },
+       "calculo": {
+        "regra": "soma_de_outras_tabelas",
+        "origens": [
+         {
+          "tabela": "extcar",
+          "linha": "tot",
+          "multiplicador": 1
+         }
+        ],
+        "digitavel": true
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim"
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gextsrv",
+     "titulo": "Servidores em ações de extensão",
+     "tabela": "extsrv",
+     "forma": "linha",
+     "unidade": null,
+     "eixo": [
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Servidores",
+       "valores": [
+        584,
+        856,
+        972,
+        1355,
+        1458,
+        1338,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gextsrv",
+      "t": "extsrv",
+      "n": "Servidores em ações de extensão",
+      "d": 1,
+      "dc": 0,
+      "lab": 1,
+      "s": [
+       [
+        "ksrv",
+        "Servidores"
+       ]
+      ],
+      "k": "l",
+      "o": 1
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "extcar",
+     "titulo": "Participação dos servidores por carreira. Série histórica do nº de participantes por carreira",
+     "referencia_no_relatorio": "AÇÕES DE EXTENSÃO – Servidores participantes",
+     "unidade": null,
+     "fonte": "SUAP",
+     "titulo_da_primeira_coluna": "Carreira",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "ktae",
+       "nome": "TAE",
+       "valores": {
+        "2022": 199,
+        "2023": 285,
+        "2024": 306,
+        "2025": 322
+       }
+      },
+      {
+       "id": "kdoc",
+       "nome": "Docente",
+       "valores": {
+        "2022": 773,
+        "2023": 1070,
+        "2024": 1152,
+        "2025": 1016
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2022": 972,
+       "2023": 1355,
+       "2024": 1458,
+       "2025": 1338
+      }
+     },
+     "regras": {
+      "acrescentar_linha": "sim"
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gextcar",
+     "titulo": "Servidores por carreira",
+     "tabela": "extcar",
+     "forma": "linha",
+     "unidade": null,
+     "eixo": [
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "TAE",
+       "valores": [
+        199,
+        285,
+        306,
+        322,
+        null
+       ]
+      },
+      {
+       "nome": "Docente",
+       "valores": [
+        773,
+        1070,
+        1152,
+        1016,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gextcar",
+      "t": "extcar",
+      "n": "Servidores por carreira",
+      "d": 1,
+      "dc": 0,
+      "lab": 2,
+      "s": [
+       [
+        "ktae",
+        "TAE"
+       ],
+       [
+        "kdoc",
+        "Docente"
+       ]
+      ],
+      "k": "l"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "exttsv",
+     "titulo": "Tipo de participação dos servidores: séries históricas dos TAE e dos Docentes",
+     "referencia_no_relatorio": "AÇÕES DE EXTENSÃO – Servidores participantes",
+     "unidade": null,
+     "fonte": "SUAP",
+     "titulo_da_primeira_coluna": "Carreira e tipo",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "ktbo",
+       "nome": "TAE: bolsista",
+       "valores": {
+        "2022": 0,
+        "2023": 0,
+        "2024": 23,
+        "2025": 29
+       }
+      },
+      {
+       "id": "ktvo",
+       "nome": "TAE: voluntário",
+       "valores": {
+        "2022": 199,
+        "2023": 285,
+        "2024": 283,
+        "2025": 293
+       }
+      },
+      {
+       "id": "kdbo",
+       "nome": "Docente: bolsista",
+       "valores": {
+        "2022": 196,
+        "2023": 113,
+        "2024": 131,
+        "2025": 97
+       }
+      },
+      {
+       "id": "kdvo",
+       "nome": "Docente: voluntário",
+       "valores": {
+        "2022": 695,
+        "2023": 957,
+        "2024": 1021,
+        "2025": 910
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim"
+     },
+     "conferir_no_relatorio_2025": "Em 2025 o relatório traz dois valores para docentes: 95 bolsistas e 921 voluntários em um gráfico (soma 1.016, que bate) e 97 e 910 no outro (soma 1.007). Em 2022, 196 + 695 = 891, e não 773."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gexttsvt",
+     "titulo": "Série histórica do tipo de participação dos TAE",
+     "tabela": "exttsv",
+     "forma": "linha",
+     "unidade": null,
+     "eixo": [
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Bolsista",
+       "valores": [
+        0,
+        0,
+        23,
+        29,
+        null
+       ]
+      },
+      {
+       "nome": "Voluntário",
+       "valores": [
+        199,
+        285,
+        283,
+        293,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gexttsvt",
+      "t": "exttsv",
+      "n": "Série histórica do tipo de participação dos TAE",
+      "d": 1,
+      "dc": 0,
+      "lab": 2,
+      "s": [
+       [
+        "ktbo",
+        "Bolsista"
+       ],
+       [
+        "ktvo",
+        "Voluntário"
+       ]
+      ],
+      "k": "l",
+      "o": 4
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gexttsvd",
+     "titulo": "Série histórica do tipo de participação dos docentes",
+     "tabela": "exttsv",
+     "forma": "linha",
+     "unidade": null,
+     "eixo": [
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Bolsista",
+       "valores": [
+        196,
+        113,
+        131,
+        97,
+        null
+       ]
+      },
+      {
+       "nome": "Voluntário",
+       "valores": [
+        695,
+        957,
+        1021,
+        910,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gexttsvd",
+      "t": "exttsv",
+      "n": "Série histórica do tipo de participação dos docentes",
+      "d": 1,
+      "dc": 0,
+      "lab": 2,
+      "s": [
+       [
+        "kdbo",
+        "Bolsista"
+       ],
+       [
+        "kdvo",
+        "Voluntário"
+       ]
+      ],
+      "k": "l",
+      "o": 4
+     }
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "AÇÕES DE EXTENSÃO – Estudantes participantes",
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "id": "extest",
+     "titulo": "Série histórica do nº de participação dos estudantes e do tipo de participação dos alunos",
+     "referencia_no_relatorio": "AÇÕES DE EXTENSÃO – Estudantes participantes",
+     "unidade": null,
+     "fonte": "SUAP",
+     "titulo_da_primeira_coluna": "Tipo",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kbol",
+       "nome": "Bolsista",
+       "valores": {
+        "2019": 553,
+        "2020": 141,
+        "2021": 227,
+        "2022": 733,
+        "2023": 790,
+        "2024": 557,
+        "2025": 1042
+       }
+      },
+      {
+       "id": "kvol",
+       "nome": "Voluntário",
+       "valores": {
+        "2019": 1882,
+        "2020": 777,
+        "2021": 585,
+        "2022": 1541,
+        "2023": 3339,
+        "2024": 2730,
+        "2025": 3281
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2019": 2434,
+       "2020": 918,
+       "2021": 812,
+       "2022": 2274,
+       "2023": 4129,
+       "2024": 3287,
+       "2025": 4323
+      }
+     },
+     "regras": {
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true
+     },
+     "conferir_no_relatorio_2025": "Em 2019 os tipos somam 2.435, e o total publicado é 2.434."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gextestt",
+     "titulo": "Participação dos estudantes em ações de extensão",
+     "tabela": "extest",
+     "forma": "linha",
+     "unidade": null,
+     "eixo": [
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Estudantes",
+       "valores": [
+        2434,
+        918,
+        812,
+        2274,
+        4129,
+        3287,
+        4323,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gextestt",
+      "t": "extest",
+      "n": "Participação dos estudantes em ações de extensão",
+      "d": 1,
+      "dc": 0,
+      "lab": 1,
+      "s": [
+       [
+        "tot",
+        "Estudantes"
+       ]
+      ],
+      "k": "l"
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gextest",
+     "titulo": "Estudantes por tipo de participação",
+     "tabela": "extest",
+     "forma": "colunas",
+     "unidade": null,
+     "eixo": [
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Bolsista",
+       "valores": [
+        553,
+        141,
+        227,
+        733,
+        790,
+        557,
+        1042,
+        null
+       ]
+      },
+      {
+       "nome": "Voluntário",
+       "valores": [
+        1882,
+        777,
+        585,
+        1541,
+        3339,
+        2730,
+        3281,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gextest",
+      "t": "extest",
+      "n": "Estudantes por tipo de participação",
+      "d": 1,
+      "dc": 0,
+      "lab": 2,
+      "s": [
+       [
+        "kbol",
+        "Bolsista"
+       ],
+       [
+        "kvol",
+        "Voluntário"
+       ]
+      ],
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "extemo",
+     "titulo": "Estudantes extensionistas por modalidade",
+     "referencia_no_relatorio": "AÇÕES DE EXTENSÃO – Estudantes participantes",
+     "unidade": null,
+     "fonte": "SUAP",
+     "titulo_da_primeira_coluna": "Modalidade",
+     "colunas": [
+      "Bolsistas",
+      "Voluntários"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Bacharelado",
+       "valores": {
+        "2024": {
+         "Bolsistas": 91,
+         "Voluntários": 530
+        },
+        "2025": {
+         "Bolsistas": 241,
+         "Voluntários": 729
+        }
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Concomitante",
+       "valores": {
+        "2024": {
+         "Bolsistas": 7,
+         "Voluntários": 2
+        },
+        "2025": {
+         "Bolsistas": 3,
+         "Voluntários": 0
+        }
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "Doutorado",
+       "valores": {
+        "2024": {
+         "Bolsistas": 0,
+         "Voluntários": 0
+        },
+        "2025": {
+         "Bolsistas": 0,
+         "Voluntários": 0
+        }
+       }
+      },
+      {
+       "id": "k4",
+       "nome": "Especialização",
+       "valores": {
+        "2024": {
+         "Bolsistas": 0,
+         "Voluntários": 1
+        },
+        "2025": {
+         "Bolsistas": 0,
+         "Voluntários": 0
+        }
+       }
+      },
+      {
+       "id": "k5",
+       "nome": "FIC",
+       "valores": {
+        "2024": {
+         "Bolsistas": 1,
+         "Voluntários": 0
+        },
+        "2025": {
+         "Bolsistas": 3,
+         "Voluntários": 3
+        }
+       }
+      },
+      {
+       "id": "k6",
+       "nome": "Integrado",
+       "valores": {
+        "2024": {
+         "Bolsistas": 316,
+         "Voluntários": 1035
+        },
+        "2025": {
+         "Bolsistas": 525,
+         "Voluntários": 1116
+        }
+       }
+      },
+      {
+       "id": "k7",
+       "nome": "Integrado EJA",
+       "valores": {
+        "2024": {
+         "Bolsistas": 6,
+         "Voluntários": 27
+        },
+        "2025": {
+         "Bolsistas": 3,
+         "Voluntários": 65
+        }
+       }
+      },
+      {
+       "id": "k8",
+       "nome": "Licenciatura",
+       "valores": {
+        "2024": {
+         "Bolsistas": 100,
+         "Voluntários": 680
+        },
+        "2025": {
+         "Bolsistas": 189,
+         "Voluntários": 812
+        }
+       }
+      },
+      {
+       "id": "k9",
+       "nome": "Subsequente",
+       "valores": {
+        "2024": {
+         "Bolsistas": 15,
+         "Voluntários": 161
+        },
+        "2025": {
+         "Bolsistas": 32,
+         "Voluntários": 176
+        }
+       }
+      },
+      {
+       "id": "k10",
+       "nome": "Tecnologia",
+       "valores": {
+        "2024": {
+         "Bolsistas": 18,
+         "Voluntários": 279
+        },
+        "2025": {
+         "Bolsistas": 46,
+         "Voluntários": 326
+        }
+       }
+      },
+      {
+       "id": "k11",
+       "nome": "Mestrado",
+       "valores": {
+        "2024": {
+         "Bolsistas": 3,
+         "Voluntários": 15
+        },
+        "2025": {
+         "Bolsistas": 0,
+         "Voluntários": 9
+        }
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": {
+        "Bolsistas": 557,
+        "Voluntários": 2730
+       },
+       "2025": {
+        "Bolsistas": 1042,
+        "Voluntários": 3281
+       }
+      }
+     },
+     "regras": {
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true
+     },
+     "conferir_no_relatorio_2025": "As modalidades de 2025 somam 3.236 voluntários, e o total publicado é 3.281."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gextemob",
+     "titulo": "Bolsistas e voluntários por modalidade",
+     "tabela": "extemo",
+     "forma": "barras empilhadas",
+     "unidade": null,
+     "eixo": [
+      "Bacharelado",
+      "Concomitante",
+      "Doutorado",
+      "Especialização",
+      "FIC",
+      "Integrado",
+      "Integrado EJA",
+      "Licenciatura",
+      "Subsequente",
+      "Tecnologia",
+      "Mestrado"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        91,
+        7,
+        0,
+        0,
+        1,
+        316,
+        6,
+        100,
+        15,
+        18,
+        3
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        241,
+        3,
+        0,
+        0,
+        3,
+        525,
+        3,
+        189,
+        32,
+        46,
+        0
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gextemob",
+      "t": "extemo",
+      "cat": 1,
+      "n": "Bolsistas e voluntários por modalidade",
+      "d": 1,
+      "dc": 0,
+      "lab": 3,
+      "m": 0,
+      "k": "st",
+      "mc": [
+       0,
+       1
+      ],
+      "cem": 1
+     }
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "AÇÕES DE EXTENSÃO – Pessoas beneficiadas com as ações de extensão",
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "id": "extben",
+     "titulo": "Pessoas beneficiadas de ações de extensão concluídas",
+     "referencia_no_relatorio": "AÇÕES DE EXTENSÃO – Pessoas beneficiadas com as ações de extensão",
+     "unidade": null,
+     "fonte": "SUAP",
+     "titulo_da_primeira_coluna": "Público",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Comunidade em Geral (CG)",
+       "valores": {
+        "2024": null,
+        "2025": 23255
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Grupos Comunitários (GC)",
+       "valores": {
+        "2024": null,
+        "2025": 571
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "Instituições Governamentais Federais (IGF)",
+       "valores": {
+        "2024": null,
+        "2025": 1287
+       }
+      },
+      {
+       "id": "k4",
+       "nome": "Instituições Governamentais Estaduais (IGE)",
+       "valores": {
+        "2024": null,
+        "2025": 1853
+       }
+      },
+      {
+       "id": "k5",
+       "nome": "Instituições Governamentais Municipais (IGM)",
+       "valores": {
+        "2024": null,
+        "2025": 1322
+       }
+      },
+      {
+       "id": "k6",
+       "nome": "Organizações de Iniciativa Privada (OIP)",
+       "valores": {
+        "2024": null,
+        "2025": 388
+       }
+      },
+      {
+       "id": "k7",
+       "nome": "Movimentos Sociais (MS)",
+       "valores": {
+        "2024": null,
+        "2025": 30
+       }
+      },
+      {
+       "id": "k8",
+       "nome": "Organizações Não-governamentais (ONG)",
+       "valores": {
+        "2024": null,
+        "2025": 358
+       }
+      },
+      {
+       "id": "k9",
+       "nome": "Organizações Sindicais (OS)",
+       "valores": {
+        "2024": null,
+        "2025": 30
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": null,
+       "2025": 29094
+      }
+     },
+     "regras": {
+      "acrescentar_linha": "sim",
+      "mostra_participacao_percentual": true,
+      "coluna_2024_fechada_ate_abrir": true
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gextben",
+     "titulo": "Pessoas beneficiadas",
+     "tabela": "extben",
+     "forma": "colunas",
+     "unidade": null,
+     "eixo": [
+      "Comunidade em Geral (CG)",
+      "Grupos Comunitários (GC)",
+      "Instituições Governamentais Federais (IGF)",
+      "Instituições Governamentais Estaduais (IGE)",
+      "Instituições Governamentais Municipais (IGM)",
+      "Organizações de Iniciativa Privada (OIP)",
+      "Movimentos Sociais (MS)",
+      "Organizações Não-governamentais (ONG)",
+      "Organizações Sindicais (OS)"
+     ],
+     "series": [
+      {
+       "nome": "2025",
+       "valores": [
+        23255,
+        571,
+        1287,
+        1853,
+        1322,
+        388,
+        30,
+        358,
+        30
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gextben",
+      "t": "extben",
+      "cat": 1,
+      "n": "Pessoas beneficiadas",
+      "d": 1,
+      "dc": 0,
+      "lab": 3,
+      "k": "c"
+     }
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "EDITAIS LANÇADOS",
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "id": "extd",
+     "titulo": "Editais lançados em 2026",
+     "formato": "lista_de_editais",
+     "colunas": [
+      "Edital",
+      "Link do edital"
+     ],
+     "historico": [
+      {
+       "ano": 2025,
+       "linhas": [
+        [
+         "Edital nº170/2025- registro, monitoramento e apoio a projetos de extensão-Campus Barreirinhas - edital de extensão",
+         "https://portal.ifma.edu.br/concursos-e-seletivos/"
+        ],
+        [
+         "Edital interno de fomento de ações de extensão nº117/2025 - Campus Centro Histórico - edital de extensão",
+         "https://portal.ifma.edu.br/concursos-e-seletivos/"
+        ],
+        [
+         "Edital nº 02/2025 DERI-CNT /DDE-CNT - Edital de Extensão",
+         "https://portal.ifma.edu.br/concursos-e-seletivos/"
+        ],
+        [
+         "Edital nº 161/2025 - Apoio à execução programas da Bolsa Formação 2025/2026 - Campus Caxias - Edital de Fluxo Extensão Contínuo",
+         "https://portal.ifma.edu.br/concursos-e-seletivos/"
+        ],
+        [
+         "Edital de registro, apoio financeiro, monitoramento e certificação de ações de extensão, exercício 2025 – Ifma Campus Alcântara - edital de fluxo extensão contínuo",
+         "https://portal.ifma.edu.br/concursos-e-seletivos/"
+        ],
+        [
+         "Edital de Registro e Gestão de Projetos de Extensão Curricularizada n° 07/2025 - Edital de Fluxo Extensão Contínuo",
+         "https://portal.ifma.edu.br/concursos-e-seletivos/"
+        ],
+        [
+         "Edital nº 110/2025 de fomento de ações de extensão do Ifma-Campus Araioses - edital de extensão",
+         "https://portal.ifma.edu.br/concursos-e-seletivos/"
+        ],
+        [
+         "Edital n.º 150/2025 - 2º Edital de Registro, Monitoramento e Apoio a Projetos de Extensão - Edital de Extensão",
+         "https://portal.ifma.edu.br/concursos-e-seletivos/"
+        ],
+        [
+         "Edital n.° 141/2025 - Registro, Monitoramento e Apoio a Projetos de Extensão - Campus Zé Doca - Edital de Extensão",
+         "https://portal.ifma.edu.br/concursos-e-seletivos/"
+        ],
+        [
+         "Edital de fomento ao I Simpósio de Ciências Agrárias do IFMA - São Raimundo das Mangabeiras - Edital de Extensão",
+         "https://portal.ifma.edu.br/concursos-e-seletivos/"
+        ],
+        [
+         "Edital de fomento de ações de extensão mtc nº 161/2025 - edital de extensão",
+         "https://portal.ifma.edu.br/concursos-e-seletivos/"
+        ],
+        [
+         "Edital de fomento para semana de agricultura familiar do Ifma Campus São Raimundo das Mangabeiras 2025 - edital nº 08/2025 - edital de extensão",
+         "https://portal.ifma.edu.br/concursos-e-seletivos/"
+        ],
+        [
+         "Edital de fomento de ações de extensão para realização de arraial do Ifma Campus São Raimundo das Mangabeiras edital nº 06/2025 - edital de extensão",
+         "https://portal.ifma.edu.br/concursos-e-seletivos/"
+        ],
+        [
+         "Edital de registro, apoio financeiro, monitoramento e certificação de ações de extensão, exercício 2025 – Ifma Campus Presidente Dutra - edital de fluxo extensão contínuo",
+         "https://portal.ifma.edu.br/concursos-e-seletivos/"
+        ],
+        [
+         "Edital n° 168/2025 edital de registro, apoio financeiro, monitoramento e certificação de ações de extensão, exercício 2025 do Ifma- Campus Santa Inês. - edital de fluxo extensão contínuo",
+         "https://portal.ifma.edu.br/concursos-e-seletivos/"
+        ],
+        [
+         "Edital para fomento de ações de extensão do Campus Buriticupu, exercício 2025 - edital de extensão",
+         "https://portal.ifma.edu.br/concursos-e-seletivos/"
+        ],
+        [
+         "Edital de fomento de ações de extensão do IFMA na Feira Agrobalsas 2025 - São Raimundo das Mangabeiras - Edital de Extensão",
+         "https://portal.ifma.edu.br/concursos-e-seletivos/"
+        ],
+        [
+         "Edital de fomento de ações de ensino de línguas 2025 - Campus Bacabal - edital de extensão",
+         "https://portal.ifma.edu.br/concursos-e-seletivos/"
+        ],
+        [
+         "Edital de fluxo contínuo para execução das ações de extensão, exercício 2025 - Campus Bacabal - edital de fluxo extensão contínuo",
+         "https://portal.ifma.edu.br/concursos-e-seletivos/"
+        ],
+        [
+         "Edital de fomento à semana acadêmica do curso de biologia nº 01/2025 – Campus São Raimundo das Mangabeiras - edital de extensão",
+         "https://portal.ifma.edu.br/concursos-e-seletivos/"
+        ],
+        [
+         "Edital de fluxo contínuo de ações de extensão n.º 09/2025 – Ifma Campus Barra do Corda - edital de fluxo extensão contínuo",
+         "https://portal.ifma.edu.br/concursos-e-seletivos/"
+        ],
+        [
+         "Edital de Fomento de Ações de Extensão N° 3/2025 - PROEXT/REITORIA/IFMA - Edital de Extensão",
+         "https://portal.ifma.edu.br/concursos-e-seletivos/"
+        ],
+        [
+         "Edital de apoio a eventos de extensão n° 4/2025 - proext/reitoria/ifma - edital de extensão",
+         "https://portal.ifma.edu.br/concursos-e-seletivos/"
+        ],
+        [
+         "Edital nº03-2025-Para Execução de Ações de Extensão no Campus Araioses - Edital de Extensão",
+         "https://portal.ifma.edu.br/concursos-e-seletivos/"
+        ],
+        [
+         "Edital de extensão do Campus Pinheiro, nº 02/2025 - edital de fluxo extensão contínuo",
+         "https://portal.ifma.edu.br/concursos-e-seletivos/"
+        ],
+        [
+         "Edital de extensão para apoio financeiro à execução de programas do bolsa formação – Campus Pinheiro - edital de fluxo extensão contínuo",
+         "https://portal.ifma.edu.br/concursos-e-seletivos/"
+        ],
+        [
+         "Edital de registro de ações de extensão voluntárias n°02/2025 - DEE/CLN - edital de fluxo extensão contínuo",
+         "https://portal.ifma.edu.br/concursos-e-seletivos/"
+        ],
+        [
+         "Edital de registro de ações de extensão voluntárias nº01/2025 – PROEXT/IFMA - edital de fluxo extensão contínuo",
+         "https://portal.ifma.edu.br/concursos-e-seletivos/"
+        ]
+       ]
+      }
+     ],
+     "fonte": "PROEXT"
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "RELAÇÕES INTERNACIONAIS – Apresentação",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-ext-fig173",
+     "titulo": "Figura das relações internacionais",
+     "arquivo_2025": "imagens/ext-fig173.jpg",
+     "pagina_2025": 173,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-ext-ri1",
+     "titulo": "Parágrafo 1",
+     "relatorio_2024": null,
+     "relatorio_2025": "A Diretoria de Relações Internacionais (DIRI) consolidou uma atuação estratégica voltada à ampliação e interiorização do processo de internacionalização do IFMA, promovendo a inserção institucional em redes globais de ensino, pesquisa e extensão. Entre as principais iniciativas, destacam-se a implementação de programas como a Dupla Diplomação, a mobilidade acadêmica internacional (inbound e outbound) e a criação de novas oportunidades de formação, a exemplo da Experiência Profissional Internacional, além da realização de projetos de cooperação com instituições estrangeiras e organismos internacionais."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-ext-rf1",
+     "titulo": "Mobilidade Inbound Camarões",
+     "relatorio_2024": null,
+     "relatorio_2025": "Recepção de 10 estudantes camaroneses no Campus Caxias para formação técnica em produção agrícola.",
+     "dica": "Texto lido de dentro da figura. Troque pelas ações de 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-ext-rf2",
+     "titulo": "Fortalecimento dos Centros de Línguas",
+     "relatorio_2024": null,
+     "relatorio_2025": "Inauguração do Centro de Línguas de Bacabal e oferta de cursos de inglês, espanhol e francês."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-ext-rf3",
+     "titulo": "Missões: México",
+     "relatorio_2024": null,
+     "relatorio_2025": "Cooperação técnica e aproximação bilateral entre instituições tecnológicas."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-ext-rf4",
+     "titulo": "Missões: San Marino / Itália",
+     "relatorio_2024": null,
+     "relatorio_2025": "Assinatura de acordo com a Università degli Studi e reunião em Roma."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-ext-rf5",
+     "titulo": "Missões: Moçambique",
+     "relatorio_2024": null,
+     "relatorio_2025": "Realização do 1º Fórum Internacional IFMA em Lichinga."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-ext-rf6",
+     "titulo": "Apoio e Gestão Descentralizada",
+     "relatorio_2024": null,
+     "relatorio_2025": "Orientação aos departamentos locais para monitoramento, certificação e repasse de recursos orçamentários."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-ext-ri2",
+     "titulo": "Parágrafo 2",
+     "relatorio_2024": null,
+     "relatorio_2025": "Paralelamente, a DIRI fortaleceu o portfólio de parcerias internacionais por meio da celebração e renovação de acordos com instituições de diversos países, ampliando as oportunidades de intercâmbio, capacitação e pesquisa colaborativa. A Diretoria também atuou na divulgação de oportunidades internacionais, no mapeamento de fontes de financiamento e na qualificação da formação linguística da comunidade acadêmica, com a oferta de cursos de idiomas e a expansão dos Centros de Línguas, contribuindo de forma significativa para o fortalecimento da política de internacionalização e para a formação de estudantes e servidores com perfil global."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "RELAÇÕES INTERNACIONAIS – Mobilidade",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-ext-fig174",
+     "titulo": "Figura da mobilidade internacional",
+     "arquivo_2025": "imagens/ext-fig174.jpg",
+     "pagina_2025": 174,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-ext-mo1",
+     "titulo": "Acordos Internacionais Ativos",
+     "relatorio_2024": null,
+     "relatorio_2025": "25. Parcerias vigentes em 2025 com instituições de ensino, embaixadas e organizações como o Rotary.",
+     "dica": "Texto lido de dentro da figura. Os números se repetem nas tabelas abaixo."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-ext-mo2",
+     "titulo": "Presença em 4 Continentes",
+     "relatorio_2024": null,
+     "relatorio_2025": "França, Canadá, EUA, Argentina, Camarões, Moçambique, Portugal e San Marino.",
+     "dica": "Os países citados estão em 3 continentes (Europa, América e África)."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-ext-mo3",
+     "titulo": "Portugal como Principal Parceiro Acadêmico",
+     "relatorio_2024": null,
+     "relatorio_2025": "O país concentra o maior número de instituições conveniadas, com 10 institutos e faculdades parceiras."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-ext-mo4",
+     "titulo": "Alunos Inbound",
+     "relatorio_2024": null,
+     "relatorio_2025": "41. Estudantes vindos do exterior, com destaque para Colômbia (11), Camarões (10) e Congo (7)."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-ext-mo5",
+     "titulo": "Alunos Outbound em Projetos Estratégicos",
+     "relatorio_2024": null,
+     "relatorio_2025": "20. Estudantes do IFMA em programas de Dupla Diplomação, Serviço Cívico e Experiência Profissional. Principais países de destino: Portugal, Argentina e Moçambique."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-ext-mo6",
+     "titulo": "Servidores em Afastamento",
+     "relatorio_2024": null,
+     "relatorio_2025": "28. Profissionais em mobilidade internacional para fins de qualificação ou cooperação técnica."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "RELAÇÕES INTERNACIONAIS – Acordos vigentes",
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "id": "extaco",
+     "titulo": "RELAÇÕES INTERNACIONAIS – Acordos vigentes",
+     "unidade": null,
+     "fonte": "PROEXT",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Acordos",
+       "valores": {
+        "2024": 20,
+        "2025": 25
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Países alcançados",
+       "valores": {
+        "2024": null,
+        "2025": 8
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "Parcerias Institucionais",
+       "valores": {
+        "2024": null,
+        "2025": 3
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim"
+     },
+     "conferir_no_relatorio_2025": "O Relatório 2024 informa 20 acordos vigentes, e o de 2025, 25."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-ext-ip1",
+     "titulo": "Europa: Portugal",
+     "relatorio_2024": null,
+     "relatorio_2025": "Instituto Politécnico de Bragança (IPB); Instituto Politécnico de Portalegre; Instituto Politécnico do Porto; Instituto Politécnico de Beja; Instituto Politécnico de Tomar; Instituto Politécnico de Lisboa; Instituto Politécnico de Viana do Castelo; Faculdade de Engenharia da Universidade do Porto; Universidade do Porto; Instituto Politécnico de Coimbra"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-ext-ip2",
+     "titulo": "Europa: França",
+     "relatorio_2024": null,
+     "relatorio_2025": "EFREI-Paris/Ecole d’Electronique et d’Informatique; Institut Saint Joseph De Mesnières En Bray; Lycée Nature"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-ext-ip3",
+     "titulo": "Europa: San Marino",
+     "relatorio_2024": null,
+     "relatorio_2025": "Universidade de San Marino (UNIRSM)"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-ext-ip4",
+     "titulo": "África: Camarões",
+     "relatorio_2024": null,
+     "relatorio_2025": "CAPEF/Câmara da Agricultura, Pesca, Pecuária e Florestas da República dos Camarões; Universidade de Douala; Prefeitura de Bafoussam; Universidade de Garoua"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-ext-ip5",
+     "titulo": "África: Moçambique",
+     "relatorio_2024": null,
+     "relatorio_2025": "Instituto Agrário de Lichinga"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-ext-ip6",
+     "titulo": "Américas: Argentina",
+     "relatorio_2024": null,
+     "relatorio_2025": "UNSL/Universidad Nacional de San Luís; SET Idiomas – Córdoba"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-ext-ip7",
+     "titulo": "Américas: Canadá",
+     "relatorio_2024": null,
+     "relatorio_2025": "Dalhousie University"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-ext-ip8",
+     "titulo": "Diplomacia e Estratégia: Embaixada da França",
+     "relatorio_2024": null,
+     "relatorio_2025": "Aliança Francesa de Belém / Exames de Proficiência DELF/DALF no IFMA"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-ext-ip9",
+     "titulo": "Diplomacia e Estratégia: Embaixada dos EUA",
+     "relatorio_2024": null,
+     "relatorio_2025": "Recife / Centro Education USA no IFMA"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-ext-ip10",
+     "titulo": "Diplomacia e Estratégia: Rotary",
+     "relatorio_2024": null,
+     "relatorio_2025": "Rotary International"
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "MOBILIDADE INTERNACIONAL – Dados sobre mobilidade",
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "id": "extmob",
+     "titulo": "Séries históricas do nº de servidores afastados, de alunos inbound e de alunos outbound",
+     "referencia_no_relatorio": "MOBILIDADE INTERNACIONAL – Dados sobre mobilidade",
+     "unidade": null,
+     "fonte": "PROEXT",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kser",
+       "nome": "Servidores afastados",
+       "valores": {
+        "2022": 37,
+        "2023": 28,
+        "2024": 11,
+        "2025": 28
+       }
+      },
+      {
+       "id": "kinb",
+       "nome": "Alunos inbound",
+       "valores": {
+        "2022": 0,
+        "2023": 5,
+        "2024": 50,
+        "2025": 41
+       }
+      },
+      {
+       "id": "kout",
+       "nome": "Alunos outbound",
+       "valores": {
+        "2022": 14,
+        "2023": 23,
+        "2024": 21,
+        "2025": 20
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim"
+     },
+     "nota": "O Relatório 2024 trazia 13 alunos outbound em 2022; vale o de 2025 (14)."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gextmobser",
+     "titulo": "Série histórica: servidores afastados",
+     "tabela": "extmob",
+     "forma": "colunas",
+     "unidade": null,
+     "eixo": [
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Servidores afastados",
+       "valores": [
+        37,
+        28,
+        11,
+        28,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gextmobser",
+      "t": "extmob",
+      "n": "Série histórica: servidores afastados",
+      "d": 1,
+      "dc": 0,
+      "lab": 1,
+      "s": [
+       [
+        "kser",
+        "Servidores afastados"
+       ]
+      ],
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gextmobinb",
+     "titulo": "Série histórica: alunos inbound",
+     "tabela": "extmob",
+     "forma": "colunas",
+     "unidade": null,
+     "eixo": [
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Alunos inbound",
+       "valores": [
+        0,
+        5,
+        50,
+        41,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gextmobinb",
+      "t": "extmob",
+      "n": "Série histórica: alunos inbound",
+      "d": 1,
+      "dc": 0,
+      "lab": 1,
+      "s": [
+       [
+        "kinb",
+        "Alunos inbound"
+       ]
+      ],
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gextmobout",
+     "titulo": "Série histórica: alunos outbound",
+     "tabela": "extmob",
+     "forma": "colunas",
+     "unidade": null,
+     "eixo": [
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Alunos outbound",
+       "valores": [
+        14,
+        23,
+        21,
+        20,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gextmobout",
+      "t": "extmob",
+      "n": "Série histórica: alunos outbound",
+      "d": 1,
+      "dc": 0,
+      "lab": 1,
+      "s": [
+       [
+        "kout",
+        "Alunos outbound"
+       ]
+      ],
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "extori",
+     "titulo": "Origem dos alunos inbound",
+     "referencia_no_relatorio": "MOBILIDADE INTERNACIONAL – Dados sobre mobilidade",
+     "unidade": null,
+     "fonte": "PROEXT",
+     "titulo_da_primeira_coluna": "País",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Angola",
+       "valores": {
+        "2024": null,
+        "2025": 1
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Camarões",
+       "valores": {
+        "2024": null,
+        "2025": 10
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "Colômbia",
+       "valores": {
+        "2024": null,
+        "2025": 11
+       }
+      },
+      {
+       "id": "k4",
+       "nome": "França",
+       "valores": {
+        "2024": 2,
+        "2025": 2
+       }
+      },
+      {
+       "id": "k5",
+       "nome": "Gana",
+       "valores": {
+        "2024": 2,
+        "2025": 1
+       }
+      },
+      {
+       "id": "k6",
+       "nome": "Guiné Bissau",
+       "valores": {
+        "2024": null,
+        "2025": 4
+       }
+      },
+      {
+       "id": "k7",
+       "nome": "Guiné Equatorial",
+       "valores": {
+        "2024": null,
+        "2025": 1
+       }
+      },
+      {
+       "id": "k8",
+       "nome": "Holanda",
+       "valores": {
+        "2024": null,
+        "2025": 1
+       }
+      },
+      {
+       "id": "k9",
+       "nome": "Quênia",
+       "valores": {
+        "2024": null,
+        "2025": 1
+       }
+      },
+      {
+       "id": "k10",
+       "nome": "República Democrática do Congo",
+       "valores": {
+        "2024": null,
+        "2025": 1
+       }
+      },
+      {
+       "id": "k11",
+       "nome": "República do Congo",
+       "valores": {
+        "2024": 4,
+        "2025": 7
+       }
+      },
+      {
+       "id": "k12",
+       "nome": "Togo",
+       "valores": {
+        "2024": null,
+        "2025": 1
+       }
+      },
+      {
+       "id": "k13",
+       "nome": "Canadá",
+       "valores": {
+        "2024": 1,
+        "2025": null
+       }
+      },
+      {
+       "id": "k14",
+       "nome": "México",
+       "valores": {
+        "2024": 1,
+        "2025": null
+       }
+      },
+      {
+       "id": "k15",
+       "nome": "República Tcheca",
+       "valores": {
+        "2024": 1,
+        "2025": null
+       }
+      },
+      {
+       "id": "k16",
+       "nome": "Haiti",
+       "valores": {
+        "2024": 1,
+        "2025": null
+       }
+      },
+      {
+       "id": "k17",
+       "nome": "Moçambique",
+       "valores": {
+        "2024": 38,
+        "2025": null
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": 50,
+       "2025": 41
+      }
+     },
+     "regras": {
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gextori",
+     "titulo": "Origem dos alunos inbound",
+     "tabela": "extori",
+     "forma": "colunas",
+     "unidade": null,
+     "eixo": [
+      "Angola",
+      "Camarões",
+      "Colômbia",
+      "França",
+      "Gana",
+      "Guiné Bissau",
+      "Guiné Equatorial",
+      "Holanda",
+      "Quênia",
+      "República Democrática do Congo",
+      "República do Congo",
+      "Togo",
+      "Canadá",
+      "México",
+      "República Tcheca",
+      "Haiti",
+      "Moçambique"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        null,
+        null,
+        null,
+        2,
+        2,
+        null,
+        null,
+        null,
+        null,
+        null,
+        4,
+        null,
+        1,
+        1,
+        1,
+        1,
+        38
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        1,
+        10,
+        11,
+        2,
+        1,
+        4,
+        1,
+        1,
+        1,
+        1,
+        7,
+        1,
+        null,
+        null,
+        null,
+        null,
+        null
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gextori",
+      "t": "extori",
+      "cat": 1,
+      "n": "Origem dos alunos inbound",
+      "d": 1,
+      "dc": 0,
+      "lab": 3,
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "extdes",
+     "titulo": "Destino dos alunos outbound",
+     "referencia_no_relatorio": "MOBILIDADE INTERNACIONAL – Dados sobre mobilidade",
+     "unidade": null,
+     "fonte": "PROEXT",
+     "titulo_da_primeira_coluna": "País e programa",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Portugal: Dupla Diplomação",
+       "valores": {
+        "2024": 14,
+        "2025": 6
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "França: Serviço Cívico",
+       "valores": {
+        "2024": 1,
+        "2025": 1
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "Moçambique: 1º Fórum Internacional IFMA - Moçambique",
+       "valores": {
+        "2024": null,
+        "2025": 4
+       }
+      },
+      {
+       "id": "k4",
+       "nome": "Argentina: Experiência Profissional - SET Idiomas",
+       "valores": {
+        "2024": null,
+        "2025": 5
+       }
+      },
+      {
+       "id": "k5",
+       "nome": "Estados Unidos: The Study of US Institutes - SUSI",
+       "valores": {
+        "2024": 1,
+        "2025": null
+       }
+      },
+      {
+       "id": "k6",
+       "nome": "Grécia: Minoan Robot Sports Competition Global Olympiad",
+       "valores": {
+        "2024": 5,
+        "2025": null
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": 21,
+       "2025": 20
+      }
+     },
+     "regras": {
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true
+     },
+     "conferir_no_relatorio_2025": "Os destinos de 2025 somam 16, e o total publicado é 20: faltam 4 alunos.",
+     "nota": "Em 2024, Portugal incluiu também a RoboParty 2024."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gextdes",
+     "titulo": "Destino dos alunos outbound",
+     "tabela": "extdes",
+     "forma": "colunas",
+     "unidade": null,
+     "eixo": [
+      "Portugal: Dupla Diplomação",
+      "França: Serviço Cívico",
+      "Moçambique: 1º Fórum Internacional IFMA - Moçambique",
+      "Argentina: Experiência Profissional - SET Idiomas",
+      "Estados Unidos: The Study of US Institutes - SUSI",
+      "Grécia: Minoan Robot Sports Competition Global Olympiad"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        14,
+        1,
+        null,
+        null,
+        1,
+        5
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        6,
+        1,
+        4,
+        5,
+        null,
+        null
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gextdes",
+      "t": "extdes",
+      "cat": 1,
+      "n": "Destino dos alunos outbound",
+      "d": 1,
+      "dc": 0,
+      "lab": 3,
+      "k": "c"
+     }
+    }
+   ]
+  }
+ ]
+}

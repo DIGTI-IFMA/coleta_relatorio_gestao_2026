@@ -1,0 +1,84 @@
+{
+ "id": "c1e",
+ "item_do_sumario": "p-estrutura",
+ "capitulo": "Capítulo 1. Visão geral da organização e ambiente externo",
+ "titulo": "Estrutura organizacional",
+ "paginas_relatorio_2025": "14",
+ "alinea_do_sumario": "c",
+ "setor": {
+  "responde": "PROPLADI",
+  "validam": []
+ },
+ "descricao": "Traz a página 14 do Relatório 2025. O organograma pode ser atualizado por imagem, por texto ou pelos dois.",
+ "topicos": [
+  {
+   "titulo_do_slide": "ESTRUTURA ORGANIZACIONAL",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-c1e-fig",
+     "titulo": "Organograma",
+     "arquivo_2025": "imagens/c1e-fig.jpg",
+     "pagina_2025": 14,
+     "aceita_imagem_ou_texto": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1e-sup",
+     "titulo": "Órgãos colegiados da administração superior",
+     "relatorio_2024": null,
+     "relatorio_2025": "Deliberativo e consultivo máximo: Conselho Superior (CONSUP). Consultivo: Colégio de Dirigentes (COLDIR). Fiscalização e controle interno: Auditoria Interna (AUDINT)."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1e-exec",
+     "titulo": "Executivo",
+     "relatorio_2024": null,
+     "relatorio_2025": "Reitoria; Campi; Campi Avançados; Centros de Referência"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1e-reit",
+     "titulo": "Reitoria",
+     "relatorio_2024": null,
+     "relatorio_2025": "Gabinete; Pró-Reitorias; Assessoria de Comunicação; Procuradoria Federal (PROJUR); Corregedoria Institucional; Secretaria dos Colegiados Superiores; Órgãos Colegiados de Apoio; Ouvidoria Institucional; Unidade de Gestão da Integridade"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1e-pro",
+     "titulo": "Pró-Reitorias",
+     "relatorio_2024": null,
+     "relatorio_2025": "Ensino e Assuntos Estudantis; Pesquisa, Pós-Graduação e Inovação; Administração; Planejamento e Desenvolvimento Institucional; Extensão"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1e-apoio",
+     "titulo": "Órgãos colegiados de apoio",
+     "relatorio_2024": null,
+     "relatorio_2025": "Comissão Permanente de Pessoal Docente (CPPD); Comissão Própria de Avaliação (CPA); Comissão Interna de Supervisão do Plano de Carreira dos Cargos Técnicos Administrativos em Educação (CIS)"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1e-bas",
+     "titulo": "Órgãos colegiados vinculados à administração básica",
+     "relatorio_2024": null,
+     "relatorio_2025": "Conselho: Ensino, Pesquisa e Extensão. Comissões: Ética Setorial do IFMA. Comitês: Governança Digital (Subcomitê de Gestão da Tecnologia de Informação e Subcomitê Gestor da Segurança da Informação e Comunicação); Científico; Gestão Ambiental e Sustentabilidade; Governança, Gestão de Riscos e Controle."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1e-base",
+     "titulo": "Resoluções que definem a estrutura",
+     "relatorio_2024": "A Resolução CONSUP nº 68/2020 do Conselho Superior (CONSUP) do IFMA promoveu mudanças no Estatuto da instituição, enquanto a Resolução CONSUP nº 69/2020 gerou a nova Estrutura Organizacional da Reitoria. Como resultado, o organograma do IFMA foi reestruturado para melhor atender às necessidades da instituição.",
+     "relatorio_2025": "A Resolução CONSUP nº 68/2020 do Conselho Superior (CONSUP) do IFMA promoveu mudanças no Estatuto da instituição, enquanto a Resolução CONSUP nº 69/2020 gerou a nova Estrutura Organizacional da Reitoria. Como resultado, o organograma do IFMA foi reestruturado para melhor atender às necessidades da instituição."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1e-normas",
+     "titulo": "Onde consultar",
+     "relatorio_2024": "As principais normas do IFMA podem ser consultadas no portal da instituição, no link: https://portal.ifma.edu.br/documentos/.",
+     "relatorio_2025": "As principais normas do IFMA podem ser consultadas no portal da instituição, no link: https://portal.ifma.edu.br/documentos/."
+    }
+   ]
+  }
+ ]
+}

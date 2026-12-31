@@ -1,0 +1,1658 @@
+{
+ "id": "cer",
+ "item_do_sumario": "p-certec",
+ "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+ "titulo": "CERTEC",
+ "paginas_relatorio_2025": "116–129",
+ "alinea_do_sumario": "d.1.1",
+ "setor": {
+  "responde": "CERTEC",
+  "validam": []
+ },
+ "descricao": "Traz as páginas 116 a 129 do Relatório 2025, na mesma ordem.",
+ "topicos": [
+  {
+   "titulo_do_slide": "EDUCAÇÃO A DISTÂNCIA – Principais resultados, Certec",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-cer-fig116",
+     "titulo": "Figura das ações da educação a distância",
+     "arquivo_2025": "imagens/cer-fig116.jpg",
+     "pagina_2025": 116,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-ac1",
+     "titulo": "Institucionalização da EaD (ProEad)",
+     "relatorio_2024": null,
+     "relatorio_2025": "Participação na comissão para o desenvolvimento de ações nos cursos técnicos e de graduação",
+     "dica": "Texto de 2025. Marque Muda e informe a ação de 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-ac2",
+     "titulo": "Avaliação de Projetos Pedagógicos",
+     "relatorio_2024": null,
+     "relatorio_2025": "Emissão de Notas Técnicas para validar os projetos pedagógicos de cursos nos Campi.",
+     "dica": "Texto de 2025. Marque Muda e informe a ação de 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-ac3",
+     "titulo": "Congresso Nordestino EAD",
+     "relatorio_2024": null,
+     "relatorio_2025": "Participação ativa na organização do evento realizado no formato EAD, pelo IFS, entre 29 a 31 de outubro.",
+     "dica": "Texto de 2025. Marque Muda e informe a ação de 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-ac4",
+     "titulo": "Atualização de Prestação de Contas",
+     "relatorio_2024": null,
+     "relatorio_2025": "Prestação de contas de TEDs Bolsa Formação",
+     "dica": "Texto de 2025. Marque Muda e informe a ação de 2026."
+    },
+    {
+     "tipo": "tabela",
+     "id": "ceruab",
+     "titulo": "Ofertas UAB em execução e Série Histórica de Ofertas UAB",
+     "referencia_no_relatorio": "EDUCAÇÃO A DISTÂNCIA – Principais resultados, Certec",
+     "unidade": null,
+     "fonte": "SisUAB",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Cursos",
+       "valores": {
+        "2024": 6,
+        "2025": 8
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Ofertas",
+       "valores": {
+        "2024": 8,
+        "2025": 9
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "Vagas novas",
+       "valores": {
+        "2024": 500,
+        "2025": 450
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim"
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gceruab",
+     "titulo": "Ofertas UAB em execução e Série Histórica de Ofertas UAB",
+     "tabela": "ceruab",
+     "forma": "barras",
+     "unidade": null,
+     "eixo": [
+      "Cursos",
+      "Ofertas",
+      "Vagas novas"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        6,
+        8,
+        500
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        8,
+        9,
+        450
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gceruab",
+      "t": "ceruab",
+      "cat": 1,
+      "n": "Ofertas UAB em execução e Série Histórica de Ofertas UAB",
+      "d": 1,
+      "dc": 0,
+      "lab": 3,
+      "k": "h"
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-no1",
+     "titulo": "Nova oferta de especialização 1",
+     "relatorio_2024": null,
+     "relatorio_2025": "Ensino de Química"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-no2",
+     "titulo": "Nova oferta de especialização 2",
+     "relatorio_2024": null,
+     "relatorio_2025": "Gestão para a Educação Profissional e Tecnológica"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-nol",
+     "titulo": "Links das notícias",
+     "relatorio_2024": null,
+     "relatorio_2025": "https://montecastelo.ifma.edu.br/2025/06/17/ifma-oferece-150-vagas-para-especializacao-a-distancia-em-ensino-de-quimica/;\nhttps://g1.globo.com/ma/maranhao/educacao/noticia/2025/06/21/ifma-abre-inscricoes-para-150-vagas-de-especializacao-a-distancia-em-ensino-de-quimica.ghtml;",
+     "dica": "Notícias de 2025. Troque pelas de 2026."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "EDUCAÇÃO A DISTÂNCIA – Dados gerais dos cursos",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-cer-cu1",
+     "titulo": "Graduação: Campus São Luís - Maracanã",
+     "relatorio_2024": null,
+     "relatorio_2025": "Licenciatura em Geografia - turma 2023. Polos: Alto Parnaíba, Bom Jesus das Selvas, Loreto, Penalva e Vitorino Freire"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-cu2",
+     "titulo": "Graduação: Campus Caxias",
+     "relatorio_2024": null,
+     "relatorio_2025": "Licenciatura em Pedagogia EPT - turma 2023. Polos: Açailândia, Caxias, Imperatriz, Timbiras e Viana"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-cu3",
+     "titulo": "Graduação: Campus Caxias",
+     "relatorio_2024": null,
+     "relatorio_2025": "Licenciatura em Pedagogia EPT - turma 2024. Polos: Açailândia, Codó, Humberto de Campos, Imperatriz e São Luís – polo CERTEC/UAB associado"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-cu4",
+     "titulo": "Graduação: Campus São Luís - Monte Castelo",
+     "relatorio_2024": null,
+     "relatorio_2025": "Licenciatura em Química - turma 2020. Polos: Codó, Colinas, Dom Pedro, São João dos Patos, São Luís – polo CERTEC/UAB associado"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-cu5",
+     "titulo": "Graduação: Campus São Luís - Monte Castelo",
+     "relatorio_2024": null,
+     "relatorio_2025": "Licenciatura em Química - turma 2023. Polos: Arari, Carutapera, Caxias, Humberto de Campos e São João dos Patos"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-cu6",
+     "titulo": "Graduação: Campus São João dos Patos",
+     "relatorio_2024": null,
+     "relatorio_2025": "Licenciatura em Matemática - turma 2023. Polos: Barra do Corda, Codó, Dom Pedro, Fortaleza dos Nogueiras e São João dos Patos"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-cu7",
+     "titulo": "Graduação: Campus Timon",
+     "relatorio_2024": null,
+     "relatorio_2025": "Licenciatura em  Ciências Biológicas - turma 2023. Polos: Barra do Corda, Caxias, Paraibano e Viana"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-cu8",
+     "titulo": "Especialização: Campus Santa Inês",
+     "relatorio_2024": null,
+     "relatorio_2025": "Docência para Educação Profissional e Tecnológica - turma 2024. Polos: Açailândia, Fortaleza dos Nogueiras, Humberto de Campos, Imperatriz, São Luís – polo CERTEC/UAB associado e Porto Franco"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-cu9",
+     "titulo": "Especialização: Campus São Luís - Monte Castelo",
+     "relatorio_2024": null,
+     "relatorio_2025": "Ensino de Química - 2025. Polos: Arari, Dom Pedro, Penalva, Porto Franco e São João dos Patos",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-cu10",
+     "titulo": "Especialização: Campus Barra do Corda",
+     "relatorio_2024": null,
+     "relatorio_2025": "Gestão para a Educação Profissional e Tecnológica - 2025. Polos: Barra do Corda, Imperatriz, São Luís – polo CERTEC/UAB associado , Carolina, Codó e Viana",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "tabela",
+     "id": "cercof",
+     "titulo": "Ofertas ativas",
+     "referencia_no_relatorio": "EDUCAÇÃO A DISTÂNCIA – Dados gerais dos cursos",
+     "unidade": null,
+     "fonte": "CERTEC",
+     "titulo_da_primeira_coluna": "Tipo de curso",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Graduação",
+       "valores": {
+        "2024": 7,
+        "2025": 7
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Especialização",
+       "valores": {
+        "2024": 1,
+        "2025": 3
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": 8,
+       "2025": 10
+      }
+     },
+     "regras": {
+      "acrescentar_linha": "sim"
+     },
+     "conferir_no_relatorio_2025": "A tabela da página 117 soma 10 ofertas em 2025, e a página 116 informa 9 ofertas e 8 cursos. Confirme."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "EDUCAÇÃO A DISTÂNCIA – Ações da UAB",
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "id": "cerpic",
+     "titulo": "Projeto de Incentivo a Criação de Ambientes de Iniciação Científica, Pesquisa, Extensão Universitária e Inovação - PICEI",
+     "referencia_no_relatorio": "EDUCAÇÃO A DISTÂNCIA – Ações da UAB",
+     "unidade": "R$",
+     "fonte": "CERTEC",
+     "titulo_da_primeira_coluna": "Campus",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Monte Castelo: Licenciatura em Química",
+       "valores": {
+        "2024": null,
+        "2025": 6607.5
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Timon: Licenciatura em Ciências",
+       "valores": {
+        "2024": null,
+        "2025": 6887.48
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "São João dos Patos: Licenciatura em Matemática",
+       "valores": {
+        "2024": null,
+        "2025": 6505.02
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": null,
+       "2025": 20000
+      }
+     },
+     "regras": {
+      "casas_decimais": 2,
+      "acrescentar_linha": "sim",
+      "coluna_2024_fechada_ate_abrir": true
+     },
+     "nota": "Descentralização da 2ª parcela aos campi. O Relatório 2024 trouxe os mesmos três valores, da 1ª parcela."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gcerpic",
+     "titulo": "PICEI por campus",
+     "tabela": "cerpic",
+     "forma": "colunas",
+     "unidade": "R$",
+     "eixo": [
+      "Monte Castelo: Licenciatura em Química",
+      "Timon: Licenciatura em Ciências",
+      "São João dos Patos: Licenciatura em Matemática"
+     ],
+     "series": [
+      {
+       "nome": "2025",
+       "valores": [
+        6607.5,
+        6887.48,
+        6505.02
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gcerpic",
+      "t": "cerpic",
+      "cat": 1,
+      "n": "PICEI por campus",
+      "d": 1,
+      "dc": 0,
+      "lab": 3,
+      "un": "R$",
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "certed",
+     "titulo": "TED UAB",
+     "referencia_no_relatorio": "EDUCAÇÃO A DISTÂNCIA – Ações da UAB",
+     "unidade": "R$",
+     "fonte": "CERTEC",
+     "titulo_da_primeira_coluna": "Campus",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Timon: Licenciatura em Ciências Biológicas",
+       "valores": {
+        "2024": null,
+        "2025": 70135
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Caxias: Licenciatura em Pedagogia EPT",
+       "valores": {
+        "2024": null,
+        "2025": 70335
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "Monte Castelo: Licenciatura em Química",
+       "valores": {
+        "2024": null,
+        "2025": 63301.5
+       }
+      },
+      {
+       "id": "k4",
+       "nome": "São João dos Patos: Licenciatura em Matemática",
+       "valores": {
+        "2024": null,
+        "2025": 63301.5
+       }
+      },
+      {
+       "id": "k5",
+       "nome": "Maracanã: Licenciatura em Geografia",
+       "valores": {
+        "2024": null,
+        "2025": 70335
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": null,
+       "2025": 337408
+      }
+     },
+     "regras": {
+      "casas_decimais": 2,
+      "acrescentar_linha": "sim",
+      "coluna_2024_fechada_ate_abrir": true
+     },
+     "nota": "Descentralização do orçamento UAB aos campi. Em 2025 foi o TED UAB 14.951/2025: informe o número do TED de 2026 na fonte."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gcerted",
+     "titulo": "TED UAB por campus",
+     "tabela": "certed",
+     "forma": "colunas",
+     "unidade": "R$",
+     "eixo": [
+      "Timon: Licenciatura em Ciências Biológicas",
+      "Caxias: Licenciatura em Pedagogia EPT",
+      "Monte Castelo: Licenciatura em Química",
+      "São João dos Patos: Licenciatura em Matemática",
+      "Maracanã: Licenciatura em Geografia"
+     ],
+     "series": [
+      {
+       "nome": "2025",
+       "valores": [
+        70135,
+        70335,
+        63301.5,
+        63301.5,
+        70335
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gcerted",
+      "t": "certed",
+      "cat": 1,
+      "n": "TED UAB por campus",
+      "d": 1,
+      "dc": 0,
+      "lab": 3,
+      "un": "R$",
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "cerexp",
+     "titulo": "Expansão de Acesso",
+     "referencia_no_relatorio": "EDUCAÇÃO A DISTÂNCIA – Ações da UAB",
+     "unidade": null,
+     "fonte": "CERTEC",
+     "titulo_da_primeira_coluna": "Curso",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Especialização em Ensino de Química (Campus São Luís – Monte Castelo): vagas",
+       "valores": {
+        "2024": null,
+        "2025": 150
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "coluna_2024_fechada_ate_abrir": true
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-exl",
+     "titulo": "Link da notícia",
+     "relatorio_2024": null,
+     "relatorio_2025": "https://g1.globo.com/ma/maranhao/educacao/noticia/2025/06/21/ifma-abre-inscricoes-para-150-vagas-de-especializacao-a-distancia-em-ensino-de-quimica.ghtml"
+    },
+    {
+     "tipo": "figura",
+     "id": "n-cer-fig119",
+     "titulo": "Foto da Inovação Pedagógica",
+     "arquivo_2025": "imagens/cer-fig119.jpg",
+     "pagina_2025": 119,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-in1",
+     "titulo": "Projeto",
+     "relatorio_2024": null,
+     "relatorio_2025": "Show da Química - Química Lúdica"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-in2",
+     "titulo": "Local",
+     "relatorio_2024": null,
+     "relatorio_2025": "Polo Carutapera"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-in3",
+     "titulo": "Resultado",
+     "relatorio_2024": null,
+     "relatorio_2025": "Transformação da percepção científica através de metodologias práticas e lúdicas para os alunos do curso de Licenciatura em Química."
+    },
+    {
+     "tipo": "figura",
+     "id": "n-cer-fig120",
+     "titulo": "Figura do monitoramento CAPES e da avaliação de infraestrutura",
+     "arquivo_2025": "imagens/cer-fig120.jpg",
+     "pagina_2025": 120,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-op1",
+     "titulo": "Abertura",
+     "relatorio_2024": null,
+     "relatorio_2025": "Operações de campo em 18 municípios durante os meses de junho e julho de 2025, garantindo os padrões de excelência CAPES.",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-op2",
+     "titulo": "Monitoramento CAPES (Acompanhamento da Coordenação Adjunta)",
+     "relatorio_2024": null,
+     "relatorio_2025": "Coelho Neto; Santa Quitéria; São Bernardo; Araioses; Tutóia; Urbano Santos; Nina Rodrigues; Chapadinha; Anapurus",
+     "dica": "No relatório a lista de municípios saiu repetida em duas colunas."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-op3",
+     "titulo": "Avaliação de Infraestrutura (Ação Conjunta CAPES MEC + UAB CERTEC IFMA)",
+     "relatorio_2024": null,
+     "relatorio_2025": "Codó; Timbiras; Bacabal; Vitorino Freire; Igarapé Grande; Joselândia; Dom Pedro; Santo Antônio dos Lopes; Caxias"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-op4",
+     "titulo": "Resultado",
+     "relatorio_2024": null,
+     "relatorio_2025": "Missões concluídas com sucesso, atingindo 100% dos objetivos previstos para a equipe EAD UAB/CERTEC/IFMA."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-cc1",
+     "titulo": "DIRETRIZ NACIONAL",
+     "relatorio_2024": null,
+     "relatorio_2025": "Promulgação do Decreto nº12.456 (19/05/2025) e exigências CNE/CP/MEC."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-cc2",
+     "titulo": "COMISSÃO PRENAE",
+     "relatorio_2024": null,
+     "relatorio_2025": "Instituição de comissão de trabalho para reformulação dos cursos de licenciatura semipresenciais."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-cc3",
+     "titulo": "AVALIAÇÃO DE PPCs",
+     "relatorio_2024": null,
+     "relatorio_2025": "Reuniões on-line com coordenadores e emissão de Notas Técnicas."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-cc4",
+     "titulo": "SEGURANÇA JURÍDICA",
+     "relatorio_2024": null,
+     "relatorio_2025": "Reformulação de Editais de seletivos com bolsistas, com assessoria da PROJUR IFMA."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-cc5",
+     "titulo": "RENOVAÇÃO DE QUALIDADE",
+     "relatorio_2024": null,
+     "relatorio_2025": "Orientação e acompanhamento dos processos seletivos para admissão de professores e tutores"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-fr1",
+     "titulo": "Frente Operacional e Acadêmica",
+     "relatorio_2024": null,
+     "relatorio_2025": "Participação do 6º Congresso Nordestino de EAD (abril – outubro)"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-fr2",
+     "titulo": "Frente Operacional e Acadêmica",
+     "relatorio_2024": null,
+     "relatorio_2025": "Participação 21º ESUD e 10º CIESUD (novembro)"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-fr3",
+     "titulo": "Frente Operacional e Acadêmica",
+     "relatorio_2024": null,
+     "relatorio_2025": "Participação no Seminário UAB/UNIREDE"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-fr4",
+     "titulo": "Frente Político-Institucional",
+     "relatorio_2024": null,
+     "relatorio_2025": "Alinhamento Financeiro: Reunião presencial com a UAB/CAPES e Reitoria do IFMA (Brasília) para sanar pendências de TEDs."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-fr5",
+     "titulo": "Frente Político-Institucional",
+     "relatorio_2024": null,
+     "relatorio_2025": "Desenvolvimento de Políticas: Reuniões Técnicas da SETEC/MEC para oferta de pós-graduação em EPT a distância."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-fr6",
+     "titulo": "Frente Político-Institucional",
+     "relatorio_2024": null,
+     "relatorio_2025": "Grupos de Trabalho: Discussão de normativos de concessão de bolsas e custeio com técnicos da CAPES."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-fr7",
+     "titulo": "Foco na EJA",
+     "relatorio_2024": null,
+     "relatorio_2025": "Conferência de Abertura da Semana Pedagógica -  Campus Pinheiro (01/08). Foco em “EDUCAÇÃO DE JOVENS E ADULTOS: diretrizes, concepções e práticas pedagógicas” e, reunião com gestores e professores do campus,  sobre a oferta de cursos a distância, com fomento CAPES."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-fr8",
+     "titulo": "Celebrações",
+     "relatorio_2024": null,
+     "relatorio_2025": "Solenidades de colação de grau de cursos de graduação da     UAB/IFMA, na capital e no interior."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-fr9",
+     "titulo": "Novos Ciclos",
+     "relatorio_2024": null,
+     "relatorio_2025": "Palestras em eventos de Aulas Inaugurais de Cursos de Graduação e de Pós-graduação, no âmbito da UAB/IFMA."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-fr10",
+     "titulo": "Ações Estratégicas",
+     "relatorio_2024": null,
+     "relatorio_2025": "Articulação com a Secretaria de Estado da Educação e Direção dos IEMAs, tendo em vista a oferta de vagas em cursos de Pós-graduação em Gestão na EPT e Gestão Escolar, conforme política de formação de gestores SETEC e CAPES."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-fr11",
+     "titulo": "Ações Estratégicas",
+     "relatorio_2024": null,
+     "relatorio_2025": "Reunião de trabalho com Técnicos da CAPES, em Belo Horizonte, no período do evento da UAB, para apresentação e discussão dos resultados dos Grupos de Trabalho - GTs da UAB."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-fr12",
+     "titulo": "Ações Estratégicas",
+     "relatorio_2024": null,
+     "relatorio_2025": "Participação em Reunião de Coordenadores de IPES e Polos do Sistema Universidade Aberta do Brasil (UAB), na cidade de Belo Horizonte (MG)."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "TV IFMA – Principais resultados",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-cer-tv1",
+     "titulo": "Canal",
+     "relatorio_2024": null,
+     "relatorio_2025": "Canal 2.3 conectando alunos, docentes e a comunidade em ações de Ensino, Pesquisa e Extensão"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-tv2",
+     "titulo": "Link",
+     "relatorio_2024": null,
+     "relatorio_2025": "https://www.youtube.com/@TVIFMA"
+    },
+    {
+     "tipo": "tabela",
+     "id": "certvn",
+     "titulo": "TV IFMA – Principais resultados",
+     "unidade": null,
+     "fonte": "TV IFMA",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Transmissões realizadas",
+       "valores": {
+        "2024": null,
+        "2025": 65
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Horas de conteúdo ao vivo",
+       "valores": {
+        "2024": null,
+        "2025": 115
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "Visualizações da comunidade",
+       "valores": {
+        "2024": null,
+        "2025": 90000
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "coluna_2024_fechada_ate_abrir": true
+     },
+     "nota": "O relatório traz “+115h” e “+90.000”, valores aproximados."
+    },
+    {
+     "tipo": "figura",
+     "id": "n-cer-fig123",
+     "titulo": "Foto do Prêmio LED Globo",
+     "arquivo_2025": "imagens/cer-fig123.jpg",
+     "pagina_2025": 123,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-le1",
+     "titulo": "Destaque",
+     "relatorio_2024": null,
+     "relatorio_2025": "Projeto Astronomia no Sertão. Transmissão ao vivo"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-le2",
+     "titulo": "Texto",
+     "relatorio_2024": null,
+     "relatorio_2025": "Ao lado da comunidade indígena Guajajara, beneficiária das atividades do projeto, os coordenadores acompanharam por um telão a premiação na aldeia Amyry, Terra Indígena (TI) Bacurizinho, em Grajaú, justamente na semana que compreende a data alusiva aos povos originários (19 de abril), e com transmissão ao vivo pelo canal da TV IFMA no YouTube.",
+     "dica": "Destaque de 2025. Troque pelo de 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-le3",
+     "titulo": "Link",
+     "relatorio_2024": null,
+     "relatorio_2025": "https://portal.ifma.edu.br/2025/04/22/projeto-do-campus-grajau-com-povos-originarios-e-vencedor-do-premio-led-2025/"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-mp1",
+     "titulo": "Notícias e Cotidiano",
+     "relatorio_2024": null,
+     "relatorio_2025": "Programa IFMA em ação; Minuto IFMA; Programação Diária (editais, seletivos)"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-mp2",
+     "titulo": "Educação e Formação",
+     "relatorio_2024": null,
+     "relatorio_2025": "Gravação de Aulas Ead; Transmissão de aulas inaugurais; Live IFMA"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-mp3",
+     "titulo": "Ciência e Inovação",
+     "relatorio_2024": null,
+     "relatorio_2025": "Programa Pesquisa em Curso; Univerciência"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-mp4",
+     "titulo": "Cultura e Esporte",
+     "relatorio_2024": null,
+     "relatorio_2025": "ENARTE; Transmissão de Eventos (Universo IF, JIFMA)"
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "TV IFMA – A estrutura do estúdio no Centro de Referência Tecnológica - CERTEC",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-cer-fig124",
+     "titulo": "Figura do estúdio da TV IFMA",
+     "arquivo_2025": "imagens/cer-fig124.jpg",
+     "pagina_2025": 124,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-es1",
+     "titulo": "Texto",
+     "relatorio_2024": null,
+     "relatorio_2025": "Os profissionais da TV IFMA, com equipamentos da TV, colaboram com a Assessoria de Comunicação na transmissão de eventos para as plataformas digitais. Dessa forma, não há a necessidade de contratação externa para executar o serviço, diminuindo as despesas do Instituto."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-et1",
+     "titulo": "Estrutura do estúdio 1",
+     "relatorio_2024": null,
+     "relatorio_2025": "Microfone de alta captação"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-et2",
+     "titulo": "Estrutura do estúdio 2",
+     "relatorio_2024": null,
+     "relatorio_2025": "Câmeras Full HD"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-et3",
+     "titulo": "Estrutura do estúdio 3",
+     "relatorio_2024": null,
+     "relatorio_2025": "Teleprompter"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-et4",
+     "titulo": "Estrutura do estúdio 4",
+     "relatorio_2024": null,
+     "relatorio_2025": "Sistema de iluminação e cenários"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-et5",
+     "titulo": "Estrutura do estúdio 5",
+     "relatorio_2024": null,
+     "relatorio_2025": "Isolamento acústico e refrigeração"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-et6",
+     "titulo": "Estrutura do estúdio 6",
+     "relatorio_2024": null,
+     "relatorio_2025": "Sede: CERTEC (Cessão EBC 0026/2019)"
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "TV IFMA – Principais resultados",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-cer-np1",
+     "titulo": "O que é o NPD",
+     "relatorio_2024": "O Núcleo de Produção Digital do IFMA (NPD) de São Luís/MA é um órgão de fomento e promoção de ações na área audiovisual. Está subordinado à Pró-reitoria de Extensão e possui gestão compartilhada com a Fundação Nagib Haickel. Tem como finalidade principal ampliar o acesso dos cidadãos brasileiros aos meios de produção e edição audiovisual, de forma descentralizada e regionalizada, bem como promover modelo de gestão compartilhada para implementação de suas atividades e cumprir os acordos de parceria compatíveis com sua área de atuação e missão institucional do IFMA. Ofertando cursos de forma gratuita para a comunidade além de palestras, oficinas, mostras e encontros que possam ser discutidas as questões norteadoras para o funcionamento efetivo do nosso audiovisual. Além de alavancar as produções com os empréstimos de equipamentos.",
+     "relatorio_2025": "O Núcleo de Produção Digital do IFMA (NPD) de São Luís/MA é um órgão de fomento e promoção de ações na área audiovisual. Está subordinado à Pró-reitoria de Extensão e possui gestão compartilhada com a Fundação Nagib Haickel. Tem como finalidade principal ampliar o acesso dos cidadãos brasileiros aos meios de produção e edição audiovisual, de forma descentralizada e regionalizada, bem como promover modelo de gestão compartilhada para implementação de suas atividades e cumprir os acordos de parceria compatíveis com sua área de atuação e missão institucional do IFMA. Ofertando cursos de forma gratuita para a comunidade além de palestras, oficinas, mostras e encontros que possam ser discutidas as questões norteadoras para o funcionamento efetivo do nosso audiovisual. Além de alavancar as produções com os empréstimos de equipamentos."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-np2",
+     "titulo": "Parceria",
+     "relatorio_2024": "O NPD possui um acordo de colaboração técnica com a Fundação Nagib Haickel e atualmente desenvolve atividade em parceria com a TV IFMA, disponibilizando equipamentos e pessoal para a produção de conteúdo.",
+     "relatorio_2025": "O NPD possui um acordo de colaboração técnica com a Fundação Nagib Haickel e atualmente desenvolve atividade em parceria com a TV IFMA, disponibilizando equipamentos e pessoal para a produção de conteúdo."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-np3",
+     "titulo": "Situação no ano",
+     "relatorio_2024": null,
+     "relatorio_2025": "Não houve nenhuma atividade do Núcleo de Produção Digital no ano de 2025.",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "tabela",
+     "id": "cervid",
+     "titulo": "Departamento de Produção de Conteúdos Educacionais - CERTEC/DPCE",
+     "referencia_no_relatorio": "TV IFMA – Principais resultados",
+     "unidade": null,
+     "fonte": "CERTEC",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Videoaulas Produzidas e Editadas",
+       "valores": {
+        "2024": null,
+        "2025": 298
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "coluna_2024_fechada_ate_abrir": true
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-vil",
+     "titulo": "Link",
+     "relatorio_2024": null,
+     "relatorio_2025": "https://www.youtube.com/c/CERTECIFMAAUDIOVISUAIS"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-ct1",
+     "titulo": "Capacitações do ano",
+     "relatorio_2024": null,
+     "relatorio_2025": "15/05/2025 -CAPACITAÇÃO PROD. MAT. DIDÁTICOS - CAMPUS SÃO JOSÉ DE RIBAMAR\n29/05/2025 - PRODUÇÃO DE MATERIAIS DIDÁTICOS - OBS PROJECT - PRÁTICA - SJR\n16/07/2025 - CAPACITAÇÃO EAD PARA SERVIDORES - IFMA\n12/08/2025 - PRODUZINDO COM AVA MOODLE - CAMPUS CAROLINA\n22/08/2025 - PRODUÇÃO DE MATERIAIS DIDÁTICOS - PRENAE\n29/09/2025 - PRODUÇÃO DE MATERIAIS DIDÁTICOS - PRENAE\n24/10/2025 - PRODUÇÃO DE MATERIAIS DIDÁTICOS - PRENAE",
+     "dica": "Lista de 2025. Troque pelas datas e temas de 2026."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "PROGRAMAS ESPECIAIS VINCULADOS À BOLSA FORMAÇÃO",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-cer-pi1",
+     "titulo": "Inclusão Social e Cuidado: foco",
+     "relatorio_2024": null,
+     "relatorio_2025": "Ampliação da qualificação feminina e políticas de cuidado."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-pi2",
+     "titulo": "Inclusão Social e Cuidado: programas",
+     "relatorio_2024": null,
+     "relatorio_2025": "Mulheres Mil (Ciclo 4, Trabalhadoras domésticas, Cuidados)."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-pi3",
+     "titulo": "Futuro do Trabalho e Sustentabilidade: foco",
+     "relatorio_2024": null,
+     "relatorio_2025": "Transição energética e domínio de tecnologias (AI, drones)."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-pi4",
+     "titulo": "Futuro do Trabalho e Sustentabilidade: programas",
+     "relatorio_2024": null,
+     "relatorio_2025": "Pronatec Empreender, Qualifica Mais EnergIFE."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-pi5",
+     "titulo": "Estruturação e Expansão: foco",
+     "relatorio_2024": null,
+     "relatorio_2025": "Arquitetura institucional e preparação pipeline para 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-pi6",
+     "titulo": "Estruturação e Expansão: programas",
+     "relatorio_2024": null,
+     "relatorio_2025": "Profuncionário, Apoio à Expansão"
+    },
+    {
+     "tipo": "tabela",
+     "id": "cermat",
+     "titulo": "Matriz de Impacto",
+     "referencia_no_relatorio": "PROGRAMAS ESPECIAIS VINCULADOS À BOLSA FORMAÇÃO",
+     "unidade": "unidade da coluna",
+     "fonte": "CERTEC",
+     "titulo_da_primeira_coluna": "Programa",
+     "colunas": [
+      "Vagas",
+      "Municípios",
+      "Repasse executado (%)"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Mulheres Mil – Ciclo 4",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Vagas": 677,
+         "Municípios": 20,
+         "Repasse executado (%)": 72.53
+        }
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Trabalhadoras Domésticas",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Vagas": 150,
+         "Municípios": 1,
+         "Repasse executado (%)": 100
+        }
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "Mulheres Mil + Cuidados",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Vagas": 380,
+         "Municípios": 12,
+         "Repasse executado (%)": 50
+        }
+       }
+      },
+      {
+       "id": "k4",
+       "nome": "Aquicultura e Pesca",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Vagas": 3920,
+         "Municípios": 45,
+         "Repasse executado (%)": 25.8
+        }
+       }
+      },
+      {
+       "id": "k5",
+       "nome": "Pronatec Empreender",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Vagas": 990,
+         "Municípios": 11,
+         "Repasse executado (%)": 23
+        }
+       }
+      },
+      {
+       "id": "k6",
+       "nome": "Qualifica Mais EnergIFE",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Vagas": 990,
+         "Municípios": 11,
+         "Repasse executado (%)": 36.98
+        }
+       }
+      },
+      {
+       "id": "k7",
+       "nome": "Profuncionário (EaD)",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Vagas": 150,
+         "Municípios": 2,
+         "Repasse executado (%)": 0
+        }
+       }
+      },
+      {
+       "id": "k8",
+       "nome": "Apoio à Expansão",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Vagas": 388,
+         "Municípios": 4,
+         "Repasse executado (%)": 0
+        }
+       }
+      }
+     ],
+     "regras": {
+      "casas_decimais": 2,
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true,
+      "sem_coluna_de_variacao": true,
+      "coluna_2024_fechada_ate_abrir": true
+     },
+     "nota": "Profuncionário e Apoio à Expansão tinham repasse previsto para 2026."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gcermatv",
+     "titulo": "Vagas por programa",
+     "tabela": "cermat",
+     "forma": "colunas",
+     "unidade": null,
+     "eixo": [
+      "Mulheres Mil – Ciclo 4",
+      "Trabalhadoras Domésticas",
+      "Mulheres Mil + Cuidados",
+      "Aquicultura e Pesca",
+      "Pronatec Empreender",
+      "Qualifica Mais EnergIFE",
+      "Profuncionário (EaD)",
+      "Apoio à Expansão"
+     ],
+     "series": [
+      {
+       "nome": "2025",
+       "valores": [
+        677,
+        150,
+        380,
+        3920,
+        990,
+        990,
+        150,
+        388
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gcermatv",
+      "t": "cermat",
+      "cat": 1,
+      "n": "Vagas por programa",
+      "d": 1,
+      "dc": 0,
+      "lab": 3,
+      "m": 0,
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gcermatr",
+     "titulo": "Repasse executado por programa",
+     "tabela": "cermat",
+     "forma": "barras",
+     "unidade": "em %",
+     "eixo": [
+      "Mulheres Mil – Ciclo 4",
+      "Trabalhadoras Domésticas",
+      "Mulheres Mil + Cuidados",
+      "Aquicultura e Pesca",
+      "Pronatec Empreender",
+      "Qualifica Mais EnergIFE",
+      "Profuncionário (EaD)",
+      "Apoio à Expansão"
+     ],
+     "series": [
+      {
+       "nome": "2025",
+       "valores": [
+        72.53,
+        100,
+        50,
+        25.8,
+        23,
+        36.98,
+        0,
+        0
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gcermatr",
+      "t": "cermat",
+      "cat": 1,
+      "n": "Repasse executado por programa",
+      "d": 1,
+      "dc": 0,
+      "lab": 3,
+      "m": 2,
+      "un": "em %",
+      "k": "h"
+     }
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "PROGRAMAS ESPECIAIS VINCULADOS À BOLSA FORMAÇÃO – Principais resultados",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-cer-fig127",
+     "titulo": "Figura dos programas da Bolsa Formação",
+     "arquivo_2025": "imagens/cer-fig127.jpg",
+     "pagina_2025": 127,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-pr1",
+     "titulo": "Inclusão Social e Empoderamento Feminino: Trabalhadoras Domésticas",
+     "relatorio_2024": null,
+     "relatorio_2025": "100% de execução para Trabalhadoras Domésticas. Execução integral de R$ 555.616,80 para a qualificação profissional nesta categoria específica.",
+     "dica": "Texto lido de dentro da figura."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-pr2",
+     "titulo": "Ciclo 4 do Mulheres Mil",
+     "relatorio_2024": null,
+     "relatorio_2025": "Alcança 20 municípios. Oferta de 677 vagas com foco na interiorização da qualificação feminina no Maranhão."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-pr3",
+     "titulo": "Alinhamento com a Política Nacional de Cuidados",
+     "relatorio_2024": null,
+     "relatorio_2025": "O programa Mulheres Mil + Cuidados disponibilizou 380 vagas em 12 municípios diferentes."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-pr4",
+     "titulo": "Aquicultura e Pesca",
+     "relatorio_2024": null,
+     "relatorio_2025": "3.920 vagas. Programa plurianual abrangendo 45 municípios para fortalecer o desenvolvimento territorial."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-pr5",
+     "titulo": "Foco em Energias Renováveis e Sustentabilidade",
+     "relatorio_2024": null,
+     "relatorio_2025": "O Qualifica Mais EnergIFE iniciou a execução de 990 vagas em 11 municípios."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-pr6",
+     "titulo": "Preparação para Expansão",
+     "relatorio_2024": null,
+     "relatorio_2025": "Formalização de 388 vagas nos programas Profuncionário e Apoio à Rede Federal.",
+     "dica": "A figura fala em 388 vagas somando Profuncionário e Apoio à Rede Federal; a matriz traz 150 e 388."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "PROGRAMAS ESPECIAIS VINCULADOS À BOLSA FORMAÇÃO – Repasses orçamentários",
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "id": "cerrep",
+     "titulo": "PROGRAMAS ESPECIAIS VINCULADOS À BOLSA FORMAÇÃO – Repasses orçamentários",
+     "unidade": "R$",
+     "fonte": "CERTEC",
+     "titulo_da_primeira_coluna": "Destino",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Descentralização para execução direta nos campi",
+       "valores": {
+        "2024": 3816319.96,
+        "2025": 5496261.28
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Retenção no CERTEC",
+       "valores": {
+        "2024": 289501.28,
+        "2025": 451026.15
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": 4143342.22,
+       "2025": 5947287.43
+      }
+     },
+     "regras": {
+      "casas_decimais": 2,
+      "acrescentar_linha": "sim",
+      "mostra_participacao_percentual": true
+     },
+     "conferir_no_relatorio_2025": "No Relatório 2024 o total (R$ 4.143.342,22) não é a soma das duas parcelas (R$ 4.105.821,24)."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gcerrep",
+     "titulo": "Repasses: campi e CERTEC",
+     "tabela": "cerrep",
+     "forma": "rosca",
+     "unidade": "em R$ milhões",
+     "eixo": [
+      "Descentralização para execução direta nos campi",
+      "Retenção no CERTEC"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        3.81632,
+        0.289501
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        5.496261,
+        0.451026
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gcerrep",
+      "t": "cerrep",
+      "cat": 1,
+      "n": "Repasses: campi e CERTEC",
+      "d": 1000000,
+      "dc": 2,
+      "lab": 3,
+      "un": "em R$ milhões",
+      "k": "d"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "cerpen",
+     "titulo": "O Horizonte Futuro",
+     "referencia_no_relatorio": "PROGRAMAS ESPECIAIS VINCULADOS À BOLSA FORMAÇÃO – Repasses orçamentários",
+     "unidade": "R$",
+     "fonte": "CERTEC",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Pendente de repasse para o ano seguinte",
+       "valores": {
+        "2024": null,
+        "2025": 4434384.97
+       }
+      }
+     ],
+     "regras": {
+      "casas_decimais": 2,
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "coluna_2024_fechada_ate_abrir": true
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cer-re1",
+     "titulo": "Retenção Administrativa Reduzida",
+     "relatorio_2024": null,
+     "relatorio_2025": "O Certec limitou sua retenção a ~7,6% ficando abaixo da previsão original de 9%. O objetivo exclusivo desta decisão foi maximizar o volume de recursos na ponta e priorizar a execução pelos campi."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "PROGRAMAS ESPECIAIS VINCULADOS À BOLSA FORMAÇÃO – Prestação de Contas",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-cer-pc1",
+     "titulo": "Texto",
+     "relatorio_2024": null,
+     "relatorio_2025": "Em 2025, foram atualizadas todas as prestações de contas pendentes no âmbito do Bolsa-Formação, totalizando 10 pactuações. A ação foi conduzida pela Coordenadoria de Programas Especiais vinculados ao Bolsa Formação (PROGESP/CERTEC), por meio da consolidação e atualização dos Relatórios de Cumprimento de Objeto (RCO) referentes a 10 Termos de Execução Descentralizada (TEDs) do Programa Bolsa-Formação/Pronatec.A iniciativa integrou a rotina administrativa da unidade, assegurando controle contínuo, conformidade e fortalecimento da governança na aplicação dos recursos públicos destinados à educação profissional e tecnológica.",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "tabela",
+     "id": "cerpco",
+     "titulo": "MONTANTE FINANCEIRO REGULARIZADO",
+     "referencia_no_relatorio": "PROGRAMAS ESPECIAIS VINCULADOS À BOLSA FORMAÇÃO – Prestação de Contas",
+     "unidade": "R$",
+     "fonte": "CERTEC",
+     "titulo_da_primeira_coluna": "TED e descrição",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "TED 5023-2016: Pronatec / bolsa-formação- 2016.2 – cursos FIC",
+       "valores": {
+        "2024": null,
+        "2025": 2673600
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "TED 6152-2017: Mediotec 2017 - cursos técnicos na modalidade EaD (IFMA)",
+       "valores": {
+        "2024": null,
+        "2025": 18200280.71
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "TED 9063-2019: Programa novos caminhos e a oferta de 3.881 vagas em cursos técnicos EaD e cursos FIC presenciais - técnico subsequente EaD / FIC presencial mulheres",
+       "valores": {
+        "2024": null,
+        "2025": 7337035
+       }
+      },
+      {
+       "id": "k4",
+       "nome": "TED 9504-2020: Pactuação Rede Federal EaD / FIC  2020 3ª FASE  - cursos FIC na modalidade de EaD.",
+       "valores": {
+        "2024": null,
+        "2025": 432000
+       }
+      },
+      {
+       "id": "k5",
+       "nome": "TED 9643-2020: Pactuação Rede Federal EaD / FIC  2020 2ª FASE - cursos de qualificação profissional EaD.",
+       "valores": {
+        "2024": null,
+        "2025": 648000
+       }
+      },
+      {
+       "id": "k6",
+       "nome": "TED 10593-2021: Programa qualifica mais progredir - cursos de microempreendedor individual (MEI).",
+       "valores": {
+        "2024": null,
+        "2025": 3470400
+       }
+      },
+      {
+       "id": "k7",
+       "nome": "TED 10684-2021: Programa qualifica mais EnergIFe - curso de qualificação profissional",
+       "valores": {
+        "2024": null,
+        "2025": 1941577.14
+       }
+      },
+      {
+       "id": "k8",
+       "nome": "TED 12033-2021: Programa qualifica mais EnergIFE -curso de qualificação profissional",
+       "valores": {
+        "2024": null,
+        "2025": 1840000
+       }
+      },
+      {
+       "id": "k9",
+       "nome": "TED 1819-2014: Rede E-tec brasil - oferta de cursos técnicos na modalidade EaD",
+       "valores": {
+        "2024": null,
+        "2025": 258168.04
+       }
+      },
+      {
+       "id": "k10",
+       "nome": "TED 1124-2014: Ofertar 865 vagas em cursos técnicos e 5.180 vagas em cursos de formação inicial e continuada.",
+       "valores": {
+        "2024": null,
+        "2025": 13678600.97
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": null,
+       "2025": 50479661.86
+      }
+     },
+     "regras": {
+      "casas_decimais": 2,
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true,
+      "coluna_2024_fechada_ate_abrir": true
+     },
+     "nota": "Em 2026, use Acrescentar linha para os TEDs regularizados no ano."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,323 @@
+{
+ "id": "r2i",
+ "item_do_sumario": "p-integridade",
+ "capitulo": "Capítulo 2. Riscos, oportunidades e perspectivas",
+ "titulo": "Plano de Integridade e ações da UGI",
+ "paginas_relatorio_2025": "47–48",
+ "alinea_do_sumario": "a a d",
+ "setor": {
+  "responde": "UGI",
+  "validam": [
+   "PROPLADI"
+  ],
+  "a_confirmar": "O Sumário traz PROPLADI/UGI. Quem responde e quem valida?"
+ },
+ "descricao": "Traz as páginas 47 e 48 do Relatório 2025, na mesma ordem.",
+ "topicos": [
+  {
+   "titulo_do_slide": "PLANO DE INTEGRIDADE",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-r2i-fig47",
+     "titulo": "Figura do Plano de Integridade",
+     "arquivo_2025": "imagens/r2i-fig47.jpg",
+     "pagina_2025": 47,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2i-pl1",
+     "titulo": "Aprovação e finalidade",
+     "relatorio_2024": "O Plano de Integridade do IFMA, aprovado pela Resolução CONSUP nº 24/2021, de 28 de junho de 2021 (https://portal.ifma.edu.br/documentos/?id=14865), é o documento que organiza as medidas de integridade a serem adotadas em determinado período de tempo, devendo ser revisado periodicamente. Tal ação tem como objetivo promover a adoção de medidas e ações institucionais destinadas à prevenção, à detecção, à punição e à remediação de fraudes e atos de corrupção, estabelecendo medidas para criação/aperfeiçoamento das funções da integridade (figura abaixo), em consonância com a Portaria nº 57/2019/CGU, a saber:",
+     "relatorio_2025": "Aprovado pela Resolução CONSUP nº 24/2021, de 28 de junho de 2021 (https://portal.ifma.edu.br/documentos/?id=14865), é o documento que organiza as medidas de integridade a serem adotadas em determinado período de tempo, devendo ser revisado periodicamente. Tal ação tem como objetivo promover a adoção de medidas e ações institucionais destinadas à prevenção, à detecção, à punição e à remediação de fraudes e atos de corrupção, estabelecendo medidas para criação/aperfeiçoamento das funções da integridade (figura abaixo), em consonância com a Portaria nº 57/2019/CGU, a saber:"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2i-fi1",
+     "titulo": "Função da integridade 1",
+     "relatorio_2024": null,
+     "relatorio_2025": "Funcionamento do controle interno"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2i-fi2",
+     "titulo": "Função da integridade 2",
+     "relatorio_2024": null,
+     "relatorio_2025": "Promoção da ética e regras de conduta"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2i-fi3",
+     "titulo": "Função da integridade 3",
+     "relatorio_2024": null,
+     "relatorio_2025": "Tratamento de denúncias"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2i-fi4",
+     "titulo": "Função da integridade 4",
+     "relatorio_2024": null,
+     "relatorio_2025": "Conflitos de interesse"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2i-fi5",
+     "titulo": "Função da integridade 5",
+     "relatorio_2024": null,
+     "relatorio_2025": "Procedimentos de responsabilização"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2i-fi6",
+     "titulo": "Função da integridade 6",
+     "relatorio_2024": null,
+     "relatorio_2025": "Transparência ativa e acesso à informação"
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "UNIDADE DE GESTÃO DA INTEGRIDADE - UGI",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-r2i-ug0",
+     "titulo": "O que é a UGI",
+     "relatorio_2024": null,
+     "relatorio_2025": "A Unidade de Gestão da Integridade (UGI) é o órgão responsável por coordenar, monitorar e promover a integridade pública no âmbito do IFMA, atuando de forma integrada com a Controladoria-Geral da União (CGU) e demais instâncias de controle."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2i-ug1",
+     "titulo": "Normas IFMA",
+     "relatorio_2024": null,
+     "relatorio_2025": "As principais normas institucionais estão disponíveis no portal oficial: portal.ifma.edu.br/documentos"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2i-ug2",
+     "titulo": "Base legal",
+     "relatorio_2024": null,
+     "relatorio_2025": "Resolução CONSUP nº 68/2020 – Estatuto; Resolução CONSUP nº 69/2020 – Estrutura Organizacional"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2i-ug3",
+     "titulo": "Organograma",
+     "relatorio_2024": null,
+     "relatorio_2025": "Incorporada ao organograma do IFMA a partir da Resolução CONSUP nº 69/2020 – Estrutura Organizacional."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2i-at1",
+     "titulo": "Atribuição 1",
+     "relatorio_2024": "Coordenar a elaboração e revisão do plano de integridade, com vista à prevenção e à mitigação de vulnerabilidades eventualmente identificadas",
+     "relatorio_2025": "Coordenar a elaboração e revisão do plano de integridade, com vista à prevenção e à mitigação de vulnerabilidades eventualmente identificadas"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2i-at2",
+     "titulo": "Atribuição 2",
+     "relatorio_2024": "Coordenar a implementação do programa de integridade e exercer o seu monitoramento contínuo, visando seu aperfeiçoamento na prevenção, detecção e combate à concorrência de atos lesivos.",
+     "relatorio_2025": "Coordenar a implementação do programa de integridade e exercer o seu monitoramento contínuo, visando seu aperfeiçoamento na prevenção, detecção e combate à ocorrência de atos lesivos."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2i-at3",
+     "titulo": "Atribuição 3",
+     "relatorio_2024": "Atuar na orientação e treinamento dos servidores do IFMA, no que se relaciona aos temas atinentes ao programa de integridade.",
+     "relatorio_2025": "Atuar na orientação e treinamento dos servidores do IFMA, no que se relaciona aos temas atinentes ao programa de integridade."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2i-at4",
+     "titulo": "Atribuição 4",
+     "relatorio_2024": "Promover outras ações relacionadas à gestão da integridade, em conjunto com as demais áreas do IFMA.",
+     "relatorio_2025": "Promover outras ações relacionadas à gestão da integridade, em conjunto com as demais áreas do IFMA."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "AÇÕES DA UGI, 2026",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-r2i-ac1",
+     "titulo": "Ação 1",
+     "relatorio_2024": null,
+     "relatorio_2025": "Supervisão, monitoramento e alimentação do sistema Sitai, com dados disponíveis em https://centralpaineis.cgu.gov.br/visualizar/integridadepublica"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2i-ac2",
+     "titulo": "Ação 2",
+     "relatorio_2024": null,
+     "relatorio_2025": "Preenchimento da autoavaliação em Integridade baseada no Modelo de Maturidade em Integridade Pública (MMIP) no sistema e-CGU."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2i-ac3",
+     "titulo": "Ação 3",
+     "relatorio_2024": null,
+     "relatorio_2025": "Supervisão e monitoramento da alimentação do sistema e-agendas, com dados disponíveis em https://centralpaineis.cgu.gov.br/visualizar/infoagendas."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2i-ac4",
+     "titulo": "Ação 4",
+     "relatorio_2024": null,
+     "relatorio_2025": "Atualização de cadastro de dirigentes do IFMA no sistema e-agendas com dados disponíveis em https://eagendas.cgu.gov.br/info-compromisso/agenda/30606/compromisso/607453."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2i-ac5",
+     "titulo": "Ação 5",
+     "relatorio_2024": null,
+     "relatorio_2025": "Workshop e-agendas:  Para APO's, Gestores de Agendas e Gestores do Sistema nas Unidades."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2i-ac6",
+     "titulo": "Ação 6",
+     "relatorio_2024": null,
+     "relatorio_2025": "Participação em encontro com equipe e-agendas da CGU para atualização do sistema E-agendas 2.0."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2i-ac7",
+     "titulo": "Ação 7",
+     "relatorio_2024": null,
+     "relatorio_2025": "Supervisão, monitoramento e alimentação do sistema Seci, com dados disponíveis em https://centralpaineis.cgu.gov.br/visualizar/conflitointeresses."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2i-ac8",
+     "titulo": "Ação 8",
+     "relatorio_2024": null,
+     "relatorio_2025": "Orientação aos Gabinetes de Diretores Gerais de Campi para entrega da Declaração de Conflito de interesses no e-patri."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2i-ac9",
+     "titulo": "Ação 9",
+     "relatorio_2024": null,
+     "relatorio_2025": "Participação eventual em Reuniões do COLDIR e do CONSUP."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2i-ac10",
+     "titulo": "Ação 10",
+     "relatorio_2024": null,
+     "relatorio_2025": "Atuação como ponto focal para a ação “Fortalecimento da Governança do Ministério da Educação e Vinculadas” – PICC 2025–2027.",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2i-ac11",
+     "titulo": "Ação 11",
+     "relatorio_2024": null,
+     "relatorio_2025": "Participação na Comissão de Avaliação do II Concurso Cultural de Vídeo da Ouvidoria Institucional do IFMA - \"OUVI ATENTO: prevenção e enfrentamento ao assédio no ambiente escolar\"."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2i-ac12",
+     "titulo": "Ação 12",
+     "relatorio_2024": null,
+     "relatorio_2025": "Coorganização de reunião de trabalho entre a Superintendência da CGUMA e a alta administração do IFMA com foco no Planejamento Estratégico 2026-2030. https://portal.ifma.edu.br/2025/10/13/ifma-apresenta-projetos-estrategicos-a-controladoria-geral-da-uniao/"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2i-ac13",
+     "titulo": "Ação 13",
+     "relatorio_2024": null,
+     "relatorio_2025": "Coorganização para ministração de palestra do Superintendente da CGUMA em Reunião do COLDIR sobre o tema: A importância estratégica do IFMA para o desenvolvimento socioeconômico do estado do Maranhão e os desafios para o aperfeiçoamento do seu modelo de gestão, sob o olhar das políticas e dos órgãos de controle do governo federal. https://portal.ifma.edu.br/2025/12/23/colegio-de-dirigentes-coldir-recebe-palestra-de-superintendente-da-cgu-no-maranhao/"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2i-ac14",
+     "titulo": "Ação 14",
+     "relatorio_2024": null,
+     "relatorio_2025": "Participação na Oficina de Revisão da Cadeia de Valor do IFMA - Planejamento Estratégico 2026-2030. Macroprocesso: Gestão da Integridade, Transparência e Controle Institucional."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2i-ac15",
+     "titulo": "Ação 15",
+     "relatorio_2024": null,
+     "relatorio_2025": "Coordenar as atividades do Grupo de Trabalho do Planejamento Estratégico 2026-2030 sobre o Macroprocesso gerencial: Gestão da Integridade, Transparência, Informação e Controle Institucional."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2i-ac16",
+     "titulo": "Ação 16",
+     "relatorio_2024": null,
+     "relatorio_2025": "Comissão para elaboração do Regimento Interno da Ouvidoria conforme  PORTARIA N° 545/2025 - GAB-REIT/REITORIA/IFMA, de 6 de fevereiro de 2025."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2i-ac17",
+     "titulo": "Ação 17",
+     "relatorio_2024": null,
+     "relatorio_2025": "Comissão para discussão e atendimento à solicitação de Auditoria nº 01 - Auditoria 1758030, conduzida pela Controladoria-Geral da União no Estado do Maranhão, conforme  PORTARIA N° 937/2025 - GAB-REIT/REITORIA/IFMA, de 10 de março de 2025."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2i-ac18",
+     "titulo": "Ação 18",
+     "relatorio_2024": null,
+     "relatorio_2025": "Comissão para Implantação e Adequação do IFMA à LGPD conforme  PORTARIA N° 2204/2025 - GAB-REIT/REITORIA/IFMA, de 4 de junho de 2025."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2i-ac19",
+     "titulo": "Ação 19",
+     "relatorio_2024": null,
+     "relatorio_2025": "Comissão para elaboração do Regimento Interno da Corregedoria conforme  PORTARIA N° 2641/2025 - GAB-REIT/REITORIA/IFMA, de 11 de julho de 2025."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2i-ac20",
+     "titulo": "Ação 20",
+     "relatorio_2024": null,
+     "relatorio_2025": "Comitê de Governança Digital (CGD), conforme PORTARIA N° 2813/2025 - GAB-REIT/REITORIA/IFMA, de 24 de julho de 2025."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2i-ac21",
+     "titulo": "Ação 21",
+     "relatorio_2024": null,
+     "relatorio_2025": "Comissão para Atualização do Plano de Dados Abertos do IFMA, no âmbito da Política de Dados Abertos da Administração Pública Federal, conforme PORTARIA N° 3419/2025 - GAB-REIT/REITORIA/IFMA, de 12 de setembro de 2025."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2i-ac22",
+     "titulo": "Ação 22",
+     "relatorio_2024": null,
+     "relatorio_2025": "Capacitação Online: Construção de Planos de Dados Abertos (PDA) e utilização do perfil organizacional no Portal Brasileiro de Dados Abertos."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2i-ac23",
+     "titulo": "Ação 23",
+     "relatorio_2024": null,
+     "relatorio_2025": "Participação nas reuniões mensais da Rede GIRC: https://gestgov.discourse.group/c/rede-girc/13"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2i-ac24",
+     "titulo": "Ação 24",
+     "relatorio_2024": null,
+     "relatorio_2025": "Participação nas reuniões do evento: Liderança Íntegra na Prática - Ciclo Nacional de Diálogos - Governança que gera confiança: https://www.youtube.com/results?search_query=canal+cgu"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-r2i-ac25",
+     "titulo": "Ação 25",
+     "relatorio_2024": null,
+     "relatorio_2025": "Participação no Horizonte IFMA 2025, ministrando a palestra: A TI e a Proteção de Dados no Setor Público: um olhar sob a luz da LGPD.",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    }
+   ]
+  }
+ ]
+}

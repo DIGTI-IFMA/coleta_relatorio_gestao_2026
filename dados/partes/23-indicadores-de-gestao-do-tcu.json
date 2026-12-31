@@ -1,0 +1,1248 @@
+{
+ "id": "g3t",
+ "item_do_sumario": "p-tcu",
+ "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+ "titulo": "Indicadores de gestão do TCU",
+ "paginas_relatorio_2025": "73–76",
+ "alinea_do_sumario": "e",
+ "setor": {
+  "responde": "PROPLADI",
+  "validam": [],
+  "a_confirmar": "O Sumário cita outros acórdãos, não o 2.267 usado no relatório."
+ },
+ "descricao": "Traz as páginas 73 a 76 do Relatório 2025. O relatório foi até 2024, porque os dados vêm da Plataforma Nilo Peçanha: por isso as tabelas pedem 2025 e 2026.",
+ "topicos": [
+  {
+   "titulo_do_slide": "INDICADORES DE GESTÃO DO IFMA NOS TERMOS DO ACÓRDÃO TCU Nº 2.267/2005",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-g3t-fig73",
+     "titulo": "Figura da página Transparência e Prestação de Contas",
+     "arquivo_2025": "imagens/g3t-fig73.jpg",
+     "pagina_2025": 73,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3t-tc1",
+     "titulo": "Apresentação",
+     "relatorio_2024": "O Instituto Federal do Maranhão (IFMA) reafirma seu compromisso com a transparência e a excelência na gestão pública ao apresentar seu Relatório Anual Complementar Integrado, modificado em conformidade com as diretrizes estabelecidas pelo Tribunal de Contas da União (TCU). O documento incorpora os indicadores de gestão específicos pelo Acórdão nº 2.267/2005, com atualizações de contribuições do Acórdão nº 612/2021, reforçando a governança institucional e a prestação de contas à sociedade.",
+     "relatorio_2025": "O Instituto Federal do Maranhão (IFMA) reafirma seu compromisso com a transparência e a excelência na gestão pública ao apresentar seu Relatório Anual Complementar Integrado, modificado em conformidade com as diretrizes estabelecidas pelo Tribunal de Contas da União (TCU). O documento incorpora os indicadores de gestão específicos pelo Acórdão nº 2.267/2005, com atualizações de contribuições do Acórdão nº 612/2021, reforçando a governança institucional e a prestação de contas à sociedade.",
+     "dica": "O título do relatório traz “nº 2.267/2025”, e o texto, “nº 2.267/2005”, que é o ano do acórdão. Usei 2005."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3t-tc2",
+     "titulo": "Bases dos dados",
+     "relatorio_2024": "Os indicadores analisados são extraídos de bases oficiais do Governo Federal, como o Sistema Nacional de Informações da Educação Profissional e Tecnológica (SISTEC), o Sistema Integrado de Administração Financeira (SIAFI) e o Sistema Integrado de Administração de Recursos Humanos (SIAPE). Após a coleta, os dados são organizados e disponibilizados na Plataforma Nilo Peçanha (PNP), permitindo a inserção dessas informações nos relatórios de gestão das instituições da Rede Federal e possibilitando a consulta pública por qualquer interessado.",
+     "relatorio_2025": "Os indicadores analisados são extraídos de bases oficiais do Governo Federal, como o Sistema Nacional de Informações da Educação Profissional e Tecnológica (SISTEC), o Sistema Integrado de Administração Financeira (SIAFI) e o Sistema Integrado de Administração de Recursos Humanos (SIAPE). Após a coleta, os dados são organizados e disponibilizados na Plataforma Nilo Peçanha (PNP), permitindo a inserção dessas informações nos relatórios de gestão das instituições da Rede Federal e possibilitando a consulta pública por qualquer interessado."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3t-tc3",
+     "titulo": "Período analisado",
+     "relatorio_2024": "O relatório do IFMA apresenta uma análise detalhada dos indicadores de gestão referentes ao período de 2020 a 2024, com base nos valores extraídos do PNP e ajustados de acordo com as atualizações promovidas pelo Acórdão nº 612/2021. Para garantir a rastreabilidade histórica, a série anterior segue disponível nos relatórios de anos anteriores, permitindo um acompanhamento contínuo da evolução institucional.",
+     "relatorio_2025": "O relatório do IFMA apresenta uma análise detalhada dos indicadores de gestão referentes ao período de 2020 a 2024, com base nos valores extraídos do PNP e ajustados de acordo com as atualizações promovidas pelo Acórdão nº 612/2021. Para garantir a rastreabilidade histórica, a série anterior segue disponível nos relatórios de anos anteriores, permitindo um acompanhamento contínuo da evolução institucional.",
+     "dica": "Atualize os anos: a análise passa a ir até 2025."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3t-tc4",
+     "titulo": "Situação do ano-base",
+     "relatorio_2024": "No entanto, os dados referentes ao ano-base 2024 ainda estão em fase de consolidação e serão divulgados posteriormente, após publicação da PNP, base de dados 2024. Assim, uma análise completa dos resultados alcançados pelo IFMA em 2024, fundamentada nos indicadores propostos pelo Acórdão nº 612/2021 , será disponibilizada num documento específico, publicado no mesmo local que abriga o Relatório de Gestão do exercício 2024 .",
+     "relatorio_2025": "No entanto, os dados referentes ao ano-base 2025 ainda estão em fase de consolidação e serão divulgados posteriormente, após publicação da PNP, base de dados 2025. Assim, uma análise completa dos resultados alcançados pelo IFMA em 2025, fundamentada nos indicadores propostos pelo Acórdão nº 612/2021, será disponibilizada num documento específico, publicado no mesmo local que abriga o Relatório de Gestão do exercício 2025.",
+     "dica": "Atualize os anos: a análise passa a ir até 2025."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3t-td1",
+     "titulo": "Acesso ao Relatório de Gestão",
+     "relatorio_2024": "O Relatório de Gestão do IFMA pode ser acessado diretamente na página oficial da instituição, na seção \"Transparência e Prestação de Contas\", por meio do link: \u000b https://portal.ifma.edu.br/transparencia-e-prestacao-de-contas/.",
+     "relatorio_2025": "O Relatório de Gestão do IFMA pode ser acessado diretamente na página oficial da instituição, na seção \"Transparência e Prestação de Contas\", por meio do link: \u000b https://portal.ifma.edu.br/transparencia-e-prestacao-de-contas/."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3t-td2",
+     "titulo": "Relatórios anteriores",
+     "relatorio_2024": "Além disso, há um espaço específico para a consulta de Relatórios de Gestão anteriores, acessível pelo link: \u000b https://portal.ifma.edu.br/auditorias/relatorios-de-gestao/.",
+     "relatorio_2025": "Além disso, há um espaço específico para a consulta de Relatórios de Gestão anteriores, acessível pelo link: \u000b https://portal.ifma.edu.br/auditorias/relatorios-de-gestao/."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3t-td3",
+     "titulo": "Fechamento",
+     "relatorio_2024": "Com esta iniciativa, o IFMA reafirma seu compromisso com a governança pública, fortalecendo a transparência, a eficiência na gestão de recursos e a responsabilidade institucional, garantindo que a comunidade acadêmica e a sociedade tenham acesso claro e confiável às informações institucionais",
+     "relatorio_2025": "Com esta iniciativa, o IFMA reafirma seu compromisso com a governança pública, fortalecendo a transparência, a eficiência na gestão de recursos e a responsabilidade institucional, garantindo que a comunidade acadêmica e a sociedade tenham acesso claro e confiável às informações institucionais"
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "HISTÓRICO DOS INDICADORES NOS TERMOS DO ACÓRDÃO TCU Nº 2.267/2005",
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "id": "g3tac",
+     "titulo": "Indicadores Acadêmicos, 2020 a 2026",
+     "referencia_no_relatorio": "Indicadores acadêmicos",
+     "unidade": "unidade indicada na linha",
+     "fonte": "Plataforma Nilo Peçanha (PNP)",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024,
+      2025
+     ],
+     "linhas": [
+      {
+       "id": "krcv",
+       "nome": "Relação candidato x vaga",
+       "valores": {
+        "2020": 5.29,
+        "2021": 4.97,
+        "2022": 2.74,
+        "2023": 3.71,
+        "2024": 4.16,
+        "2025": null
+       }
+      },
+      {
+       "id": "krim",
+       "nome": "Relação ingressantes e matrículas (%)",
+       "valores": {
+        "2020": 25.83,
+        "2021": 28.55,
+        "2022": 32,
+        "2023": 23.91,
+        "2024": 20.81,
+        "2025": null
+       }
+      },
+      {
+       "id": "kccl",
+       "nome": "Conclusão por ciclo (%)",
+       "valores": {
+        "2020": 48.73,
+        "2021": 46.1,
+        "2022": 37.75,
+        "2023": 42.24,
+        "2024": 37.03,
+        "2025": null
+       }
+      },
+      {
+       "id": "kiea",
+       "nome": "Índice de eficiência acadêmica, concluintes (%)",
+       "valores": {
+        "2020": 62.4,
+        "2021": 64,
+        "2022": 53.8,
+        "2023": 57.2,
+        "2024": 52.2,
+        "2025": null
+       }
+      },
+      {
+       "id": "krcl",
+       "nome": "Retenção por ciclo (%)",
+       "valores": {
+        "2020": 21.95,
+        "2021": 27.96,
+        "2022": 29.9,
+        "2023": 26.18,
+        "2024": 29.06,
+        "2025": null
+       }
+      },
+      {
+       "id": "kmpr",
+       "nome": "Matrículas por professor",
+       "valores": {
+        "2020": 22.62,
+        "2021": 22.35,
+        "2022": 25.48,
+        "2023": 25.64,
+        "2024": 25.63,
+        "2025": null
+       }
+      }
+     ],
+     "regras": {
+      "casas_decimais": 2,
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true,
+      "sem_coluna_de_variacao": true
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gg3tackrcv",
+     "titulo": "Relação candidato x vaga",
+     "tabela": "g3tac",
+     "forma": "colunas",
+     "unidade": null,
+     "eixo": [
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Relação candidato x vaga",
+       "valores": [
+        5.29,
+        4.97,
+        2.74,
+        3.71,
+        4.16,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gg3tackrcv",
+      "t": "g3tac",
+      "n": "Relação candidato x vaga",
+      "un": "",
+      "d": 1,
+      "dc": 2,
+      "lab": 1,
+      "s": [
+       [
+        "krcv",
+        "Relação candidato x vaga"
+       ]
+      ],
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gg3tackrim",
+     "titulo": "Relação ingressantes e matrículas",
+     "tabela": "g3tac",
+     "forma": "colunas",
+     "unidade": "em %",
+     "eixo": [
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Relação ingressantes e matrículas",
+       "valores": [
+        25.83,
+        28.55,
+        32,
+        23.91,
+        20.81,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gg3tackrim",
+      "t": "g3tac",
+      "n": "Relação ingressantes e matrículas",
+      "un": "em %",
+      "d": 1,
+      "dc": 2,
+      "lab": 1,
+      "s": [
+       [
+        "krim",
+        "Relação ingressantes e matrículas"
+       ]
+      ],
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gg3tackccl",
+     "titulo": "Conclusão por ciclo",
+     "tabela": "g3tac",
+     "forma": "colunas",
+     "unidade": "em %",
+     "eixo": [
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Conclusão por ciclo",
+       "valores": [
+        48.73,
+        46.1,
+        37.75,
+        42.24,
+        37.03,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gg3tackccl",
+      "t": "g3tac",
+      "n": "Conclusão por ciclo",
+      "un": "em %",
+      "d": 1,
+      "dc": 2,
+      "lab": 1,
+      "s": [
+       [
+        "kccl",
+        "Conclusão por ciclo"
+       ]
+      ],
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gg3tackiea",
+     "titulo": "Índice de eficiência acadêmica, concluintes",
+     "tabela": "g3tac",
+     "forma": "colunas",
+     "unidade": "em %",
+     "eixo": [
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Índice de eficiência acadêmica, concluintes",
+       "valores": [
+        62.4,
+        64,
+        53.8,
+        57.2,
+        52.2,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gg3tackiea",
+      "t": "g3tac",
+      "n": "Índice de eficiência acadêmica, concluintes",
+      "un": "em %",
+      "d": 1,
+      "dc": 2,
+      "lab": 1,
+      "s": [
+       [
+        "kiea",
+        "Índice de eficiência acadêmica, concluintes"
+       ]
+      ],
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gg3tackrcl",
+     "titulo": "Retenção por ciclo",
+     "tabela": "g3tac",
+     "forma": "colunas",
+     "unidade": "em %",
+     "eixo": [
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Retenção por ciclo",
+       "valores": [
+        21.95,
+        27.96,
+        29.9,
+        26.18,
+        29.06,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gg3tackrcl",
+      "t": "g3tac",
+      "n": "Retenção por ciclo",
+      "un": "em %",
+      "d": 1,
+      "dc": 2,
+      "lab": 1,
+      "s": [
+       [
+        "krcl",
+        "Retenção por ciclo"
+       ]
+      ],
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gg3tackmpr",
+     "titulo": "Matrículas por professor",
+     "tabela": "g3tac",
+     "forma": "colunas",
+     "unidade": null,
+     "eixo": [
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Matrículas por professor",
+       "valores": [
+        22.62,
+        22.35,
+        25.48,
+        25.64,
+        25.63,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gg3tackmpr",
+      "t": "g3tac",
+      "n": "Matrículas por professor",
+      "un": "",
+      "d": 1,
+      "dc": 2,
+      "lab": 1,
+      "s": [
+       [
+        "kmpr",
+        "Matrículas por professor"
+       ]
+      ],
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "g3tga",
+     "titulo": "Indicadores Acadêmicos, 2020 a 2026: gastos",
+     "referencia_no_relatorio": "Indicadores acadêmicos",
+     "unidade": "unidade indicada na linha",
+     "fonte": "Plataforma Nilo Peçanha (PNP)",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024,
+      2025
+     ],
+     "linhas": [
+      {
+       "id": "kgca",
+       "nome": "Gastos correntes por aluno (R$)",
+       "valores": {
+        "2020": 15055.58,
+        "2021": 15992.92,
+        "2022": 14781.68,
+        "2023": 16724.42,
+        "2024": 18784.03,
+        "2025": null
+       }
+      },
+      {
+       "id": "kgcp",
+       "nome": "Gastos com pessoal (%)",
+       "valores": {
+        "2020": 86.33,
+        "2021": 88.33,
+        "2022": 83.51,
+        "2023": 82.01,
+        "2024": 81.96,
+        "2025": null
+       }
+      },
+      {
+       "id": "kgco",
+       "nome": "Gastos com outros custeios (%)",
+       "valores": {
+        "2020": 11.55,
+        "2021": 10.15,
+        "2022": 13.31,
+        "2023": 13.09,
+        "2024": 13.76,
+        "2025": null
+       }
+      },
+      {
+       "id": "kgci",
+       "nome": "Gastos com investimentos (%)",
+       "valores": {
+        "2020": 2.12,
+        "2021": 1.52,
+        "2022": 3.17,
+        "2023": 4.9,
+        "2024": 4.28,
+        "2025": null
+       }
+      }
+     ],
+     "regras": {
+      "casas_decimais": 2,
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true,
+      "sem_coluna_de_variacao": true
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gg3tgakgca",
+     "titulo": "Gastos correntes por aluno",
+     "tabela": "g3tga",
+     "forma": "colunas",
+     "unidade": "em R$ por aluno",
+     "eixo": [
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Gastos correntes por aluno",
+       "valores": [
+        15055.58,
+        15992.92,
+        14781.68,
+        16724.42,
+        18784.03,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gg3tgakgca",
+      "t": "g3tga",
+      "n": "Gastos correntes por aluno",
+      "un": "em R$ por aluno",
+      "d": 1,
+      "dc": 2,
+      "lab": 1,
+      "s": [
+       [
+        "kgca",
+        "Gastos correntes por aluno"
+       ]
+      ],
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gg3tgakgcp",
+     "titulo": "Gastos com pessoal",
+     "tabela": "g3tga",
+     "forma": "colunas",
+     "unidade": "em %",
+     "eixo": [
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Gastos com pessoal",
+       "valores": [
+        86.33,
+        88.33,
+        83.51,
+        82.01,
+        81.96,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gg3tgakgcp",
+      "t": "g3tga",
+      "n": "Gastos com pessoal",
+      "un": "em %",
+      "d": 1,
+      "dc": 2,
+      "lab": 1,
+      "s": [
+       [
+        "kgcp",
+        "Gastos com pessoal"
+       ]
+      ],
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gg3tgakgco",
+     "titulo": "Gastos com outros custeios",
+     "tabela": "g3tga",
+     "forma": "colunas",
+     "unidade": "em %",
+     "eixo": [
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Gastos com outros custeios",
+       "valores": [
+        11.55,
+        10.15,
+        13.31,
+        13.09,
+        13.76,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gg3tgakgco",
+      "t": "g3tga",
+      "n": "Gastos com outros custeios",
+      "un": "em %",
+      "d": 1,
+      "dc": 2,
+      "lab": 1,
+      "s": [
+       [
+        "kgco",
+        "Gastos com outros custeios"
+       ]
+      ],
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gg3tgakgci",
+     "titulo": "Gastos com investimentos",
+     "tabela": "g3tga",
+     "forma": "colunas",
+     "unidade": "em %",
+     "eixo": [
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Gastos com investimentos",
+       "valores": [
+        2.12,
+        1.52,
+        3.17,
+        4.9,
+        4.28,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gg3tgakgci",
+      "t": "g3tga",
+      "n": "Gastos com investimentos",
+      "un": "em %",
+      "d": 1,
+      "dc": 2,
+      "lab": 1,
+      "s": [
+       [
+        "kgci",
+        "Gastos com investimentos"
+       ]
+      ],
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "g3tpe",
+     "titulo": "Indicador de Pessoal, 2020 a 2026: Índice de Titulação do Corpo Docente",
+     "referencia_no_relatorio": "Indicador de pessoal",
+     "unidade": "índice",
+     "fonte": "Plataforma Nilo Peçanha (PNP)",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024,
+      2025
+     ],
+     "linhas": [
+      {
+       "id": "kitd",
+       "nome": "Índice de titulação do corpo docente",
+       "valores": {
+        "2020": 3.9,
+        "2021": 3.9,
+        "2022": 4,
+        "2023": 4.1,
+        "2024": 4.1,
+        "2025": null
+       }
+      }
+     ],
+     "regras": {
+      "casas_decimais": 2,
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true,
+      "sem_coluna_de_variacao": true
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gg3tpei",
+     "titulo": "Índice de titulação do corpo docente",
+     "tabela": "g3tpe",
+     "forma": "colunas",
+     "unidade": null,
+     "eixo": [
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Índice de titulação do corpo docente",
+       "valores": [
+        3.9,
+        3.9,
+        4,
+        4.1,
+        4.1,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gg3tpei",
+      "t": "g3tpe",
+      "n": "Índice de titulação do corpo docente",
+      "un": "",
+      "d": 1,
+      "dc": 2,
+      "lab": 1,
+      "s": [
+       [
+        "kitd",
+        "Índice de titulação do corpo docente"
+       ]
+      ],
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "g3tre",
+     "titulo": "Indicadores socioeconômicos, 2020 a 2026: Número de alunos matriculados por Renda Per Capita Familiar",
+     "referencia_no_relatorio": "Indicadores socioeconômicos",
+     "unidade": "%",
+     "fonte": "Plataforma Nilo Peçanha (PNP)",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024,
+      2025
+     ],
+     "linhas": [
+      {
+       "id": "kf1",
+       "nome": "Até 0,5 salário mínimo",
+       "valores": {
+        "2020": 38.76,
+        "2021": 41.49,
+        "2022": 46.22,
+        "2023": 49.1,
+        "2024": 51.16,
+        "2025": null
+       }
+      },
+      {
+       "id": "kf2",
+       "nome": "Mais de 0,5 até 1 salário mínimo",
+       "valores": {
+        "2020": 13.63,
+        "2021": 15.07,
+        "2022": 13.17,
+        "2023": 13.43,
+        "2024": 13.78,
+        "2025": null
+       }
+      },
+      {
+       "id": "kf3",
+       "nome": "Mais de 1 até 1,5 salário mínimo",
+       "valores": {
+        "2020": 8.58,
+        "2021": 7.3,
+        "2022": 5.29,
+        "2023": 5.09,
+        "2024": 5.12,
+        "2025": null
+       }
+      },
+      {
+       "id": "kf4",
+       "nome": "Mais de 1,5 até 2,5 salários mínimos",
+       "valores": {
+        "2020": 5.22,
+        "2021": 3.99,
+        "2022": 2.61,
+        "2023": 2.6,
+        "2024": 2.73,
+        "2025": null
+       }
+      },
+      {
+       "id": "kf5",
+       "nome": "Mais de 2,5 até 3,5 salários mínimos",
+       "valores": {
+        "2020": 1.68,
+        "2021": 1.4,
+        "2022": 0.8,
+        "2023": 0.78,
+        "2024": 0.75,
+        "2025": null
+       }
+      },
+      {
+       "id": "kf6",
+       "nome": "Mais de 3,5 salários mínimos",
+       "valores": {
+        "2020": 1.12,
+        "2021": 0.91,
+        "2022": 0.95,
+        "2023": 1.06,
+        "2024": 1.16,
+        "2025": null
+       }
+      },
+      {
+       "id": "knd",
+       "nome": "Não declarado",
+       "valores": {
+        "2020": 31.02,
+        "2021": 29.84,
+        "2022": 30.97,
+        "2023": 27.93,
+        "2024": 25.29,
+        "2025": null
+       }
+      }
+     ],
+     "regras": {
+      "casas_decimais": 2,
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true,
+      "sem_coluna_de_variacao": true
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gg3tre",
+     "titulo": "Alunos por renda familiar per capita",
+     "tabela": "g3tre",
+     "forma": "colunas",
+     "unidade": "em %",
+     "eixo": [
+      "Até 0,5 salário mínimo",
+      "Mais de 0,5 até 1 salário mínimo",
+      "Mais de 1 até 1,5 salário mínimo",
+      "Mais de 1,5 até 2,5 salários mínimos",
+      "Mais de 2,5 até 3,5 salários mínimos",
+      "Mais de 3,5 salários mínimos",
+      "Não declarado"
+     ],
+     "series": [
+      {
+       "nome": "2020",
+       "valores": [
+        38.76,
+        13.63,
+        8.58,
+        5.22,
+        1.68,
+        1.12,
+        31.02
+       ]
+      },
+      {
+       "nome": "2021",
+       "valores": [
+        41.49,
+        15.07,
+        7.3,
+        3.99,
+        1.4,
+        0.91,
+        29.84
+       ]
+      },
+      {
+       "nome": "2022",
+       "valores": [
+        46.22,
+        13.17,
+        5.29,
+        2.61,
+        0.8,
+        0.95,
+        30.97
+       ]
+      },
+      {
+       "nome": "2023",
+       "valores": [
+        49.1,
+        13.43,
+        5.09,
+        2.6,
+        0.78,
+        1.06,
+        27.93
+       ]
+      },
+      {
+       "nome": "2024",
+       "valores": [
+        51.16,
+        13.78,
+        5.12,
+        2.73,
+        0.75,
+        1.16,
+        25.29
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gg3tre",
+      "t": "g3tre",
+      "cat": 1,
+      "n": "Alunos por renda familiar per capita",
+      "un": "em %",
+      "d": 1,
+      "dc": 2,
+      "lab": 1,
+      "k": "c",
+      "ay": 1
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "g3tra",
+     "titulo": "Número de alunos matriculados por Classificação Racial",
+     "referencia_no_relatorio": "Indicadores socioeconômicos",
+     "unidade": "%",
+     "fonte": "Plataforma Nilo Peçanha (PNP)",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024,
+      2025
+     ],
+     "linhas": [
+      {
+       "id": "kama",
+       "nome": "Amarela",
+       "valores": {
+        "2020": 0.35,
+        "2021": 0.46,
+        "2022": 0.49,
+        "2023": 0.47,
+        "2024": 0.45,
+        "2025": null
+       }
+      },
+      {
+       "id": "kbra",
+       "nome": "Branca",
+       "valores": {
+        "2020": 13.05,
+        "2021": 12.8,
+        "2022": 12.41,
+        "2023": 12.27,
+        "2024": 12.37,
+        "2025": null
+       }
+      },
+      {
+       "id": "kind",
+       "nome": "Indígena",
+       "valores": {
+        "2020": 0.38,
+        "2021": 0.33,
+        "2022": 0.29,
+        "2023": 0.38,
+        "2024": 0.5,
+        "2025": null
+       }
+      },
+      {
+       "id": "kpar",
+       "nome": "Parda",
+       "valores": {
+        "2020": 56.53,
+        "2021": 57.94,
+        "2022": 53.46,
+        "2023": 54.81,
+        "2024": 55.42,
+        "2025": null
+       }
+      },
+      {
+       "id": "kpre",
+       "nome": "Preta",
+       "valores": {
+        "2020": 9.64,
+        "2021": 10.22,
+        "2022": 9.44,
+        "2023": 9.49,
+        "2024": 10.41,
+        "2025": null
+       }
+      },
+      {
+       "id": "knd",
+       "nome": "Não Declarada",
+       "valores": {
+        "2020": 20.05,
+        "2021": 18.25,
+        "2022": 23.91,
+        "2023": 22.6,
+        "2024": 20.85,
+        "2025": null
+       }
+      }
+     ],
+     "regras": {
+      "casas_decimais": 2,
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true,
+      "sem_coluna_de_variacao": true
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gg3tra",
+     "titulo": "Alunos por classificação racial",
+     "tabela": "g3tra",
+     "forma": "colunas",
+     "unidade": "em %",
+     "eixo": [
+      "Amarela",
+      "Branca",
+      "Indígena",
+      "Parda",
+      "Preta",
+      "Não Declarada"
+     ],
+     "series": [
+      {
+       "nome": "2020",
+       "valores": [
+        0.35,
+        13.05,
+        0.38,
+        56.53,
+        9.64,
+        20.05
+       ]
+      },
+      {
+       "nome": "2021",
+       "valores": [
+        0.46,
+        12.8,
+        0.33,
+        57.94,
+        10.22,
+        18.25
+       ]
+      },
+      {
+       "nome": "2022",
+       "valores": [
+        0.49,
+        12.41,
+        0.29,
+        53.46,
+        9.44,
+        23.91
+       ]
+      },
+      {
+       "nome": "2023",
+       "valores": [
+        0.47,
+        12.27,
+        0.38,
+        54.81,
+        9.49,
+        22.6
+       ]
+      },
+      {
+       "nome": "2024",
+       "valores": [
+        0.45,
+        12.37,
+        0.5,
+        55.42,
+        10.41,
+        20.85
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gg3tra",
+      "t": "g3tra",
+      "cat": 1,
+      "n": "Alunos por classificação racial",
+      "un": "em %",
+      "d": 1,
+      "dc": 2,
+      "lab": 1,
+      "k": "c",
+      "ay": 1
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3t-tcn",
+     "titulo": "Nota sobre os dados",
+     "relatorio_2024": "* Os dados de 2024 serão consolidados após a publicação da Plataforma Nilo Peçanha, exercício 2024",
+     "relatorio_2025": "Os dados de 2025 serão consolidados após a publicação da Plataforma Nilo Peçanha, exercício 2025",
+     "dica": "Atualize: a nota de 2026 deve dizer quando sai a Plataforma Nilo Peçanha do exercício 2026."
+    }
+   ]
+  }
+ ]
+}

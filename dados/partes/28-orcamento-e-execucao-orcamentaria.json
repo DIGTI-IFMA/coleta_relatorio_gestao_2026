@@ -1,0 +1,3739 @@
+{
+ "id": "orc",
+ "item_do_sumario": "p-orcamento",
+ "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+ "titulo": "Orçamento e execução orçamentária",
+ "paginas_relatorio_2025": "177–186",
+ "alinea_do_sumario": "d.4",
+ "setor": {
+  "responde": "PROAD",
+  "validam": []
+ },
+ "descricao": "Traz as páginas 177 a 186 do Relatório 2025, na mesma ordem.",
+ "topicos": [
+  {
+   "titulo_do_slide": "ORÇAMENTO",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-orc-or1",
+     "titulo": "Orçamento do ano",
+     "relatorio_2024": null,
+     "relatorio_2025": "Em 2025, verificou-se a maior expansão do período analisado, com o orçamento total autorizado alcançando R$ 1,000 bilhão, resultado da combinação de dotações fixadas na LOA no valor de R$ 889,4 milhões e suplementações orçamentárias que totalizaram R$ 111,4 milhões, equivalentes a 11,1% do orçamento total autorizado. Vale destacar que as despesas com pessoal apresentaram suplementação de R$ 115,1 milhões, enquanto as despesas discricionárias registraram redução de R$ 3,7 milhões, decorrente da anulação parcial de emenda de bancada, resultando em ajuste na programação orçamentária dessas dotações.",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "tabela",
+     "id": "orcevo",
+     "titulo": "Variação Orçamentária no IFMA entre 2022 e 2026",
+     "referencia_no_relatorio": "ORÇAMENTO",
+     "unidade": "R$",
+     "fonte": "Tesouro Gerencial",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "ktot",
+       "nome": "Despesas totais autorizadas",
+       "valores": {
+        "2022": 716198408,
+        "2023": 796394714,
+        "2024": 864829449,
+        "2025": 1000734969
+       },
+       "calculo": {
+        "regra": "soma_das_linhas",
+        "linhas": [
+         "ksup",
+         "kloa"
+        ],
+        "digitavel": true
+       }
+      },
+      {
+       "id": "ksup",
+       "nome": "Suplementação orçamentária",
+       "valores": {
+        "2022": 18892113,
+        "2023": 84852793,
+        "2024": 81639401,
+        "2025": 111361287
+       }
+      },
+      {
+       "id": "kloa",
+       "nome": "Despesas fixadas em LOA",
+       "valores": {
+        "2022": 697306295,
+        "2023": 711541921,
+        "2024": 810098129,
+        "2025": 889373682
+       }
+      }
+     ],
+     "regras": {
+      "casas_decimais": 2,
+      "sem_total": true,
+      "acrescentar_linha": "não"
+     },
+     "conferir_no_relatorio_2025": "Em 2024, LOA (R$ 810.098.129) mais suplementação (R$ 81.639.401) dá R$ 891.737.530, e não os R$ 864.829.449 autorizados."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gorcevo",
+     "titulo": "Variação Orçamentária no IFMA entre 2022 e 2026",
+     "tabela": "orcevo",
+     "forma": "barras",
+     "unidade": "em R$",
+     "eixo": [
+      "2026",
+      "2025",
+      "2024",
+      "2023",
+      "2022"
+     ],
+     "series": [
+      {
+       "nome": "Despesas totais autorizadas",
+       "valores": [
+        null,
+        1000734969,
+        864829449,
+        796394714,
+        716198408
+       ]
+      },
+      {
+       "nome": "Suplementação orçamentária",
+       "valores": [
+        null,
+        111361287,
+        81639401,
+        84852793,
+        18892113
+       ]
+      },
+      {
+       "nome": "Despesas fixadas em LOA",
+       "valores": [
+        null,
+        889373682,
+        810098129,
+        711541921,
+        697306295
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gorcevo",
+      "t": "orcevo",
+      "n": "Variação Orçamentária no IFMA entre 2022 e 2026",
+      "hb": 1,
+      "d": 1,
+      "dc": 2,
+      "lab": 3,
+      "s": [
+       [
+        "ktot",
+        "Despesas totais autorizadas"
+       ],
+       [
+        "ksup",
+        "Suplementação orçamentária"
+       ],
+       [
+        "kloa",
+        "Despesas fixadas em LOA"
+       ]
+      ],
+      "un": "em R$",
+      "k": "h"
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-orc-or2",
+     "titulo": "Evolução Orçamentária: parágrafo 1",
+     "relatorio_2024": null,
+     "relatorio_2025": "Entre 2022 e 2025, o orçamento autorizado do IFMA apresentou crescimento consistente, passando de R$ 716,2 milhões para R$ 1,0 bilhão, o que representa expansão de aproximadamente 39,7% no período. Esse comportamento evidencia o fortalecimento da capacidade orçamentária institucional, ao mesmo tempo em que demonstra a importância dos ajustes orçamentários ao longo do exercício para adequação das dotações às demandas institucionais. O crescimento observado no período está alinhado à ampliação das demandas institucionais e à consolidação da rede federal de educação profissional, científica e tecnológica.",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-orc-or3",
+     "titulo": "Evolução Orçamentária: parágrafo 2",
+     "relatorio_2024": null,
+     "relatorio_2025": "As despesas com pessoal concentraram a maior parcela do orçamento institucional, correspondendo a 85,3% em 2025, enquanto as demais despesas discricionárias representaram cerca de 15% do total, destinadas à manutenção institucional, assistência estudantil e outras ações de suporte às atividades acadêmicas.",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "tabela",
+     "id": "orcevg",
+     "titulo": "Evolução Orçamentária: orçamento autorizado por grupo",
+     "referencia_no_relatorio": "ORÇAMENTO",
+     "unidade": "R$",
+     "fonte": "Tesouro Gerencial",
+     "titulo_da_primeira_coluna": "Grupo",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kpes",
+       "nome": "Gastos com pessoal",
+       "valores": {
+        "2022": 603578249,
+        "2023": 673231864,
+        "2024": 736627866,
+        "2025": 854024806
+       }
+      },
+      {
+       "id": "kass",
+       "nome": "Assistência estudantil",
+       "valores": {
+        "2022": 21961159,
+        "2023": 21746804,
+        "2024": 22717222,
+        "2025": 27824932
+       }
+      },
+      {
+       "id": "kman",
+       "nome": "Manutenção da unidade",
+       "valores": {
+        "2022": 75826242,
+        "2023": 86676513,
+        "2024": 93284636,
+        "2025": 110662807
+       }
+      },
+      {
+       "id": "keme",
+       "nome": "Emendas parlamentares",
+       "valores": {
+        "2022": 12859682,
+        "2023": 12692129,
+        "2024": 10600000,
+        "2025": 6929788
+       }
+      },
+      {
+       "id": "krec",
+       "nome": "Recursos próprios",
+       "valores": {
+        "2022": 1973076,
+        "2023": 2047404,
+        "2024": 1599725,
+        "2025": 1292636
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2022": 716198408,
+       "2023": 796394714,
+       "2024": 864829449,
+       "2025": 1000734969
+      }
+     },
+     "regras": {
+      "casas_decimais": 2,
+      "acrescentar_linha": "sim"
+     },
+     "nota": "Valores lidos da figura. A soma bate com o total autorizado em todos os anos."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gorcevgpes",
+     "titulo": "Gastos com pessoal",
+     "tabela": "orcevg",
+     "forma": "colunas",
+     "unidade": "em R$ milhões",
+     "eixo": [
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Gastos com pessoal",
+       "valores": [
+        603.578249,
+        673.231864,
+        736.627866,
+        854.024806,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gorcevgpes",
+      "t": "orcevg",
+      "n": "Gastos com pessoal",
+      "d": 1000000,
+      "dc": 1,
+      "lab": 1,
+      "s": [
+       [
+        "kpes",
+        "Gastos com pessoal"
+       ]
+      ],
+      "un": "em R$ milhões",
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gorcevgass",
+     "titulo": "Assistência estudantil",
+     "tabela": "orcevg",
+     "forma": "colunas",
+     "unidade": "em R$ milhões",
+     "eixo": [
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Assistência estudantil",
+       "valores": [
+        21.961159,
+        21.746804,
+        22.717222,
+        27.824932,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gorcevgass",
+      "t": "orcevg",
+      "n": "Assistência estudantil",
+      "d": 1000000,
+      "dc": 1,
+      "lab": 1,
+      "s": [
+       [
+        "kass",
+        "Assistência estudantil"
+       ]
+      ],
+      "un": "em R$ milhões",
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gorcevgman",
+     "titulo": "Manutenção da unidade",
+     "tabela": "orcevg",
+     "forma": "colunas",
+     "unidade": "em R$ milhões",
+     "eixo": [
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Manutenção da unidade",
+       "valores": [
+        75.826242,
+        86.676513,
+        93.284636,
+        110.662807,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gorcevgman",
+      "t": "orcevg",
+      "n": "Manutenção da unidade",
+      "d": 1000000,
+      "dc": 1,
+      "lab": 1,
+      "s": [
+       [
+        "kman",
+        "Manutenção da unidade"
+       ]
+      ],
+      "un": "em R$ milhões",
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gorcevgeme",
+     "titulo": "Emendas parlamentares",
+     "tabela": "orcevg",
+     "forma": "colunas",
+     "unidade": "em R$ milhões",
+     "eixo": [
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Emendas parlamentares",
+       "valores": [
+        12.859682,
+        12.692129,
+        10.6,
+        6.929788,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gorcevgeme",
+      "t": "orcevg",
+      "n": "Emendas parlamentares",
+      "d": 1000000,
+      "dc": 1,
+      "lab": 1,
+      "s": [
+       [
+        "keme",
+        "Emendas parlamentares"
+       ]
+      ],
+      "un": "em R$ milhões",
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gorcevgrec",
+     "titulo": "Recursos próprios",
+     "tabela": "orcevg",
+     "forma": "colunas",
+     "unidade": "em R$ milhões",
+     "eixo": [
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Recursos próprios",
+       "valores": [
+        1.973076,
+        2.047404,
+        1.599725,
+        1.292636,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gorcevgrec",
+      "t": "orcevg",
+      "n": "Recursos próprios",
+      "d": 1000000,
+      "dc": 1,
+      "lab": 1,
+      "s": [
+       [
+        "krec",
+        "Recursos próprios"
+       ]
+      ],
+      "un": "em R$ milhões",
+      "k": "c"
+     }
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "ORÇAMENTO – Distribuição Orçamentária entre Ações",
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "id": "orcaco",
+     "titulo": "Valores distribuídos e executados entre ações constantes em LOA/2026 IFMA",
+     "referencia_no_relatorio": "ORÇAMENTO – Distribuição Orçamentária entre Ações",
+     "unidade": "R$",
+     "fonte": "Tesouro Gerencial",
+     "titulo_da_primeira_coluna": "Ação orçamentária",
+     "colunas": [
+      "Orçamento",
+      "Execução"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "0181: Aposentadorias e Pensões Civis da União",
+       "valores": {
+        "2024": {
+         "Orçamento": 63248802,
+         "Execução": 62707379.41
+        },
+        "2025": {
+         "Orçamento": 71540911,
+         "Execução": 71540911
+        }
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "09HB: Contribuição da União, de suas Autarquias e Fundações para o Custeio do Regime de PSS",
+       "valores": {
+        "2024": {
+         "Orçamento": 99267681,
+         "Execução": 99001965.75
+        },
+        "2025": {
+         "Orçamento": 111702881,
+         "Execução": 111702881
+        }
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "2004: Assistência Médica e Odontológica aos Servidores Civis, Empregados, Militares e seus Dependentes",
+       "valores": {
+        "2024": {
+         "Orçamento": 7756465,
+         "Execução": 7554020.9
+        },
+        "2025": {
+         "Orçamento": 8812440,
+         "Execução": 8097012.69
+        }
+       }
+      },
+      {
+       "id": "k4",
+       "nome": "20TP: Ativos Civis da União",
+       "valores": {
+        "2024": {
+         "Orçamento": 523015655,
+         "Execução": 518626748.47
+        },
+        "2025": {
+         "Orçamento": 613478465,
+         "Execução": 613478465
+        }
+       }
+      },
+      {
+       "id": "k5",
+       "nome": "212B: Benefícios Obrigatórios aos Servidores Civis, Empregados, Militares e seus Dependentes",
+       "valores": {
+        "2024": {
+         "Orçamento": 43326263,
+         "Execução": 43042289.57
+        },
+        "2025": {
+         "Orçamento": 48477109,
+         "Execução": 47781068.78
+        }
+       }
+      },
+      {
+       "id": "k6",
+       "nome": "00S6: Benef. Espec. e demais comp. de aposentadorias",
+       "valores": {
+        "2024": {
+         "Orçamento": 13000,
+         "Execução": null
+        },
+        "2025": {
+         "Orçamento": 13000,
+         "Execução": null
+        }
+       }
+      },
+      {
+       "id": "k7",
+       "nome": "00PW: Contribuições a Entidades Nacionais sem Exigência de Programação Específica",
+       "valores": {
+        "2024": {
+         "Orçamento": 160331,
+         "Execução": 160329.32
+        },
+        "2025": {
+         "Orçamento": 164274,
+         "Execução": 164271.96
+        }
+       }
+      },
+      {
+       "id": "k8",
+       "nome": "20RG: Reestruturação e Modernização de Instituições Federais de Educação Profissional e Tecnológica",
+       "valores": {
+        "2024": {
+         "Orçamento": 13888048,
+         "Execução": 13888048
+        },
+        "2025": {
+         "Orçamento": 13558031,
+         "Execução": 13557298.43
+        }
+       }
+      },
+      {
+       "id": "k9",
+       "nome": "20RL: Funcionamento de Instituições Federais de Educação Profissional e Tecnológica",
+       "valores": {
+        "2024": {
+         "Orçamento": 86867351,
+         "Execução": 86655831.25
+        },
+        "2025": {
+         "Orçamento": 101413502,
+         "Execução": 101405682.6
+        }
+       }
+      },
+      {
+       "id": "k10",
+       "nome": "216H: Ajuda de Custo para Moradia ou Auxílio-Moradia a Agentes Públicos",
+       "valores": {
+        "2024": {
+         "Orçamento": 105000,
+         "Execução": 105000
+        },
+        "2025": {
+         "Orçamento": 132000,
+         "Execução": 132000
+        }
+       }
+      },
+      {
+       "id": "k11",
+       "nome": "21B3: Fomento as ações de ensino, pesquisa, extensão, inovação e sustentabilidade na EPT",
+       "valores": {
+        "2024": {
+         "Orçamento": 3423047,
+         "Execução": 3423042.56
+        },
+        "2025": {
+         "Orçamento": 2488721,
+         "Execução": 2488496.14
+        }
+       }
+      },
+      {
+       "id": "k12",
+       "nome": "2994: Assistência aos Estudantes das Instituições Federais de Educação Profissional e Tecnológica",
+       "valores": {
+        "2024": {
+         "Orçamento": 22717222,
+         "Execução": 22717219.74
+        },
+        "2025": {
+         "Orçamento": 27824932,
+         "Execução": 27772368.24
+        }
+       }
+      },
+      {
+       "id": "k13",
+       "nome": "4572: Capacitação de Servidores Públicos Federais em Processo de Qualificação e Requalificação",
+       "valores": {
+        "2024": {
+         "Orçamento": 1040584,
+         "Execução": 1039840.61
+        },
+        "2025": {
+         "Orçamento": 1128703,
+         "Execução": 1128703
+        }
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": {
+        "Orçamento": 864829449,
+        "Execução": 858921715.58
+       },
+       "2025": {
+        "Orçamento": 1000734969,
+        "Execução": 999249158.84
+       }
+      }
+     },
+     "regras": {
+      "casas_decimais": 2,
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true
+     },
+     "nota": "As seis primeiras ações são gastos com pessoal; as demais, despesas discricionárias."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gorcaco",
+     "titulo": "Execução por ação orçamentária",
+     "tabela": "orcaco",
+     "forma": "barras",
+     "unidade": "em R$",
+     "eixo": [
+      "0181: Aposentadorias e Pensões Civis da União",
+      "09HB: Contribuição da União, de suas Autarquias e Fundações para o Custeio do Regime de PSS",
+      "2004: Assistência Médica e Odontológica aos Servidores Civis, Empregados, Militares e seus Dependentes",
+      "20TP: Ativos Civis da União",
+      "212B: Benefícios Obrigatórios aos Servidores Civis, Empregados, Militares e seus Dependentes",
+      "00S6: Benef. Espec. e demais comp. de aposentadorias",
+      "00PW: Contribuições a Entidades Nacionais sem Exigência de Programação Específica",
+      "20RG: Reestruturação e Modernização de Instituições Federais de Educação Profissional e Tecnológica",
+      "20RL: Funcionamento de Instituições Federais de Educação Profissional e Tecnológica",
+      "216H: Ajuda de Custo para Moradia ou Auxílio-Moradia a Agentes Públicos",
+      "21B3: Fomento as ações de ensino, pesquisa, extensão, inovação e sustentabilidade na EPT",
+      "2994: Assistência aos Estudantes das Instituições Federais de Educação Profissional e Tecnológica",
+      "4572: Capacitação de Servidores Públicos Federais em Processo de Qualificação e Requalificação"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        62707379.41,
+        99001965.75,
+        7554020.9,
+        518626748.47,
+        43042289.57,
+        null,
+        160329.32,
+        13888048,
+        86655831.25,
+        105000,
+        3423042.56,
+        22717219.74,
+        1039840.61
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        71540911,
+        111702881,
+        8097012.69,
+        613478465,
+        47781068.78,
+        null,
+        164271.96,
+        13557298.43,
+        101405682.6,
+        132000,
+        2488496.14,
+        27772368.24,
+        1128703
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gorcaco",
+      "t": "orcaco",
+      "cat": 1,
+      "n": "Execução por ação orçamentária",
+      "d": 1,
+      "dc": 2,
+      "lab": 3,
+      "m": 1,
+      "un": "em R$",
+      "k": "h"
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-orc-di1",
+     "titulo": "Análise: parágrafo 1",
+     "relatorio_2024": null,
+     "relatorio_2025": "A distribuição do orçamento institucional por ação orçamentária evidencia predominância das despesas obrigatórias, especialmente aquelas relacionadas ao pagamento de pessoal ativo, aposentadorias, contribuições previdenciárias e benefícios aos servidores. Nesse contexto, destaca-se a ação 20TP – Ativos Civis da União, que concentra a maior parcela dos recursos institucionais, refletindo o peso estrutural da folha de pagamento na composição do orçamento da instituição."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-orc-di2",
+     "titulo": "Análise: parágrafo 2",
+     "relatorio_2024": null,
+     "relatorio_2025": "De modo geral, verifica-se elevado nível de execução orçamentária nas ações analisadas, com valores executados muito próximos das dotações autorizadas, o que evidencia adequado planejamento orçamentário e eficiência na gestão dos recursos públicos. As pequenas diferenças observadas entre orçamento e execução decorrem de ajustes operacionais inerentes ao processo de execução ao longo do exercício, principalmente nos gastos com pessoal."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-orc-li1",
+     "titulo": "Texto",
+     "relatorio_2024": "O gráfico a seguir detalha o Limite de Movimentação e Empenho (LME) disponibilizado pelo Ministério da Educação, destinado aos créditos para despesas discricionárias. Esses créditos, provenientes do Tesouro, excluem emendas parlamentares e recursos próprios, sendo direcionados principalmente à manutenção das unidades e à assistência estudantil.",
+     "relatorio_2025": "O gráfico a seguir detalha o Limite de Movimentação e Empenho (LME) disponibilizado pelo Ministério da Educação, destinado aos créditos para despesas discricionárias. Esses créditos, provenientes do Tesouro, excluem emendas parlamentares e recursos próprios, sendo direcionados principalmente à manutenção das unidades e à assistência estudantil."
+    },
+    {
+     "tipo": "tabela",
+     "id": "orclme",
+     "titulo": "Limite de Movimentação e Empenho (LME)",
+     "referencia_no_relatorio": "ORÇAMENTO – Distribuição Orçamentária entre Ações",
+     "unidade": "R$",
+     "fonte": "SIAFI Operacional, Tesouro Gerencial",
+     "titulo_da_primeira_coluna": "Mês",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kjan",
+       "nome": "Jan",
+       "valores": {
+        "2024": null,
+        "2025": null
+       }
+      },
+      {
+       "id": "kfev",
+       "nome": "Fev",
+       "valores": {
+        "2024": 25909254.5,
+        "2025": null
+       }
+      },
+      {
+       "id": "kmar",
+       "nome": "Mar",
+       "valores": {
+        "2024": null,
+        "2025": 36843048
+       }
+      },
+      {
+       "id": "kabr",
+       "nome": "Abr",
+       "valores": {
+        "2024": 103230456,
+        "2025": 41233354
+       }
+      },
+      {
+       "id": "kmai",
+       "nome": "Mai",
+       "valores": {
+        "2024": 109474931,
+        "2025": 41233354
+       }
+      },
+      {
+       "id": "kjun",
+       "nome": "Jun",
+       "valores": {
+        "2024": null,
+        "2025": 79361459.34
+       }
+      },
+      {
+       "id": "kjul",
+       "nome": "Jul",
+       "valores": {
+        "2024": 113252677,
+        "2025": 90698810.67
+       }
+      },
+      {
+       "id": "kago",
+       "nome": "Ago",
+       "valores": {
+        "2024": 94272135.49,
+        "2025": 102036162
+       }
+      },
+      {
+       "id": "kset",
+       "nome": "Set",
+       "valores": {
+        "2024": 100352409.3,
+        "2025": null
+       }
+      },
+      {
+       "id": "kout",
+       "nome": "Out",
+       "valores": {
+        "2024": 109431188.75,
+        "2025": 125210864.67
+       }
+      },
+      {
+       "id": "knov",
+       "nome": "Nov",
+       "valores": {
+        "2024": 111735003.25,
+        "2025": 125257402.67
+       }
+      },
+      {
+       "id": "kdez",
+       "nome": "Dez",
+       "valores": {
+        "2024": 116001858,
+        "2025": 138492754
+       }
+      }
+     ],
+     "regras": {
+      "casas_decimais": 2,
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true
+     },
+     "nota": "Valor acumulado liberado até o mês. A dotação de 2025 era R$ 138.487.739,00. Mês sem mudança pode ficar em branco."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gorclme",
+     "titulo": "Limite de Movimentação e Empenho",
+     "tabela": "orclme",
+     "forma": "colunas",
+     "unidade": "em R$ milhões",
+     "eixo": [
+      "Jan",
+      "Fev",
+      "Mar",
+      "Abr",
+      "Mai",
+      "Jun",
+      "Jul",
+      "Ago",
+      "Set",
+      "Out",
+      "Nov",
+      "Dez"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        null,
+        25.909255,
+        null,
+        103.230456,
+        109.474931,
+        null,
+        113.252677,
+        94.272135,
+        100.352409,
+        109.431189,
+        111.735003,
+        116.001858
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        null,
+        null,
+        36.843048,
+        41.233354,
+        41.233354,
+        79.361459,
+        90.698811,
+        102.036162,
+        null,
+        125.210865,
+        125.257403,
+        138.492754
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gorclme",
+      "t": "orclme",
+      "cat": 1,
+      "n": "Limite de Movimentação e Empenho",
+      "d": 1000000,
+      "dc": 2,
+      "lab": 3,
+      "un": "em R$ milhões",
+      "k": "c",
+      "dt": "orcdot"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "orcdot",
+     "titulo": "Dotação",
+     "referencia_no_relatorio": "ORÇAMENTO – Distribuição Orçamentária entre Ações",
+     "unidade": "R$",
+     "fonte": "SIAFI Operacional, Tesouro Gerencial",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Dotação para despesas discricionárias",
+       "valores": {
+        "2024": null,
+        "2025": 138487739
+       }
+      }
+     ],
+     "regras": {
+      "casas_decimais": 2,
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "coluna_2024_fechada_ate_abrir": true
+     }
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "EXECUÇÃO DO ORÇAMENTO",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-orc-ex1",
+     "titulo": "Descentralizações externas (TED): parágrafo 1",
+     "relatorio_2024": null,
+     "relatorio_2025": "Além dos recursos consignados na Lei Orçamentária Anual, a instituição também executou recursos provenientes de descentralizações externas Termos de Execução Descentralizada (TED), destinados à implementação de projetos institucionais específicos."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-orc-ex2",
+     "titulo": "Descentralizações externas (TED): parágrafo 2",
+     "relatorio_2024": null,
+     "relatorio_2025": "A análise da série histórica desses repasses evidencia a relevância desse instrumento como fonte complementar de financiamento, contribuindo para a ampliação das ações institucionais em áreas como ensino, pesquisa, extensão e desenvolvimento tecnológico. Esses recursos possibilitam a execução de projetos estratégicos pactuados com outros órgãos da administração pública federal, fortalecendo a capacidade institucional de apoio às políticas públicas."
+    },
+    {
+     "tipo": "tabela",
+     "id": "orcval",
+     "titulo": "Valores Executados de LOA e Descentralizações Externas",
+     "referencia_no_relatorio": "EXECUÇÃO DO ORÇAMENTO",
+     "unidade": "R$",
+     "fonte": "Tesouro Gerencial",
+     "titulo_da_primeira_coluna": "Origem",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kloa",
+       "nome": "LOA",
+       "valores": {
+        "2022": 712856787.12,
+        "2023": 795242359.22,
+        "2024": 858909017.98,
+        "2025": 999239956.86
+       }
+      },
+      {
+       "id": "kdes",
+       "nome": "Descentralização Externa",
+       "valores": {
+        "2022": 13337786.25,
+        "2023": 111070784.32,
+        "2024": 119334284.45,
+        "2025": 186788765.47
+       }
+      }
+     ],
+     "regras": {
+      "casas_decimais": 2,
+      "sem_total": true,
+      "acrescentar_linha": "sim"
+     },
+     "conferir_no_relatorio_2025": "A execução da LOA de 2025 aparece como R$ 999.239.956,86 aqui e como R$ 999.249.158,84 na tabela por ação (página 178)."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gorcvall",
+     "titulo": "Valores executados de LOA",
+     "tabela": "orcval",
+     "forma": "colunas",
+     "unidade": "em R$ milhões",
+     "eixo": [
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "LOA",
+       "valores": [
+        712.856787,
+        795.242359,
+        858.909018,
+        999.239957,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gorcvall",
+      "t": "orcval",
+      "n": "Valores executados de LOA",
+      "d": 1000000,
+      "dc": 1,
+      "lab": 1,
+      "s": [
+       [
+        "kloa",
+        "LOA"
+       ]
+      ],
+      "un": "em R$ milhões",
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gorcvald",
+     "titulo": "Descentralizações externas",
+     "tabela": "orcval",
+     "forma": "colunas",
+     "unidade": "em R$ milhões",
+     "eixo": [
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Descentralização externa",
+       "valores": [
+        13.337786,
+        111.070784,
+        119.334284,
+        186.788765,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gorcvald",
+      "t": "orcval",
+      "n": "Descentralizações externas",
+      "d": 1000000,
+      "dc": 1,
+      "lab": 1,
+      "s": [
+       [
+        "kdes",
+        "Descentralização externa"
+       ]
+      ],
+      "un": "em R$ milhões",
+      "k": "c",
+      "o": 1
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-orc-td1",
+     "titulo": "Gastos com pessoal",
+     "relatorio_2024": "Gastos com pessoal: para melhor compreensão do total de dispêndios com pessoal, foram aqui inseridos os gastos com auxílios (transporte, alimentação, pré-escolar, funeral), benefícios, indenizações e ajudas de custo, além das despesas de pessoal e encargos sociais.",
+     "relatorio_2025": "para melhor compreensão do total de dispêndios com pessoal, foram aqui inseridos os gastos com auxílios (transporte, alimentação, pré-escolar, funeral), benefícios, indenizações e ajudas de custo, além das despesas de pessoal e encargos sociais."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-orc-td2",
+     "titulo": "Despesas de Outros Custeio",
+     "relatorio_2024": "Despesas de Outros Custeio: despesas necessárias à prestação de serviços e à manutenção organizacional.",
+     "relatorio_2025": "despesas necessárias à prestação de serviços e à manutenção organizacional."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-orc-td3",
+     "titulo": "Investimentos",
+     "relatorio_2024": "Investimentos: dotações aplicadas no patrimônio permanente, tais como obras, instalações e aquisição de materiais, desenvolvimento de sistemas de TI, etc.",
+     "relatorio_2025": "dotações aplicadas no patrimônio permanente, tais como obras, instalações e aquisição de materiais, desenvolvimento de sistemas de TI, etc.",
+     "dica": "O texto de 2025 saiu cortado em “aquisição”. O final veio do Relatório 2024."
+    },
+    {
+     "tipo": "tabela",
+     "id": "orcdis",
+     "titulo": "Distribuição das despesas executadas nos últimos exercícios",
+     "referencia_no_relatorio": "EXECUÇÃO DO ORÇAMENTO",
+     "unidade": "R$",
+     "fonte": "Tesouro Gerencial",
+     "titulo_da_primeira_coluna": "Tipo de despesa",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kpes",
+       "nome": "Gastos com pessoal",
+       "valores": {
+        "2022": 600577238.06,
+        "2023": 672723783.42,
+        "2024": 731059655.59,
+        "2025": 854306818.21
+       },
+       "calculo": {
+        "regra": "soma_de_outras_tabelas",
+        "origens": [
+         {
+          "tabela": "orctpe",
+          "linha": "tot",
+          "multiplicador": 1
+         }
+        ],
+        "digitavel": true
+       }
+      },
+      {
+       "id": "kcus",
+       "nome": "Despesas de Custeio",
+       "valores": {
+        "2022": 92396256.37,
+        "2023": 196398817.5,
+        "2024": 180875236.23,
+        "2025": 306169684.05
+       },
+       "calculo": {
+        "regra": "soma_de_outras_tabelas",
+        "origens": [
+         {
+          "tabela": "orctcu",
+          "linha": "tot",
+          "multiplicador": 1
+         }
+        ],
+        "digitavel": true
+       }
+      },
+      {
+       "id": "kinv",
+       "nome": "Investimento",
+       "valores": {
+        "2022": 33221078.94,
+        "2023": 37190542.62,
+        "2024": 66308410.61,
+        "2025": 25552220.07
+       },
+       "calculo": {
+        "regra": "soma_de_outras_tabelas",
+        "origens": [
+         {
+          "tabela": "orctin",
+          "linha": "tot",
+          "multiplicador": 1
+         }
+        ],
+        "digitavel": true
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2022": 726194573.37,
+       "2023": 906313143.54,
+       "2024": 978243302.43,
+       "2025": 1186028722.33
+      }
+     },
+     "regras": {
+      "casas_decimais": 2,
+      "acrescentar_linha": "sim"
+     },
+     "nota": "O relatório mostra os valores em milhões (600,5; 672,7; 731,0; 854,3). Aqui estão completos, da base dos gráficos. O total foi somado."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gorcdispes",
+     "titulo": "Gastos com pessoal",
+     "tabela": "orcdis",
+     "forma": "colunas",
+     "unidade": "em R$ milhões",
+     "eixo": [
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Gastos com pessoal",
+       "valores": [
+        600.577238,
+        672.723783,
+        731.059656,
+        854.306818,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gorcdispes",
+      "t": "orcdis",
+      "n": "Gastos com pessoal",
+      "d": 1000000,
+      "dc": 1,
+      "lab": 1,
+      "s": [
+       [
+        "kpes",
+        "Gastos com pessoal"
+       ]
+      ],
+      "un": "em R$ milhões",
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gorcdiscus",
+     "titulo": "Despesas de custeio",
+     "tabela": "orcdis",
+     "forma": "colunas",
+     "unidade": "em R$ milhões",
+     "eixo": [
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Despesas de custeio",
+       "valores": [
+        92.396256,
+        196.398818,
+        180.875236,
+        306.169684,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gorcdiscus",
+      "t": "orcdis",
+      "n": "Despesas de custeio",
+      "d": 1000000,
+      "dc": 1,
+      "lab": 1,
+      "s": [
+       [
+        "kcus",
+        "Despesas de custeio"
+       ]
+      ],
+      "un": "em R$ milhões",
+      "k": "c",
+      "o": 1
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gorcdisinv",
+     "titulo": "Investimento",
+     "tabela": "orcdis",
+     "forma": "colunas",
+     "unidade": "em R$ milhões",
+     "eixo": [
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Investimento",
+       "valores": [
+        33.221079,
+        37.190543,
+        66.308411,
+        25.55222,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gorcdisinv",
+      "t": "orcdis",
+      "n": "Investimento",
+      "d": 1000000,
+      "dc": 1,
+      "lab": 1,
+      "s": [
+       [
+        "kinv",
+        "Investimento"
+       ]
+      ],
+      "un": "em R$ milhões",
+      "k": "c"
+     }
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "EXECUÇÃO DO ORÇAMENTO – Total de Despesas Executadas, cont.",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-orc-te1",
+     "titulo": "Análise",
+     "relatorio_2024": null,
+     "relatorio_2025": "A análise dos gastos totais executados pela instituição ao longo da série apresentada evidencia tendência de crescimento na execução orçamentária, acompanhando a ampliação dos recursos disponibilizados à instituição nos últimos exercícios. Esse comportamento demonstra a capacidade institucional de absorver e executar de forma eficiente os recursos públicos autorizados, mantendo alinhamento entre planejamento e execução financeira."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-orc-te2",
+     "titulo": "Atividades",
+     "relatorio_2024": "Tanto as despesas de custeio como as de investimento abrangem gastos com o funcionamento das chamadas atividades:",
+     "relatorio_2025": "Tanto as despesas de custeio como as de investimento abrangem gastos com o funcionamento das chamadas atividades:"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-orc-te3",
+     "titulo": "Finalísticas",
+     "relatorio_2024": "Finalísticas: aplicação direta com as atividades pedagógicas, como o fomento de programas institucionais, auxílio a pesquisadores e projetos de extensão, bolsas e outros benefícios estudantis, aquisição de acervo bibliográfico, laboratórios, materiais pedagógicos, dentre outras;",
+     "relatorio_2025": "Finalísticas: aplicação direta com as atividades pedagógicas, como o fomento de programas institucionais, auxílio a pesquisadores e projetos de extensão, bolsas e outros benefícios estudantis, aquisição de acervo bibliográfico, laboratórios, materiais pedagógicos, dentre outras;"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-orc-te4",
+     "titulo": "Administrativas",
+     "relatorio_2024": "Administrativas: serviço de apoio às atividades finalísticas;",
+     "relatorio_2025": "Administrativas: serviço de apoio às atividades finalísticas;"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-orc-te5",
+     "titulo": "Obras e reformas ou manutenção predial",
+     "relatorio_2024": "Obras e reformas ou manutenção predial: construção, reforma, manutenção de edificações/ instalações;",
+     "relatorio_2025": "Obras e reformas ou manutenção predial: construção, reforma, manutenção de edificações/ instalações;"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-orc-te6",
+     "titulo": "Tecnologia da Informação",
+     "relatorio_2024": "Tecnologia da Informação: desenvolvimento, manutenção e aprimoramento de sistemas de apoio fundamentais às atividades finalísticas.",
+     "relatorio_2025": "Tecnologia da Informação: desenvolvimento, manutenção e aprimoramento de sistemas de apoio fundamentais às atividades finalísticas."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-orc-te7",
+     "titulo": "Análise por tipo de despesa",
+     "relatorio_2024": null,
+     "relatorio_2025": "A análise da execução orçamentária por tipo de despesa evidencia diferentes padrões de alocação de recursos entre custeio, pessoal e investimentos, refletindo as prioridades operacionais e institucionais."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-orc-te8",
+     "titulo": "Apoio dos TED",
+     "relatorio_2024": null,
+     "relatorio_2025": "As ações finalísticas contam ainda com o apoio de recursos provenientes de descentralizações externas recebidas por meio de TED, que ampliam a capacidade de financiamento de projetos institucionais."
+    },
+    {
+     "tipo": "tabela",
+     "id": "orctcu",
+     "titulo": "Execução Orçamentária por tipo de Despesas (Recursos LOA e Destaques Recebidos): Outros Custeios",
+     "referencia_no_relatorio": "EXECUÇÃO DO ORÇAMENTO – Total de Despesas Executadas, cont.",
+     "unidade": "R$",
+     "fonte": "Tesouro Gerencial",
+     "titulo_da_primeira_coluna": "Aplicação",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Administrativas",
+       "valores": {
+        "2024": null,
+        "2025": 80112039.77
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Atividades Finalísticas",
+       "valores": {
+        "2024": null,
+        "2025": 210927964.74
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "Manutenção Predial",
+       "valores": {
+        "2024": null,
+        "2025": 11734345.3
+       }
+      },
+      {
+       "id": "k4",
+       "nome": "Tecnologia da Informação",
+       "valores": {
+        "2024": null,
+        "2025": 3395334.24
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": null,
+       "2025": 306169684.05
+      }
+     },
+     "regras": {
+      "casas_decimais": 2,
+      "acrescentar_linha": "sim",
+      "coluna_2024_fechada_ate_abrir": true
+     },
+     "nota": "O relatório mostra só os percentuais. Os valores vêm da base do gráfico."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gorctcu",
+     "titulo": "Outros Custeios",
+     "tabela": "orctcu",
+     "forma": "pizza",
+     "unidade": "em R$ milhões",
+     "eixo": [
+      "Administrativas",
+      "Atividades Finalísticas",
+      "Manutenção Predial",
+      "Tecnologia da Informação"
+     ],
+     "series": [
+      {
+       "nome": "2025",
+       "valores": [
+        80.11204,
+        210.927965,
+        11.734345,
+        3.395334
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gorctcu",
+      "t": "orctcu",
+      "cat": 1,
+      "n": "Outros Custeios",
+      "d": 1000000,
+      "dc": 2,
+      "lab": 3,
+      "un": "em R$ milhões",
+      "k": "p",
+      "o": 3
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "orctpe",
+     "titulo": "Gastos Pessoal",
+     "referencia_no_relatorio": "EXECUÇÃO DO ORÇAMENTO – Total de Despesas Executadas, cont.",
+     "unidade": "R$",
+     "fonte": "Tesouro Gerencial",
+     "titulo_da_primeira_coluna": "Aplicação",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Ativos",
+       "valores": {
+        "2024": null,
+        "2025": 608846767.26
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Inativos e Pensionistas",
+       "valores": {
+        "2024": null,
+        "2025": 71540911
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "Auxílios e Benefícios",
+       "valores": {
+        "2024": null,
+        "2025": 56010081.47
+       }
+      },
+      {
+       "id": "k4",
+       "nome": "Contribuições Patronais",
+       "valores": {
+        "2024": null,
+        "2025": 117909058.48
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": null,
+       "2025": 854306818.21
+      }
+     },
+     "regras": {
+      "casas_decimais": 2,
+      "acrescentar_linha": "sim",
+      "coluna_2024_fechada_ate_abrir": true
+     },
+     "nota": "O relatório mostra só os percentuais. Os valores vêm da base do gráfico."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gorctpe",
+     "titulo": "Gastos Pessoal",
+     "tabela": "orctpe",
+     "forma": "pizza",
+     "unidade": "em R$ milhões",
+     "eixo": [
+      "Ativos",
+      "Inativos e Pensionistas",
+      "Auxílios e Benefícios",
+      "Contribuições Patronais"
+     ],
+     "series": [
+      {
+       "nome": "2025",
+       "valores": [
+        608.846767,
+        71.540911,
+        56.010081,
+        117.909058
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gorctpe",
+      "t": "orctpe",
+      "cat": 1,
+      "n": "Gastos Pessoal",
+      "d": 1000000,
+      "dc": 2,
+      "lab": 3,
+      "un": "em R$ milhões",
+      "k": "p",
+      "o": 3
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "orctin",
+     "titulo": "Investimento",
+     "referencia_no_relatorio": "EXECUÇÃO DO ORÇAMENTO – Total de Despesas Executadas, cont.",
+     "unidade": "R$",
+     "fonte": "Tesouro Gerencial",
+     "titulo_da_primeira_coluna": "Aplicação",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Obras e Reformas",
+       "valores": {
+        "2024": null,
+        "2025": 10351666.9
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Administrativas",
+       "valores": {
+        "2024": null,
+        "2025": 5381985.46
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "Tecnologia da Informação",
+       "valores": {
+        "2024": null,
+        "2025": 2615623.52
+       }
+      },
+      {
+       "id": "k4",
+       "nome": "Atividades Finalísticas",
+       "valores": {
+        "2024": null,
+        "2025": 7202944.19
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": null,
+       "2025": 25552220.07
+      }
+     },
+     "regras": {
+      "casas_decimais": 2,
+      "acrescentar_linha": "sim",
+      "coluna_2024_fechada_ate_abrir": true
+     },
+     "nota": "O relatório mostra só os percentuais. Os valores vêm da base do gráfico."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gorctin",
+     "titulo": "Investimento",
+     "tabela": "orctin",
+     "forma": "pizza",
+     "unidade": "em R$ milhões",
+     "eixo": [
+      "Obras e Reformas",
+      "Administrativas",
+      "Tecnologia da Informação",
+      "Atividades Finalísticas"
+     ],
+     "series": [
+      {
+       "nome": "2025",
+       "valores": [
+        10.351667,
+        5.381985,
+        2.615624,
+        7.202944
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gorctin",
+      "t": "orctin",
+      "cat": 1,
+      "n": "Investimento",
+      "d": 1000000,
+      "dc": 2,
+      "lab": 3,
+      "un": "em R$ milhões",
+      "k": "p",
+      "o": 3
+     }
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "EXECUÇÃO DO ORÇAMENTO – Execução por Grupo e Elemento de Despesa de Dotações originárias da LOA IFMA",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-orc-gn0",
+     "titulo": "Introdução",
+     "relatorio_2024": "O orçamento do IFMA é detalhado em grupos de natureza de despesa (GND), conforme as classes de gastos e elementos de despesa que foram utilizados ao longo do ano e elemento de despesa, que é a classificação dos insumos utilizados ou adquiridos. Em 2024, os principais grupos executados foram:",
+     "relatorio_2025": "O orçamento do IFMA é detalhado em grupos de natureza de despesa (GND), conforme as classes de gastos e elementos de despesa que foram utilizados ao longo do ano. Em 2025, os grupos executados foram:",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "tabela",
+     "id": "orcgnp",
+     "titulo": "Participação de cada grupo na execução",
+     "referencia_no_relatorio": "EXECUÇÃO DO ORÇAMENTO – Execução por Grupo e Elemento de Despesa de Dotações originárias da LOA IFMA",
+     "unidade": "%",
+     "fonte": "Tesouro Gerencial",
+     "titulo_da_primeira_coluna": "Grupo",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "GND 01 - Pessoal e encargos sociais",
+       "valores": {
+        "2024": 79.21,
+        "2025": 79.7
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "GND 03 - Outras despesas correntes",
+       "valores": {
+        "2024": 18.29,
+        "2025": 18.4
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "GND 04 - Investimento",
+       "valores": {
+        "2024": 2.5,
+        "2025": 1.8
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "deve_somar_100": true,
+      "sem_coluna_de_variacao": true
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "orcgn1",
+     "titulo": "GND 01 - Pessoal e encargos sociais",
+     "referencia_no_relatorio": "EXECUÇÃO DO ORÇAMENTO – Execução por Grupo e Elemento de Despesa de Dotações originárias da LOA IFMA",
+     "unidade": "R$",
+     "fonte": "Tesouro Gerencial",
+     "titulo_da_primeira_coluna": "Elemento de despesa",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "11 - Vencimentos e vantagens fixas - pessoal civil",
+       "valores": {
+        "2023": 457628731.15,
+        "2024": 482417714.04,
+        "2025": 569656863.3
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "13 - Obrigações Patronais",
+       "valores": {
+        "2023": 95442656.31,
+        "2024": 102390458.24,
+        "2025": 115871329.22
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "01 - Aposentadorias, reserva remunerada e reforma",
+       "valores": {
+        "2023": 41895356.98,
+        "2024": 44557589.2,
+        "2025": 51689778.41
+       }
+      },
+      {
+       "id": "k4",
+       "nome": "Demais elementos",
+       "valores": {
+        "2023": 42411800.29,
+        "2024": 50970332.15,
+        "2025": 59504286.07
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2023": 637378544.73,
+       "2024": 680336093.63,
+       "2025": 796722257
+      }
+     },
+     "regras": {
+      "casas_decimais": 2,
+      "acrescentar_linha": "sim",
+      "mostra_participacao_percentual": true
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gorcgn1",
+     "titulo": "GND 01 - Pessoal e encargos sociais",
+     "tabela": "orcgn1",
+     "forma": "colunas",
+     "unidade": "em R$ milhões",
+     "eixo": [
+      "11 - Vencimentos e vantagens fixas - pessoal civil",
+      "13 - Obrigações Patronais",
+      "01 - Aposentadorias, reserva remunerada e reforma",
+      "Demais elementos"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        482.417714,
+        102.390458,
+        44.557589,
+        50.970332
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        569.656863,
+        115.871329,
+        51.689778,
+        59.504286
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gorcgn1",
+      "t": "orcgn1",
+      "cat": 1,
+      "n": "GND 01 - Pessoal e encargos sociais",
+      "d": 1000000,
+      "dc": 2,
+      "lab": 3,
+      "un": "em R$ milhões",
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "orcgn3",
+     "titulo": "GND 03 - Outras despesas correntes",
+     "referencia_no_relatorio": "EXECUÇÃO DO ORÇAMENTO – Execução por Grupo e Elemento de Despesa de Dotações originárias da LOA IFMA",
+     "unidade": "R$",
+     "fonte": "Tesouro Gerencial",
+     "titulo_da_primeira_coluna": "Elemento de despesa",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "39 - Outros serviços terceiros – PJ",
+       "valores": {
+        "2023": 32531421.02,
+        "2024": 34104525.03,
+        "2025": 47900446.94
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "37 - Locação de mão-de-obra",
+       "valores": {
+        "2023": 35787408.06,
+        "2024": 38057232.01,
+        "2025": 41449502.32
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "46 - Auxílio-Alimentação",
+       "valores": {
+        "2023": 22585238.5,
+        "2024": 34179848.36,
+        "2025": 38135638.81
+       }
+      },
+      {
+       "id": "k4",
+       "nome": "Demais elementos",
+       "valores": {
+        "2023": 45742309.71,
+        "2024": 50733985.63,
+        "2025": 56867980.36
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2023": 136646377.29,
+       "2024": 157075591.03,
+       "2025": 184353568.43
+      }
+     },
+     "regras": {
+      "casas_decimais": 2,
+      "acrescentar_linha": "sim",
+      "mostra_participacao_percentual": true
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gorcgn3",
+     "titulo": "GND 03 - Outras despesas correntes",
+     "tabela": "orcgn3",
+     "forma": "colunas",
+     "unidade": "em R$ milhões",
+     "eixo": [
+      "39 - Outros serviços terceiros – PJ",
+      "37 - Locação de mão-de-obra",
+      "46 - Auxílio-Alimentação",
+      "Demais elementos"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        34.104525,
+        38.057232,
+        34.179848,
+        50.733986
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        47.900447,
+        41.449502,
+        38.135639,
+        56.86798
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gorcgn3",
+      "t": "orcgn3",
+      "cat": 1,
+      "n": "GND 03 - Outras despesas correntes",
+      "d": 1000000,
+      "dc": 2,
+      "lab": 3,
+      "un": "em R$ milhões",
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "orcgn4",
+     "titulo": "GND 04 - Investimento",
+     "referencia_no_relatorio": "EXECUÇÃO DO ORÇAMENTO – Execução por Grupo e Elemento de Despesa de Dotações originárias da LOA IFMA",
+     "unidade": "R$",
+     "fonte": "Tesouro Gerencial",
+     "titulo_da_primeira_coluna": "Elemento de despesa",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "51 - Obras e Instalações",
+       "valores": {
+        "2023": 16551380.42,
+        "2024": 12468568.61,
+        "2025": 8483606.98
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "52 - Equipamentos e Material Permanente",
+       "valores": {
+        "2023": 3181230.66,
+        "2024": 5890622.76,
+        "2025": 7836324.52
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "20 - Auxílio Financeiro a Pesquisadores",
+       "valores": {
+        "2023": 1440833.12,
+        "2024": 3129926.15,
+        "2025": 1353702.03
+       }
+      },
+      {
+       "id": "k4",
+       "nome": "Demais elementos",
+       "valores": {
+        "2023": 43993,
+        "2024": 20913.4,
+        "2025": 499699.88
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2023": 21217437.2,
+       "2024": 21510030.92,
+       "2025": 18173333.41
+      }
+     },
+     "regras": {
+      "casas_decimais": 2,
+      "acrescentar_linha": "sim",
+      "mostra_participacao_percentual": true
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gorcgn4",
+     "titulo": "GND 04 - Investimento",
+     "tabela": "orcgn4",
+     "forma": "colunas",
+     "unidade": "em R$ milhões",
+     "eixo": [
+      "51 - Obras e Instalações",
+      "52 - Equipamentos e Material Permanente",
+      "20 - Auxílio Financeiro a Pesquisadores",
+      "Demais elementos"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        12.468569,
+        5.890623,
+        3.129926,
+        0.020913
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        8.483607,
+        7.836325,
+        1.353702,
+        0.4997
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gorcgn4",
+      "t": "orcgn4",
+      "cat": 1,
+      "n": "GND 04 - Investimento",
+      "d": 1000000,
+      "dc": 2,
+      "lab": 3,
+      "un": "em R$ milhões",
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-orc-ga1",
+     "titulo": "Análise: GND 01",
+     "relatorio_2024": null,
+     "relatorio_2025": "A execução orçamentária por grupo de despesa evidencia forte concentração de recursos no GND 01 – Pessoal e Encargos Sociais, que representou 79,7% das despesas executadas em 2025, mantendo tendência de crescimento na série histórica apresentada. Dentro desse grupo, destaca-se o elemento 11 – Vencimentos e vantagens fixas – pessoal civil, responsável pela maior parcela da execução, seguido pelas obrigações patronais e pelas despesas com aposentadorias e reformas, refletindo a predominância das despesas obrigatórias associadas à manutenção da força de trabalho institucional.",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-orc-ga2",
+     "titulo": "Análise: GND 03",
+     "relatorio_2024": null,
+     "relatorio_2025": "No GND 03 – Outras Despesas Correntes, que correspondeu a 18,4% da execução, observa-se maior participação dos elementos relacionados à contratação de serviços e à manutenção das atividades institucionais, com destaque para outros serviços de terceiros – pessoa jurídica, locação de mão de obra e auxílio-alimentação. Esses gastos são essenciais para garantir o funcionamento das unidades acadêmicas e administrativas e o suporte às atividades finalísticas da instituição."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-orc-ga3",
+     "titulo": "Análise: GND 04",
+     "relatorio_2024": null,
+     "relatorio_2025": "Já o GND 04 – Investimentos, que representou 1,8% da execução total em 2025, concentrou recursos principalmente em obras e instalações e na aquisição de equipamentos e material permanente, voltados à melhoria da infraestrutura e ao fortalecimento das condições operacionais da instituição. Observa-se, contudo, redução na execução de obras em comparação aos exercícios anteriores, ao passo que os investimentos em equipamentos apresentaram crescimento relativo no período.",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-orc-ga4",
+     "titulo": "Análise geral",
+     "relatorio_2024": null,
+     "relatorio_2025": "De modo geral, a estrutura da execução orçamentária demonstra predominância das despesas obrigatórias com pessoal, enquanto as despesas correntes e os investimentos desempenham papel complementar no financiamento da manutenção institucional e da modernização da infraestrutura. Essa composição reflete as características típicas das instituições federais de ensino, cuja estrutura orçamentária é majoritariamente direcionada ao custeio da força de trabalho necessária ao desenvolvimento das atividades educacionais."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "EXECUÇÃO DO ORÇAMENTO – Evolução dos últimos anos da execução orçamentária do IFMA - dotações originárias da LOA IFMA",
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "id": "orcevx",
+     "titulo": "EXECUÇÃO DO ORÇAMENTO – Evolução dos últimos anos da execução orçamentária do IFMA - dotações originárias da LOA IFMA",
+     "unidade": "R$",
+     "fonte": "Tesouro Gerencial",
+     "titulo_da_primeira_coluna": "Despesa",
+     "colunas": [
+      "Dotação Atual",
+      "Empenhado",
+      "Liquidado",
+      "Pago",
+      "RAP Pago"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Pessoal e encargos sociais",
+       "valores": {
+        "2024": {
+         "Dotação Atual": 685545138,
+         "Empenhado": 680336093.63,
+         "Liquidado": 680011212.99,
+         "Pago": 609865492.56,
+         "RAP Pago": 72080048.14
+        },
+        "2025": {
+         "Dotação Atual": 796735257,
+         "Empenhado": 796722257,
+         "Liquidado": 796236724.21,
+         "Pago": 699294503.69,
+         "RAP Pago": 70442480.78
+        }
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Outras despesas correntes",
+       "valores": {
+        "2024": {
+         "Dotação Atual": 157580207,
+         "Empenhado": 157075591.03,
+         "Liquidado": 143438927.74,
+         "Pago": 135893959.41,
+         "RAP Pago": 20605137.35
+        },
+        "2025": {
+         "Dotação Atual": 185825620,
+         "Empenhado": 184353568.43,
+         "Liquidado": 166989193.15,
+         "Pago": 157870051.68,
+         "RAP Pago": 20576678.97
+        }
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "Investimento",
+       "valores": {
+        "2024": {
+         "Dotação Atual": 21704104,
+         "Empenhado": 21510030.92,
+         "Liquidado": 9614118.22,
+         "Pago": 9088399.94,
+         "RAP Pago": 8778957.58
+        },
+        "2025": {
+         "Dotação Atual": 18174092,
+         "Empenhado": 18173333.41,
+         "Liquidado": 7719569.23,
+         "Pago": 7233384.53,
+         "RAP Pago": 13876487.21
+        }
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": {
+        "Dotação Atual": 864829449,
+        "Empenhado": 858921715.58,
+        "Liquidado": 833064258.95,
+        "Pago": 754847851.91,
+        "RAP Pago": 101464143.07
+       },
+       "2025": {
+        "Dotação Atual": 1000734969,
+        "Empenhado": 999249158.84,
+        "Liquidado": 970945486.59,
+        "Pago": 864397939.9,
+        "RAP Pago": 104895646.96
+       }
+      }
+     },
+     "regras": {
+      "casas_decimais": 2,
+      "acrescentar_linha": "sim",
+      "mostra_participacao_percentual": true
+     },
+     "nota": "RAP Pago: Restos a Pagar Processados e Não Processados Pagos. Variação de 2024 para 2025 no empenhado: R$ 140.327.443,26 (16,34%)."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gorcevxe",
+     "titulo": "Empenhado por grupo",
+     "tabela": "orcevx",
+     "forma": "colunas",
+     "unidade": "em R$ milhões",
+     "eixo": [
+      "Pessoal e encargos sociais",
+      "Outras despesas correntes",
+      "Investimento"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        680.336094,
+        157.075591,
+        21.510031
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        796.722257,
+        184.353568,
+        18.173333
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gorcevxe",
+      "t": "orcevx",
+      "cat": 1,
+      "n": "Empenhado por grupo",
+      "d": 1000000,
+      "dc": 2,
+      "lab": 3,
+      "m": 1,
+      "un": "em R$ milhões",
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gorcevxp",
+     "titulo": "Pago por grupo",
+     "tabela": "orcevx",
+     "forma": "colunas",
+     "unidade": "em R$ milhões",
+     "eixo": [
+      "Pessoal e encargos sociais",
+      "Outras despesas correntes",
+      "Investimento"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        609.865493,
+        135.893959,
+        9.0884
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        699.294504,
+        157.870052,
+        7.233385
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gorcevxp",
+      "t": "orcevx",
+      "cat": 1,
+      "n": "Pago por grupo",
+      "d": 1000000,
+      "dc": 2,
+      "lab": 3,
+      "m": 3,
+      "un": "em R$ milhões",
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-orc-fi1",
+     "titulo": "Ação 20RL",
+     "relatorio_2024": "Os recursos da Ação 20RL representam a principal fonte de custeio para a manutenção dos campi e da Reitoria, além de financiar programas institucionais e projetos estratégicos do IFMA. Essa ação orçamentária é fundamental para assegurar o funcionamento diário da instituição e a execução de suas atividades.",
+     "relatorio_2025": "Os recursos da Ação 20RL representam a principal fonte de custeio para a manutenção dos campi e da Reitoria, além de financiar programas institucionais e projetos estratégicos do IFMA. Essa ação orçamentária é fundamental para assegurar o funcionamento diário da instituição e a execução de suas atividades."
+    },
+    {
+     "tipo": "tabela",
+     "id": "orcmec",
+     "titulo": "Orçamentos disponibilizados pelo MEC para ações de custeio e capital nos últimos exercícios",
+     "referencia_no_relatorio": "EXECUÇÃO DO ORÇAMENTO – Evolução dos últimos anos da execução orçamentária do IFMA - dotações originárias da LOA IFMA",
+     "unidade": "R$",
+     "fonte": "SIMEC",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kmec",
+       "nome": "Orçamento disponibilizado",
+       "valores": {
+        "2015": 113718658,
+        "2016": 90714118,
+        "2017": 86952816,
+        "2018": 84463488,
+        "2019": 78667771,
+        "2020": 74213971,
+        "2021": 59158896,
+        "2022": 63568973.33,
+        "2023": 83877874,
+        "2024": 84925715,
+        "2025": 103400029
+       }
+      }
+     ],
+     "regras": {
+      "casas_decimais": 2,
+      "sem_total": true,
+      "acrescentar_linha": "sim"
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gorcmec",
+     "titulo": "Orçamento disponibilizado pelo MEC",
+     "tabela": "orcmec",
+     "forma": "linha",
+     "unidade": "em R$ milhões",
+     "eixo": [
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Disponibilizado",
+       "valores": [
+        113.718658,
+        90.714118,
+        86.952816,
+        84.463488,
+        78.667771,
+        74.213971,
+        59.158896,
+        63.568973,
+        83.877874,
+        84.925715,
+        103.400029,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gorcmec",
+      "t": "orcmec",
+      "n": "Orçamento disponibilizado pelo MEC",
+      "d": 1000000,
+      "dc": 1,
+      "lab": 1,
+      "s": [
+       [
+        "kmec",
+        "Disponibilizado"
+       ]
+      ],
+      "un": "em R$ milhões",
+      "k": "l"
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-orc-fj1",
+     "titulo": "Análise da série: parágrafo 1",
+     "relatorio_2024": null,
+     "relatorio_2025": "A análise da série histórica dos recursos orçamentários disponibilizados pelo Ministério da Educação para ações de custeio e capital destinados à manutenção da unidade evidencia oscilações ao longo dos últimos exercícios, refletindo fatores externos relacionados ao cenário fiscal e políticas da administração pública federal."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-orc-fj2",
+     "titulo": "Análise da série: parágrafo 2",
+     "relatorio_2024": null,
+     "relatorio_2025": "Observa-se que, após patamares mais elevados registrados em 2015 e 2016, houve redução gradual dos recursos entre 2017 e 2021, atingindo o menor nível da série nesse último ano. A partir de 2022, verifica-se processo de recomposição orçamentária, com crescimento progressivo dos recursos destinados à manutenção institucional, tendência que se consolida em 2025, quando os valores disponibilizados voltam a patamares próximos aos observados no início da série histórica.",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-orc-fj3",
+     "titulo": "Análise da série: parágrafo 3",
+     "relatorio_2024": null,
+     "relatorio_2025": "Ao comparar esse comportamento com a execução orçamentária das outras despesas correntes (GND 3), observa-se que, embora o total executado nesse grupo tenha alcançado aproximadamente R$ 184 milhões em 2025, apenas cerca de R$ 100 milhões correspondem efetivamente aos recursos destinados ao funcionamento das unidades institucionais. A parcela restante refere-se a despesas de natureza específica, como benefícios a servidores, assistência estudantil e outras ações vinculadas a programas institucionais.",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "EXECUÇÃO DO ORÇAMENTO – Execução Financeira e Restos a Pagar (RAP)",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-orc-rf1",
+     "titulo": "Parágrafo 1",
+     "relatorio_2024": null,
+     "relatorio_2025": "A execução financeira do exercício demonstra elevado nível de pagamento das despesas empenhadas, evidenciando a capacidade institucional de converter a execução orçamentária em efetiva aplicação de recursos ao longo do exercício. Em 2025, os pagamentos alcançaram aproximadamente R$ 864,4 milhões, refletindo a execução das despesas obrigatórias e das despesas de custeio necessárias à manutenção das atividades institucionais.",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-orc-rf2",
+     "titulo": "Parágrafo 2",
+     "relatorio_2024": null,
+     "relatorio_2025": "Parte das despesas empenhadas no exercício, entretanto, permanece inscrita em Restos a Pagar (RAP), mecanismo previsto na legislação orçamentária que permite a continuidade da execução financeira de compromissos assumidos no exercício anterior. Em 2025, o volume de RAP pago alcançou cerca de R$ 104,9 milhões, demonstrando a liquidação de obrigações previamente assumidas.",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-orc-rf3",
+     "titulo": "Parágrafo 3",
+     "relatorio_2024": null,
+     "relatorio_2025": "A maior parcela dos Restos a Pagar está associada às despesas com pessoal e encargos sociais, bem como a contratos de prestação de serviços e demais despesas correntes necessárias ao funcionamento institucional. Esse comportamento é comum em instituições públicas, especialmente em despesas cuja execução financeira ultrapassa o exercício orçamentário."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-orc-rf4",
+     "titulo": "Parágrafo 4",
+     "relatorio_2024": null,
+     "relatorio_2025": "De modo geral, os dados indicam regularidade na execução financeira e adequada gestão dos compromissos assumidos, com pagamento das obrigações em níveis compatíveis com a programação orçamentária e financeira da instituição."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-orc-rf5",
+     "titulo": "Parágrafo 5",
+     "relatorio_2024": "A concessão de adiantamentos a servidores para cobrir despesas urgentes e de pequeno valor é uma estratégia que favorece a gestão, pois contribui para a eficiência e agilidade nas aquisições. Essa medida é especialmente importante para garantir a continuidade dos serviços públicos, evitando interrupções em situações que podem ser resolvidas rapidamente com pequenas compras.",
+     "relatorio_2025": "A concessão de adiantamentos a servidores para cobrir despesas urgentes e de pequeno valor é uma estratégia que favorece a gestão, pois contribui para a eficiência e agilidade nas aquisições. Essa medida é especialmente importante para garantir a continuidade dos serviços públicos, evitando interrupções em situações que podem ser resolvidas rapidamente com pequenas compras."
+    },
+    {
+     "tipo": "tabela",
+     "id": "orcsup",
+     "titulo": "Valores executados - Suprimento de Fundos",
+     "referencia_no_relatorio": "EXECUÇÃO DO ORÇAMENTO – Execução Financeira e Restos a Pagar (RAP)",
+     "unidade": "R$",
+     "fonte": "Tesouro Gerencial",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "ksup",
+       "nome": "Suprimento de fundos",
+       "valores": {
+        "2022": 345213.43,
+        "2023": 351009.25,
+        "2024": 327658.77,
+        "2025": 519403.55
+       }
+      }
+     ],
+     "regras": {
+      "casas_decimais": 2,
+      "sem_total": true,
+      "acrescentar_linha": "sim"
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gorcsup",
+     "titulo": "Suprimento de fundos",
+     "tabela": "orcsup",
+     "forma": "colunas",
+     "unidade": "R$",
+     "eixo": [
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Executado",
+       "valores": [
+        345213.43,
+        351009.25,
+        327658.77,
+        519403.55,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gorcsup",
+      "t": "orcsup",
+      "n": "Suprimento de fundos",
+      "d": 1,
+      "dc": 0,
+      "lab": 1,
+      "s": [
+       [
+        "ksup",
+        "Executado"
+       ]
+      ],
+      "un": "R$",
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-orc-sf1",
+     "titulo": "Análise: parágrafo 1",
+     "relatorio_2024": null,
+     "relatorio_2025": "A análise dos gastos realizados por meio de suprimento de fundos, no período de 2022 a 2025, evidencia valores relativamente reduzidos quando comparados ao volume total do orçamento institucional, mantendo-se dentro do caráter excepcional desse instrumento de execução financeira.",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-orc-sf2",
+     "titulo": "Análise: parágrafo 2",
+     "relatorio_2024": null,
+     "relatorio_2025": "Observa-se que os valores oscilaram ao longo da série histórica, passando de R$ 345,2 mil em 2022 para R$ 351,0 mil em 2023, com leve redução em 2024 (R$ 327,7 mil). Em 2025, verifica-se aumento para R$ 519,4 mil, indicando maior utilização desse mecanismo para atendimento de demandas pontuais das unidades.",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-orc-sf3",
+     "titulo": "Análise: parágrafo 3",
+     "relatorio_2024": null,
+     "relatorio_2025": "De modo geral, os dados demonstram que o suprimento de fundos tem sido utilizado de forma pontual e controlada, destinado principalmente ao atendimento de despesas urgentes e de pequeno vulto, contribuindo para garantir agilidade na solução de necessidades operacionais das unidades administrativas. Os valores sacados totalizaram R$ 8.220,00, o que representa 1,6% do total utilizado com suprimento de fundos, ficando bem abaixo do limite legalmente autorizado."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "EXECUÇÃO DO ORÇAMENTO – Despesas por Modalidade de contratação",
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "id": "orcmod",
+     "titulo": "EXECUÇÃO DO ORÇAMENTO – Despesas por Modalidade de contratação",
+     "unidade": "R$",
+     "fonte": "Tesouro Gerencial",
+     "titulo_da_primeira_coluna": "Modalidade de Licitação",
+     "colunas": [
+      "Executado",
+      "Pago"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Concorrência",
+       "valores": {
+        "2024": {
+         "Executado": 1005562.84,
+         "Pago": 10737
+        },
+        "2025": {
+         "Executado": 6004965.9,
+         "Pago": 2205558.17
+        }
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Dispensa de Licitação",
+       "valores": {
+        "2024": {
+         "Executado": 112229731.98,
+         "Pago": 56574367.99
+        },
+        "2025": {
+         "Executado": 197070587.06,
+         "Pago": 158523271.85
+        }
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "Inexigibilidade",
+       "valores": {
+        "2024": {
+         "Executado": 4753310.35,
+         "Pago": 3265216.7
+        },
+        "2025": {
+         "Executado": 14356880.61,
+         "Pago": 11527997.12
+        }
+       }
+      },
+      {
+       "id": "k4",
+       "nome": "Pregão",
+       "valores": {
+        "2024": {
+         "Executado": 71240792.11,
+         "Pago": 53700525.69
+        },
+        "2025": {
+         "Executado": 71764534.69,
+         "Pago": 51882672.07
+        }
+       }
+      },
+      {
+       "id": "k5",
+       "nome": "Regime diferenciado de contratação pública (RDC)",
+       "valores": {
+        "2024": {
+         "Executado": 24765259.62,
+         "Pago": 14993050.23
+        },
+        "2025": {
+         "Executado": 3410449.42,
+         "Pago": 3197071.2
+        }
+       }
+      },
+      {
+       "id": "k6",
+       "nome": "Não se aplica",
+       "valores": {
+        "2024": {
+         "Executado": 763920986.76,
+         "Pago": 682888058.86
+        },
+        "2025": {
+         "Executado": 892901901.1,
+         "Pago": 781464144.86
+        }
+       }
+      },
+      {
+       "id": "k7",
+       "nome": "Suprimento de fundos",
+       "valores": {
+        "2024": {
+         "Executado": 327658.77,
+         "Pago": 327658.77
+        },
+        "2025": {
+         "Executado": 519403.55,
+         "Pago": 519403.55
+        }
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": {
+        "Executado": 978243302.43,
+        "Pago": 811759615.24
+       },
+       "2025": {
+        "Executado": 1186028722.33,
+        "Pago": 1009320118.82
+       }
+      }
+     },
+     "regras": {
+      "casas_decimais": 2,
+      "acrescentar_linha": "sim"
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gorcmode",
+     "titulo": "Executado por modalidade",
+     "tabela": "orcmod",
+     "forma": "barras",
+     "unidade": "em R$",
+     "eixo": [
+      "Concorrência",
+      "Dispensa de Licitação",
+      "Inexigibilidade",
+      "Pregão",
+      "Regime diferenciado de contratação pública (RDC)",
+      "Não se aplica",
+      "Suprimento de fundos"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        1005562.84,
+        112229731.98,
+        4753310.35,
+        71240792.11,
+        24765259.62,
+        763920986.76,
+        327658.77
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        6004965.9,
+        197070587.06,
+        14356880.61,
+        71764534.69,
+        3410449.42,
+        892901901.1,
+        519403.55
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gorcmode",
+      "t": "orcmod",
+      "cat": 1,
+      "n": "Executado por modalidade",
+      "d": 1,
+      "dc": 2,
+      "lab": 3,
+      "m": 0,
+      "un": "em R$",
+      "k": "h"
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gorcmodp",
+     "titulo": "Pago por modalidade",
+     "tabela": "orcmod",
+     "forma": "barras",
+     "unidade": "em R$",
+     "eixo": [
+      "Concorrência",
+      "Dispensa de Licitação",
+      "Inexigibilidade",
+      "Pregão",
+      "Regime diferenciado de contratação pública (RDC)",
+      "Não se aplica",
+      "Suprimento de fundos"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        10737,
+        56574367.99,
+        3265216.7,
+        53700525.69,
+        14993050.23,
+        682888058.86,
+        327658.77
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        2205558.17,
+        158523271.85,
+        11527997.12,
+        51882672.07,
+        3197071.2,
+        781464144.86,
+        519403.55
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gorcmodp",
+      "t": "orcmod",
+      "cat": 1,
+      "n": "Pago por modalidade",
+      "d": 1,
+      "dc": 2,
+      "lab": 3,
+      "m": 1,
+      "un": "em R$",
+      "k": "h"
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-orc-mc1",
+     "titulo": "Análise: parágrafo 1",
+     "relatorio_2024": null,
+     "relatorio_2025": "A análise das despesas por modalidade de contratação demonstra que a maior parcela da execução financeira está associada a despesas classificadas como “não se aplica”, que correspondem principalmente a pagamentos de natureza obrigatória, como despesas com pessoal e encargos, que não se submetem a processos licitatórios."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-orc-mc2",
+     "titulo": "Análise: parágrafo 2",
+     "relatorio_2024": null,
+     "relatorio_2025": "Entre as modalidades de contratação aplicáveis, destaca-se a dispensa de licitação, que representou parcela significativa da execução em 2025. Dentro desse montante, observa-se predominância das contratações de fundações de apoio, que totalizaram aproximadamente R$ 175,6 milhões, destinadas à execução de projetos institucionais e atividades vinculadas a parcerias e descentralizações de recursos.",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-orc-mc3",
+     "titulo": "Análise: parágrafo 3",
+     "relatorio_2024": null,
+     "relatorio_2025": "Também se destacam as contratações relacionadas a serviços com dedicação exclusiva de mão de obra, no valor de R$ 8,1 milhões, além da contratação de fundação para realização de processos seletivos e concursos, que somaram cerca de R$ 2,7 milhões. Registra-se ainda contratação emergencial de empresa para realização de eventos, no valor aproximado de R$ 1,8 milhão, realizada em caráter excepcional para atendimento de demandas institucionais específicas."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-orc-mc4",
+     "titulo": "Análise: parágrafo 4",
+     "relatorio_2024": null,
+     "relatorio_2025": "De modo geral, a distribuição das despesas por modalidade de contratação evidencia que a maior parte dos recursos executados por dispensa de licitação está vinculada a contratações previstas em hipóteses legais específicas, relacionadas à execução de projetos institucionais e à manutenção das atividades operacionais da instituição."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "EXECUÇÃO DO ORÇAMENTO – Restos a Pagar de Exercícios Anteriores",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-orc-ra1",
+     "titulo": "Introdução",
+     "relatorio_2024": null,
+     "relatorio_2025": "Os Restos a Pagar – RAP no exercício permitiram a minimização da oneração do orçamento corrente com despesas de exercício anterior, uma vez que se tratava de despesas/contratos em processo de execução. A análise evidencia comportamento distinto entre os restos a pagar processados e os não processados, refletindo a dinâmica da execução financeira e da liquidação das despesas ao longo dos exercícios."
+    },
+    {
+     "tipo": "tabela",
+     "id": "orcrpp",
+     "titulo": "Restos a Pagar Processados de Exercícios Anteriores",
+     "referencia_no_relatorio": "EXECUÇÃO DO ORÇAMENTO – Restos a Pagar de Exercícios Anteriores",
+     "unidade": "R$",
+     "fonte": "Tesouro Gerencial",
+     "titulo_da_primeira_coluna": "Ano de inscrição",
+     "colunas": [
+      "Montante em 01/01",
+      "Pagos",
+      "Cancelados",
+      "Saldo a pagar em 31/12"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k2025",
+       "nome": "Inscritos em 2025",
+       "valores": {
+        "2024": null,
+        "2025": null
+       }
+      },
+      {
+       "id": "k2024",
+       "nome": "Inscritos em 2024",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Montante em 01/01": 99399956.51,
+         "Pagos": 99153941.84,
+         "Cancelados": 7021.01,
+         "Saldo a pagar em 31/12": 238993.66
+        }
+       }
+      },
+      {
+       "id": "k2023",
+       "nome": "Inscritos em 2023",
+       "valores": {
+        "2024": {
+         "Montante em 01/01": 86825193.35,
+         "Pagos": 86602238.19,
+         "Cancelados": 58973.83,
+         "Saldo a pagar em 31/12": 163981.33
+        },
+        "2025": {
+         "Montante em 01/01": 8201926.74,
+         "Pagos": 8019278.23,
+         "Cancelados": 97.6,
+         "Saldo a pagar em 31/12": 182550.91
+        }
+       }
+      },
+      {
+       "id": "k2022",
+       "nome": "Inscritos em 2022",
+       "valores": {
+        "2024": {
+         "Montante em 01/01": 354866.87,
+         "Pagos": 242974.74,
+         "Cancelados": 47343.33,
+         "Saldo a pagar em 31/12": 64548.8
+        },
+        "2025": {
+         "Montante em 01/01": 166976.23,
+         "Pagos": 102828.65,
+         "Cancelados": 38209.44,
+         "Saldo a pagar em 31/12": 25938.14
+        }
+       }
+      },
+      {
+       "id": "k2021",
+       "nome": "Inscritos em 2021",
+       "valores": {
+        "2024": {
+         "Montante em 01/01": 293057.1,
+         "Pagos": 276579.48,
+         "Cancelados": 6999.37,
+         "Saldo a pagar em 31/12": 9478.25
+        },
+        "2025": {
+         "Montante em 01/01": 12887.9,
+         "Pagos": 4402.96,
+         "Cancelados": 1580.64,
+         "Saldo a pagar em 31/12": 6904.3
+        }
+       }
+      },
+      {
+       "id": "k2020",
+       "nome": "Inscritos em 2020",
+       "valores": {
+        "2024": {
+         "Montante em 01/01": 70501.79,
+         "Pagos": null,
+         "Cancelados": 28594.5,
+         "Saldo a pagar em 31/12": 41907.29
+        },
+        "2025": {
+         "Montante em 01/01": 41907.29,
+         "Pagos": null,
+         "Cancelados": null,
+         "Saldo a pagar em 31/12": 41907.29
+        }
+       }
+      },
+      {
+       "id": "k2019",
+       "nome": "Inscritos em 2019",
+       "valores": {
+        "2024": {
+         "Montante em 01/01": 12050.93,
+         "Pagos": null,
+         "Cancelados": 3331.79,
+         "Saldo a pagar em 31/12": 8719.14
+        },
+        "2025": {
+         "Montante em 01/01": 8719.14,
+         "Pagos": null,
+         "Cancelados": 100,
+         "Saldo a pagar em 31/12": 8619.14
+        }
+       }
+      },
+      {
+       "id": "k2018",
+       "nome": "Inscritos em 2018",
+       "valores": {
+        "2024": {
+         "Montante em 01/01": 85375.13,
+         "Pagos": null,
+         "Cancelados": 26870.09,
+         "Saldo a pagar em 31/12": 58505.04
+        },
+        "2025": {
+         "Montante em 01/01": 58505.04,
+         "Pagos": null,
+         "Cancelados": 27632.88,
+         "Saldo a pagar em 31/12": 30872.16
+        }
+       }
+      },
+      {
+       "id": "k2017",
+       "nome": "Inscritos em 2017",
+       "valores": {
+        "2024": {
+         "Montante em 01/01": 32635.83,
+         "Pagos": null,
+         "Cancelados": 2629.73,
+         "Saldo a pagar em 31/12": 30006.1
+        },
+        "2025": {
+         "Montante em 01/01": 30006.1,
+         "Pagos": null,
+         "Cancelados": 21502.6,
+         "Saldo a pagar em 31/12": 8503.5
+        }
+       }
+      },
+      {
+       "id": "k2016",
+       "nome": "Inscritos em 2016",
+       "valores": {
+        "2024": {
+         "Montante em 01/01": 463137.66,
+         "Pagos": null,
+         "Cancelados": 5340.71,
+         "Saldo a pagar em 31/12": 457796.95
+        },
+        "2025": {
+         "Montante em 01/01": 457796.95,
+         "Pagos": null,
+         "Cancelados": 550,
+         "Saldo a pagar em 31/12": 457246.95
+        }
+       }
+      },
+      {
+       "id": "k2015",
+       "nome": "Inscritos em 2015",
+       "valores": {
+        "2024": {
+         "Montante em 01/01": 28037.74,
+         "Pagos": null,
+         "Cancelados": null,
+         "Saldo a pagar em 31/12": 28037.74
+        },
+        "2025": {
+         "Montante em 01/01": 28037.74,
+         "Pagos": null,
+         "Cancelados": null,
+         "Saldo a pagar em 31/12": 28037.74
+        }
+       }
+      },
+      {
+       "id": "k2014",
+       "nome": "Inscritos em 2014",
+       "valores": {
+        "2024": {
+         "Montante em 01/01": 30013.95,
+         "Pagos": null,
+         "Cancelados": 3251.07,
+         "Saldo a pagar em 31/12": 26762.88
+        },
+        "2025": {
+         "Montante em 01/01": 26762.88,
+         "Pagos": null,
+         "Cancelados": 1665.36,
+         "Saldo a pagar em 31/12": 25097.52
+        }
+       }
+      },
+      {
+       "id": "k2013",
+       "nome": "Inscritos em 2013",
+       "valores": {
+        "2024": {
+         "Montante em 01/01": 50497.72,
+         "Pagos": null,
+         "Cancelados": 173.75,
+         "Saldo a pagar em 31/12": 50323.97
+        },
+        "2025": {
+         "Montante em 01/01": 50323.97,
+         "Pagos": null,
+         "Cancelados": null,
+         "Saldo a pagar em 31/12": 50323.97
+        }
+       }
+      },
+      {
+       "id": "k2012",
+       "nome": "Inscritos em 2012",
+       "valores": {
+        "2024": {
+         "Montante em 01/01": 21088.98,
+         "Pagos": null,
+         "Cancelados": null,
+         "Saldo a pagar em 31/12": 21088.98
+        },
+        "2025": {
+         "Montante em 01/01": 21088.98,
+         "Pagos": null,
+         "Cancelados": null,
+         "Saldo a pagar em 31/12": 21088.98
+        }
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": {
+        "Montante em 01/01": 88266457.05,
+        "Pagos": 87121792.41,
+        "Cancelados": 183508.17,
+        "Saldo a pagar em 31/12": 961156.47
+       },
+       "2025": {
+        "Montante em 01/01": 108504895.47,
+        "Pagos": 107280451.68,
+        "Cancelados": 98359.53,
+        "Saldo a pagar em 31/12": 1126084.26
+       }
+      }
+     },
+     "regras": {
+      "casas_decimais": 2,
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true
+     },
+     "nota": "Linha sem valor pode ficar em branco."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-orc-ra2",
+     "titulo": "Análise dos processados",
+     "relatorio_2024": null,
+     "relatorio_2025": "No caso dos restos a pagar processados, observa-se que do montante inicial de R$ 108,5 milhões, foram pagos R$ 107,3 milhões ao longo de 2025, resultando em saldo residual de R$ 1,1 milhão ao final do exercício. Esse resultado demonstra elevado nível de regularização de obrigações já liquidadas em exercícios anteriores, indicando adequada gestão dos compromissos financeiros da instituição.",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "tabela",
+     "id": "orcrpn",
+     "titulo": "Restos a Pagar Não Processados de Exercícios Anteriores",
+     "referencia_no_relatorio": "EXECUÇÃO DO ORÇAMENTO – Restos a Pagar de Exercícios Anteriores",
+     "unidade": "R$",
+     "fonte": "Tesouro Gerencial",
+     "titulo_da_primeira_coluna": "Ano de inscrição",
+     "colunas": [
+      "Montante em 01/01",
+      "Liquidados",
+      "Pagos",
+      "Cancelados",
+      "Saldo a pagar em 31/12"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k2025",
+       "nome": "Inscritos em 2025",
+       "valores": {
+        "2024": null,
+        "2025": null
+       }
+      },
+      {
+       "id": "k2024",
+       "nome": "Inscritos em 2024",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Montante em 01/01": 67083730.68,
+         "Liquidados": 59777939.16,
+         "Pagos": 59269551.19,
+         "Cancelados": 497320.08,
+         "Saldo a pagar em 31/12": 7316859.41
+        }
+       }
+      },
+      {
+       "id": "k2023",
+       "nome": "Inscritos em 2023",
+       "valores": {
+        "2024": {
+         "Montante em 01/01": 89987275.84,
+         "Liquidados": 85169486.97,
+         "Pagos": 77131541.56,
+         "Cancelados": 156807.05,
+         "Saldo a pagar em 31/12": 12698927.23
+        },
+        "2025": {
+         "Montante em 01/01": 4660981.82,
+         "Liquidados": 1791404.76,
+         "Pagos": 1743402.18,
+         "Cancelados": 662402.02,
+         "Saldo a pagar em 31/12": 2255177.62
+        }
+       }
+      },
+      {
+       "id": "k2022",
+       "nome": "Inscritos em 2022",
+       "valores": {
+        "2024": {
+         "Montante em 01/01": 7450763.87,
+         "Liquidados": 4420239.08,
+         "Pagos": 4317811.65,
+         "Cancelados": 633093.72,
+         "Saldo a pagar em 31/12": 2499858.5
+        },
+        "2025": {
+         "Montante em 01/01": 2397431.07,
+         "Liquidados": 1405898.8,
+         "Pagos": 1385517.39,
+         "Cancelados": 611208.77,
+         "Saldo a pagar em 31/12": 400704.91
+        }
+       }
+      },
+      {
+       "id": "k2021",
+       "nome": "Inscritos em 2021",
+       "valores": {
+        "2024": {
+         "Montante em 01/01": 742254.22,
+         "Liquidados": 139444.5,
+         "Pagos": 136034.85,
+         "Cancelados": 85154.18,
+         "Saldo a pagar em 31/12": 521065.19
+        },
+        "2025": {
+         "Montante em 01/01": 517655.54,
+         "Liquidados": 1117.54,
+         "Pagos": 1117.54,
+         "Cancelados": 159333.85,
+         "Saldo a pagar em 31/12": 357204.15
+        }
+       }
+      },
+      {
+       "id": "k2020",
+       "nome": "Inscritos em 2020",
+       "valores": {
+        "2024": {
+         "Montante em 01/01": 190041.74,
+         "Liquidados": 2077.94,
+         "Pagos": 2077.94,
+         "Cancelados": 187294.83,
+         "Saldo a pagar em 31/12": 668.97
+        },
+        "2025": {
+         "Montante em 01/01": 668.97,
+         "Liquidados": null,
+         "Pagos": null,
+         "Cancelados": null,
+         "Saldo a pagar em 31/12": 668.97
+        }
+       }
+      },
+      {
+       "id": "k2019",
+       "nome": "Inscritos em 2019",
+       "valores": {
+        "2024": {
+         "Montante em 01/01": 97179.49,
+         "Liquidados": null,
+         "Pagos": null,
+         "Cancelados": 0,
+         "Saldo a pagar em 31/12": 97179.49
+        },
+        "2025": {
+         "Montante em 01/01": 97179.49,
+         "Liquidados": null,
+         "Pagos": null,
+         "Cancelados": 97179.49,
+         "Saldo a pagar em 31/12": 0
+        }
+       }
+      },
+      {
+       "id": "k2018",
+       "nome": "Inscritos em 2018",
+       "valores": {
+        "2024": {
+         "Montante em 01/01": 2248.99,
+         "Liquidados": null,
+         "Pagos": null,
+         "Cancelados": 0,
+         "Saldo a pagar em 31/12": 2248.99
+        },
+        "2025": {
+         "Montante em 01/01": 2248.99,
+         "Liquidados": null,
+         "Pagos": null,
+         "Cancelados": 2248.99,
+         "Saldo a pagar em 31/12": 0
+        }
+       }
+      },
+      {
+       "id": "k2016",
+       "nome": "Inscritos em 2016",
+       "valores": {
+        "2024": {
+         "Montante em 01/01": 11070.18,
+         "Liquidados": null,
+         "Pagos": null,
+         "Cancelados": 11070.18,
+         "Saldo a pagar em 31/12": 0
+        },
+        "2025": null
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": {
+        "Montante em 01/01": 98480834.33,
+        "Liquidados": 89731248.49,
+        "Pagos": 81587466,
+        "Cancelados": 1073419.96,
+        "Saldo a pagar em 31/12": 15819948.37
+       },
+       "2025": {
+        "Montante em 01/01": 74759896.56,
+        "Liquidados": 62976360.26,
+        "Pagos": 62399588.3,
+        "Cancelados": 2029693.2,
+        "Saldo a pagar em 31/12": 10330615.06
+       }
+      }
+     },
+     "regras": {
+      "casas_decimais": 2,
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true
+     },
+     "nota": "Linha sem valor pode ficar em branco."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-orc-ra3",
+     "titulo": "Análise dos não processados",
+     "relatorio_2024": null,
+     "relatorio_2025": "Em relação aos restos a pagar não processados, o montante inscrito de exercícios anteriores totalizava R$ 74,8 milhões, dos quais R$ 62,4 milhões foram liquidados e R$ 62,4 milhões pagos durante o exercício de 2025. Também foram registrados cancelamentos no valor de R$ 2,0 milhões, restando saldo de aproximadamente R$ 10,3 milhões ao final do exercício.",
+     "dica": "O texto de 2025 diz R$ 62,4 milhões liquidados; a tabela traz R$ 62.976.360,26 (R$ 63,0 milhões)."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-orc-ra4",
+     "titulo": "Análise geral",
+     "relatorio_2024": null,
+     "relatorio_2025": ""
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "EXECUÇÃO DO ORÇAMENTO – Principais desafios e ações futuras",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-orc-de1",
+     "titulo": "Parágrafo 1",
+     "relatorio_2024": null,
+     "relatorio_2025": "A gestão orçamentária e financeira da instituição enfrenta desafios relacionados à oscilação na disponibilidade de recursos de custeio ao longo dos exercícios, influenciada pelo cenário fiscal da administração pública federal, o que impacta diretamente a capacidade de financiamento das despesas relacionadas ao funcionamento das unidades acadêmicas e administrativas."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-orc-de2",
+     "titulo": "Parágrafo 2",
+     "relatorio_2024": "Apesar do aumento orçamentário, os recursos ainda são insuficientes para atender plenamente às demandas de melhoria e manutenção das atividades do IFMA. No entanto, a instituição conseguiu executar seu orçamento de forma eficiente, priorizando a continuidade dos serviços essenciais e o cumprimento de suas metas institucionais. O principal desafio para os próximos anos será equilibrar a expansão da infraestrutura com a manutenção da qualidade dos serviços, sem comprometer a sustentabilidade financeira.",
+     "relatorio_2025": "Apesar do aumento orçamentário observado nos últimos exercícios, os recursos ainda se mostram insuficientes para atender plenamente às demandas de melhoria da infraestrutura e de manutenção das atividades institucionais do IFMA. Ainda assim, a instituição conseguiu executar seu orçamento de forma eficiente, priorizando a continuidade dos serviços essenciais e o cumprimento de suas metas institucionais."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-orc-de3",
+     "titulo": "Parágrafo 3",
+     "relatorio_2024": null,
+     "relatorio_2025": "Nesse contexto, o principal desafio para os próximos anos será equilibrar a expansão da infraestrutura institucional com a manutenção da qualidade dos serviços prestados, sem comprometer a sustentabilidade financeira e a eficiência na aplicação dos recursos públicos."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-orc-de4",
+     "titulo": "Parágrafo 4",
+     "relatorio_2024": null,
+     "relatorio_2025": "Entre as ações futuras, destacam-se a racionalização das despesas correntes, o aprimoramento dos processos de planejamento e execução orçamentária, bem como a implementação de mecanismos de transparência e divulgação de informações financeiras e orçamentárias, contribuindo para uma gestão cada vez mais eficiente, responsável e alinhada às diretrizes do planejamento estratégico institucional."
+    }
+   ]
+  }
+ ]
+}

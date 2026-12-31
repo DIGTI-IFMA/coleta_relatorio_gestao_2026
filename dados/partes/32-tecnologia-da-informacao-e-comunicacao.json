@@ -1,0 +1,1119 @@
+{
+ "id": "tin",
+ "item_do_sumario": "p-ti",
+ "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+ "titulo": "Tecnologia da informação e comunicação",
+ "paginas_relatorio_2025": "226–233",
+ "alinea_do_sumario": "d.8",
+ "setor": {
+  "responde": "DIGTI",
+  "validam": []
+ },
+ "descricao": "Traz as páginas 226 a 233 do Relatório 2025, na mesma ordem.",
+ "topicos": [
+  {
+   "titulo_do_slide": "GESTÃO DE TIC – Conformidade Legal",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-tin-fig226",
+     "titulo": "Figura dos marcos legais de TIC",
+     "arquivo_2025": "imagens/tin-fig226.jpg",
+     "pagina_2025": 226,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-tin-ml1",
+     "titulo": "Marco 1",
+     "relatorio_2024": null,
+     "relatorio_2025": "IN SGD 94/22 (Contratações)"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-tin-ml2",
+     "titulo": "Marco 2",
+     "relatorio_2024": null,
+     "relatorio_2025": "Lei 13.709/2018 (LGPD)",
+     "dica": "O relatório escreveu “Lei 13.709/2028”. A LGPD é de 2018."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-tin-ml3",
+     "titulo": "Marco 3",
+     "relatorio_2024": null,
+     "relatorio_2025": "Decreto 10.322/2020 (Governança Digital)",
+     "dica": "O decreto da Governança Digital de 2020 é o 10.332/2020. Confirme o número e a norma em vigor."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-tin-ml4",
+     "titulo": "Marco 4",
+     "relatorio_2024": null,
+     "relatorio_2025": "Normativos do SGI (Segurança da Informação)"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-tin-ml5",
+     "titulo": "Marco 5",
+     "relatorio_2024": null,
+     "relatorio_2025": "Planejamento Estratégico Institucional (PEI, PDI e PDTIC)"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-tin-ml6",
+     "titulo": "Esquema da figura",
+     "relatorio_2024": null,
+     "relatorio_2025": "Comitês de TIC: avaliar, direcionar e monitorar Projetos de TIC e Operações de TIC"
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "GESTÃO DE TIC – Modelo de Governança",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-tin-fig227",
+     "titulo": "Figura da governança de TIC",
+     "arquivo_2025": "imagens/tin-fig227.jpg",
+     "pagina_2025": 227,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-tin-mg1",
+     "titulo": "Necessidades das partes interessadas",
+     "relatorio_2024": null,
+     "relatorio_2025": "Sociedade, Alta Administração, Representantes das áreas de negócio, Gestores de TIC, Usuários de serviços de TIC"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-tin-mg2",
+     "titulo": "Governança de TIC (responsabilidade da Alta Gestão): Avaliar",
+     "relatorio_2024": null,
+     "relatorio_2025": "Comitês de TIC (CGD, ScTIC e SsSIC)",
+     "dica": "A lista de siglas traz ScSIC, e não SsSIC."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-tin-mg3",
+     "titulo": "Governança de TIC: Direcionar",
+     "relatorio_2024": null,
+     "relatorio_2025": "Comitês de TIC (CGD, ScTIC e SsSIC)"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-tin-mg4",
+     "titulo": "Governança de TIC: Monitorar",
+     "relatorio_2024": null,
+     "relatorio_2025": "Auditoria Interna e Externa, Comitês de TIC"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-tin-mg5",
+     "titulo": "Gestão de TIC (responsabilidade do Gestor de TIC)",
+     "relatorio_2024": null,
+     "relatorio_2025": "Projetos de TIC; Operações de TIC"
+    },
+    {
+     "tipo": "tabela",
+     "id": "tinrec",
+     "titulo": "Montante de recursos aplicados em TIC em 2026",
+     "referencia_no_relatorio": "GESTÃO DE TIC – Modelo de Governança",
+     "unidade": "R$",
+     "fonte": "DIGTI/PROPLADI",
+     "titulo_da_primeira_coluna": "Tipo de despesa",
+     "colunas": [
+      "Empenhado",
+      "Pago",
+      "Restos a pagar"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Custeio",
+       "valores": {
+        "2024": {
+         "Empenhado": 2346242.11,
+         "Pago": 1851296.47,
+         "Restos a pagar": 1092438.88
+        },
+        "2025": {
+         "Empenhado": 2590587.71,
+         "Pago": 276926.41,
+         "Restos a pagar": 1009762.14
+        }
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Investimento",
+       "valores": {
+        "2024": {
+         "Empenhado": 619472.53,
+         "Pago": 288390.71,
+         "Restos a pagar": 1268861.17
+        },
+        "2025": {
+         "Empenhado": 3265831.93,
+         "Pago": 2569367.66,
+         "Restos a pagar": 496018.4
+        }
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": {
+        "Empenhado": 2965714.64,
+        "Pago": 2139687.18,
+        "Restos a pagar": 2361300.05
+       },
+       "2025": {
+        "Empenhado": 5856419.64,
+        "Pago": 2846294.07,
+        "Restos a pagar": 1505780.54
+       }
+      }
+     },
+     "regras": {
+      "casas_decimais": 2,
+      "acrescentar_linha": "sim"
+     },
+     "conferir_no_relatorio_2025": "Em 2025, os pagos de custeio e de investimento parecem trocados: a tabela da página 228 mostra R$ 276.926,41 pagos em equipamentos (investimento).",
+     "nota": "O total de pagos e de restos a pagar de 2025 foi somado aqui."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gtinrece",
+     "titulo": "Recursos aplicados em TIC: pagos e restos a pagar",
+     "tabela": "tinrec",
+     "forma": "colunas",
+     "unidade": "em R$ milhões",
+     "eixo": [
+      "Custeio",
+      "Investimento"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        2.346242,
+        0.619473
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        2.590588,
+        3.265832
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gtinrece",
+      "t": "tinrec",
+      "cat": 1,
+      "n": "Recursos aplicados em TIC: pagos e restos a pagar",
+      "d": 1000000,
+      "dc": 2,
+      "lab": 3,
+      "m": 0,
+      "un": "em R$ milhões",
+      "k": "c",
+      "mc": [
+       1,
+       2
+      ],
+      "o": 1
+     }
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "GESTÃO DE TIC – Execução financeira",
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "id": "tinnat",
+     "titulo": "GESTÃO DE TIC – Execução financeira",
+     "unidade": "R$",
+     "fonte": "DIGTI/PROPLADI",
+     "titulo_da_primeira_coluna": "Natureza de despesa",
+     "colunas": [
+      "Empenhadas",
+      "Pagas",
+      "Restos a pagar"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Computação em nuvem - infraestrutura como serviço (IaaS)",
+       "valores": {
+        "2024": {
+         "Empenhadas": null,
+         "Pagas": null,
+         "Restos a pagar": 108737.99
+        },
+        "2025": {
+         "Empenhadas": null,
+         "Pagas": null,
+         "Restos a pagar": 1037.86
+        }
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Computação em nuvem - plataforma como serviço (PaaS)",
+       "valores": {
+        "2024": {
+         "Empenhadas": 172585.86,
+         "Pagas": 151590.9,
+         "Restos a pagar": 152482.85
+        },
+        "2025": {
+         "Empenhadas": 149625.92,
+         "Pagas": 128400.84,
+         "Restos a pagar": 15353.65
+        }
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "Computação em nuvem - software como serviço (SaaS)",
+       "valores": {
+        "2024": {
+         "Empenhadas": 556691.48,
+         "Pagas": 556691.48,
+         "Restos a pagar": 547332.1
+        },
+        "2025": {
+         "Empenhadas": 656950,
+         "Pagas": 656950,
+         "Restos a pagar": null
+        }
+       }
+      },
+      {
+       "id": "k4",
+       "nome": "Comunicação de dados e redes em geral",
+       "valores": {
+        "2024": {
+         "Empenhadas": 447301.49,
+         "Pagas": 395600.13,
+         "Restos a pagar": 98306.93
+        },
+        "2025": {
+         "Empenhadas": 460992.63,
+         "Pagas": 406945.17,
+         "Restos a pagar": 49701.36
+        }
+       }
+      },
+      {
+       "id": "k5",
+       "nome": "Emissão de certificados digitais",
+       "valores": {
+        "2024": {
+         "Empenhadas": 33826,
+         "Pagas": 12999.42,
+         "Restos a pagar": 3088.69
+        },
+        "2025": {
+         "Empenhadas": 49.4,
+         "Pagas": null,
+         "Restos a pagar": 3687.66
+        }
+       }
+      },
+      {
+       "id": "k6",
+       "nome": "Equipamentos de TIC - ativos de rede",
+       "valores": {
+        "2024": {
+         "Empenhadas": 134017.57,
+         "Pagas": 78871.83,
+         "Restos a pagar": 378026.16
+        },
+        "2025": {
+         "Empenhadas": 35909.34,
+         "Pagas": null,
+         "Restos a pagar": 55145.74
+        }
+       }
+      },
+      {
+       "id": "k7",
+       "nome": "Equipamentos de TIC - computadores",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Empenhadas": 2235976.68,
+         "Pagas": 276428.41,
+         "Restos a pagar": 678680.32
+        }
+       }
+      },
+      {
+       "id": "k8",
+       "nome": "Equipamentos de TIC - servidores/storage",
+       "valores": {
+        "2024": {
+         "Empenhadas": 65796,
+         "Pagas": null,
+         "Restos a pagar": 395298.42
+        },
+        "2025": {
+         "Empenhadas": null,
+         "Pagas": null,
+         "Restos a pagar": 65796
+        }
+       }
+      },
+      {
+       "id": "k9",
+       "nome": "Equipamentos e material permanente",
+       "valores": {
+        "2024": {
+         "Empenhadas": 876,
+         "Pagas": 876,
+         "Restos a pagar": null
+        },
+        "2025": {
+         "Empenhadas": 498,
+         "Pagas": 498,
+         "Restos a pagar": null
+        }
+       }
+      },
+      {
+       "id": "k10",
+       "nome": "Instalação de equipamentos de TIC",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Empenhadas": 32900,
+         "Pagas": null,
+         "Restos a pagar": null
+        }
+       }
+      },
+      {
+       "id": "k11",
+       "nome": "Locação de equipamentos de TIC - impressoras",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Empenhadas": null,
+         "Pagas": null,
+         "Restos a pagar": 497.47
+        }
+       }
+      },
+      {
+       "id": "k12",
+       "nome": "Locação de máquinas e equipamentos",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Empenhadas": 99754.41,
+         "Pagas": 96749.37,
+         "Restos a pagar": 2233.41
+        }
+       }
+      },
+      {
+       "id": "k13",
+       "nome": "Locação de softwares",
+       "valores": {
+        "2024": {
+         "Empenhadas": 740935.3,
+         "Pagas": 413675.88,
+         "Restos a pagar": 68062.6
+        },
+        "2025": {
+         "Empenhadas": 1111450.64,
+         "Pagas": 710520.8,
+         "Restos a pagar": 327619.32
+        }
+       }
+      },
+      {
+       "id": "k14",
+       "nome": "Manutenção corretiva/adaptativa e sustentação software",
+       "valores": {
+        "2024": {
+         "Empenhadas": 32908.27,
+         "Pagas": 29358.11,
+         "Restos a pagar": 3771.39
+        },
+        "2025": {
+         "Empenhadas": 39895.98,
+         "Pagas": 37684.04,
+         "Restos a pagar": 3550.16
+        }
+       }
+      },
+      {
+       "id": "k15",
+       "nome": "Manutenção e conservação de equipamentos de TIC",
+       "valores": {
+        "2024": {
+         "Empenhadas": 5802.37,
+         "Pagas": null,
+         "Restos a pagar": null
+        },
+        "2025": {
+         "Empenhadas": 22894.92,
+         "Pagas": 17848.83,
+         "Restos a pagar": null
+        }
+       }
+      },
+      {
+       "id": "k16",
+       "nome": "Material de TIC (permanente)",
+       "valores": {
+        "2024": {
+         "Empenhadas": 418782.96,
+         "Pagas": 208642.88,
+         "Restos a pagar": 495536.59
+        },
+        "2025": {
+         "Empenhadas": 318203.69,
+         "Pagas": null,
+         "Restos a pagar": 210140.08
+        }
+       }
+      },
+      {
+       "id": "k17",
+       "nome": "Outros serviços de terceiros - PJ",
+       "valores": {
+        "2024": {
+         "Empenhadas": 20830.35,
+         "Pagas": 18830.35,
+         "Restos a pagar": null
+        },
+        "2025": {
+         "Empenhadas": 7539.04,
+         "Pagas": 7539.04,
+         "Restos a pagar": 2000
+        }
+       }
+      },
+      {
+       "id": "k18",
+       "nome": "Outsourcing de impressão",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Empenhadas": 543240.67,
+         "Pagas": 450163.18,
+         "Restos a pagar": 80942.24
+        }
+       }
+      },
+      {
+       "id": "k19",
+       "nome": "Serviços de tecnologia da informação e comunicação - PJ",
+       "valores": {
+        "2024": {
+         "Empenhadas": 10726.14,
+         "Pagas": 10726.14,
+         "Restos a pagar": null
+        },
+        "2025": {
+         "Empenhadas": 15698.24,
+         "Pagas": 15698.24,
+         "Restos a pagar": 138.15
+        }
+       }
+      },
+      {
+       "id": "k20",
+       "nome": "Serviços técnicos profissionais de TIC",
+       "valores": {
+        "2024": {
+         "Empenhadas": 21159.47,
+         "Pagas": 21068.95,
+         "Restos a pagar": 832.14
+        },
+        "2025": {
+         "Empenhadas": 94554.7,
+         "Pagas": 11499.43,
+         "Restos a pagar": 90.52
+        }
+       }
+      },
+      {
+       "id": "k21",
+       "nome": "Suporte de infraestrutura de TIC",
+       "valores": {
+        "2024": {
+         "Empenhadas": null,
+         "Pagas": null,
+         "Restos a pagar": 413
+        },
+        "2025": {
+         "Empenhadas": 27535.4,
+         "Pagas": 27535.4,
+         "Restos a pagar": null
+        }
+       }
+      },
+      {
+       "id": "k22",
+       "nome": "Treinamento/capacitação em TIC",
+       "valores": {
+        "2024": {
+         "Empenhadas": 10999.92,
+         "Pagas": 1833.32,
+         "Restos a pagar": 34400
+        },
+        "2025": {
+         "Empenhadas": 2749.98,
+         "Pagas": 1833.32,
+         "Restos a pagar": 9166.6
+        }
+       }
+      },
+      {
+       "id": "k23",
+       "nome": "Telefonia fixa e móvel - pacote de comunicação de dados",
+       "valores": {
+        "2024": {
+         "Empenhadas": 256633.45,
+         "Pagas": 203935.9,
+         "Restos a pagar": 66198.91
+        },
+        "2025": null
+       }
+      },
+      {
+       "id": "k24",
+       "nome": "Serviços de telecomunicações",
+       "valores": {
+        "2024": {
+         "Empenhadas": 21842.01,
+         "Pagas": 20985.89,
+         "Restos a pagar": 3567.78
+        },
+        "2025": null
+       }
+      },
+      {
+       "id": "k25",
+       "nome": "Locação de equipamentos de TIC - ativos de rede",
+       "valores": {
+        "2024": {
+         "Empenhadas": 14000,
+         "Pagas": 14000,
+         "Restos a pagar": 4000
+        },
+        "2025": null
+       }
+      },
+      {
+       "id": "k26",
+       "nome": "Suporte a usuários de TIC",
+       "valores": {
+        "2024": {
+         "Empenhadas": null,
+         "Pagas": null,
+         "Restos a pagar": 1244.5
+        },
+        "2025": null
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": {
+        "Empenhadas": 2965714.64,
+        "Pagas": 2139687.18,
+        "Restos a pagar": 2361300.05
+       },
+       "2025": {
+        "Empenhadas": 5856419.64,
+        "Pagas": 2846294.07,
+        "Restos a pagar": 1505780.54
+       }
+      }
+     },
+     "regras": {
+      "casas_decimais": 2,
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true
+     },
+     "nota": "O total não está na tabela do relatório: foi somado aqui."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gtinnat",
+     "titulo": "Despesas empenhadas por natureza",
+     "tabela": "tinnat",
+     "forma": "barras",
+     "unidade": "em R$",
+     "eixo": [
+      "Computação em nuvem - infraestrutura como serviço (IaaS)",
+      "Computação em nuvem - plataforma como serviço (PaaS)",
+      "Computação em nuvem - software como serviço (SaaS)",
+      "Comunicação de dados e redes em geral",
+      "Emissão de certificados digitais",
+      "Equipamentos de TIC - ativos de rede",
+      "Equipamentos de TIC - computadores",
+      "Equipamentos de TIC - servidores/storage",
+      "Equipamentos e material permanente",
+      "Instalação de equipamentos de TIC",
+      "Locação de equipamentos de TIC - impressoras",
+      "Locação de máquinas e equipamentos",
+      "Locação de softwares",
+      "Manutenção corretiva/adaptativa e sustentação software",
+      "Manutenção e conservação de equipamentos de TIC",
+      "Material de TIC (permanente)",
+      "Outros serviços de terceiros - PJ",
+      "Outsourcing de impressão",
+      "Serviços de tecnologia da informação e comunicação - PJ",
+      "Serviços técnicos profissionais de TIC",
+      "Suporte de infraestrutura de TIC",
+      "Treinamento/capacitação em TIC",
+      "Telefonia fixa e móvel - pacote de comunicação de dados",
+      "Serviços de telecomunicações",
+      "Locação de equipamentos de TIC - ativos de rede",
+      "Suporte a usuários de TIC"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        null,
+        172585.86,
+        556691.48,
+        447301.49,
+        33826,
+        134017.57,
+        null,
+        65796,
+        876,
+        null,
+        null,
+        null,
+        740935.3,
+        32908.27,
+        5802.37,
+        418782.96,
+        20830.35,
+        null,
+        10726.14,
+        21159.47,
+        null,
+        10999.92,
+        256633.45,
+        21842.01,
+        14000,
+        null
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        null,
+        149625.92,
+        656950,
+        460992.63,
+        49.4,
+        35909.34,
+        2235976.68,
+        null,
+        498,
+        32900,
+        null,
+        99754.41,
+        1111450.64,
+        39895.98,
+        22894.92,
+        318203.69,
+        7539.04,
+        543240.67,
+        15698.24,
+        94554.7,
+        27535.4,
+        2749.98,
+        null,
+        null,
+        null,
+        null
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gtinnat",
+      "t": "tinnat",
+      "cat": 1,
+      "n": "Despesas empenhadas por natureza",
+      "d": 1,
+      "dc": 2,
+      "lab": 3,
+      "m": 0,
+      "un": "em R$",
+      "k": "h"
+     }
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "GESTÃO DE TIC – Contratações Estratégicas Relevantes",
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "id": "tincon",
+     "titulo": "GESTÃO DE TIC – Contratações Estratégicas Relevantes",
+     "unidade": "R$",
+     "fonte": "DIGTI/PROPLADI",
+     "titulo_da_primeira_coluna": "Fornecedor",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Líder Notebooks",
+       "valores": {
+        "2024": null,
+        "2025": 1264902
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "RNP",
+       "valores": {
+        "2024": null,
+        "2025": 656950
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "CFS Serviços Digitais",
+       "valores": {
+        "2024": null,
+        "2025": 543240.67
+       }
+      },
+      {
+       "id": "k4",
+       "nome": "Positivo Tecnologia",
+       "valores": {
+        "2024": null,
+        "2025": 430526.4
+       }
+      }
+     ],
+     "regras": {
+      "casas_decimais": 2,
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true,
+      "coluna_2024_fechada_ate_abrir": true
+     },
+     "nota": "Em 2026, use Acrescentar linha para novos fornecedores."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-tin-ce1",
+     "titulo": "Líder Notebooks",
+     "relatorio_2024": null,
+     "relatorio_2025": "Renovação do parque computacional e atendimento direto a expansão de novos campi.",
+     "dica": "Contratação de 2025. Troque pela de 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-tin-ce2",
+     "titulo": "RNP",
+     "relatorio_2024": null,
+     "relatorio_2025": "Adoção de Google Workspace para Educação, integrando ambientes de ensino, pesquisa e administração corporativa",
+     "dica": "Contratação de 2025. Troque pela de 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-tin-ce3",
+     "titulo": "CFS Serviços Digitais",
+     "relatorio_2024": null,
+     "relatorio_2025": "Outsourcing de impressão para racionalizar custos e padronizar equipamentos",
+     "dica": "Contratação de 2025. Troque pela de 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-tin-ce4",
+     "titulo": "Positivo Tecnologia",
+     "relatorio_2024": null,
+     "relatorio_2025": "Aquisição de computadores focada em garantir melhores condições para atividades acadêmicas",
+     "dica": "Contratação de 2025. Troque pela de 2026."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "GESTÃO DE TIC – Principais iniciativas",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-tin-fig230",
+     "titulo": "Figura das iniciativas: ensino, pesquisa e extensão",
+     "arquivo_2025": "imagens/tin-fig230.jpg",
+     "pagina_2025": 230,
+     "opcional": true
+    },
+    {
+     "tipo": "figura",
+     "id": "n-tin-fig231",
+     "titulo": "Figura das iniciativas: gestão, infraestrutura e pessoas",
+     "arquivo_2025": "imagens/tin-fig231.jpg",
+     "pagina_2025": 231,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-tin-pa1",
+     "titulo": "Ensino: ação",
+     "relatorio_2024": null,
+     "relatorio_2025": "Melhorias no módulo acadêmico (matrículas, notas, frequência).",
+     "dica": "Texto lido de dentro da figura."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-tin-pi1",
+     "titulo": "Ensino: impacto",
+     "relatorio_2024": null,
+     "relatorio_2025": "Maior integração entre sistemas de assistência e acompanhamento transparente da trajetória do estudante."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-tin-pa2",
+     "titulo": "Pesquisa e Inovação: ação",
+     "relatorio_2024": null,
+     "relatorio_2025": "Implementação de verificação de plágio e novos fluxos editoriais."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-tin-pi2",
+     "titulo": "Pesquisa e Inovação: impacto",
+     "relatorio_2024": null,
+     "relatorio_2025": "Fortalecimento da integridade científica e monitoramento via indicadores ODS (Objetivos de Desenvolvimento Sustentável)."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-tin-pa3",
+     "titulo": "Extensão: ação",
+     "relatorio_2024": null,
+     "relatorio_2025": "Aprimoramento dos fluxos de projetos e controle de conformidade."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-tin-pi3",
+     "titulo": "Extensão: impacto",
+     "relatorio_2024": null,
+     "relatorio_2025": "Maior transparência na execução financeira e ferramentas precisas para acompanhamento de egressos."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-tin-pa4",
+     "titulo": "Gestão Administrativa: ação",
+     "relatorio_2024": null,
+     "relatorio_2025": "Evolução da Plataforma SUAP (VLibras, Assinatura em lote, Gov.br)."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-tin-pi4",
+     "titulo": "Gestão Administrativa: impacto",
+     "relatorio_2024": null,
+     "relatorio_2025": "Automação profunda de rotinas, digitalização de processos eletrônicos e acessibilidade universal."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-tin-pa5",
+     "titulo": "Infraestrutura de TI: ação",
+     "relatorio_2024": null,
+     "relatorio_2025": "Link redundante, consolidação de microdatacenter e gerador dedicado."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-tin-pi5",
+     "titulo": "Infraestrutura de TI: impacto",
+     "relatorio_2024": null,
+     "relatorio_2025": "Alta disponibilidade de serviços, balanceamento de carga e eliminação de riscos por falhas elétricas."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-tin-pa6",
+     "titulo": "Gestão de Pessoas: ação",
+     "relatorio_2024": null,
+     "relatorio_2025": "Interoperabilidade via API com o SouGov e controle do PGD."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-tin-pi6",
+     "titulo": "Gestão de Pessoas: impacto",
+     "relatorio_2024": null,
+     "relatorio_2025": "Transparência na vida funcional, agilidade nas movimentações e cálculos de remuneração confiáveis."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "GESTÃO DE TIC – Segurança da Informação",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-tin-fig232",
+     "titulo": "Figura da governança integrada",
+     "arquivo_2025": "imagens/tin-fig232.jpg",
+     "pagina_2025": 232,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-tin-se1",
+     "titulo": "Modernização Normativa",
+     "relatorio_2024": null,
+     "relatorio_2025": "Revisão da PoSIC com apoio técnico da RNP; Alinhamento de controles ao padrão federal (PPSI 2.0 e Gov.br)",
+     "dica": "Texto lido de dentro da figura."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-tin-se2",
+     "titulo": "Capacidade de Resposta",
+     "relatorio_2024": null,
+     "relatorio_2025": "Formalização da ETIR (Equipe de Prevenção, Tratamento e Resposta); Fluxos de criticidade e relatórios gerenciais estruturados"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-tin-se3",
+     "titulo": "Monitoramento Contínuo",
+     "relatorio_2024": null,
+     "relatorio_2025": "Implementação do SOC RNP (Nível 2); Integração SIEM para correlação de logs e detecção anômala"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-tin-se4",
+     "titulo": "Execução de Controles",
+     "relatorio_2024": null,
+     "relatorio_2025": "Autenticação Multifator (MFA) e princípio do menor privilégio; Criptografia de bases sensíveis e adequação LGPD"
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "GESTÃO DE TIC – Principais desafios e ações futuras",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-tin-fig233",
+     "titulo": "Figura dos desafios e ações futuras de TIC",
+     "arquivo_2025": "imagens/tin-fig233.jpg",
+     "pagina_2025": 233,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-tin-df1",
+     "titulo": "Expansão Institucional",
+     "relatorio_2024": null,
+     "relatorio_2025": "Arquitetura tecnológica e conectividade para os novos campi.",
+     "dica": "Texto lido de dentro da figura."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-tin-df2",
+     "titulo": "Descentralização Multicampi",
+     "relatorio_2024": null,
+     "relatorio_2025": "Padronização de processos operacionais entre Diretoria e campi."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-tin-df3",
+     "titulo": "Integração de Sistemas",
+     "relatorio_2024": null,
+     "relatorio_2025": "Sincronização automatizada de dados entre Moodle e SUAP."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-tin-df4",
+     "titulo": "Resiliência e Segurança",
+     "relatorio_2024": null,
+     "relatorio_2025": "Expansão de virtualização e integração total ETIR + SOC RNP."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-tin-df5",
+     "titulo": "Governança de Dados",
+     "relatorio_2024": null,
+     "relatorio_2025": "Implantação de plataformas de Business Intelligence (BI) para decisões estratégicas."
+    }
+   ]
+  }
+ ]
+}

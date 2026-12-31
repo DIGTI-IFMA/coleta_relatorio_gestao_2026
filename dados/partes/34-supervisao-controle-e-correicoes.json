@@ -1,0 +1,408 @@
+{
+ "id": "cor",
+ "item_do_sumario": "p-correicao",
+ "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+ "titulo": "Supervisão, controle e correições",
+ "paginas_relatorio_2025": "236–238",
+ "alinea_do_sumario": "f",
+ "setor": {
+  "responde": "Corregedoria",
+  "validam": []
+ },
+ "descricao": "Traz as páginas 236 a 238 do Relatório 2025, na mesma ordem.",
+ "topicos": [
+  {
+   "titulo_do_slide": "SUPERVISÃO, CONTROLE E DE CORREIÇÕES – Apresentação",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-cor-fig236",
+     "titulo": "Figura da apresentação da Corregedoria",
+     "arquivo_2025": "imagens/cor-fig236.jpg",
+     "pagina_2025": 236,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cor-ap1",
+     "titulo": "Posição na estrutura",
+     "relatorio_2024": null,
+     "relatorio_2025": "Reitoria; Corregedoria: órgão de assessoramento direto. Missão: prevenir, orientar e apurar irregularidades na esfera administrativa."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cor-ap2",
+     "titulo": "Texto",
+     "relatorio_2024": null,
+     "relatorio_2025": "Conforme o Regimento Geral do Instituto Federal do Maranhão, a Corregedoria Institucional é órgão de assessoramento da Reitoria responsável por prevenir, orientar e apurar irregularidades praticadas por agentes públicos na esfera administrativa, exercendo funções de supervisão, coordenação e execução das atividades correcionais."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "SUPERVISÃO, CONTROLE E DE CORREIÇÕES – Principais resultados",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-cor-fig236b",
+     "titulo": "Figura dos pilares da Corregedoria",
+     "arquivo_2025": "imagens/cor-fig236b.jpg",
+     "pagina_2025": 236,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cor-pr1",
+     "titulo": "Texto",
+     "relatorio_2024": null,
+     "relatorio_2025": "Além da condução dos Processos Administrativos Disciplinares (PADs), a Corregedoria do IFMA desempenhou, no exercício de 2025, diversas atividades estratégicas, preventivas e de articulação institucional, conforme detalhado a seguir.",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cor-pl1",
+     "titulo": "Pilar Educativo",
+     "relatorio_2024": null,
+     "relatorio_2025": "Curso Prevenção e Enfrentamento ao Assédio Moral formando 244 servidores"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cor-pl2",
+     "titulo": "Pilar de Integração",
+     "relatorio_2024": null,
+     "relatorio_2025": "Atuação coordenada com: Polícia Federal, MPF, CGU e MEC."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cor-pl3",
+     "titulo": "Pilar de Sistemas",
+     "relatorio_2024": null,
+     "relatorio_2025": "Alimentação e monitoramento obrigatório via e-PAD, CGU-PAD, Fala.BR e CEAF."
+    },
+    {
+     "tipo": "figura",
+     "id": "n-cor-fig237",
+     "titulo": "Figura dos principais resultados da Corregedoria",
+     "arquivo_2025": "imagens/cor-fig237.jpg",
+     "pagina_2025": 237,
+     "opcional": true
+    },
+    {
+     "tipo": "tabela",
+     "id": "corres",
+     "titulo": "SUPERVISÃO, CONTROLE E DE CORREIÇÕES – Principais resultados",
+     "unidade": null,
+     "fonte": "Corregedoria Institucional",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "PAD aguardando julgamento",
+       "valores": {
+        "2024": null,
+        "2025": 1
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "PADs julgados para aplicação de penalidade",
+       "valores": {
+        "2024": null,
+        "2025": 2
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "PADs julgados com perda de objeto",
+       "valores": {
+        "2024": null,
+        "2025": 2
+       }
+      },
+      {
+       "id": "k4",
+       "nome": "Juízos de Admissibilidade",
+       "valores": {
+        "2024": null,
+        "2025": 16
+       }
+      },
+      {
+       "id": "k5",
+       "nome": "Despachos processuais tratados",
+       "valores": {
+        "2024": null,
+        "2025": 374
+       }
+      },
+      {
+       "id": "k6",
+       "nome": "Declarações de Nada Consta",
+       "valores": {
+        "2024": null,
+        "2025": 572
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true,
+      "coluna_2024_fechada_ate_abrir": true
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gcorres",
+     "titulo": "Principais resultados da Corregedoria",
+     "tabela": "corres",
+     "forma": "barras",
+     "unidade": null,
+     "eixo": [
+      "PAD aguardando julgamento",
+      "PADs julgados para aplicação de penalidade",
+      "PADs julgados com perda de objeto",
+      "Juízos de Admissibilidade",
+      "Despachos processuais tratados",
+      "Declarações de Nada Consta"
+     ],
+     "series": [
+      {
+       "nome": "2025",
+       "valores": [
+        1,
+        2,
+        2,
+        16,
+        374,
+        572
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gcorres",
+      "t": "corres",
+      "cat": 1,
+      "n": "Principais resultados da Corregedoria",
+      "d": 1,
+      "dc": 0,
+      "lab": 3,
+      "k": "h"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "corpen",
+     "titulo": "Penalidades aplicadas",
+     "referencia_no_relatorio": "SUPERVISÃO, CONTROLE E DE CORREIÇÕES – Principais resultados",
+     "unidade": "%",
+     "fonte": "Corregedoria Institucional",
+     "titulo_da_primeira_coluna": "Penalidade",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Demissão por Inassiduidade Habitual",
+       "valores": {
+        "2024": null,
+        "2025": 50
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Demissão por Transgressão ao Art. 117 (IX a XVI)",
+       "valores": {
+        "2024": null,
+        "2025": 50
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true,
+      "deve_somar_100": true,
+      "sem_coluna_de_variacao": true,
+      "coluna_2024_fechada_ate_abrir": true
+     },
+     "nota": "Em 2026, use Acrescentar linha se houver outra penalidade."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gcorpen",
+     "titulo": "Penalidades aplicadas",
+     "tabela": "corpen",
+     "forma": "rosca",
+     "unidade": "em %",
+     "eixo": [
+      "Demissão por Inassiduidade Habitual",
+      "Demissão por Transgressão ao Art. 117 (IX a XVI)"
+     ],
+     "series": [
+      {
+       "nome": "2025",
+       "valores": [
+        50,
+        50
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gcorpen",
+      "t": "corpen",
+      "cat": 1,
+      "n": "Penalidades aplicadas",
+      "un": "em %",
+      "d": 1,
+      "dc": 1,
+      "lab": 3,
+      "k": "d"
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cor-pn1",
+     "titulo": "PADs de Acumulação Ilegal",
+     "relatorio_2024": null,
+     "relatorio_2025": "03 (2 resolvidos com Termo de Opção, 1 demissão)",
+     "dica": "Informe só números, sem nomes nem dados que identifiquem pessoas."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cor-pn2",
+     "titulo": "PAD de Insubordinação Grave",
+     "relatorio_2024": null,
+     "relatorio_2025": "01 (ameaças no Campus Bacabal)",
+     "dica": "Avalie se a unidade deve aparecer: com um único caso, a pessoa pode ser identificada."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "SUPERVISÃO, CONTROLE E DE CORREIÇÕES – Apuração rigorosa de condutas de Assédio Sexual",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-cor-fig238",
+     "titulo": "Figura da apuração de casos de assédio",
+     "arquivo_2025": "imagens/cor-fig238.jpg",
+     "pagina_2025": 238,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cor-as1",
+     "titulo": "Denúncias do ano",
+     "relatorio_2024": null,
+     "relatorio_2025": "No exercício de 2025, foram registradas 03 (três) denúncias contendo indícios de prática de assédio sexual no IFMA. Considerando a gravidade e a robustez probatória que, em regra, caracterizam esse tipo de ocorrência, os casos encontram-se em tramitação para análise técnica e adoção das providências cabíveis, não tendo sido instaurados, até o encerramento do exercício, os possíveis Processos Administrativos Disciplinares (PAD).",
+     "dica": "Informe só números e situação, sem nomes nem dados que identifiquem vítimas ou acusados."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cor-as2",
+     "titulo": "Processos de anos anteriores",
+     "relatorio_2024": null,
+     "relatorio_2025": "Registra-se, ainda, que a Comissão Processante responsável por Processo Administrativo Disciplinar instaurado em 2024 para apuração de assédio sexual concluiu seus trabalhos com a emissão de relatório final em dezembro de 2025. Após apreciação pela autoridade competente, a decisão resultou na aplicação da penalidade",
+     "dica": "O texto de 2025 terminou em “aplicação da penalidade”, sem dizer qual. Informe só números e situação, sem nomes nem dados que identifiquem vítimas ou acusados."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cor-as3",
+     "titulo": "Proteção Integral",
+     "relatorio_2024": null,
+     "relatorio_2025": "03 novas denúncias recebidas via Fala.BR em 2025. Status: em rigorosa análise preliminar. Protocolo: atuação articulada com Ouvidoria, Comissão de Ética e Procuradoria para garantir o sigilo e a proteção de denunciantes/vítimas (especialmente discentes).",
+     "dica": "Informe só números e situação, sem nomes nem dados que identifiquem vítimas ou acusados."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cor-as4",
+     "titulo": "Rigor Apuratório",
+     "relatorio_2024": null,
+     "relatorio_2025": "Conclusão de PAD instaurado em 2024. Resultado final: relatório concluído em dez/2025 culminando na efetivação da demissão do servidor acusado no início de 2026.",
+     "dica": "Informe só números e situação, sem nomes nem dados que identifiquem vítimas ou acusados."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "SUPERVISÃO, CONTROLE E DE CORREIÇÕES – Síntese executiva e caminho para 2027",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-cor-fig239",
+     "titulo": "Figura do caminho da Corregedoria",
+     "arquivo_2025": "imagens/cor-fig239.jpg",
+     "pagina_2025": 239,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cor-si1",
+     "titulo": "Certificação",
+     "relatorio_2024": null,
+     "relatorio_2025": "A Corregedoria foi certificada pela Ouvidoria Institucional em 2025 pela excelência em transparência e colaboração no acesso à informação",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cor-sc1",
+     "titulo": "Caminho 1",
+     "relatorio_2024": null,
+     "relatorio_2025": "Formalização Normativa"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cor-sc2",
+     "titulo": "Caminho 2",
+     "relatorio_2024": null,
+     "relatorio_2025": "Estruturação de pessoas"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-cor-sc3",
+     "titulo": "Caminho 3",
+     "relatorio_2024": null,
+     "relatorio_2025": "Readequação Física"
+    }
+   ]
+  }
+ ]
+}

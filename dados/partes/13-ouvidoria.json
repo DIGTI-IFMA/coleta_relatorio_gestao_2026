@@ -1,0 +1,4223 @@
+{
+ "id": "c1v",
+ "item_do_sumario": "p-ouvidoria",
+ "capitulo": "Capítulo 1. Visão geral da organização e ambiente externo",
+ "titulo": "Ouvidoria",
+ "paginas_relatorio_2025": "26–36",
+ "alinea_do_sumario": "g; Cap. 3, d.10",
+ "setor": {
+  "responde": "Ouvidoria",
+  "validam": [
+   "PROPLADI"
+  ],
+  "a_confirmar": "A alínea g é da PROPLADI, mas os dados são da Ouvidoria."
+ },
+ "descricao": "Traz as páginas 26 a 36 do Relatório 2025 (Relação com o ambiente externo), na mesma ordem. Cada gráfico virou uma tabela com o histórico e 2026, e o gráfico é desenhado a partir dela.",
+ "topicos": [
+  {
+   "titulo_do_slide": "OUVIDORIA IFMA",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-c1v-fig1",
+     "titulo": "Figura dos canais de atendimento da Ouvidoria",
+     "arquivo_2025": "imagens/c1v-fig1.jpg",
+     "pagina_2025": 26,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1v-fala",
+     "titulo": "Plataforma Fala.BR",
+     "relatorio_2024": "www.sistema.ouvidorias.gov.br",
+     "relatorio_2025": "Acesse o portal oficial em falabr.cgu.gov.br para registros e acompanhamento."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1v-email",
+     "titulo": "E-mail e telefone",
+     "relatorio_2024": "(98) 98421-1007",
+     "relatorio_2025": "ouvidoria@ifma.edu.br e (98) 98421-1007"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1v-pres",
+     "titulo": "Localização física",
+     "relatorio_2024": "Av. Colares Moreira, nº 447, Renascença – São Luís – MA (Bloco A Superior), CEP 65075-441",
+     "relatorio_2025": "Av. Colares Moreira, nº 447, Renascença, São Luís – MA"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1v-blocoa",
+     "titulo": "Bloco A Superior",
+     "relatorio_2024": null,
+     "relatorio_2025": "Local específico para atendimento presencial e envio de correspondências (CEP 65075-441)."
+    },
+    {
+     "tipo": "tabela",
+     "id": "c1vpan",
+     "titulo": "Painel de manifestações",
+     "referencia_no_relatorio": "Manifestações da Ouvidoria",
+     "unidade": "unidades indicadas em cada linha",
+     "fonte": "Painel Resolveu (CGU)",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "ktot",
+       "nome": "Total de manifestações",
+       "valores": {
+        "2024": 501,
+        "2025": 534
+       }
+      },
+      {
+       "id": "ktrat",
+       "nome": "Em tratamento",
+       "valores": {
+        "2024": 0,
+        "2025": 0
+       }
+      },
+      {
+       "id": "kresp",
+       "nome": "Respondidas",
+       "valores": {
+        "2024": 438,
+        "2025": 445
+       }
+      },
+      {
+       "id": "kprazo",
+       "nome": "Respondidas dentro do prazo (%)",
+       "valores": {
+        "2024": 100,
+        "2025": 100
+       }
+      },
+      {
+       "id": "ktempo",
+       "nome": "Tempo médio de resposta (dias)",
+       "valores": {
+        "2024": 15.73,
+        "2025": 16.8
+       }
+      },
+      {
+       "id": "karq",
+       "nome": "Arquivadas",
+       "valores": {
+        "2024": 63,
+        "2025": 89
+       }
+      },
+      {
+       "id": "kenc",
+       "nome": "Encaminhadas para outros órgãos",
+       "valores": {
+        "2024": 2,
+        "2025": 4
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "sem_aviso_de_variacao": true
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1v-den",
+     "titulo": "Denúncia",
+     "relatorio_2024": "Assédio moral; Irregularidades de servidores; Conduta ética",
+     "relatorio_2025": "Conduta ética e irregular de servidores; Conduta Docente; Concursos e processos seletivos"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1v-sol",
+     "titulo": "Solicitação de providências",
+     "relatorio_2024": "Acesso à informação; Outros administração; Ouvidoria interna",
+     "relatorio_2025": "Concursos e processos seletivos; Informações processuais; Outros em Saúde"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1v-recl",
+     "titulo": "Reclamação",
+     "relatorio_2024": "Outros em administração; Atendimento; Outros em educação",
+     "relatorio_2025": "Meio ambiente; Informações processuais; Concursos e processos seletivos"
+    },
+    {
+     "tipo": "tabela",
+     "id": "c1vresp",
+     "titulo": "Manifestações respondidas",
+     "referencia_no_relatorio": "Manifestações da Ouvidoria",
+     "unidade": null,
+     "fonte": "Ouvidoria do IFMA",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kresp",
+       "nome": "Manifestações respondidas",
+       "valores": {
+        "2023": 322,
+        "2024": 438,
+        "2025": 445
+       },
+       "calculo": {
+        "regra": "soma_de_outras_tabelas",
+        "origens": [
+         {
+          "tabela": "c1vpan",
+          "linha": "kresp",
+          "multiplicador": 1
+         }
+        ],
+        "digitavel": true
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "não"
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gresp",
+     "titulo": "Manifestações respondidas",
+     "tabela": "c1vresp",
+     "forma": "barras",
+     "unidade": null,
+     "eixo": [
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Respondidas",
+       "valores": [
+        322,
+        438,
+        445,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gresp",
+      "t": "c1vresp",
+      "n": "Manifestações respondidas",
+      "d": 1,
+      "dc": 0,
+      "lab": 1,
+      "s": [
+       [
+        "kresp",
+        "Respondidas"
+       ]
+      ],
+      "k": "h"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "c1varq",
+     "titulo": "Manifestações arquivadas",
+     "referencia_no_relatorio": "Manifestações da Ouvidoria",
+     "unidade": null,
+     "fonte": "Ouvidoria do IFMA",
+     "titulo_da_primeira_coluna": "Motivo",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kclar",
+       "nome": "Falta de clareza/insuficiência de dados",
+       "valores": {
+        "2024": 55,
+        "2025": 73
+       }
+      },
+      {
+       "id": "kdup",
+       "nome": "Duplicidade de manifestação",
+       "valores": {
+        "2024": 6,
+        "2025": 6
+       }
+      },
+      {
+       "id": "kcomp",
+       "nome": "Ausência de competência",
+       "valores": {
+        "2024": null,
+        "2025": 6
+       }
+      },
+      {
+       "id": "kobj",
+       "nome": "Perda de objeto",
+       "valores": {
+        "2024": 2,
+        "2025": 4
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": 63,
+       "2025": 89
+      }
+     },
+     "regras": {
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true,
+      "mostra_participacao_percentual": true
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gc1varq",
+     "titulo": "Manifestações arquivadas",
+     "tabela": "c1varq",
+     "forma": "barras",
+     "unidade": null,
+     "eixo": [
+      "Falta de clareza/insuficiência de dados",
+      "Duplicidade de manifestação",
+      "Ausência de competência",
+      "Perda de objeto"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        55,
+        6,
+        null,
+        2
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        73,
+        6,
+        6,
+        4
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gc1varq",
+      "t": "c1varq",
+      "cat": 1,
+      "n": "Manifestações arquivadas",
+      "d": 1,
+      "dc": 0,
+      "lab": 3,
+      "k": "h"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "c1vuni",
+     "titulo": "Detalhamento das manifestações tratadas junto às Unidades do IFMA",
+     "referencia_no_relatorio": "Manifestações da Ouvidoria",
+     "unidade": null,
+     "fonte": "Ouvidoria do IFMA",
+     "titulo_da_primeira_coluna": "Unidade",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kreitoria",
+       "nome": "Reitoria",
+       "valores": {
+        "2024": 355,
+        "2025": 367
+       }
+      },
+      {
+       "id": "kacailandia",
+       "nome": "Açailândia",
+       "valores": {
+        "2024": 8,
+        "2025": 13
+       }
+      },
+      {
+       "id": "kalcantara",
+       "nome": "Alcântara",
+       "valores": {
+        "2024": 6,
+        "2025": 2
+       }
+      },
+      {
+       "id": "karaioses",
+       "nome": "Araioses",
+       "valores": {
+        "2024": 1,
+        "2025": 1
+       }
+      },
+      {
+       "id": "kcarolina",
+       "nome": "Carolina",
+       "valores": {
+        "2024": 3,
+        "2025": 1
+       }
+      },
+      {
+       "id": "kcoelhoneto",
+       "nome": "Coelho Neto",
+       "valores": {
+        "2024": null,
+        "2025": 3
+       }
+      },
+      {
+       "id": "kbacabal",
+       "nome": "Bacabal",
+       "valores": {
+        "2024": 4,
+        "2025": 4
+       }
+      },
+      {
+       "id": "kbarradocorda",
+       "nome": "Barra do Corda",
+       "valores": {
+        "2024": 19,
+        "2025": 8
+       }
+      },
+      {
+       "id": "kbarreirinhas",
+       "nome": "Barreirinhas",
+       "valores": {
+        "2024": 3,
+        "2025": 7
+       }
+      },
+      {
+       "id": "kburiticupu",
+       "nome": "Buriticupu",
+       "valores": {
+        "2024": 32,
+        "2025": 19
+       }
+      },
+      {
+       "id": "kcaxias",
+       "nome": "Caxias",
+       "valores": {
+        "2024": 10,
+        "2025": 10
+       }
+      },
+      {
+       "id": "kcodo",
+       "nome": "Codó",
+       "valores": {
+        "2024": 6,
+        "2025": 8
+       }
+      },
+      {
+       "id": "kgrajau",
+       "nome": "Grajaú",
+       "valores": {
+        "2024": 13,
+        "2025": 10
+       }
+      },
+      {
+       "id": "kimperatriz",
+       "nome": "Imperatriz",
+       "valores": {
+        "2024": 20,
+        "2025": 10
+       }
+      },
+      {
+       "id": "kitapecurumirim",
+       "nome": "Itapecuru Mirim",
+       "valores": {
+        "2024": 20,
+        "2025": 1
+       }
+      },
+      {
+       "id": "kpedreiras",
+       "nome": "Pedreiras",
+       "valores": {
+        "2024": 4,
+        "2025": 7
+       }
+      },
+      {
+       "id": "kpinheiro",
+       "nome": "Pinheiro",
+       "valores": {
+        "2024": 3,
+        "2025": 15
+       }
+      },
+      {
+       "id": "kportofranco",
+       "nome": "Porto Franco",
+       "valores": {
+        "2024": null,
+        "2025": 2
+       }
+      },
+      {
+       "id": "kpresidentedutra",
+       "nome": "Presidente Dutra",
+       "valores": {
+        "2024": 1,
+        "2025": 1
+       }
+      },
+      {
+       "id": "krosario",
+       "nome": "Rosário",
+       "valores": {
+        "2024": 2,
+        "2025": null
+       }
+      },
+      {
+       "id": "ksantaines",
+       "nome": "Santa Inês",
+       "valores": {
+        "2024": 14,
+        "2025": 10
+       }
+      },
+      {
+       "id": "ksaojoaodospatos",
+       "nome": "São João dos Patos",
+       "valores": {
+        "2024": 13,
+        "2025": 15
+       }
+      },
+      {
+       "id": "ksaojosederibamar",
+       "nome": "São José de Ribamar",
+       "valores": {
+        "2024": 5,
+        "2025": 6
+       }
+      },
+      {
+       "id": "ksaoluismaracana",
+       "nome": "São Luís – Maracanã",
+       "valores": {
+        "2024": null,
+        "2025": 7
+       }
+      },
+      {
+       "id": "ksaoluiscentrohistorico",
+       "nome": "São Luís – Centro Histórico",
+       "valores": {
+        "2024": 6,
+        "2025": 11
+       }
+      },
+      {
+       "id": "ksaoluismontecastelo",
+       "nome": "São Luís – Monte Castelo",
+       "valores": {
+        "2024": 26,
+        "2025": 44
+       }
+      },
+      {
+       "id": "ksaoraimundodasmangabeiras",
+       "nome": "São Raimundo das Mangabeiras",
+       "valores": {
+        "2024": 8,
+        "2025": 2
+       }
+      },
+      {
+       "id": "ktimon",
+       "nome": "Timon",
+       "valores": {
+        "2024": 6,
+        "2025": 5
+       }
+      },
+      {
+       "id": "kviana",
+       "nome": "Viana",
+       "valores": {
+        "2024": 4,
+        "2025": null
+       }
+      },
+      {
+       "id": "kzedoca",
+       "nome": "Zé Doca",
+       "valores": {
+        "2024": 6,
+        "2025": 12
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": 598,
+       "2025": 601
+      }
+     },
+     "regras": {
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true,
+      "mostra_participacao_percentual": true
+     },
+     "conferir_no_relatorio_2025": "A soma das unidades é 601 em 2025 e 598 em 2024, acima das manifestações respondidas (445 e 438). Uma manifestação pode ter passado por mais de uma unidade: confirme."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gc1vuni",
+     "titulo": "Detalhamento das manifestações tratadas junto às unidades do IFMA",
+     "tabela": "c1vuni",
+     "forma": "colunas",
+     "unidade": null,
+     "eixo": [
+      "Reitoria",
+      "Açailândia",
+      "Alcântara",
+      "Araioses",
+      "Carolina",
+      "Coelho Neto",
+      "Bacabal",
+      "Barra do Corda",
+      "Barreirinhas",
+      "Buriticupu",
+      "Caxias",
+      "Codó",
+      "Grajaú",
+      "Imperatriz",
+      "Itapecuru Mirim",
+      "Pedreiras",
+      "Pinheiro",
+      "Porto Franco",
+      "Presidente Dutra",
+      "Rosário",
+      "Santa Inês",
+      "São João dos Patos",
+      "São José de Ribamar",
+      "São Luís – Maracanã",
+      "São Luís – Centro Histórico",
+      "São Luís – Monte Castelo",
+      "São Raimundo das Mangabeiras",
+      "Timon",
+      "Viana",
+      "Zé Doca"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        355,
+        8,
+        6,
+        1,
+        3,
+        null,
+        4,
+        19,
+        3,
+        32,
+        10,
+        6,
+        13,
+        20,
+        20,
+        4,
+        3,
+        null,
+        1,
+        2,
+        14,
+        13,
+        5,
+        null,
+        6,
+        26,
+        8,
+        6,
+        4,
+        6
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        367,
+        13,
+        2,
+        1,
+        1,
+        3,
+        4,
+        8,
+        7,
+        19,
+        10,
+        8,
+        10,
+        10,
+        1,
+        7,
+        15,
+        2,
+        1,
+        null,
+        10,
+        15,
+        6,
+        7,
+        11,
+        44,
+        2,
+        5,
+        null,
+        12
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gc1vuni",
+      "t": "c1vuni",
+      "cat": 1,
+      "n": "Detalhamento das manifestações tratadas junto às unidades do IFMA",
+      "d": 1,
+      "dc": 0,
+      "lab": 3,
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "c1vres",
+     "titulo": "Percentual de resolutividade indicada pela Ouvidoria do IFMA",
+     "referencia_no_relatorio": "Manifestações da Ouvidoria",
+     "unidade": "%",
+     "fonte": "Ouvidoria do IFMA",
+     "titulo_da_primeira_coluna": "Resolvida?",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "ksim",
+       "nome": "Sim",
+       "valores": {
+        "2024": 91.86,
+        "2025": 76.48
+       }
+      },
+      {
+       "id": "knao",
+       "nome": "Não",
+       "valores": {
+        "2024": 8.14,
+        "2025": 23.52
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "não",
+      "deve_somar_100": true,
+      "sem_coluna_de_variacao": true
+     },
+     "nota": "Considera as manifestações com resposta conclusiva pela Ouvidoria."
+    },
+    {
+     "tipo": "tabela",
+     "id": "c1vtipo",
+     "titulo": "Manifestação por Tipo",
+     "referencia_no_relatorio": "Manifestações da Ouvidoria",
+     "unidade": null,
+     "fonte": "Ouvidoria do IFMA",
+     "titulo_da_primeira_coluna": "Tipo",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kcom",
+       "nome": "Comunicação",
+       "valores": {
+        "2023": 86,
+        "2024": 86,
+        "2025": 0
+       }
+      },
+      {
+       "id": "kden",
+       "nome": "Denúncia",
+       "valores": {
+        "2023": 47,
+        "2024": 47,
+        "2025": 193
+       }
+      },
+      {
+       "id": "kelo",
+       "nome": "Elogio",
+       "valores": {
+        "2023": 1,
+        "2024": 1,
+        "2025": 0
+       }
+      },
+      {
+       "id": "krec",
+       "nome": "Reclamação",
+       "valores": {
+        "2023": 103,
+        "2024": 103,
+        "2025": 117
+       }
+      },
+      {
+       "id": "ksol",
+       "nome": "Solicitação",
+       "valores": {
+        "2023": 80,
+        "2024": 80,
+        "2025": 125
+       }
+      },
+      {
+       "id": "ksug",
+       "nome": "Sugestão",
+       "valores": {
+        "2023": 5,
+        "2024": 5,
+        "2025": 3
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2023": 322,
+       "2024": 322,
+       "2025": 438
+      }
+     },
+     "regras": {
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true,
+      "mostra_participacao_percentual": true
+     },
+     "conferir_no_relatorio_2025": "A coluna 2025 tem os mesmos números que o Relatório 2024 traz para 2024 (soma 438), e a coluna 2024 repete a de 2023 (soma 322). Os tipos de 2025 deveriam somar 445. Informe os números corretos de 2024 e 2025 em “Fonte e data da consulta”."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gc1vtipo",
+     "titulo": "Manifestação por tipo",
+     "tabela": "c1vtipo",
+     "forma": "colunas",
+     "unidade": null,
+     "eixo": [
+      "Comunicação",
+      "Denúncia",
+      "Elogio",
+      "Reclamação",
+      "Solicitação",
+      "Sugestão"
+     ],
+     "series": [
+      {
+       "nome": "2023",
+       "valores": [
+        86,
+        47,
+        1,
+        103,
+        80,
+        5
+       ]
+      },
+      {
+       "nome": "2024",
+       "valores": [
+        86,
+        47,
+        1,
+        103,
+        80,
+        5
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        0,
+        193,
+        0,
+        117,
+        125,
+        3
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gc1vtipo",
+      "t": "c1vtipo",
+      "cat": 1,
+      "n": "Manifestação por tipo",
+      "d": 1,
+      "dc": 0,
+      "lab": 3,
+      "k": "c",
+      "ay": 1
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "c1vfx",
+     "titulo": "Faixa Etária dos Manifestantes",
+     "referencia_no_relatorio": "Perfil dos manifestantes",
+     "unidade": "%",
+     "fonte": "Ouvidoria do IFMA",
+     "titulo_da_primeira_coluna": "Faixa etária",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k0",
+       "nome": "0 a 19 anos",
+       "valores": {
+        "2024": null,
+        "2025": 1.64
+       }
+      },
+      {
+       "id": "k20",
+       "nome": "20 a 39 anos",
+       "valores": {
+        "2024": null,
+        "2025": 29.51
+       }
+      },
+      {
+       "id": "k40",
+       "nome": "40 a 59 anos",
+       "valores": {
+        "2024": null,
+        "2025": 62.3
+       }
+      },
+      {
+       "id": "k60",
+       "nome": "60 a 79 anos",
+       "valores": {
+        "2024": null,
+        "2025": 6.56
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "deve_somar_100": true,
+      "sem_coluna_de_variacao": true,
+      "coluna_2024_fechada_ate_abrir": true
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gc1vfx",
+     "titulo": "Faixa etária dos manifestantes",
+     "tabela": "c1vfx",
+     "forma": "rosca",
+     "unidade": "em %",
+     "eixo": [
+      "0 a 19 anos",
+      "20 a 39 anos",
+      "40 a 59 anos",
+      "60 a 79 anos"
+     ],
+     "series": [
+      {
+       "nome": "2025",
+       "valores": [
+        1.64,
+        29.51,
+        62.3,
+        6.56
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gc1vfx",
+      "t": "c1vfx",
+      "cat": 1,
+      "n": "Faixa etária dos manifestantes",
+      "un": "em %",
+      "d": 1,
+      "dc": 1,
+      "lab": 3,
+      "k": "d"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "c1vgen",
+     "titulo": "Gênero dos Manifestantes",
+     "referencia_no_relatorio": "Perfil dos manifestantes",
+     "unidade": "%",
+     "fonte": "Ouvidoria do IFMA",
+     "titulo_da_primeira_coluna": "Gênero",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kf",
+       "nome": "Feminino",
+       "valores": {
+        "2024": 13.1,
+        "2025": 42
+       }
+      },
+      {
+       "id": "km",
+       "nome": "Masculino",
+       "valores": {
+        "2024": 15.8,
+        "2025": 58
+       }
+      },
+      {
+       "id": "kn",
+       "nome": "Não informado",
+       "valores": {
+        "2024": 71.1,
+        "2025": null
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true,
+      "deve_somar_100": true,
+      "sem_coluna_de_variacao": true
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gc1vgen",
+     "titulo": "Gênero dos manifestantes",
+     "tabela": "c1vgen",
+     "forma": "rosca",
+     "unidade": "em %",
+     "eixo": [
+      "Feminino",
+      "Masculino",
+      "Não informado"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        13.1,
+        15.8,
+        71.1
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        42,
+        58,
+        null
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gc1vgen",
+      "t": "c1vgen",
+      "cat": 1,
+      "n": "Gênero dos manifestantes",
+      "un": "em %",
+      "d": 1,
+      "dc": 1,
+      "lab": 3,
+      "k": "d"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "c1vcor",
+     "titulo": "Cor e raça dos Manifestantes",
+     "referencia_no_relatorio": "Perfil dos manifestantes",
+     "unidade": "%",
+     "fonte": "Ouvidoria do IFMA",
+     "titulo_da_primeira_coluna": "Cor ou raça",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kpar",
+       "nome": "Parda",
+       "valores": {
+        "2024": 12.61,
+        "2025": 41.86
+       }
+      },
+      {
+       "id": "kbra",
+       "nome": "Branca",
+       "valores": {
+        "2024": 3.6,
+        "2025": 37.21
+       }
+      },
+      {
+       "id": "kpre",
+       "nome": "Preta",
+       "valores": {
+        "2024": 4.5,
+        "2025": 18.6
+       }
+      },
+      {
+       "id": "kama",
+       "nome": "Amarela",
+       "valores": {
+        "2024": 0.45,
+        "2025": 2.33
+       }
+      },
+      {
+       "id": "kn",
+       "nome": "Não informado",
+       "valores": {
+        "2024": 78.84,
+        "2025": null
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true,
+      "deve_somar_100": true,
+      "sem_coluna_de_variacao": true
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gc1vcor",
+     "titulo": "Cor e raça dos manifestantes",
+     "tabela": "c1vcor",
+     "forma": "rosca",
+     "unidade": "em %",
+     "eixo": [
+      "Parda",
+      "Branca",
+      "Preta",
+      "Amarela",
+      "Não informado"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        12.61,
+        3.6,
+        4.5,
+        0.45,
+        78.84
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        41.86,
+        37.21,
+        18.6,
+        2.33,
+        null
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gc1vcor",
+      "t": "c1vcor",
+      "cat": 1,
+      "n": "Cor e raça dos manifestantes",
+      "un": "em %",
+      "d": 1,
+      "dc": 1,
+      "lab": 3,
+      "k": "d"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "c1vloc",
+     "titulo": "Localização dos Manifestantes",
+     "referencia_no_relatorio": "Perfil dos manifestantes",
+     "unidade": "%",
+     "fonte": "Ouvidoria do IFMA",
+     "titulo_da_primeira_coluna": "Localização",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kma",
+       "nome": "Maranhão",
+       "valores": {
+        "2024": 19.81,
+        "2025": 57.14
+       }
+      },
+      {
+       "id": "kout",
+       "nome": "Outros estados",
+       "valores": {
+        "2024": 7.67,
+        "2025": 42.86
+       }
+      },
+      {
+       "id": "kn",
+       "nome": "Não informaram",
+       "valores": {
+        "2024": 72.52,
+        "2025": null
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true,
+      "deve_somar_100": true,
+      "sem_coluna_de_variacao": true
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gc1vloc",
+     "titulo": "Localização dos manifestantes",
+     "tabela": "c1vloc",
+     "forma": "colunas",
+     "unidade": "em %",
+     "eixo": [
+      "Maranhão",
+      "Outros estados",
+      "Não informaram"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        19.81,
+        7.67,
+        72.52
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        57.14,
+        42.86,
+        null
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gc1vloc",
+      "t": "c1vloc",
+      "cat": 1,
+      "n": "Localização dos manifestantes",
+      "un": "em %",
+      "d": 1,
+      "dc": 1,
+      "lab": 3,
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "c1vlai",
+     "titulo": "Pedido de Acesso a Informação – Lei 12.527/2011",
+     "referencia_no_relatorio": "Pedidos de acesso à informação (Lei 12.527/2011)",
+     "unidade": "unidades indicadas em cada linha",
+     "fonte": "Painel LAI (CGU)",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "krec",
+       "nome": "Pedidos recebidos",
+       "valores": {
+        "2024": 150,
+        "2025": 176
+       }
+      },
+      {
+       "id": "kresp",
+       "nome": "Pedidos respondidos (%)",
+       "valores": {
+        "2024": 100,
+        "2025": 100
+       }
+      },
+      {
+       "id": "ktempo",
+       "nome": "Tempo médio de resposta (dias)",
+       "valores": {
+        "2024": 14.99,
+        "2025": 12.8
+       }
+      },
+      {
+       "id": "ksol",
+       "nome": "Solicitantes",
+       "valores": {
+        "2024": null,
+        "2025": 140
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "sem_aviso_de_variacao": true
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "c1vass",
+     "titulo": "Assuntos mais demandados",
+     "referencia_no_relatorio": "Pedidos de acesso à informação (Lei 12.527/2011)",
+     "unidade": "%",
+     "fonte": "Painel LAI (CGU)",
+     "titulo_da_primeira_coluna": "Assunto",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kcon",
+       "nome": "Concursos e processos seletivos",
+       "valores": {
+        "2024": null,
+        "2025": 21.01
+       }
+      },
+      {
+       "id": "kges",
+       "nome": "Gestão de pessoas",
+       "valores": {
+        "2024": null,
+        "2025": 13.77
+       }
+      },
+      {
+       "id": "kinf",
+       "nome": "Informações processuais",
+       "valores": {
+        "2024": null,
+        "2025": 7.97
+       }
+      },
+      {
+       "id": "kest",
+       "nome": "Estudos e pesquisas",
+       "valores": {
+        "2024": null,
+        "2025": 5.8
+       }
+      },
+      {
+       "id": "kept",
+       "nome": "Educação profissional e tecnológica",
+       "valores": {
+        "2024": null,
+        "2025": 5.07
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "sem_coluna_de_variacao": true,
+      "coluna_2024_fechada_ate_abrir": true
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gc1vass",
+     "titulo": "Assuntos mais demandados",
+     "tabela": "c1vass",
+     "forma": "barras",
+     "unidade": "em %",
+     "eixo": [
+      "Concursos e processos seletivos",
+      "Gestão de pessoas",
+      "Informações processuais",
+      "Estudos e pesquisas",
+      "Educação profissional e tecnológica"
+     ],
+     "series": [
+      {
+       "nome": "2025",
+       "valores": [
+        21.01,
+        13.77,
+        7.97,
+        5.8,
+        5.07
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gc1vass",
+      "t": "c1vass",
+      "cat": 1,
+      "n": "Assuntos mais demandados",
+      "un": "em %",
+      "d": 1,
+      "dc": 1,
+      "lab": 3,
+      "k": "h"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "c1vace",
+     "titulo": "Acesso à informação solicitada",
+     "referencia_no_relatorio": "Pedidos de acesso à informação (Lei 12.527/2011)",
+     "unidade": "%",
+     "fonte": "Painel LAI (CGU)",
+     "titulo_da_primeira_coluna": "Decisão",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kcon",
+       "nome": "Acesso concedido",
+       "valores": {
+        "2024": 84,
+        "2025": 87.5
+       }
+      },
+      {
+       "id": "kpar",
+       "nome": "Parcialmente concedido",
+       "valores": {
+        "2024": 4.67,
+        "2025": 5.11
+       }
+      },
+      {
+       "id": "kneg",
+       "nome": "Acesso negado",
+       "valores": {
+        "2024": 2,
+        "2025": 4.55
+       }
+      },
+      {
+       "id": "kine",
+       "nome": "Informação inexistente",
+       "valores": {
+        "2024": 4,
+        "2025": 1.7
+       }
+      },
+      {
+       "id": "ksem",
+       "nome": "Sem competência para responder",
+       "valores": {
+        "2024": 0.67,
+        "2025": 0.57
+       }
+      },
+      {
+       "id": "kdup",
+       "nome": "Pergunta duplicada/repetida",
+       "valores": {
+        "2024": 3.33,
+        "2025": 0.57
+       }
+      },
+      {
+       "id": "knao",
+       "nome": "Não se tratava de solicitação de informação",
+       "valores": {
+        "2024": 1.33,
+        "2025": null
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true,
+      "deve_somar_100": true,
+      "sem_coluna_de_variacao": true
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gc1vace",
+     "titulo": "Acesso à informação solicitada",
+     "tabela": "c1vace",
+     "forma": "colunas",
+     "unidade": "em %",
+     "eixo": [
+      "Acesso concedido",
+      "Parcialmente concedido",
+      "Acesso negado",
+      "Informação inexistente",
+      "Sem competência para responder",
+      "Pergunta duplicada/repetida",
+      "Não se tratava de solicitação de informação"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        84,
+        4.67,
+        2,
+        4,
+        0.67,
+        3.33,
+        1.33
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        87.5,
+        5.11,
+        4.55,
+        1.7,
+        0.57,
+        0.57,
+        null
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gc1vace",
+      "t": "c1vace",
+      "cat": 1,
+      "n": "Acesso à informação solicitada",
+      "un": "em %",
+      "d": 1,
+      "dc": 1,
+      "lab": 3,
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "c1vser",
+     "titulo": "Série histórica dos pedidos de acesso à informação",
+     "referencia_no_relatorio": "Pedidos de acesso à informação (Lei 12.527/2011)",
+     "unidade": null,
+     "fonte": "Painel LAI (CGU)",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "krec",
+       "nome": "Pedidos recebidos",
+       "valores": {
+        "2016": 195,
+        "2017": 333,
+        "2018": 261,
+        "2019": 277,
+        "2020": 230,
+        "2021": 149,
+        "2022": 130,
+        "2023": 170,
+        "2024": 150,
+        "2025": 176
+       },
+       "calculo": {
+        "regra": "soma_de_outras_tabelas",
+        "origens": [
+         {
+          "tabela": "c1vlai",
+          "linha": "krec",
+          "multiplicador": 1
+         }
+        ],
+        "digitavel": true
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "não"
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gser",
+     "titulo": "Série histórica dos pedidos de acesso à informação",
+     "tabela": "c1vser",
+     "forma": "linha",
+     "unidade": null,
+     "eixo": [
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Pedidos recebidos",
+       "valores": [
+        195,
+        333,
+        261,
+        277,
+        230,
+        149,
+        130,
+        170,
+        150,
+        176,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gser",
+      "t": "c1vser",
+      "n": "Série histórica dos pedidos de acesso à informação",
+      "d": 1,
+      "dc": 0,
+      "lab": 1,
+      "s": [
+       [
+        "krec",
+        "Pedidos recebidos"
+       ]
+      ],
+      "k": "l"
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1v-qind",
+     "titulo": "Quantidade de acessos indeferidos",
+     "relatorio_2024": "3 pedidos",
+     "relatorio_2025": "8 pedidos"
+    },
+    {
+     "tipo": "tabela",
+     "id": "c1vind",
+     "titulo": "Motivação dos acessos indeferidos",
+     "referencia_no_relatorio": "Pedidos de acesso à informação (Lei 12.527/2011)",
+     "unidade": "%",
+     "fonte": "Painel LAI (CGU)",
+     "titulo_da_primeira_coluna": "Motivo",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "ktra",
+       "nome": "Exige tratamento adicional de dados",
+       "valores": {
+        "2024": null,
+        "2025": 87.5
+       }
+      },
+      {
+       "id": "kinc",
+       "nome": "Pedido incompreensível",
+       "valores": {
+        "2024": null,
+        "2025": 12.5
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "deve_somar_100": true,
+      "sem_coluna_de_variacao": true,
+      "coluna_2024_fechada_ate_abrir": true
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gc1vind",
+     "titulo": "Motivação dos acessos indeferidos",
+     "tabela": "c1vind",
+     "forma": "barras",
+     "unidade": "em %",
+     "eixo": [
+      "Exige tratamento adicional de dados",
+      "Pedido incompreensível"
+     ],
+     "series": [
+      {
+       "nome": "2025",
+       "valores": [
+        87.5,
+        12.5
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gc1vind",
+      "t": "c1vind",
+      "cat": 1,
+      "n": "Motivação dos acessos indeferidos",
+      "un": "em %",
+      "d": 1,
+      "dc": 1,
+      "lab": 3,
+      "k": "h"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "c1vsfx",
+     "titulo": "Faixa Etária dos solicitantes",
+     "referencia_no_relatorio": "Perfil dos solicitantes",
+     "unidade": "%",
+     "fonte": "Painel LAI (CGU)",
+     "titulo_da_primeira_coluna": "Faixa etária",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k21",
+       "nome": "21 a 30 anos",
+       "valores": {
+        "2024": null,
+        "2025": 14
+       }
+      },
+      {
+       "id": "k31",
+       "nome": "31 a 40 anos",
+       "valores": {
+        "2024": null,
+        "2025": 23
+       }
+      },
+      {
+       "id": "k41",
+       "nome": "41 a 50 anos",
+       "valores": {
+        "2024": null,
+        "2025": 51
+       }
+      },
+      {
+       "id": "k51",
+       "nome": "51 a 60 anos",
+       "valores": {
+        "2024": null,
+        "2025": 7
+       }
+      },
+      {
+       "id": "k60",
+       "nome": "Acima de 60 anos",
+       "valores": {
+        "2024": null,
+        "2025": 5
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "deve_somar_100": true,
+      "sem_coluna_de_variacao": true,
+      "coluna_2024_fechada_ate_abrir": true
+     },
+     "nota": "O Relatório 2024 trazia este dado em quantidade, não em percentual, por isso não aparece aqui."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gc1vsfx",
+     "titulo": "Faixa etária dos solicitantes",
+     "tabela": "c1vsfx",
+     "forma": "colunas",
+     "unidade": "em %",
+     "eixo": [
+      "21 a 30 anos",
+      "31 a 40 anos",
+      "41 a 50 anos",
+      "51 a 60 anos",
+      "Acima de 60 anos"
+     ],
+     "series": [
+      {
+       "nome": "2025",
+       "valores": [
+        14,
+        23,
+        51,
+        7,
+        5
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gc1vsfx",
+      "t": "c1vsfx",
+      "cat": 1,
+      "n": "Faixa etária dos solicitantes",
+      "un": "em %",
+      "d": 1,
+      "dc": 1,
+      "lab": 3,
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "c1vstp",
+     "titulo": "Tipo de solicitante",
+     "referencia_no_relatorio": "Perfil dos solicitantes",
+     "unidade": "%",
+     "fonte": "Painel LAI (CGU)",
+     "titulo_da_primeira_coluna": "Tipo",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kpf",
+       "nome": "Pessoa física",
+       "valores": {
+        "2024": null,
+        "2025": 100
+       }
+      },
+      {
+       "id": "kpj",
+       "nome": "Pessoa jurídica",
+       "valores": {
+        "2024": null,
+        "2025": 0
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "deve_somar_100": true,
+      "sem_coluna_de_variacao": true,
+      "coluna_2024_fechada_ate_abrir": true
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gc1vstp",
+     "titulo": "Tipo de solicitante",
+     "tabela": "c1vstp",
+     "forma": "barras",
+     "unidade": "em %",
+     "eixo": [
+      "Pessoa física",
+      "Pessoa jurídica"
+     ],
+     "series": [
+      {
+       "nome": "2025",
+       "valores": [
+        100,
+        0
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gc1vstp",
+      "t": "c1vstp",
+      "cat": 1,
+      "n": "Tipo de solicitante",
+      "un": "em %",
+      "d": 1,
+      "dc": 1,
+      "lab": 3,
+      "k": "h"
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1v-qpar",
+     "titulo": "Quantidade de acessos parcialmente concedidos",
+     "relatorio_2024": "7 pedidos",
+     "relatorio_2025": "9 pedidos"
+    },
+    {
+     "tipo": "tabela",
+     "id": "c1vpar",
+     "titulo": "Motivação dos acessos parcialmente concedidos",
+     "referencia_no_relatorio": "Pedidos de acesso à informação (Lei 12.527/2011)",
+     "unidade": "%",
+     "fonte": "Painel LAI (CGU)",
+     "titulo_da_primeira_coluna": "Motivo",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "ktra",
+       "nome": "Exige tratamento adicional de dados",
+       "valores": {
+        "2024": null,
+        "2025": 66.67
+       }
+      },
+      {
+       "id": "kdad",
+       "nome": "Dados pessoais",
+       "valores": {
+        "2024": null,
+        "2025": 22.22
+       }
+      },
+      {
+       "id": "ksig",
+       "nome": "Informação sigilosa: legislação específica",
+       "valores": {
+        "2024": null,
+        "2025": 11.11
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "deve_somar_100": true,
+      "sem_coluna_de_variacao": true,
+      "coluna_2024_fechada_ate_abrir": true
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gc1vpar",
+     "titulo": "Motivação dos acessos parcialmente concedidos",
+     "tabela": "c1vpar",
+     "forma": "barras",
+     "unidade": "em %",
+     "eixo": [
+      "Exige tratamento adicional de dados",
+      "Dados pessoais",
+      "Informação sigilosa: legislação específica"
+     ],
+     "series": [
+      {
+       "nome": "2025",
+       "valores": [
+        66.67,
+        22.22,
+        11.11
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gc1vpar",
+      "t": "c1vpar",
+      "cat": 1,
+      "n": "Motivação dos acessos parcialmente concedidos",
+      "un": "em %",
+      "d": 1,
+      "dc": 1,
+      "lab": 3,
+      "k": "h"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "c1vsgen",
+     "titulo": "Gênero dos solicitantes",
+     "referencia_no_relatorio": "Perfil dos solicitantes",
+     "unidade": "%",
+     "fonte": "Painel LAI (CGU)",
+     "titulo_da_primeira_coluna": "Gênero",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kf",
+       "nome": "Feminino",
+       "valores": {
+        "2024": 21.82,
+        "2025": 56
+       }
+      },
+      {
+       "id": "km",
+       "nome": "Masculino",
+       "valores": {
+        "2024": 21.82,
+        "2025": 44
+       }
+      },
+      {
+       "id": "kn",
+       "nome": "Não informado",
+       "valores": {
+        "2024": 56.36,
+        "2025": null
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true,
+      "deve_somar_100": true,
+      "sem_coluna_de_variacao": true
+     },
+     "nota": "No Relatório 2025 este gráfico saiu com o título “Gênero dos Manifestantes”."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gc1vsgen",
+     "titulo": "Gênero dos solicitantes",
+     "tabela": "c1vsgen",
+     "forma": "rosca",
+     "unidade": "em %",
+     "eixo": [
+      "Feminino",
+      "Masculino",
+      "Não informado"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        21.82,
+        21.82,
+        56.36
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        56,
+        44,
+        null
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gc1vsgen",
+      "t": "c1vsgen",
+      "cat": 1,
+      "n": "Gênero dos solicitantes",
+      "un": "em %",
+      "d": 1,
+      "dc": 1,
+      "lab": 3,
+      "k": "d"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "c1vesc",
+     "titulo": "Escolaridade do solicitante",
+     "referencia_no_relatorio": "Perfil dos solicitantes",
+     "unidade": "%",
+     "fonte": "Painel LAI (CGU)",
+     "titulo_da_primeira_coluna": "Escolaridade",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kem",
+       "nome": "Ensino médio",
+       "valores": {
+        "2024": null,
+        "2025": 4.88
+       }
+      },
+      {
+       "id": "kes",
+       "nome": "Ensino superior",
+       "valores": {
+        "2024": null,
+        "2025": 24.39
+       }
+      },
+      {
+       "id": "kpos",
+       "nome": "Pós-graduação",
+       "valores": {
+        "2024": null,
+        "2025": 34.15
+       }
+      },
+      {
+       "id": "kmd",
+       "nome": "Mestrado/doutorado",
+       "valores": {
+        "2024": null,
+        "2025": 34.15
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true,
+      "deve_somar_100": true,
+      "sem_coluna_de_variacao": true,
+      "coluna_2024_fechada_ate_abrir": true
+     },
+     "conferir_no_relatorio_2025": "A soma é 97,57%. Falta explicar os 2,43% restantes."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gc1vesc",
+     "titulo": "Escolaridade dos solicitantes",
+     "tabela": "c1vesc",
+     "forma": "rosca",
+     "unidade": "em %",
+     "eixo": [
+      "Ensino médio",
+      "Ensino superior",
+      "Pós-graduação",
+      "Mestrado/doutorado"
+     ],
+     "series": [
+      {
+       "nome": "2025",
+       "valores": [
+        4.88,
+        24.39,
+        34.15,
+        34.15
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gc1vesc",
+      "t": "c1vesc",
+      "cat": 1,
+      "n": "Escolaridade dos solicitantes",
+      "un": "em %",
+      "d": 1,
+      "dc": 1,
+      "lab": 3,
+      "k": "d"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "c1vpro",
+     "titulo": "Profissão do solicitante",
+     "referencia_no_relatorio": "Perfil dos solicitantes",
+     "unidade": null,
+     "fonte": "Painel LAI (CGU)",
+     "titulo_da_primeira_coluna": "Profissão",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kest",
+       "nome": "Servidor público estadual",
+       "valores": {
+        "2024": 2,
+        "2025": 4
+       }
+      },
+      {
+       "id": "kpes",
+       "nome": "Pesquisador",
+       "valores": {
+        "2024": 2,
+        "2025": 1
+       }
+      },
+      {
+       "id": "kprof",
+       "nome": "Professor",
+       "valores": {
+        "2024": 8,
+        "2025": 7
+       }
+      },
+      {
+       "id": "kest2",
+       "nome": "Servidor público estadual (repetido no gráfico de 2025)",
+       "valores": {
+        "2024": null,
+        "2025": 4
+       }
+      },
+      {
+       "id": "kfed",
+       "nome": "Servidor público federal",
+       "valores": {
+        "2024": 19,
+        "2025": 22
+       }
+      },
+      {
+       "id": "kpriv",
+       "nome": "Empregado: setor privado",
+       "valores": {
+        "2024": 1,
+        "2025": 1
+       }
+      },
+      {
+       "id": "kestu",
+       "nome": "Estudante",
+       "valores": {
+        "2024": null,
+        "2025": 3
+       }
+      },
+      {
+       "id": "kemp",
+       "nome": "Empresário/empreendedor",
+       "valores": {
+        "2024": 1,
+        "2025": null
+       }
+      },
+      {
+       "id": "kout",
+       "nome": "Outra",
+       "valores": {
+        "2024": 2,
+        "2025": 1
+       }
+      },
+      {
+       "id": "kn",
+       "nome": "Não informado",
+       "valores": {
+        "2024": 63,
+        "2025": null
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": 98,
+       "2025": 43
+      }
+     },
+     "regras": {
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true,
+      "mostra_participacao_percentual": true
+     },
+     "conferir_no_relatorio_2025": "O gráfico de 2025 traz “Servidor público estadual” duas vezes, com 4 em cada. Uma delas pode ser servidor municipal."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gc1vpro",
+     "titulo": "Profissão dos solicitantes",
+     "tabela": "c1vpro",
+     "forma": "colunas",
+     "unidade": null,
+     "eixo": [
+      "Servidor público estadual",
+      "Pesquisador",
+      "Professor",
+      "Servidor público estadual (repetido no gráfico de 2025)",
+      "Servidor público federal",
+      "Empregado: setor privado",
+      "Estudante",
+      "Empresário/empreendedor",
+      "Outra",
+      "Não informado"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        2,
+        2,
+        8,
+        null,
+        19,
+        1,
+        null,
+        1,
+        2,
+        63
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        4,
+        1,
+        7,
+        4,
+        22,
+        1,
+        3,
+        null,
+        1,
+        null
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gc1vpro",
+      "t": "c1vpro",
+      "cat": 1,
+      "n": "Profissão dos solicitantes",
+      "d": 1,
+      "dc": 0,
+      "lab": 3,
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "c1vsloc",
+     "titulo": "Localização do solicitante",
+     "referencia_no_relatorio": "Perfil dos solicitantes",
+     "unidade": null,
+     "fonte": "Painel LAI (CGU)",
+     "titulo_da_primeira_coluna": "Região",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kne",
+       "nome": "Região Nordeste",
+       "valores": {
+        "2024": 34,
+        "2025": 19
+       }
+      },
+      {
+       "id": "kse",
+       "nome": "Região Sudeste",
+       "valores": {
+        "2024": 4,
+        "2025": 3
+       }
+      },
+      {
+       "id": "kno",
+       "nome": "Região Norte",
+       "valores": {
+        "2024": 3,
+        "2025": 4
+       }
+      },
+      {
+       "id": "ksu",
+       "nome": "Região Sul",
+       "valores": {
+        "2024": 3,
+        "2025": 3
+       }
+      },
+      {
+       "id": "kco",
+       "nome": "Região Centro-Oeste",
+       "valores": {
+        "2024": 2,
+        "2025": 4
+       }
+      },
+      {
+       "id": "kn",
+       "nome": "Não informado",
+       "valores": {
+        "2024": 63,
+        "2025": null
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": 109,
+       "2025": 33
+      }
+     },
+     "regras": {
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true,
+      "mostra_participacao_percentual": true
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gc1vsloc",
+     "titulo": "Localização dos solicitantes",
+     "tabela": "c1vsloc",
+     "forma": "colunas",
+     "unidade": null,
+     "eixo": [
+      "Região Nordeste",
+      "Região Sudeste",
+      "Região Norte",
+      "Região Sul",
+      "Região Centro-Oeste",
+      "Não informado"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        34,
+        4,
+        3,
+        3,
+        2,
+        63
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        19,
+        3,
+        4,
+        3,
+        4,
+        null
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gc1vsloc",
+      "t": "c1vsloc",
+      "cat": 1,
+      "n": "Localização dos solicitantes",
+      "d": 1,
+      "dc": 0,
+      "lab": 3,
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "c1vsat",
+     "titulo": "Satisfação do Usuário",
+     "referencia_no_relatorio": "Satisfação e recursos",
+     "unidade": "unidades indicadas em cada linha",
+     "fonte": "Painel LAI (CGU)",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kt1",
+       "nome": "Todas as respostas: quantidade de avaliações",
+       "valores": {
+        "2024": 36,
+        "2025": null
+       }
+      },
+      {
+       "id": "kt2",
+       "nome": "Todas as respostas: atendeu plenamente ao pedido (nota de 1 a 5)",
+       "valores": {
+        "2024": 4.03,
+        "2025": null
+       }
+      },
+      {
+       "id": "kt3",
+       "nome": "Todas as respostas: fácil de compreender (nota de 1 a 5)",
+       "valores": {
+        "2024": 3.94,
+        "2025": null
+       }
+      },
+      {
+       "id": "kc1",
+       "nome": "Acesso concedido: quantidade de avaliações",
+       "valores": {
+        "2024": null,
+        "2025": 24
+       }
+      },
+      {
+       "id": "kc2",
+       "nome": "Acesso concedido: atendeu plenamente ao pedido (nota de 1 a 5)",
+       "valores": {
+        "2024": null,
+        "2025": 4.67
+       }
+      },
+      {
+       "id": "kc3",
+       "nome": "Acesso concedido: fácil de compreender (nota de 1 a 5)",
+       "valores": {
+        "2024": null,
+        "2025": 4.71
+       }
+      },
+      {
+       "id": "kp1",
+       "nome": "Parcialmente concedido: quantidade de avaliações",
+       "valores": {
+        "2024": null,
+        "2025": 2
+       }
+      },
+      {
+       "id": "kp2",
+       "nome": "Parcialmente concedido: justificativa satisfatória (nota de 1 a 5)",
+       "valores": {
+        "2024": null,
+        "2025": 4.5
+       }
+      },
+      {
+       "id": "kp3",
+       "nome": "Parcialmente concedido: fácil de compreender (nota de 1 a 5)",
+       "valores": {
+        "2024": null,
+        "2025": 4.5
+       }
+      },
+      {
+       "id": "kn1",
+       "nome": "Acesso negado: quantidade de avaliações",
+       "valores": {
+        "2024": null,
+        "2025": 2
+       }
+      },
+      {
+       "id": "kn2",
+       "nome": "Acesso negado: justificativa satisfatória (nota de 1 a 5)",
+       "valores": {
+        "2024": null,
+        "2025": 2
+       }
+      },
+      {
+       "id": "kn3",
+       "nome": "Acesso negado: fácil de compreender (nota de 1 a 5)",
+       "valores": {
+        "2024": null,
+        "2025": 4
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true,
+      "sem_aviso_de_variacao": true
+     },
+     "nota": "O Relatório 2024 mostrava a nota geral; o de 2025 separou por tipo de decisão. Preencha as linhas que forem usadas."
+    },
+    {
+     "tipo": "tabela",
+     "id": "c1vrcs",
+     "titulo": "Recursos interpostos",
+     "referencia_no_relatorio": "Satisfação e recursos",
+     "unidade": null,
+     "fonte": "Painel LAI (CGU)",
+     "titulo_da_primeira_coluna": "Instância",
+     "colunas": [
+      "Recebidos",
+      "Respondidos"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "1ª instância",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Recebidos": 10,
+         "Respondidos": 10
+        }
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "2ª instância",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Recebidos": 1,
+         "Respondidos": 1
+        }
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "3ª instância (CGU)",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Recebidos": 1,
+         "Respondidos": 1
+        }
+       }
+      },
+      {
+       "id": "k4",
+       "nome": "4ª instância (CMRI)",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Recebidos": 0,
+         "Respondidos": 0
+        }
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": {
+        "Recebidos": 20,
+        "Respondidos": 20
+       },
+       "2025": {
+        "Recebidos": 12,
+        "Respondidos": 12
+       }
+      }
+     },
+     "regras": {
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true
+     }
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "OUVIDORIA IFMA: Pesquisa Interna",
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "id": "c1vpiv",
+     "titulo": "Vínculo com o IFMA",
+     "referencia_no_relatorio": "Pesquisa interna da Ouvidoria",
+     "unidade": "%",
+     "fonte": "Ouvidoria do IFMA",
+     "titulo_da_primeira_coluna": "Vínculo",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kint",
+       "nome": "Usuário interno",
+       "valores": {
+        "2024": 83.3,
+        "2025": 68.2
+       }
+      },
+      {
+       "id": "kext",
+       "nome": "Usuário externo",
+       "valores": {
+        "2024": 16.7,
+        "2025": 31.8
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "deve_somar_100": true,
+      "sem_coluna_de_variacao": true
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gc1vpiv",
+     "titulo": "Vínculo com o IFMA",
+     "tabela": "c1vpiv",
+     "forma": "pizza",
+     "unidade": "em %",
+     "eixo": [
+      "Usuário interno",
+      "Usuário externo"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        83.3,
+        16.7
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        68.2,
+        31.8
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gc1vpiv",
+      "t": "c1vpiv",
+      "cat": 1,
+      "n": "Vínculo com o IFMA",
+      "un": "em %",
+      "d": 1,
+      "dc": 1,
+      "lab": 3,
+      "k": "p"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "c1vpim",
+     "titulo": "Motivo do contato",
+     "referencia_no_relatorio": "Pesquisa interna da Ouvidoria",
+     "unidade": "%",
+     "fonte": "Ouvidoria do IFMA",
+     "titulo_da_primeira_coluna": "Motivo",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kinf",
+       "nome": "Pedido de informação",
+       "valores": {
+        "2024": 22.2,
+        "2025": 30.4
+       }
+      },
+      {
+       "id": "ksol",
+       "nome": "Solicitação de providências",
+       "valores": {
+        "2024": 11.1,
+        "2025": 39.1
+       }
+      },
+      {
+       "id": "kden",
+       "nome": "Denúncia",
+       "valores": {
+        "2024": null,
+        "2025": 13
+       }
+      },
+      {
+       "id": "kdec",
+       "nome": "Solicitação de declaração",
+       "valores": {
+        "2024": 33.3,
+        "2025": 8.7
+       }
+      },
+      {
+       "id": "kduv",
+       "nome": "Dirimir dúvidas",
+       "valores": {
+        "2024": 11.1,
+        "2025": 4.3
+       }
+      },
+      {
+       "id": "krec",
+       "nome": "Reclamação",
+       "valores": {
+        "2024": 22.2,
+        "2025": null
+       }
+      },
+      {
+       "id": "kout",
+       "nome": "Outros",
+       "valores": {
+        "2024": null,
+        "2025": 4.3
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true,
+      "deve_somar_100": true,
+      "sem_coluna_de_variacao": true
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gc1vpim",
+     "titulo": "Motivo do contato",
+     "tabela": "c1vpim",
+     "forma": "pizza",
+     "unidade": "em %",
+     "eixo": [
+      "Pedido de informação",
+      "Solicitação de providências",
+      "Denúncia",
+      "Solicitação de declaração",
+      "Dirimir dúvidas",
+      "Reclamação",
+      "Outros"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        22.2,
+        11.1,
+        null,
+        33.3,
+        11.1,
+        22.2,
+        null
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        30.4,
+        39.1,
+        13,
+        8.7,
+        4.3,
+        null,
+        4.3
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gc1vpim",
+      "t": "c1vpim",
+      "cat": 1,
+      "n": "Motivo do contato",
+      "un": "em %",
+      "d": 1,
+      "dc": 1,
+      "lab": 3,
+      "k": "p"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "c1vpia",
+     "titulo": "Avaliação da resposta",
+     "referencia_no_relatorio": "Pesquisa interna da Ouvidoria",
+     "unidade": "%",
+     "fonte": "Ouvidoria do IFMA",
+     "titulo_da_primeira_coluna": "Avaliação",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "ksat",
+       "nome": "Satisfatória",
+       "valores": {
+        "2024": 83.3,
+        "2025": 59.1
+       }
+      },
+      {
+       "id": "kins",
+       "nome": "Insatisfatória",
+       "valores": {
+        "2024": 16.7,
+        "2025": 27.3
+       }
+      },
+      {
+       "id": "kreg",
+       "nome": "Regular",
+       "valores": {
+        "2024": null,
+        "2025": 13.6
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true,
+      "deve_somar_100": true,
+      "sem_coluna_de_variacao": true
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gc1vpia",
+     "titulo": "Avaliação da resposta",
+     "tabela": "c1vpia",
+     "forma": "pizza",
+     "unidade": "em %",
+     "eixo": [
+      "Satisfatória",
+      "Insatisfatória",
+      "Regular"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        83.3,
+        16.7,
+        null
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        59.1,
+        27.3,
+        13.6
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gc1vpia",
+      "t": "c1vpia",
+      "cat": 1,
+      "n": "Avaliação da resposta",
+      "un": "em %",
+      "d": 1,
+      "dc": 1,
+      "lab": 3,
+      "k": "p"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "c1vpic",
+     "titulo": "A Ouvidoria configura-se como instância de participação social e de garantia de acesso às informações",
+     "referencia_no_relatorio": "Pesquisa interna da Ouvidoria",
+     "unidade": "%",
+     "fonte": "Ouvidoria do IFMA",
+     "titulo_da_primeira_coluna": "Resposta",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "ksim",
+       "nome": "Sim",
+       "valores": {
+        "2024": 83.3,
+        "2025": 86.4
+       }
+      },
+      {
+       "id": "knao",
+       "nome": "Não",
+       "valores": {
+        "2024": 11.1,
+        "2025": 13.6
+       }
+      },
+      {
+       "id": "kns",
+       "nome": "Não sei",
+       "valores": {
+        "2024": 5.6,
+        "2025": null
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true,
+      "deve_somar_100": true,
+      "sem_coluna_de_variacao": true
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gc1vpic",
+     "titulo": "A Ouvidoria configura-se como instância de participação social e de garantia de acesso às informações",
+     "tabela": "c1vpic",
+     "forma": "pizza",
+     "unidade": "em %",
+     "eixo": [
+      "Sim",
+      "Não",
+      "Não sei"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        83.3,
+        11.1,
+        5.6
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        86.4,
+        13.6,
+        null
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gc1vpic",
+      "t": "c1vpic",
+      "cat": 1,
+      "n": "A Ouvidoria configura-se como instância de participação social e de garantia de acesso às informações",
+      "un": "em %",
+      "d": 1,
+      "dc": 1,
+      "lab": 3,
+      "k": "p"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "c1vpik",
+     "titulo": "Como tomou conhecimento da Ouvidoria IFMA",
+     "referencia_no_relatorio": "Pesquisa interna da Ouvidoria",
+     "unidade": "%",
+     "fonte": "Ouvidoria do IFMA",
+     "titulo_da_primeira_coluna": "Meio",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "knet",
+       "nome": "Internet",
+       "valores": {
+        "2024": 16.7,
+        "2025": 22.7
+       }
+      },
+      {
+       "id": "ksite",
+       "nome": "Site do IFMA",
+       "valores": {
+        "2024": 61.1,
+        "2025": 50
+       }
+      },
+      {
+       "id": "kcam",
+       "nome": "Campanhas",
+       "valores": {
+        "2024": 5.5,
+        "2025": 4.6
+       }
+      },
+      {
+       "id": "kout",
+       "nome": "Outros",
+       "valores": {
+        "2024": 16.7,
+        "2025": 22.7
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "deve_somar_100": true,
+      "sem_coluna_de_variacao": true
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gc1vpik",
+     "titulo": "Como tomou conhecimento da Ouvidoria",
+     "tabela": "c1vpik",
+     "forma": "pizza",
+     "unidade": "em %",
+     "eixo": [
+      "Internet",
+      "Site do IFMA",
+      "Campanhas",
+      "Outros"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        16.7,
+        61.1,
+        5.5,
+        16.7
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        22.7,
+        50,
+        4.6,
+        22.7
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gc1vpik",
+      "t": "c1vpik",
+      "cat": 1,
+      "n": "Como tomou conhecimento da Ouvidoria",
+      "un": "em %",
+      "d": 1,
+      "dc": 1,
+      "lab": 3,
+      "k": "p"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "c1vpip",
+     "titulo": "A Ouvidoria respondeu no prazo",
+     "referencia_no_relatorio": "Pesquisa interna da Ouvidoria",
+     "unidade": "%",
+     "fonte": "Ouvidoria do IFMA",
+     "titulo_da_primeira_coluna": "Resposta",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "ksim",
+       "nome": "Sim",
+       "valores": {
+        "2024": null,
+        "2025": 90.9
+       }
+      },
+      {
+       "id": "knao",
+       "nome": "Não",
+       "valores": {
+        "2024": null,
+        "2025": 9.1
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "deve_somar_100": true,
+      "sem_coluna_de_variacao": true,
+      "coluna_2024_fechada_ate_abrir": true
+     },
+     "nota": "O Relatório 2024 traz “Sim” com 7,2%, e a soma não fecha em 100%. Por isso 2024 não aparece aqui."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gc1vpip",
+     "titulo": "A Ouvidoria respondeu no prazo",
+     "tabela": "c1vpip",
+     "forma": "pizza",
+     "unidade": "em %",
+     "eixo": [
+      "Sim",
+      "Não"
+     ],
+     "series": [
+      {
+       "nome": "2025",
+       "valores": [
+        90.9,
+        9.1
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gc1vpip",
+      "t": "c1vpip",
+      "cat": 1,
+      "n": "A Ouvidoria respondeu no prazo",
+      "un": "em %",
+      "d": 1,
+      "dc": 1,
+      "lab": 3,
+      "k": "p"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "c1vpir",
+     "titulo": "A Ouvidoria contribui para o aprimoramento dos serviços do IFMA",
+     "referencia_no_relatorio": "Pesquisa interna da Ouvidoria",
+     "unidade": "%",
+     "fonte": "Ouvidoria do IFMA",
+     "titulo_da_primeira_coluna": "Resposta",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "ksim",
+       "nome": "Sim",
+       "valores": {
+        "2024": 83.3,
+        "2025": 86.4
+       }
+      },
+      {
+       "id": "knao",
+       "nome": "Não",
+       "valores": {
+        "2024": 16.7,
+        "2025": 13.6
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "deve_somar_100": true,
+      "sem_coluna_de_variacao": true
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gc1vpir",
+     "titulo": "A Ouvidoria contribui para o aprimoramento dos serviços do IFMA",
+     "tabela": "c1vpir",
+     "forma": "pizza",
+     "unidade": "em %",
+     "eixo": [
+      "Sim",
+      "Não"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        83.3,
+        16.7
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        86.4,
+        13.6
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gc1vpir",
+      "t": "c1vpir",
+      "cat": 1,
+      "n": "A Ouvidoria contribui para o aprimoramento dos serviços do IFMA",
+      "un": "em %",
+      "d": 1,
+      "dc": 1,
+      "lab": 3,
+      "k": "p"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "c1vpiu",
+     "titulo": "Se necessário, utilizaria novamente os serviços da Ouvidoria do IFMA?",
+     "referencia_no_relatorio": "Pesquisa interna da Ouvidoria",
+     "unidade": "%",
+     "fonte": "Ouvidoria do IFMA",
+     "titulo_da_primeira_coluna": "Resposta",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "ksim",
+       "nome": "Sim",
+       "valores": {
+        "2024": null,
+        "2025": 86.4
+       }
+      },
+      {
+       "id": "knao",
+       "nome": "Não",
+       "valores": {
+        "2024": null,
+        "2025": 13
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "deve_somar_100": true,
+      "sem_coluna_de_variacao": true,
+      "coluna_2024_fechada_ate_abrir": true
+     },
+     "conferir_no_relatorio_2025": "A soma publicada é 99,4%. O “Não” deveria ser 13,6%.",
+     "nota": "Os percentuais de 2024 não somam 100% no relatório, por isso não aparecem aqui."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gc1vpiu",
+     "titulo": "Utilizaria novamente os serviços da Ouvidoria",
+     "tabela": "c1vpiu",
+     "forma": "pizza",
+     "unidade": "em %",
+     "eixo": [
+      "Sim",
+      "Não"
+     ],
+     "series": [
+      {
+       "nome": "2025",
+       "valores": [
+        86.4,
+        13
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gc1vpiu",
+      "t": "c1vpiu",
+      "cat": 1,
+      "n": "Utilizaria novamente os serviços da Ouvidoria",
+      "un": "em %",
+      "d": 1,
+      "dc": 1,
+      "lab": 3,
+      "k": "p"
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1v-com1",
+     "titulo": "Elogios",
+     "relatorio_2024": "A última pergunta foi subjetiva e se configurou como um espaço aberto, não obrigatório, para registro de elogios, sugestões e/ou críticas sobre a atuação da Ouvidoria do IFMA. Neste espaço a Ouvidoria recebeu elogios pelo atendimento prestativo e eficiente. Também foi registrada uma observação pelo respondente em que a Ouvidoria não forneceu os dados solicitados, mas forneceu orientações onde o mesmo poderia ser consultado. ",
+     "relatorio_2025": "A última pergunta foi subjetiva e se configurou como um espaço aberto, não obrigatório, para registro de elogios, sugestões e/ou críticas sobre a atuação da Ouvidoria do IFMA. Neste espaço a Ouvidoria recebeu elogios pelo atendimento prestativo e eficiente. "
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1v-com2",
+     "titulo": "Críticas e sugestões",
+     "relatorio_2024": null,
+     "relatorio_2025": "Também foram registradas críticas e sugestões, como solicitação de revisão das respostas fornecidas e análise mais efetiva das reclamações. Assegura-se que a Ouvidoria Institucional analisa as respostas fornecidas pelos campi/setores e, quando esta não está completa, a manifestação retorna ao setor para complemento. Quando se trata de pedido de acesso à informação, a resposta configura-se como acesso parcialmente concedido, amparado pela Lei nº 12,527/2011. Quanto a indicação de fontes em que a informação se encontra disponível, ressalta-se que a Ouvidoria indica a fonte, quando possível, com base na Súmula CMRI nº 1/2015. No que diz respeito à morosidade de processo e busca mais efetivas para as reclamações dos usuários, a Ouvidoria monitora cada demanda com atenção e compromisso em sua resolutividade e, ao emitir a resposta conclusiva, recomenda-se, caso o problema persista, a abertura de uma nova manifestação para tratamento."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1v-com3",
+     "titulo": "Avaliação contínua dos serviços",
+     "relatorio_2024": "Além do questionário elaborado pela Ouvidoria Institucional do IFMA, anexou-se os dados da avaliação contínua dos serviços públicos prestados por meio de ferramenta padronizada, disponível no Painel Resolveu, de pesquisa de satisfação do usuário de que trata o art. 20 do Decreto nº 9.094, de 2017 (Figura abaixo).",
+     "relatorio_2025": "Além do questionário elaborado pela Ouvidoria Institucional do IFMA, anexou-se os dados da avaliação contínua dos serviços públicos prestados por meio de ferramenta padronizada, disponível no Painel Resolveu, de pesquisa de satisfação do usuário de que trata o art. 20 do Decreto nº 9.094, de 2017 (Figura ao lado)."
+    },
+    {
+     "tipo": "tabela",
+     "id": "c1vsus",
+     "titulo": "Você está satisfeito(a) com o atendimento?",
+     "referencia_no_relatorio": "Satisfação do usuário",
+     "unidade": "%",
+     "fonte": "Painel Resolveu (CGU)",
+     "titulo_da_primeira_coluna": "Resposta",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kms",
+       "nome": "Muito satisfeito",
+       "valores": {
+        "2024": 22.86,
+        "2025": 22.81
+       }
+      },
+      {
+       "id": "ks",
+       "nome": "Satisfeito",
+       "valores": {
+        "2024": 15.71,
+        "2025": 22.81
+       }
+      },
+      {
+       "id": "kr",
+       "nome": "Regular",
+       "valores": {
+        "2024": 15.71,
+        "2025": 15.79
+       }
+      },
+      {
+       "id": "ki",
+       "nome": "Insatisfeito",
+       "valores": {
+        "2024": 8.57,
+        "2025": 12.28
+       }
+      },
+      {
+       "id": "kmi",
+       "nome": "Muito insatisfeito",
+       "valores": {
+        "2024": 37.14,
+        "2025": 26.32
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "deve_somar_100": true,
+      "sem_coluna_de_variacao": true
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gc1vsus",
+     "titulo": "Você está satisfeito(a) com o atendimento?",
+     "tabela": "c1vsus",
+     "forma": "rosca",
+     "unidade": "em %",
+     "eixo": [
+      "Muito satisfeito",
+      "Satisfeito",
+      "Regular",
+      "Insatisfeito",
+      "Muito insatisfeito"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        22.86,
+        15.71,
+        15.71,
+        8.57,
+        37.14
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        22.81,
+        22.81,
+        15.79,
+        12.28,
+        26.32
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gc1vsus",
+      "t": "c1vsus",
+      "cat": 1,
+      "n": "Você está satisfeito(a) com o atendimento?",
+      "un": "em %",
+      "d": 1,
+      "dc": 1,
+      "lab": 3,
+      "k": "d"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "c1vsum",
+     "titulo": "Satisfação média e total de respostas",
+     "referencia_no_relatorio": "Satisfação do usuário",
+     "unidade": "unidades indicadas em cada linha",
+     "fonte": "Painel Resolveu (CGU)",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kmed",
+       "nome": "Satisfação média (%)",
+       "valores": {
+        "2024": 44.64,
+        "2025": 50.88
+       }
+      },
+      {
+       "id": "ktot",
+       "nome": "Total de respostas",
+       "valores": {
+        "2024": 70,
+        "2025": 58
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "não",
+      "sem_aviso_de_variacao": true
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1v-anal",
+     "titulo": "Análise dos dados da Ouvidoria",
+     "relatorio_2024": null,
+     "relatorio_2025": "Os dados da Ouvidoria e dos pedidos de acesso à informação evidenciam a crescente demanda por transparência, participação social e acesso aos serviços institucionais.\nObserva-se predominância de manifestações relacionadas a processos seletivos, gestão administrativa e conduta de servidores, o que indica a necessidade de aprimoramento contínuo da comunicação institucional e da padronização dos processos internos.\nDe forma geral, os resultados demonstram que a Ouvidoria se consolida como importante instrumento de governança, contribuindo para o aperfeiçoamento dos serviços públicos e para o fortalecimento da relação entre o IFMA e a sociedade."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "OUVIDORIA IFMA",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-c1v-fig2",
+     "titulo": "Fotos das ações da Ouvidoria",
+     "arquivo_2025": "imagens/c1v-fig2.jpg",
+     "pagina_2025": 34,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1v-camp",
+     "titulo": "Encerramento da Campanha de Conscientização",
+     "relatorio_2024": "Denúncia - https://portal.ifma.edu.br/2024/03/26/campanha-lancada-pela-ouvidoria-do-ifma-entra-na-terceira-fase/\nReclamação - https://portal.ifma.edu.br/2024/08/05/campanha-lancada-pela-ouvidoria-do-ifma-entra-na-quarta-fase/\nSolicitação de Providências https://portal.ifma.edu.br/2024/10/22/campanha-lancada-pela-ouvidoria-do-ifma-entra-na-quinta-fase/\nSugestões https://portal.ifma.edu.br/2024/12/03/campanha-da-ouvidoria-do-ifma-chega-a-sexta-fase-com-foco-em-sugestoes/",
+     "relatorio_2025": "Pedido de Acesso à Informação - https://portal.ifma.edu.br/2025/02/24/campanha-lancada-pela-ouvidoria-do-ifma-entra-na-ultima-fase/"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1v-conc",
+     "titulo": "II Concurso de Vídeo da Ouvidoria Institucional",
+     "relatorio_2024": "Vídeos premiados disponíveis em: \nhttps://portal.ifma.edu.br/2024/09/27/divulgados-estudantes-vencedores-do-concurso-cultural-de-video-da-ouvidoria-do-ifma/",
+     "relatorio_2025": "Tema: OUVI ATENTO: Prevenção e Enfrentamento ao Assédio no Ambiente Escolar\nVídeos premiados disponíveis em: \nhttps://portal.ifma.edu.br/2025/11/06/estudantes-do-ifma-sao-premiados-pelo-ii-concurso-cultural-de-video-da-ouvidoria-institucional/"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1v-enc",
+     "titulo": "Encontro de Ouvidorias e Serviços de Informação ao Cidadão da Educação",
+     "relatorio_2024": null,
+     "relatorio_2025": "A Ouvidoria Institucional do IFMA foi premiada durante o Encontro de Ouvidorias e Serviços de Informação ao Cidadão (SIC) da Educação, realizado em Brasília (DF) nos dias 22 e 23 de setembro de 2025, promovido pelo Ministério da Educação (MEC). A Ouvidoria Institucional recebeu a premiação pelo case “Concurso Cultural de Vídeo da Ouvidoria Institucional do IFMA”, no âmbito do painel “Cultura de Participação e Educação para a Cidadania”, concorrendo com boas práticas da Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES) e do Fundo Nacional de Desenvolvimento da Educação (FNDE).",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "figura",
+     "id": "n-c1v-fig3",
+     "titulo": "Certificado e fotos do reconhecimento",
+     "arquivo_2025": "imagens/c1v-fig3.jpg",
+     "pagina_2025": 35,
+     "opcional": true
+    },
+    {
+     "tipo": "tabela",
+     "id": "c1vcer",
+     "titulo": "Certificado de Reconhecimento da Ouvidoria",
+     "unidade": null,
+     "fonte": "Ouvidoria do IFMA",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kcer",
+       "nome": "Certificados entregues",
+       "valores": {
+        "2024": 81,
+        "2025": 51
+       }
+      },
+      {
+       "id": "kman",
+       "nome": "Total de manifestações",
+       "valores": {
+        "2024": null,
+        "2025": 445
+       }
+      },
+      {
+       "id": "kset",
+       "nome": "Setores sistêmicos da Reitoria",
+       "valores": {
+        "2024": null,
+        "2025": 23
+       }
+      },
+      {
+       "id": "kcam",
+       "nome": "Campi",
+       "valores": {
+        "2024": null,
+        "2025": 28
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim"
+     },
+     "nota": "Em 2024 a entrega foi por semestre: 44 certificados até junho (19 setores e 25 campi) e 37 até dezembro (14 setores e 23 campi)."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1v-cert",
+     "titulo": "Entrega dos certificados",
+     "relatorio_2024": null,
+     "relatorio_2025": "Em 2025, a Ouvidoria Institucional reafirmou o compromisso com as campanhas e as certificações, por serem iniciativas inovadoras dentro do serviço de governança. Houve a entrega dos Certificado de Reconhecimento da Ouvidoria Institucional do IFMA aos campi e setores que colaboraram no atendimento às diferentes manifestações, valorizando a participação social do cidadão em sua interlocução com o serviço público de qualidade. A certificação foi realizada na última reunião do Colégio de Dirigentes (Coldir), transmitida ao vivo pela TV IFMA no dia 22 de dezembro de 2025, com a divulgação das entregas institucionais planejadas para o ano de 2026.",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1v-certl",
+     "titulo": "Matéria",
+     "relatorio_2024": null,
+     "relatorio_2025": "Matéria completa disponível em: https://portal.ifma.edu.br/2025/12/23/ifma-define-acoes-institucionais-para-2026/"
+    },
+    {
+     "tipo": "figura",
+     "id": "n-c1v-fig4",
+     "titulo": "Imagens do Regimento da Ouvidoria",
+     "arquivo_2025": "imagens/c1v-fig4.jpg",
+     "pagina_2025": 36,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1v-regi",
+     "titulo": "Regimento da Ouvidoria Institucional e do Serviço de Informação ao Cidadão",
+     "relatorio_2024": null,
+     "relatorio_2025": "As atividades da comissão de elaboração do Regimento da Ouvidoria Institucional do IFMA tiveram início em 26 de fevereiro e término em 02 de julho de 2025. Após análise técnica legislativa e da conformidade jurídica realizada pela Procuradoria Jurídica (PROJUR) e apresentação na Reunião do Conselho Superior (Consup), foi aprovada a Resolução CONSUP nº 134/2025, de 17 de dezembro de 2025 que dispõe sobre a estrutura, funcionamento e procedimentos da Ouvidoria Institucional e do Serviço de Informação ao Cidadão (SIC) do IFMA.",
+     "dica": "O texto conta a aprovação do Regimento em 2025. Confira se deve continuar em 2026."
+    }
+   ]
+  }
+ ]
+}

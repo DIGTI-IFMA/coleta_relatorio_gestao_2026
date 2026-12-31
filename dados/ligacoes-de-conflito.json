@@ -1,0 +1,4085 @@
+{
+ "explicacao": "Cada par é a mesma informação em dois lugares. Compare valor × multiplicador. Se os dois lados estiverem preenchidos e diferirem além do arredondamento, avise “conflito de informação” nas duas tabelas e no Resultado 2026.",
+ "pares": [
+  {
+   "a": {
+    "tabela": "ploa",
+    "titulo": "Execução do PLOA",
+    "linha": "total",
+    "coluna": "Dotação atual",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "desp",
+    "titulo": "Despesas orçamentárias",
+    "linha": "total",
+    "coluna": "Dotação atualizada",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "ploa",
+    "titulo": "Execução do PLOA",
+    "linha": "total",
+    "coluna": "Empenho",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "desp",
+    "titulo": "Despesas orçamentárias",
+    "linha": "total",
+    "coluna": "Despesas empenhadas",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "prog",
+    "titulo": "Dotação atualizada por programa e ação de governo",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "ploa",
+    "titulo": "Execução do PLOA",
+    "linha": "total",
+    "coluna": "Dotação atual",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "transf",
+    "titulo": "Transferências e delegações recebidas",
+    "linha": "repasse",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "tfin",
+    "titulo": "Transferências financeiras",
+    "linha": "krr",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "transf",
+    "titulo": "Transferências e delegações recebidas",
+    "linha": "sub",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "tfin",
+    "titulo": "Transferências financeiras",
+    "linha": "ksr",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "odc",
+    "titulo": "Empenhos em outras despesas correntes",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "desp",
+    "titulo": "Despesas orçamentárias",
+    "linha": "r3",
+    "coluna": "Despesas empenhadas",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "rpnp",
+    "titulo": "Evolução de RPNP",
+    "linha": "total",
+    "coluna": "Cancelados",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "rpnd",
+    "titulo": "RPNP por natureza de despesa",
+    "linha": "total",
+    "coluna": "Cancelados",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "rpnp",
+    "titulo": "Evolução de RPNP",
+    "linha": "total",
+    "coluna": "Pagos",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "rpnd",
+    "titulo": "RPNP por natureza de despesa",
+    "linha": "total",
+    "coluna": "Pagos",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "maior",
+    "titulo": "Maiores despesas",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "bens",
+    "titulo": "Uso de bens, serviços e consumo de capital fixo",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "liccomp",
+    "titulo": "Resumo das contratações no IFMA: Comparativo entre valores estimados e homologados",
+    "linha": "hom",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "licval",
+    "titulo": "Percentual do valor homologado por modalidade",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "liccid",
+    "titulo": "Áreas favorecidas com as contratações",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "licqtd",
+    "titulo": "Quantidade de contratações por modalidade de licitação",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "licmod",
+    "titulo": "Panorama de contratos firmados no ano: Contratos firmados por modalidade de licitação",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "liccatg",
+    "titulo": "Contratos firmados por categoria",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "c1vresp",
+    "titulo": "Manifestações respondidas",
+    "linha": "kresp",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "c1vpan",
+    "titulo": "Painel de manifestações",
+    "linha": "kresp",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "c1varq",
+    "titulo": "Manifestações arquivadas",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "c1vpan",
+    "titulo": "Painel de manifestações",
+    "linha": "karq",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "c1vtipo",
+    "titulo": "Manifestação por Tipo",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "c1vpan",
+    "titulo": "Painel de manifestações",
+    "linha": "kresp",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "c1vser",
+    "titulo": "Série histórica dos pedidos de acesso à informação",
+    "linha": "krec",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "c1vlai",
+    "titulo": "Pedido de Acesso a Informação – Lei 12.527/2011",
+    "linha": "krec",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "c1aser",
+    "titulo": "Série Histórica do número de publicações",
+    "linha": "kpub",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "c1auni",
+    "titulo": "Publicações por Unidade",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "enspan",
+    "titulo": "CURSOS TÉCNICOS E GRADUAÇÃO",
+    "linha": "kvt",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "enstec",
+    "titulo": "Seletivo Cursos Técnicos: Oferta x Nº Vagas",
+    "linha": "total",
+    "coluna": "Vagas",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "enspan",
+    "titulo": "CURSOS TÉCNICOS E GRADUAÇÃO",
+    "linha": "kvg",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "ensgra",
+    "titulo": "Oferta Graduação: Nº curso x Nº de vaga x Nº matrículas",
+    "linha": "total",
+    "coluna": "Vagas",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "ensser",
+    "titulo": "Série histórica das ofertas de curso (técnicos e graduação)",
+    "linha": "kof",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "enspan",
+    "titulo": "CURSOS TÉCNICOS E GRADUAÇÃO",
+    "linha": "kof",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "ensbic",
+    "titulo": "Serviços das bibliotecas",
+    "linha": "knad",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "ensbib",
+    "titulo": "TOTAL DE ATENDIMENTOS",
+    "linha": "knad",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "ensbic",
+    "titulo": "Serviços das bibliotecas",
+    "linha": "kemp",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "ensbib",
+    "titulo": "TOTAL DE ATENDIMENTOS",
+    "linha": "kemp",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "ensein",
+    "titulo": "Educação Especial e Inclusiva",
+    "linha": "kate",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "enseis",
+    "titulo": "Série histórica dos serviços e ações em educação inclusiva nos campi",
+    "linha": "kate",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "enspcd",
+    "titulo": "Série Histórica do número de estudantes com deficiência",
+    "linha": "kest",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "ensdef",
+    "titulo": "Nº de estudantes matriculados com deficiência",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "enssmn",
+    "titulo": "Impacto em Números (dados gerais)",
+    "linha": "kaco",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "enssmc",
+    "titulo": "Quantitativo de ações realizadas pelos Campi e Reitoria",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "enssmt",
+    "titulo": "Atividades desenvolvidas",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "enssmc",
+    "titulo": "Quantitativo de ações realizadas pelos Campi e Reitoria",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "enspps",
+    "titulo": "Evolução do número de projetos, por ano",
+    "linha": "kpro",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "ensppc",
+    "titulo": "Projetos por Campus",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "enspps",
+    "titulo": "Evolução do número de projetos, por ano",
+    "linha": "kpro",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "ensppe",
+    "titulo": "Projetos por eixo",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "enspri",
+    "titulo": "ASSISTÊNCIA PRIMÁRIA",
+    "linha": "kalu",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "ensprg",
+    "titulo": "Nº de alunos por programa da assistência primária",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "enspri",
+    "titulo": "ASSISTÊNCIA PRIMÁRIA",
+    "linha": "krec",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "enslib",
+    "titulo": "Recursos da assistência IFMA liberado x planejado x recurso pago",
+    "linha": "kpri",
+    "coluna": "Pago",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "enssera",
+    "titulo": "Total de Alunos Assistência Primária",
+    "linha": "kalu",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "ensprg",
+    "titulo": "Nº de alunos por programa da assistência primária",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "enspag",
+    "titulo": "ASSISTÊNCIA PRIMÁRIA: Recurso Pago",
+    "linha": "krec",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "enslib",
+    "titulo": "Recursos da assistência IFMA liberado x planejado x recurso pago",
+    "linha": "kpri",
+    "coluna": "Pago",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "enssec",
+    "titulo": "ASSISTÊNCIA SECUNDÁRIA",
+    "linha": "krec",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "enslib",
+    "titulo": "Recursos da assistência IFMA liberado x planejado x recurso pago",
+    "linha": "ksec",
+    "coluna": "Pago",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "enssep",
+    "titulo": "Recursos pagos assistência estudantil secundária, por programa",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "enssec",
+    "titulo": "ASSISTÊNCIA SECUNDÁRIA",
+    "linha": "krec",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "ensuni",
+    "titulo": "PROGRAMAS UNIVERSAIS",
+    "linha": "kaux",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "ensuna",
+    "titulo": "Programas Universais: auxílios concedidos",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "ensuni",
+    "titulo": "PROGRAMAS UNIVERSAIS",
+    "linha": "krec",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "enslib",
+    "titulo": "Recursos da assistência IFMA liberado x planejado x recurso pago",
+    "linha": "kuni",
+    "coluna": "Pago",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "ensuns",
+    "titulo": "Total de auxílios dos programas universais",
+    "linha": "kaux",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "ensuna",
+    "titulo": "Programas Universais: auxílios concedidos",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "ensunp",
+    "titulo": "Recursos pagos assistência estudantil universal, por programa",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "ensuni",
+    "titulo": "PROGRAMAS UNIVERSAIS",
+    "linha": "krec",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "ensmul",
+    "titulo": "ATENDIMENTOS MULTIPROFISSIONAIS AOS ESTUDANTES: Programa de Assistência à Saúde",
+    "linha": "ksau",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "enssmn",
+    "titulo": "Impacto em Números (dados gerais)",
+    "linha": "kest",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "ensdsn",
+    "titulo": "Alunos beneficiários com bolsa SISPNAE",
+    "linha": "kalu",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "ensdsd",
+    "titulo": "DESEMPENHO ESCOLAR DOS ALUNOS BENEFICIÁRIOS PELA ASSISTÊNCIA PRIMÁRIA",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "ensrfp",
+    "titulo": "Nº de alunos atendidos pela assistência estudantil SISPNAE x renda familiar",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "ensdsd",
+    "titulo": "DESEMPENHO ESCOLAR DOS ALUNOS BENEFICIÁRIOS PELA ASSISTÊNCIA PRIMÁRIA",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "ensbps",
+    "titulo": "PROGRAMA BOLSA PERMANÊNCIA. Série histórica: nº total de bolsas",
+    "linha": "kbol",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "ensbpe",
+    "titulo": "PROGRAMA BOLSA PERMANÊNCIA. Série histórica: nº de estudantes",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "ensrer",
+    "titulo": "RESTAURANTES: RECURSO DESTINADO",
+    "linha": "kpna",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "ensrec",
+    "titulo": "Detalhamento dos recursos destinados a assistência estudantil",
+    "linha": "kpn",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "ensren",
+    "titulo": "PROGRAMA DE ALIMENTAÇÃO ESTUDANTIL",
+    "linha": "kalu",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "ensrec2",
+    "titulo": "Número de alunos atendidos pelo programa de alimentação estudantil do IFMA",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "pesbif",
+    "titulo": "Número de bolsas PIBIC x Instituição Financiadora",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "pesbic",
+    "titulo": "Bolsas de Iniciação Científica: Bolsas IC",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "pespca",
+    "titulo": "Projetos por campus",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "pesprg",
+    "titulo": "Projetos de pesquisa: Projetos por programa",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "pesser",
+    "titulo": "Servidores participantes em projetos de pesquisa. Série histórica do nº de participação de servidores em projetos de pesquisa",
+    "linha": "ksrv",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "pessca",
+    "titulo": "Série histórica de participação dos servidores por carreira",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "extpcm",
+    "titulo": "Parcerias por Reitoria/Campus",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "extpar",
+    "titulo": "Total de Parcerias. Tipos de parcerias Campi e Reitoria",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "extsrv",
+    "titulo": "Série histórica do nº de participação dos servidores em ações de extensão",
+    "linha": "ksrv",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "extcar",
+    "titulo": "Participação dos servidores por carreira. Série histórica do nº de participantes por carreira",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "extori",
+    "titulo": "Origem dos alunos inbound",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "extmob",
+    "titulo": "Séries históricas do nº de servidores afastados, de alunos inbound e de alunos outbound",
+    "linha": "kinb",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "extdes",
+    "titulo": "Destino dos alunos outbound",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "extmob",
+    "titulo": "Séries históricas do nº de servidores afastados, de alunos inbound e de alunos outbound",
+    "linha": "kout",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "orcevg",
+    "titulo": "Evolução Orçamentária: orçamento autorizado por grupo",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "orcevo",
+    "titulo": "Variação Orçamentária no IFMA entre 2022 e 2026",
+    "linha": "ktot",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "orcdis",
+    "titulo": "Distribuição das despesas executadas nos últimos exercícios",
+    "linha": "kpes",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "orctpe",
+    "titulo": "Gastos Pessoal",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "orcdis",
+    "titulo": "Distribuição das despesas executadas nos últimos exercícios",
+    "linha": "kcus",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "orctcu",
+    "titulo": "Execução Orçamentária por tipo de Despesas (Recursos LOA e Destaques Recebidos): Outros Custeios",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "orcdis",
+    "titulo": "Distribuição das despesas executadas nos últimos exercícios",
+    "linha": "kinv",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "orctin",
+    "titulo": "Investimento",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpegen",
+    "titulo": "Distribuição de gênero",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeftr",
+    "titulo": "Total da Força de Trabalho do IFMA",
+    "linha": "k1",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeare",
+    "titulo": "Área de trabalho",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeftr",
+    "titulo": "Total da Força de Trabalho do IFMA",
+    "linha": "k1",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeetn",
+    "titulo": "Diversidade Étnica",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeftr",
+    "titulo": "Total da Força de Trabalho do IFMA",
+    "linha": "k1",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpedef",
+    "titulo": "Servidores com deficiência",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeinc",
+    "titulo": "Inclusão da pessoa com deficiência",
+    "linha": "k1",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpedoc",
+    "titulo": "Total da Força de Trabalho: Relação Nº Docentes e Nº de TAEs",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeftr",
+    "titulo": "Total da Força de Trabalho do IFMA",
+    "linha": "k1",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpecar",
+    "titulo": "Distribuição dos servidores por carreiras",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeftr",
+    "titulo": "Total da Força de Trabalho do IFMA",
+    "linha": "k1",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpesal",
+    "titulo": "Faixa salarial dos servidores",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeftr",
+    "titulo": "Total da Força de Trabalho do IFMA",
+    "linha": "k1",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeeta",
+    "titulo": "Faixa etária dos servidores",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeftr",
+    "titulo": "Total da Força de Trabalho do IFMA",
+    "linha": "k1",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpesit",
+    "titulo": "Situação funcional dos servidores",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeftr",
+    "titulo": "Total da Força de Trabalho do IFMA",
+    "linha": "k1",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpesub",
+    "titulo": "Série histórica de admissão de professor substituto",
+    "linha": "ksub",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpemot",
+    "titulo": "Motivação para contratação de professor substituto",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpecac",
+    "titulo": "Servidores capacitados por carreira",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpecap",
+    "titulo": "Série histórica das despesas com cursos de capacitação x Nº de servidores capacitados",
+    "linha": "kser",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeedc",
+    "titulo": "Servidores contemplados por carreira",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeedv",
+    "titulo": "Vagas x inscritos x inscrições homologadas x contemplados",
+    "linha": "k4",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpelic",
+    "titulo": "Série histórica da quantidade de servidores capacitados por licença capacitação",
+    "linha": "klic",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpelca",
+    "titulo": "Licença capacitação por carreira",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeafa",
+    "titulo": "Série histórica de afastamento por carreira (pós-graduação stricto sensu e pós-doutorado)",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeafo",
+    "titulo": "Forma de afastamento",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeaft",
+    "titulo": "Tipo de afastamento docente",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeafa",
+    "titulo": "Série histórica de afastamento por carreira (pós-graduação stricto sensu e pós-doutorado)",
+    "linha": "kdoc",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpepqn",
+    "titulo": "Nº de servidores beneficiados de acordo com o nível de aprendizagem",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpepqb",
+    "titulo": "Total de servidores beneficiados por carreira x ano",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpectp",
+    "titulo": "Nº total de servidores em cada programa",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpectc",
+    "titulo": "Servidores beneficiados por carreira",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpemss",
+    "titulo": "Série histórica do nº de servidores que participaram da Mostra",
+    "linha": "kser",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpemsc",
+    "titulo": "Servidores beneficiados por carreira",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "orcevo",
+    "titulo": "Variação Orçamentária no IFMA entre 2022 e 2026",
+    "linha": "ktot",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "orcaco",
+    "titulo": "Valores distribuídos e executados entre ações constantes em LOA/2026 IFMA",
+    "linha": "total",
+    "coluna": "Orçamento",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "orcevg",
+    "titulo": "Evolução Orçamentária: orçamento autorizado por grupo",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "orcaco",
+    "titulo": "Valores distribuídos e executados entre ações constantes em LOA/2026 IFMA",
+    "linha": "total",
+    "coluna": "Orçamento",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "orcevo",
+    "titulo": "Variação Orçamentária no IFMA entre 2022 e 2026",
+    "linha": "ktot",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "orcevx",
+    "titulo": "EXECUÇÃO DO ORÇAMENTO – Evolução dos últimos anos da execução orçamentária do IFMA - dotações originárias da LOA IFMA",
+    "linha": "total",
+    "coluna": "Dotação Atual",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "orcevg",
+    "titulo": "Evolução Orçamentária: orçamento autorizado por grupo",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "orcevx",
+    "titulo": "EXECUÇÃO DO ORÇAMENTO – Evolução dos últimos anos da execução orçamentária do IFMA - dotações originárias da LOA IFMA",
+    "linha": "total",
+    "coluna": "Dotação Atual",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "orcaco",
+    "titulo": "Valores distribuídos e executados entre ações constantes em LOA/2026 IFMA",
+    "linha": "total",
+    "coluna": "Orçamento",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "orcevx",
+    "titulo": "EXECUÇÃO DO ORÇAMENTO – Evolução dos últimos anos da execução orçamentária do IFMA - dotações originárias da LOA IFMA",
+    "linha": "total",
+    "coluna": "Dotação Atual",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "orcevo",
+    "titulo": "Variação Orçamentária no IFMA entre 2022 e 2026",
+    "linha": "ktot",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "desp",
+    "titulo": "Despesas orçamentárias",
+    "linha": "total",
+    "coluna": "Dotação atualizada",
+    "multiplicador": 1000
+   }
+  },
+  {
+   "a": {
+    "tabela": "orcevg",
+    "titulo": "Evolução Orçamentária: orçamento autorizado por grupo",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "desp",
+    "titulo": "Despesas orçamentárias",
+    "linha": "total",
+    "coluna": "Dotação atualizada",
+    "multiplicador": 1000
+   }
+  },
+  {
+   "a": {
+    "tabela": "orcaco",
+    "titulo": "Valores distribuídos e executados entre ações constantes em LOA/2026 IFMA",
+    "linha": "total",
+    "coluna": "Orçamento",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "desp",
+    "titulo": "Despesas orçamentárias",
+    "linha": "total",
+    "coluna": "Dotação atualizada",
+    "multiplicador": 1000
+   }
+  },
+  {
+   "a": {
+    "tabela": "orcevx",
+    "titulo": "EXECUÇÃO DO ORÇAMENTO – Evolução dos últimos anos da execução orçamentária do IFMA - dotações originárias da LOA IFMA",
+    "linha": "total",
+    "coluna": "Dotação Atual",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "desp",
+    "titulo": "Despesas orçamentárias",
+    "linha": "total",
+    "coluna": "Dotação atualizada",
+    "multiplicador": 1000
+   }
+  },
+  {
+   "a": {
+    "tabela": "orcaco",
+    "titulo": "Valores distribuídos e executados entre ações constantes em LOA/2026 IFMA",
+    "linha": "total",
+    "coluna": "Execução",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "orcevx",
+    "titulo": "EXECUÇÃO DO ORÇAMENTO – Evolução dos últimos anos da execução orçamentária do IFMA - dotações originárias da LOA IFMA",
+    "linha": "total",
+    "coluna": "Empenhado",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "orcmod",
+    "titulo": "EXECUÇÃO DO ORÇAMENTO – Despesas por Modalidade de contratação",
+    "linha": "total",
+    "coluna": "Executado",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "orcdis",
+    "titulo": "Distribuição das despesas executadas nos últimos exercícios",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "orcmod",
+    "titulo": "EXECUÇÃO DO ORÇAMENTO – Despesas por Modalidade de contratação",
+    "linha": "total",
+    "coluna": "Executado",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "desp",
+    "titulo": "Despesas orçamentárias",
+    "linha": "total",
+    "coluna": "Despesas empenhadas",
+    "multiplicador": 1000
+   }
+  },
+  {
+   "a": {
+    "tabela": "orcdis",
+    "titulo": "Distribuição das despesas executadas nos últimos exercícios",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "desp",
+    "titulo": "Despesas orçamentárias",
+    "linha": "total",
+    "coluna": "Despesas empenhadas",
+    "multiplicador": 1000
+   }
+  },
+  {
+   "a": {
+    "tabela": "orctin",
+    "titulo": "Investimento",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "desp",
+    "titulo": "Despesas orçamentárias",
+    "linha": "r4",
+    "coluna": "Despesas empenhadas",
+    "multiplicador": 1000
+   }
+  },
+  {
+   "a": {
+    "tabela": "orctin",
+    "titulo": "Investimento",
+    "linha": "k1",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "patinv",
+    "titulo": "Comparativo de Investimentos em Capital",
+    "linha": "kobr",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "orcgn1",
+    "titulo": "GND 01 - Pessoal e encargos sociais",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "orcevx",
+    "titulo": "EXECUÇÃO DO ORÇAMENTO – Evolução dos últimos anos da execução orçamentária do IFMA - dotações originárias da LOA IFMA",
+    "linha": "k1",
+    "coluna": "Empenhado",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "orcgn3",
+    "titulo": "GND 03 - Outras despesas correntes",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "orcevx",
+    "titulo": "EXECUÇÃO DO ORÇAMENTO – Evolução dos últimos anos da execução orçamentária do IFMA - dotações originárias da LOA IFMA",
+    "linha": "k2",
+    "coluna": "Empenhado",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "orcgn4",
+    "titulo": "GND 04 - Investimento",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "orcevx",
+    "titulo": "EXECUÇÃO DO ORÇAMENTO – Evolução dos últimos anos da execução orçamentária do IFMA - dotações originárias da LOA IFMA",
+    "linha": "k3",
+    "coluna": "Empenhado",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "orcevg",
+    "titulo": "Evolução Orçamentária: orçamento autorizado por grupo",
+    "linha": "kass",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "orcaco",
+    "titulo": "Valores distribuídos e executados entre ações constantes em LOA/2026 IFMA",
+    "linha": "k12",
+    "coluna": "Orçamento",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "orcaco",
+    "titulo": "Valores distribuídos e executados entre ações constantes em LOA/2026 IFMA",
+    "linha": "k13",
+    "coluna": "Execução",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeoca",
+    "titulo": "4572 (Capacitação e Qualificação): orçamento executado e detalhamento por natureza de despesa",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "orcaco",
+    "titulo": "Valores distribuídos e executados entre ações constantes em LOA/2026 IFMA",
+    "linha": "k13",
+    "coluna": "Execução",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "ploa",
+    "titulo": "Execução do PLOA",
+    "linha": "kc4572",
+    "coluna": "Empenho",
+    "multiplicador": 1000
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeoca",
+    "titulo": "4572 (Capacitação e Qualificação): orçamento executado e detalhamento por natureza de despesa",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "ploa",
+    "titulo": "Execução do PLOA",
+    "linha": "kc4572",
+    "coluna": "Empenho",
+    "multiplicador": 1000
+   }
+  },
+  {
+   "a": {
+    "tabela": "orcsup",
+    "titulo": "Valores executados - Suprimento de Fundos",
+    "linha": "ksup",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "orcmod",
+    "titulo": "EXECUÇÃO DO ORÇAMENTO – Despesas por Modalidade de contratação",
+    "linha": "k7",
+    "coluna": "Executado",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "orcrpn",
+    "titulo": "Restos a Pagar Não Processados de Exercícios Anteriores",
+    "linha": "total",
+    "coluna": "Montante em 01/01",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "rpnp",
+    "titulo": "Evolução de RPNP",
+    "linha": "total",
+    "coluna": "Saldo em 1º/1",
+    "multiplicador": 1000
+   }
+  },
+  {
+   "a": {
+    "tabela": "orcrpn",
+    "titulo": "Restos a Pagar Não Processados de Exercícios Anteriores",
+    "linha": "total",
+    "coluna": "Liquidados",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "rpnp",
+    "titulo": "Evolução de RPNP",
+    "linha": "total",
+    "coluna": "Liquidados",
+    "multiplicador": 1000
+   }
+  },
+  {
+   "a": {
+    "tabela": "orcrpn",
+    "titulo": "Restos a Pagar Não Processados de Exercícios Anteriores",
+    "linha": "total",
+    "coluna": "Pagos",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "rpnp",
+    "titulo": "Evolução de RPNP",
+    "linha": "total",
+    "coluna": "Pagos",
+    "multiplicador": 1000
+   }
+  },
+  {
+   "a": {
+    "tabela": "orcrpn",
+    "titulo": "Restos a Pagar Não Processados de Exercícios Anteriores",
+    "linha": "total",
+    "coluna": "Cancelados",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "rpnp",
+    "titulo": "Evolução de RPNP",
+    "linha": "total",
+    "coluna": "Cancelados",
+    "multiplicador": 1000
+   }
+  },
+  {
+   "a": {
+    "tabela": "desp",
+    "titulo": "Despesas orçamentárias",
+    "linha": "r1",
+    "coluna": "Dotação atualizada",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "ploa",
+    "titulo": "Execução do PLOA",
+    "linha": "ka",
+    "coluna": "Dotação atual",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "desp",
+    "titulo": "Despesas orçamentárias",
+    "linha": "r1",
+    "coluna": "Despesas empenhadas",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "ploa",
+    "titulo": "Execução do PLOA",
+    "linha": "ka",
+    "coluna": "Empenho",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "desp",
+    "titulo": "Despesas orçamentárias",
+    "linha": "r3",
+    "coluna": "Dotação atualizada",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "ploa",
+    "titulo": "Execução do PLOA",
+    "linha": "kc",
+    "coluna": "Dotação atual",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "desp",
+    "titulo": "Despesas orçamentárias",
+    "linha": "r4",
+    "coluna": "Dotação atualizada",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "ploa",
+    "titulo": "Execução do PLOA",
+    "linha": "kd",
+    "coluna": "Dotação atual",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "desp",
+    "titulo": "Despesas orçamentárias",
+    "linha": "r4",
+    "coluna": "Despesas empenhadas",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "ploa",
+    "titulo": "Execução do PLOA",
+    "linha": "kd",
+    "coluna": "Empenho",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "ploa",
+    "titulo": "Execução do PLOA",
+    "linha": "ka20tp",
+    "coluna": "Dotação atual",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "prog",
+    "titulo": "Dotação atualizada por programa e ação de governo",
+    "linha": "k003220tp",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "ploa",
+    "titulo": "Execução do PLOA",
+    "linha": "ka09hb",
+    "coluna": "Dotação atual",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "prog",
+    "titulo": "Dotação atualizada por programa e ação de governo",
+    "linha": "k003209hb",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "ploa",
+    "titulo": "Execução do PLOA",
+    "linha": "ka0181",
+    "coluna": "Dotação atual",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "prog",
+    "titulo": "Dotação atualizada por programa e ação de governo",
+    "linha": "k00320181",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "ploa",
+    "titulo": "Execução do PLOA",
+    "linha": "kc212b",
+    "coluna": "Dotação atual",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "prog",
+    "titulo": "Dotação atualizada por programa e ação de governo",
+    "linha": "k0032212b",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "ploa",
+    "titulo": "Execução do PLOA",
+    "linha": "kc2004",
+    "coluna": "Dotação atual",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "prog",
+    "titulo": "Dotação atualizada por programa e ação de governo",
+    "linha": "k00322004",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "ploa",
+    "titulo": "Execução do PLOA",
+    "linha": "kc4572",
+    "coluna": "Dotação atual",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "prog",
+    "titulo": "Dotação atualizada por programa e ação de governo",
+    "linha": "k00324572",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "ploa",
+    "titulo": "Execução do PLOA",
+    "linha": "kc216h",
+    "coluna": "Dotação atual",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "prog",
+    "titulo": "Dotação atualizada por programa e ação de governo",
+    "linha": "k0032216h",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "comp",
+    "titulo": "Composição das despesas com pessoal e encargos",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "epes",
+    "titulo": "Evolução das despesas de pessoal e encargos",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "bens",
+    "titulo": "Uso de bens, serviços e consumo de capital fixo",
+    "linha": "k2",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "maior",
+    "titulo": "Maiores despesas",
+    "linha": "k3",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "enspri",
+    "titulo": "ASSISTÊNCIA PRIMÁRIA",
+    "linha": "krec",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "enspag",
+    "titulo": "ASSISTÊNCIA PRIMÁRIA: Recurso Pago",
+    "linha": "krec",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "enslib",
+    "titulo": "Recursos da assistência IFMA liberado x planejado x recurso pago",
+    "linha": "ksec",
+    "coluna": "Pago",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "enssep",
+    "titulo": "Recursos pagos assistência estudantil secundária, por programa",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "enslib",
+    "titulo": "Recursos da assistência IFMA liberado x planejado x recurso pago",
+    "linha": "kuni",
+    "coluna": "Pago",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "ensunp",
+    "titulo": "Recursos pagos assistência estudantil universal, por programa",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "ensrec",
+    "titulo": "Detalhamento dos recursos destinados a assistência estudantil",
+    "linha": "kif",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "enslib",
+    "titulo": "Recursos da assistência IFMA liberado x planejado x recurso pago",
+    "linha": "total",
+    "coluna": "Recebido",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "enspri",
+    "titulo": "ASSISTÊNCIA PRIMÁRIA",
+    "linha": "kalu",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "enssera",
+    "titulo": "Total de Alunos Assistência Primária",
+    "linha": "kalu",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "ensuni",
+    "titulo": "PROGRAMAS UNIVERSAIS",
+    "linha": "kaux",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "ensuns",
+    "titulo": "Total de auxílios dos programas universais",
+    "linha": "kaux",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "ensuna",
+    "titulo": "Programas Universais: auxílios concedidos",
+    "linha": "kena",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "ensena",
+    "titulo": "Encontro de Arte do Instituto Federal do Maranhão – ENARTE",
+    "linha": "kalu",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "ensdsn",
+    "titulo": "Alunos beneficiários com bolsa SISPNAE",
+    "linha": "kalu",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "ensrfp",
+    "titulo": "Nº de alunos atendidos pela assistência estudantil SISPNAE x renda familiar",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "ensppe",
+    "titulo": "Projetos por eixo",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "ensppc",
+    "titulo": "Projetos por Campus",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "enssmn",
+    "titulo": "Impacto em Números (dados gerais)",
+    "linha": "kaco",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "enssmt",
+    "titulo": "Atividades desenvolvidas",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "c1vpan",
+    "titulo": "Painel de manifestações",
+    "linha": "kresp",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "c1vcer",
+    "titulo": "Certificado de Reconhecimento da Ouvidoria",
+    "linha": "kman",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "c1vresp",
+    "titulo": "Manifestações respondidas",
+    "linha": "kresp",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "c1vcer",
+    "titulo": "Certificado de Reconhecimento da Ouvidoria",
+    "linha": "kman",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "pescpt",
+    "titulo": "Captação de recursos por pesquisadores do IFMA: Detalhamento dos recursos captados por pesquisadores",
+    "linha": "k1",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "pesfin",
+    "titulo": "PROJETOS APROVADOS NO FINEP",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "pesagi",
+    "titulo": "AGÊNCIA DE INOVAÇÃO – O impacto da AGIFMA em 2026 sintetizado em quatro eixos centrais",
+    "linha": "k1",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "pesfom",
+    "titulo": "Fomento Interno para Inovação: Série histórica do fomento interno para inovação",
+    "linha": "kfom",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "pesagi",
+    "titulo": "AGÊNCIA DE INOVAÇÃO – O impacto da AGIFMA em 2026 sintetizado em quatro eixos centrais",
+    "linha": "k1",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "pesino",
+    "titulo": "AGÊNCIA DE INOVAÇÃO – Fomento à inovação: alocação estratégica de recursos",
+    "linha": "total",
+    "coluna": "Recurso PRPGI (R$)",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "pesfom",
+    "titulo": "Fomento Interno para Inovação: Série histórica do fomento interno para inovação",
+    "linha": "kfom",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "pesino",
+    "titulo": "AGÊNCIA DE INOVAÇÃO – Fomento à inovação: alocação estratégica de recursos",
+    "linha": "total",
+    "coluna": "Recurso PRPGI (R$)",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "pesagi",
+    "titulo": "AGÊNCIA DE INOVAÇÃO – O impacto da AGIFMA em 2026 sintetizado em quatro eixos centrais",
+    "linha": "k2",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "pespin",
+    "titulo": "Total de Depósitos",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "pesagi",
+    "titulo": "AGÊNCIA DE INOVAÇÃO – O impacto da AGIFMA em 2026 sintetizado em quatro eixos centrais",
+    "linha": "k3",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "pesino",
+    "titulo": "AGÊNCIA DE INOVAÇÃO – Fomento à inovação: alocação estratégica de recursos",
+    "linha": "total",
+    "coluna": "Projetos submetidos",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "pesbic",
+    "titulo": "Bolsas de Iniciação Científica: Bolsas IC",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "pesprg",
+    "titulo": "Projetos de pesquisa: Projetos por programa",
+    "linha": "k1",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "pesbif",
+    "titulo": "Número de bolsas PIBIC x Instituição Financiadora",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "pesprg",
+    "titulo": "Projetos de pesquisa: Projetos por programa",
+    "linha": "k1",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "extest",
+    "titulo": "Série histórica do nº de participação dos estudantes e do tipo de participação dos alunos",
+    "linha": "kbol",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "extemo",
+    "titulo": "Estudantes extensionistas por modalidade",
+    "linha": "total",
+    "coluna": "Bolsistas",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "extest",
+    "titulo": "Série histórica do nº de participação dos estudantes e do tipo de participação dos alunos",
+    "linha": "kvol",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "extemo",
+    "titulo": "Estudantes extensionistas por modalidade",
+    "linha": "total",
+    "coluna": "Voluntários",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "tinrec",
+    "titulo": "Montante de recursos aplicados em TIC em 2026",
+    "linha": "total",
+    "coluna": "Empenhado",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "tinnat",
+    "titulo": "GESTÃO DE TIC – Execução financeira",
+    "linha": "total",
+    "coluna": "Empenhadas",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "tinrec",
+    "titulo": "Montante de recursos aplicados em TIC em 2026",
+    "linha": "total",
+    "coluna": "Pago",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "tinnat",
+    "titulo": "GESTÃO DE TIC – Execução financeira",
+    "linha": "total",
+    "coluna": "Pagas",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "tinrec",
+    "titulo": "Montante de recursos aplicados em TIC em 2026",
+    "linha": "total",
+    "coluna": "Restos a pagar",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "tinnat",
+    "titulo": "GESTÃO DE TIC – Execução financeira",
+    "linha": "total",
+    "coluna": "Restos a pagar",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpegen",
+    "titulo": "Distribuição de gênero",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeare",
+    "titulo": "Área de trabalho",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpegen",
+    "titulo": "Distribuição de gênero",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpedoc",
+    "titulo": "Total da Força de Trabalho: Relação Nº Docentes e Nº de TAEs",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeare",
+    "titulo": "Área de trabalho",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpedoc",
+    "titulo": "Total da Força de Trabalho: Relação Nº Docentes e Nº de TAEs",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpegen",
+    "titulo": "Distribuição de gênero",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpecar",
+    "titulo": "Distribuição dos servidores por carreiras",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeare",
+    "titulo": "Área de trabalho",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpecar",
+    "titulo": "Distribuição dos servidores por carreiras",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpedoc",
+    "titulo": "Total da Força de Trabalho: Relação Nº Docentes e Nº de TAEs",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpecar",
+    "titulo": "Distribuição dos servidores por carreiras",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpegen",
+    "titulo": "Distribuição de gênero",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpesit",
+    "titulo": "Situação funcional dos servidores",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeare",
+    "titulo": "Área de trabalho",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpesit",
+    "titulo": "Situação funcional dos servidores",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpedoc",
+    "titulo": "Total da Força de Trabalho: Relação Nº Docentes e Nº de TAEs",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpesit",
+    "titulo": "Situação funcional dos servidores",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpecar",
+    "titulo": "Distribuição dos servidores por carreiras",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpesit",
+    "titulo": "Situação funcional dos servidores",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeftr",
+    "titulo": "Total da Força de Trabalho do IFMA",
+    "linha": "k2",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpesit",
+    "titulo": "Situação funcional dos servidores",
+    "linha": "k1",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpedoc",
+    "titulo": "Total da Força de Trabalho: Relação Nº Docentes e Nº de TAEs",
+    "linha": "k1",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "total",
+    "coluna": "TAE",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpedoc",
+    "titulo": "Total da Força de Trabalho: Relação Nº Docentes e Nº de TAEs",
+    "linha": "k1",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeatp",
+    "titulo": "Nº de TAE x Modelo de Dimensionamento das Unidades: vagas preenchidas",
+    "linha": "total",
+    "coluna": "Total",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "total",
+    "coluna": "TAE",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeatp",
+    "titulo": "Nº de TAE x Modelo de Dimensionamento das Unidades: vagas preenchidas",
+    "linha": "total",
+    "coluna": "Total",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpedoc",
+    "titulo": "Total da Força de Trabalho: Relação Nº Docentes e Nº de TAEs",
+    "linha": "k2",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpecar",
+    "titulo": "Distribuição dos servidores por carreiras",
+    "linha": "k2",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpedoc",
+    "titulo": "Total da Força de Trabalho: Relação Nº Docentes e Nº de TAEs",
+    "linha": "k3",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpecar",
+    "titulo": "Distribuição dos servidores por carreiras",
+    "linha": "k3",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpedoc",
+    "titulo": "Total da Força de Trabalho: Relação Nº Docentes e Nº de TAEs",
+    "linha": "k3",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "total",
+    "coluna": "Magistério Superior",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpecar",
+    "titulo": "Distribuição dos servidores por carreiras",
+    "linha": "k3",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "total",
+    "coluna": "Magistério Superior",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpedoc",
+    "titulo": "Total da Força de Trabalho: Relação Nº Docentes e Nº de TAEs",
+    "linha": "k3",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeado",
+    "titulo": "Nº de Docentes x Modelo de Dimensionamento das Unidades",
+    "linha": "total",
+    "coluna": "Preenchidas Magistério Superior",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpecar",
+    "titulo": "Distribuição dos servidores por carreiras",
+    "linha": "k3",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeado",
+    "titulo": "Nº de Docentes x Modelo de Dimensionamento das Unidades",
+    "linha": "total",
+    "coluna": "Preenchidas Magistério Superior",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "total",
+    "coluna": "Magistério Superior",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeado",
+    "titulo": "Nº de Docentes x Modelo de Dimensionamento das Unidades",
+    "linha": "total",
+    "coluna": "Preenchidas Magistério Superior",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "total",
+    "coluna": "Professor EBTT",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeado",
+    "titulo": "Nº de Docentes x Modelo de Dimensionamento das Unidades",
+    "linha": "total",
+    "coluna": "Preenchidas EBTT",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpesit",
+    "titulo": "Situação funcional dos servidores",
+    "linha": "k4",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "total",
+    "coluna": "Substituto",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpesit",
+    "titulo": "Situação funcional dos servidores",
+    "linha": "k4",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeado",
+    "titulo": "Nº de Docentes x Modelo de Dimensionamento das Unidades",
+    "linha": "total",
+    "coluna": "Substituto",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "total",
+    "coluna": "Substituto",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeado",
+    "titulo": "Nº de Docentes x Modelo de Dimensionamento das Unidades",
+    "linha": "total",
+    "coluna": "Substituto",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpecap",
+    "titulo": "Série histórica das despesas com cursos de capacitação x Nº de servidores capacitados",
+    "linha": "kser",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpecaa",
+    "titulo": "Total de Ações de Capacitações",
+    "linha": "total",
+    "coluna": "Nº de servidores capacitados",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpecac",
+    "titulo": "Servidores capacitados por carreira",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpecaa",
+    "titulo": "Total de Ações de Capacitações",
+    "linha": "total",
+    "coluna": "Nº de servidores capacitados",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpelic",
+    "titulo": "Série histórica da quantidade de servidores capacitados por licença capacitação",
+    "linha": "klic",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpelob",
+    "titulo": "Objetivo da licença capacitação",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpelca",
+    "titulo": "Licença capacitação por carreira",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpelob",
+    "titulo": "Objetivo da licença capacitação",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeedo",
+    "titulo": "Valor total do orçamento",
+    "linha": "k2",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeedp",
+    "titulo": "Orçamento disponibilizado por Campus",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpepqv",
+    "titulo": "Valor total do orçamento disponibilizado x orçamento executado",
+    "linha": "k2",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpepqp",
+    "titulo": "Resumo geral dos pagamentos dos servidores beneficiados pelo PROQUALIFICAR",
+    "linha": "total",
+    "coluna": "Valor pago (R$)",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpectv",
+    "titulo": "Valor total do orçamento executado",
+    "linha": "k1",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeoca",
+    "titulo": "4572 (Capacitação e Qualificação): orçamento executado e detalhamento por natureza de despesa",
+    "linha": "k2",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpesau",
+    "titulo": "PROMOÇÃO DE SAÚDE E QUALIDADE DE VIDA – Resultados e Investimentos 2026",
+    "linha": "k4",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpesap",
+    "titulo": "Projetos aprovados por unidade",
+    "linha": "total",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k1",
+    "coluna": "TAE",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeatp",
+    "titulo": "Nº de TAE x Modelo de Dimensionamento das Unidades: vagas preenchidas",
+    "linha": "k1",
+    "coluna": "Total",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k2",
+    "coluna": "TAE",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeatp",
+    "titulo": "Nº de TAE x Modelo de Dimensionamento das Unidades: vagas preenchidas",
+    "linha": "k2",
+    "coluna": "Total",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k3",
+    "coluna": "TAE",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeatp",
+    "titulo": "Nº de TAE x Modelo de Dimensionamento das Unidades: vagas preenchidas",
+    "linha": "k3",
+    "coluna": "Total",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k4",
+    "coluna": "TAE",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeatp",
+    "titulo": "Nº de TAE x Modelo de Dimensionamento das Unidades: vagas preenchidas",
+    "linha": "k4",
+    "coluna": "Total",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k6",
+    "coluna": "TAE",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeatp",
+    "titulo": "Nº de TAE x Modelo de Dimensionamento das Unidades: vagas preenchidas",
+    "linha": "k5",
+    "coluna": "Total",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k7",
+    "coluna": "TAE",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeatp",
+    "titulo": "Nº de TAE x Modelo de Dimensionamento das Unidades: vagas preenchidas",
+    "linha": "k6",
+    "coluna": "Total",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k8",
+    "coluna": "TAE",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeatp",
+    "titulo": "Nº de TAE x Modelo de Dimensionamento das Unidades: vagas preenchidas",
+    "linha": "k7",
+    "coluna": "Total",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k9",
+    "coluna": "TAE",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeatp",
+    "titulo": "Nº de TAE x Modelo de Dimensionamento das Unidades: vagas preenchidas",
+    "linha": "k8",
+    "coluna": "Total",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k10",
+    "coluna": "TAE",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeatp",
+    "titulo": "Nº de TAE x Modelo de Dimensionamento das Unidades: vagas preenchidas",
+    "linha": "k9",
+    "coluna": "Total",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k11",
+    "coluna": "TAE",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeatp",
+    "titulo": "Nº de TAE x Modelo de Dimensionamento das Unidades: vagas preenchidas",
+    "linha": "k10",
+    "coluna": "Total",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k5",
+    "coluna": "TAE",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeatp",
+    "titulo": "Nº de TAE x Modelo de Dimensionamento das Unidades: vagas preenchidas",
+    "linha": "k11",
+    "coluna": "Total",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k12",
+    "coluna": "TAE",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeatp",
+    "titulo": "Nº de TAE x Modelo de Dimensionamento das Unidades: vagas preenchidas",
+    "linha": "k12",
+    "coluna": "Total",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k13",
+    "coluna": "TAE",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeatp",
+    "titulo": "Nº de TAE x Modelo de Dimensionamento das Unidades: vagas preenchidas",
+    "linha": "k13",
+    "coluna": "Total",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k14",
+    "coluna": "TAE",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeatp",
+    "titulo": "Nº de TAE x Modelo de Dimensionamento das Unidades: vagas preenchidas",
+    "linha": "k14",
+    "coluna": "Total",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k15",
+    "coluna": "TAE",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeatp",
+    "titulo": "Nº de TAE x Modelo de Dimensionamento das Unidades: vagas preenchidas",
+    "linha": "k15",
+    "coluna": "Total",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k16",
+    "coluna": "TAE",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeatp",
+    "titulo": "Nº de TAE x Modelo de Dimensionamento das Unidades: vagas preenchidas",
+    "linha": "k16",
+    "coluna": "Total",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k17",
+    "coluna": "TAE",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeatp",
+    "titulo": "Nº de TAE x Modelo de Dimensionamento das Unidades: vagas preenchidas",
+    "linha": "k17",
+    "coluna": "Total",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k18",
+    "coluna": "TAE",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeatp",
+    "titulo": "Nº de TAE x Modelo de Dimensionamento das Unidades: vagas preenchidas",
+    "linha": "k18",
+    "coluna": "Total",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k19",
+    "coluna": "TAE",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeatp",
+    "titulo": "Nº de TAE x Modelo de Dimensionamento das Unidades: vagas preenchidas",
+    "linha": "k19",
+    "coluna": "Total",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k20",
+    "coluna": "TAE",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeatp",
+    "titulo": "Nº de TAE x Modelo de Dimensionamento das Unidades: vagas preenchidas",
+    "linha": "k20",
+    "coluna": "Total",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k21",
+    "coluna": "TAE",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeatp",
+    "titulo": "Nº de TAE x Modelo de Dimensionamento das Unidades: vagas preenchidas",
+    "linha": "k21",
+    "coluna": "Total",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k22",
+    "coluna": "TAE",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeatp",
+    "titulo": "Nº de TAE x Modelo de Dimensionamento das Unidades: vagas preenchidas",
+    "linha": "k22",
+    "coluna": "Total",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k23",
+    "coluna": "TAE",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeatp",
+    "titulo": "Nº de TAE x Modelo de Dimensionamento das Unidades: vagas preenchidas",
+    "linha": "k23",
+    "coluna": "Total",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k24",
+    "coluna": "TAE",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeatp",
+    "titulo": "Nº de TAE x Modelo de Dimensionamento das Unidades: vagas preenchidas",
+    "linha": "k24",
+    "coluna": "Total",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k25",
+    "coluna": "TAE",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeatp",
+    "titulo": "Nº de TAE x Modelo de Dimensionamento das Unidades: vagas preenchidas",
+    "linha": "k25",
+    "coluna": "Total",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k26",
+    "coluna": "TAE",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeatp",
+    "titulo": "Nº de TAE x Modelo de Dimensionamento das Unidades: vagas preenchidas",
+    "linha": "k26",
+    "coluna": "Total",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k27",
+    "coluna": "TAE",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeatp",
+    "titulo": "Nº de TAE x Modelo de Dimensionamento das Unidades: vagas preenchidas",
+    "linha": "k27",
+    "coluna": "Total",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k28",
+    "coluna": "TAE",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeatp",
+    "titulo": "Nº de TAE x Modelo de Dimensionamento das Unidades: vagas preenchidas",
+    "linha": "k28",
+    "coluna": "Total",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k29",
+    "coluna": "TAE",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeatp",
+    "titulo": "Nº de TAE x Modelo de Dimensionamento das Unidades: vagas preenchidas",
+    "linha": "k29",
+    "coluna": "Total",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k30",
+    "coluna": "TAE",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeatp",
+    "titulo": "Nº de TAE x Modelo de Dimensionamento das Unidades: vagas preenchidas",
+    "linha": "k30",
+    "coluna": "Total",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k31",
+    "coluna": "TAE",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeatp",
+    "titulo": "Nº de TAE x Modelo de Dimensionamento das Unidades: vagas preenchidas",
+    "linha": "k31",
+    "coluna": "Total",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k32",
+    "coluna": "TAE",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeatp",
+    "titulo": "Nº de TAE x Modelo de Dimensionamento das Unidades: vagas preenchidas",
+    "linha": "k32",
+    "coluna": "Total",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k1",
+    "coluna": "Professor EBTT",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeado",
+    "titulo": "Nº de Docentes x Modelo de Dimensionamento das Unidades",
+    "linha": "k1",
+    "coluna": "Preenchidas EBTT",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k2",
+    "coluna": "Professor EBTT",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeado",
+    "titulo": "Nº de Docentes x Modelo de Dimensionamento das Unidades",
+    "linha": "k2",
+    "coluna": "Preenchidas EBTT",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k3",
+    "coluna": "Professor EBTT",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeado",
+    "titulo": "Nº de Docentes x Modelo de Dimensionamento das Unidades",
+    "linha": "k3",
+    "coluna": "Preenchidas EBTT",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k4",
+    "coluna": "Professor EBTT",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeado",
+    "titulo": "Nº de Docentes x Modelo de Dimensionamento das Unidades",
+    "linha": "k4",
+    "coluna": "Preenchidas EBTT",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k5",
+    "coluna": "Professor EBTT",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeado",
+    "titulo": "Nº de Docentes x Modelo de Dimensionamento das Unidades",
+    "linha": "k5",
+    "coluna": "Preenchidas EBTT",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k6",
+    "coluna": "Professor EBTT",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeado",
+    "titulo": "Nº de Docentes x Modelo de Dimensionamento das Unidades",
+    "linha": "k6",
+    "coluna": "Preenchidas EBTT",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k7",
+    "coluna": "Professor EBTT",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeado",
+    "titulo": "Nº de Docentes x Modelo de Dimensionamento das Unidades",
+    "linha": "k7",
+    "coluna": "Preenchidas EBTT",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k8",
+    "coluna": "Professor EBTT",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeado",
+    "titulo": "Nº de Docentes x Modelo de Dimensionamento das Unidades",
+    "linha": "k8",
+    "coluna": "Preenchidas EBTT",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k9",
+    "coluna": "Professor EBTT",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeado",
+    "titulo": "Nº de Docentes x Modelo de Dimensionamento das Unidades",
+    "linha": "k9",
+    "coluna": "Preenchidas EBTT",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k10",
+    "coluna": "Professor EBTT",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeado",
+    "titulo": "Nº de Docentes x Modelo de Dimensionamento das Unidades",
+    "linha": "k10",
+    "coluna": "Preenchidas EBTT",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k11",
+    "coluna": "Professor EBTT",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeado",
+    "titulo": "Nº de Docentes x Modelo de Dimensionamento das Unidades",
+    "linha": "k11",
+    "coluna": "Preenchidas EBTT",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k12",
+    "coluna": "Professor EBTT",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeado",
+    "titulo": "Nº de Docentes x Modelo de Dimensionamento das Unidades",
+    "linha": "k12",
+    "coluna": "Preenchidas EBTT",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k13",
+    "coluna": "Professor EBTT",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeado",
+    "titulo": "Nº de Docentes x Modelo de Dimensionamento das Unidades",
+    "linha": "k13",
+    "coluna": "Preenchidas EBTT",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k14",
+    "coluna": "Professor EBTT",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeado",
+    "titulo": "Nº de Docentes x Modelo de Dimensionamento das Unidades",
+    "linha": "k14",
+    "coluna": "Preenchidas EBTT",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k15",
+    "coluna": "Professor EBTT",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeado",
+    "titulo": "Nº de Docentes x Modelo de Dimensionamento das Unidades",
+    "linha": "k15",
+    "coluna": "Preenchidas EBTT",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k16",
+    "coluna": "Professor EBTT",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeado",
+    "titulo": "Nº de Docentes x Modelo de Dimensionamento das Unidades",
+    "linha": "k16",
+    "coluna": "Preenchidas EBTT",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k17",
+    "coluna": "Professor EBTT",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeado",
+    "titulo": "Nº de Docentes x Modelo de Dimensionamento das Unidades",
+    "linha": "k17",
+    "coluna": "Preenchidas EBTT",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k18",
+    "coluna": "Professor EBTT",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeado",
+    "titulo": "Nº de Docentes x Modelo de Dimensionamento das Unidades",
+    "linha": "k18",
+    "coluna": "Preenchidas EBTT",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k19",
+    "coluna": "Professor EBTT",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeado",
+    "titulo": "Nº de Docentes x Modelo de Dimensionamento das Unidades",
+    "linha": "k19",
+    "coluna": "Preenchidas EBTT",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k20",
+    "coluna": "Professor EBTT",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeado",
+    "titulo": "Nº de Docentes x Modelo de Dimensionamento das Unidades",
+    "linha": "k20",
+    "coluna": "Preenchidas EBTT",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k21",
+    "coluna": "Professor EBTT",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeado",
+    "titulo": "Nº de Docentes x Modelo de Dimensionamento das Unidades",
+    "linha": "k21",
+    "coluna": "Preenchidas EBTT",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k22",
+    "coluna": "Professor EBTT",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeado",
+    "titulo": "Nº de Docentes x Modelo de Dimensionamento das Unidades",
+    "linha": "k22",
+    "coluna": "Preenchidas EBTT",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k23",
+    "coluna": "Professor EBTT",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeado",
+    "titulo": "Nº de Docentes x Modelo de Dimensionamento das Unidades",
+    "linha": "k23",
+    "coluna": "Preenchidas EBTT",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k24",
+    "coluna": "Professor EBTT",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeado",
+    "titulo": "Nº de Docentes x Modelo de Dimensionamento das Unidades",
+    "linha": "k24",
+    "coluna": "Preenchidas EBTT",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k25",
+    "coluna": "Professor EBTT",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeado",
+    "titulo": "Nº de Docentes x Modelo de Dimensionamento das Unidades",
+    "linha": "k25",
+    "coluna": "Preenchidas EBTT",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k26",
+    "coluna": "Professor EBTT",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeado",
+    "titulo": "Nº de Docentes x Modelo de Dimensionamento das Unidades",
+    "linha": "k26",
+    "coluna": "Preenchidas EBTT",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k27",
+    "coluna": "Professor EBTT",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeado",
+    "titulo": "Nº de Docentes x Modelo de Dimensionamento das Unidades",
+    "linha": "k27",
+    "coluna": "Preenchidas EBTT",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k28",
+    "coluna": "Professor EBTT",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeado",
+    "titulo": "Nº de Docentes x Modelo de Dimensionamento das Unidades",
+    "linha": "k28",
+    "coluna": "Preenchidas EBTT",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k29",
+    "coluna": "Professor EBTT",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeado",
+    "titulo": "Nº de Docentes x Modelo de Dimensionamento das Unidades",
+    "linha": "k29",
+    "coluna": "Preenchidas EBTT",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k30",
+    "coluna": "Professor EBTT",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeado",
+    "titulo": "Nº de Docentes x Modelo de Dimensionamento das Unidades",
+    "linha": "k30",
+    "coluna": "Preenchidas EBTT",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k31",
+    "coluna": "Professor EBTT",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeado",
+    "titulo": "Nº de Docentes x Modelo de Dimensionamento das Unidades",
+    "linha": "k31",
+    "coluna": "Preenchidas EBTT",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "titulo": "Servidores por unidade",
+    "linha": "k32",
+    "coluna": "Professor EBTT",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "gpeado",
+    "titulo": "Nº de Docentes x Modelo de Dimensionamento das Unidades",
+    "linha": "k32",
+    "coluna": "Preenchidas EBTT",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "g3mor",
+    "titulo": "PERSPECTIVA: ORÇAMENTO",
+    "linha": "kieope",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "g3oie",
+    "titulo": "Índice de execução orçamentária com projetos estratégicos",
+    "linha": "kmet",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "g3mor",
+    "titulo": "PERSPECTIVA: ORÇAMENTO",
+    "linha": "kicre",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "g3oic",
+    "titulo": "Índice de impacto da captação de recursos externos sobre o orçamento total",
+    "linha": "kmet",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "g3mgp",
+    "titulo": "PERSPECTIVA: GESTÃO DE PESSOAS E INFRAESTRUTURA",
+    "linha": "keab",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "g3oea",
+    "titulo": "Eficiência do acervo bibliográfico das bibliotecas",
+    "linha": "kmet",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "g3mgp",
+    "titulo": "PERSPECTIVA: GESTÃO DE PESSOAS E INFRAESTRUTURA",
+    "linha": "kiac",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "g3oia",
+    "titulo": "Índice de acessibilidade das unidades (ABNT/NBR 9050)",
+    "linha": "kmet",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "g3mgp",
+    "titulo": "PERSPECTIVA: GESTÃO DE PESSOAS E INFRAESTRUTURA",
+    "linha": "kbinfra",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "g3obi",
+    "titulo": "Blocos de infraestrutura física construída em relação ao Campus Referência",
+    "linha": "kmet",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "g3mgp",
+    "titulo": "PERSPECTIVA: GESTÃO DE PESSOAS E INFRAESTRUTURA",
+    "linha": "kgiel",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "g3ogi",
+    "titulo": "Investimentos em equipamentos de laboratórios",
+    "linha": "kmet",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "g3mgp",
+    "titulo": "PERSPECTIVA: GESTÃO DE PESSOAS E INFRAESTRUTURA",
+    "linha": "kpdtic",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "g3opd",
+    "titulo": "Taxa de implementação das ações sistêmicas do PDTIC",
+    "linha": "kmet",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "g3mpi",
+    "titulo": "PERSPECTIVA: PROCESSOS INTERNOS",
+    "linha": "kiece",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "g3oce",
+    "titulo": "Índice de comunicação externa",
+    "linha": "kmet",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "g3mpi",
+    "titulo": "PERSPECTIVA: PROCESSOS INTERNOS",
+    "linha": "kieci",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "g3oco",
+    "titulo": "Índice de comunicação interna",
+    "linha": "kmet",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "g3mpi",
+    "titulo": "PERSPECTIVA: PROCESSOS INTERNOS",
+    "linha": "ktxfpapl",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "g3ofo",
+    "titulo": "Taxa de fomento a projetos ligados aos arranjos produtivos locais",
+    "linha": "kmet",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "g3mpi",
+    "titulo": "PERSPECTIVA: PROCESSOS INTERNOS",
+    "linha": "ktxprojtlr",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "g3ote",
+    "titulo": "Taxa de projetos voltados a temas locais e regionais",
+    "linha": "kmet",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "g3mpi",
+    "titulo": "PERSPECTIVA: PROCESSOS INTERNOS",
+    "linha": "kitme",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "g3ont",
+    "titulo": "Índice de novas tecnologias e metodologias de ensino",
+    "linha": "kmet",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "g3mpi",
+    "titulo": "PERSPECTIVA: PROCESSOS INTERNOS",
+    "linha": "kipe",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "g3opa",
+    "titulo": "Índice de parcerias estabelecidas",
+    "linha": "kmet",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "g3mpi",
+    "titulo": "PERSPECTIVA: PROCESSOS INTERNOS",
+    "linha": "kppe",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "g3opp",
+    "titulo": "Percentual de projetos com parcerias externas",
+    "linha": "kmet",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "g3mpi",
+    "titulo": "PERSPECTIVA: PROCESSOS INTERNOS",
+    "linha": "ktxrecl",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "g3orl",
+    "titulo": "Taxa de recursos levantados por meio de projetos com parceiros externos",
+    "linha": "kmet",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "g3mpi",
+    "titulo": "PERSPECTIVA: PROCESSOS INTERNOS",
+    "linha": "ktxpesq",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "g3opq",
+    "titulo": "Taxa de projetos de pesquisa aplicada",
+    "linha": "kmet",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "g3mpi",
+    "titulo": "PERSPECTIVA: PROCESSOS INTERNOS",
+    "linha": "kaee",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "g3oae",
+    "titulo": "Índice de ações voltadas à educação especial, inclusiva e a distância",
+    "linha": "kmet",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "g3mri",
+    "titulo": "PERSPECTIVA: RESULTADOS INSTITUCIONAIS",
+    "linha": "krpi",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "g3opt",
+    "titulo": "Registro de propriedade intelectual",
+    "linha": "kmet",
+    "coluna": "Valor",
+    "multiplicador": 1
+   }
+  },
+  {
+   "a": {
+    "tabela": "orcval",
+    "titulo": "Valores Executados de LOA e Descentralizações Externas",
+    "linha": "kloa",
+    "coluna": "Valor",
+    "multiplicador": 1
+   },
+   "b": {
+    "tabela": "orcaco",
+    "titulo": "Valores distribuídos e executados entre ações constantes em LOA/2026 IFMA",
+    "linha": "total",
+    "coluna": "Execução",
+    "multiplicador": 1
+   }
+  }
+ ]
+}

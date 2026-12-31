@@ -1,0 +1,281 @@
+{
+ "id": "pca",
+ "item_do_sumario": "p-capa",
+ "capitulo": "Partes pré-textuais",
+ "titulo": "Capa, dirigentes e siglas",
+ "paginas_relatorio_2025": "1–6 e 9",
+ "alinea_do_sumario": "Elementos pré-textuais",
+ "setor": {
+  "responde": "PROPLADI",
+  "validam": [
+   "ASCOM"
+  ],
+  "a_confirmar": "O Sumário traz ASCOM/PROPLADI. Quem responde e quem valida?"
+ },
+ "descricao": "Traz as páginas 1 a 6 e 9 do Relatório 2025, na mesma ordem.",
+ "topicos": [
+  {
+   "titulo_do_slide": "CAPA",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-pca-fig1",
+     "titulo": "Capa do relatório",
+     "arquivo_2025": "imagens/pca-fig1.jpg",
+     "pagina_2025": 1,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pca-ca1",
+     "titulo": "Título",
+     "relatorio_2024": null,
+     "relatorio_2025": "Relatório Integrado de Gestão IFMA"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pca-ca2",
+     "titulo": "Ano",
+     "relatorio_2024": null,
+     "relatorio_2025": "2025",
+     "dica": "Marque Muda e escreva 2026."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "DIRIGENTES",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-pca-dg1",
+     "titulo": "Reitor do IFMA",
+     "relatorio_2024": null,
+     "relatorio_2025": "Carlos Cesar Teixeira Ferreira. E-mail: gabinete@ifma.edu.br",
+     "dica": "Confirme o nome, o cargo e o e-mail."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pca-dg2",
+     "titulo": "Pró-Reitora de Administração",
+     "relatorio_2024": null,
+     "relatorio_2025": "Lucimeire Amorim Castro. E-mail: proad@ifma.edu.br",
+     "dica": "Confirme o nome, o cargo e o e-mail."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pca-dg3",
+     "titulo": "Pró-Reitor de Ensino e Assuntos Estudantis",
+     "relatorio_2024": null,
+     "relatorio_2025": "Maron Stanley Silva Oliveira Gomes. E-mail: prenae@ifma.edu.br",
+     "dica": "Confirme o nome, o cargo e o e-mail."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pca-dg4",
+     "titulo": "Pró-Reitor de Extensão",
+     "relatorio_2024": null,
+     "relatorio_2025": "Carlos Alexandre Amaral Araújo. E-mail: proext@ifma.edu.br",
+     "dica": "Confirme o nome, o cargo e o e-mail."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pca-dg5",
+     "titulo": "Pró-Reitor de Pesquisa, Pós-Graduação e Inovação",
+     "relatorio_2024": null,
+     "relatorio_2025": "Rogério de Mesquita Teles. E-mail: prpgi@ifma.edu.br",
+     "dica": "Confirme o nome, o cargo e o e-mail."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pca-dg6",
+     "titulo": "Pró-Reitora de Planejamento e Desenvolvimento Institucional",
+     "relatorio_2024": null,
+     "relatorio_2025": "Clarisse Cordeiro Medeiros Mondego. E-mail: propladi@ifma.edu.br",
+     "dica": "Confirme o nome, o cargo e o e-mail."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "LISTA DE ABREVIAÇÕES E SIGLAS",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-pca-sga",
+     "titulo": "Siglas com a letra A",
+     "relatorio_2024": null,
+     "relatorio_2025": "ABNT – Associação Brasileira de Normas Técnicas\nADM – Administração\nAFD – Assentamento Funcional Digital\nAGIFMA – Agência IFMA de Inovação\nAPCN – Aplicativo de Propostas de Cursos Novos\nAPL’S – Arranjo Produtivo Locais\nART – Anotação de Responsabilidade Técnica\nASCOM – Assessoria de Comunicação\nAUDINT – Auditoria Interna\nAVA – Ambiente Virtual de Aprendizagem",
+     "dica": "Uma sigla por linha."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pca-sgb",
+     "titulo": "Siglas com a letra B",
+     "relatorio_2024": null,
+     "relatorio_2025": "BF – Balanço Financeiro\nBO – Balanço Orçamentário\nBP – Balanço Patrimonial",
+     "dica": "Uma sigla por linha."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pca-sgc",
+     "titulo": "Siglas com a letra C",
+     "relatorio_2024": "CGTIC – Comitê Gestor de Tecnologia da Informação e Comunicação\nCGU – Controladoria Geral da União\nCIS/PCCTAE – Comissão Interna de Supervisão do Plano de Carreira dos Cargos dos Técnicos Administrativos em Educação\nCMEBT – Carreira de Professor do Ensino Básico, Técnico e Tecnológico\nCMS – Carreira de Magistério Superior\nCNPq – Conselho Nacional de Desenvolvi-\nmento Científico e Tecnológico\nCOLDIR – Colégio de Dirigentes\nCONDIR – Conselho Diretor\nCONFEA – Conselho Federal de Engenharia e Agronomia\nCONIF – Conselho Nacional das Instituições da Rede Federal de Educação Profissional, Científica e Tecnológica\nCONSUP – Conselho Superior\nCONT. – Continuação\nCPA – Comissão Própria de Avaliação\nCPGF – Cartão de Pagamento do Governo Federal\nCPPD – Comissão Permanente de Pessoal Docente\nCREA – Conselho Regional de Engenharia e Agronomia do Maranhão\nCTI’s – Coordenadorias de Tecnologia da Informação/Campi\nDAE – Diretoria de Assuntos Estudantis\nDAF – Diretoria de Administração e Finanças\nDCON – Demonstrações Contábeis da União",
+     "relatorio_2025": "CAPES – Coordenação de Aperfeiçoamento de Pessoal de Nível Superior\nCAU – Conselho de Arquitetura e Urbanismo\nCCONT – Coordenação de Contabilidade\nCCPD – Comissão Permanente de Pessoal Docente\nCD – Cargos de Direção\nCEFET – Centro Federal de Educação Tecnológica\nCEIE – Coordenação de Empreendedorismo e Inovação Empresarial\nCERTEC – Centro de Referência Tecnológica\nCFC – Conselho Federal de Contabilidade\nCFS – Centro de Formação de Servidores\nCGD – Comitê de Governança Digital\nCGTIC – Comitê Gestor de Tecnologia da Informação e Comunicação\nCGU – Controladoria Geral da União\nCIS/PCCTAE – Comissão Interna de Supervisão do Plano de Carreira dos Cargos dos Técnicos Administrativos em Educação\nCMEBT – Carreira de Professor do Ensino Básico, Técnico e Tecnológico\nCMS – Carreira de Magistério Superior\nCNPq – Conselho Nacional de Desenvolvimento Científico e Tecnológico\nCOLDIR – Colégio de Dirigentes\nCONDIR – Conselho Diretor\nCONFEA – Conselho Federal de Engenharia e Agronomia\nCONIF – Conselho Nacional das Instituições da Rede Federal de Educação Profissional, Científica e Tecnológica\nCONSUP – Conselho Superior\nCONT. – Continuação\nCPA – Comissão Própria de Avaliação\nCPGF – Cartão de Pagamento do Governo Federal\nCPPD – Comissão Permanente de Pessoal Docente\nCREA – Conselho Regional de Engenharia e Agronomia do Maranhão\nCTI’s – Coordenadorias de Tecnologia da Informação/Campi",
+     "dica": "Uma sigla por linha. Confira as repetidas: CCPD e CPPD têm o mesmo significado."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pca-sgd",
+     "titulo": "Siglas com a letra D",
+     "relatorio_2024": "DDHIS – Departamento de Direitos Humanos e Inclusão Social\nDED – Diretoria de Educação\nDEPG – Departamento de Pós-Graduação\nDEPMS – Departamento de Prospecção de Mercado e Sociedade\nDGI – Diretoria de Gestão e Infraestrutura\nDIGEPE – Diretoria de Gestão de Pessoas\nDIGTI – Diretoria de Gestão de Tecnologia da Informação\nDINOV – Departamento de Inovação\nDINTER – Doutorado Interinstitucional\nDIPIDH – Diretoria de Planejamento Institucional e Desenvolvimento Humano\nDIPPI – Diretoria de Programas e Projetos Institucionais\nDIRI – Diretoria de Relações Internacionais\nDPESQ – Diretoria de Pesquisa\nDPPI – Diretoria de Programas e Projetos Institucionais\nDS – Demanda Social\nDVP – Demonstração das Variações Patrimoniais\nEAC – Eficiência Acadêmica\nEAD – Educação à Distância\nEBTT – Ensino Básico, Técnico e Tecnológico\nEDIFMA – Editora do IFMA\nEGD – Estratégia de Governança Digital\nEJA – Educação de Jovens e Adultos",
+     "relatorio_2025": "DAE – Diretoria de Assuntos Estudantis\nDAF – Diretoria de Administração e Finanças\nDCON – Demonstrações Contábeis da União\nDDHIS – Departamento de Direitos Humanos e Inclusão Social\nDED – Diretoria de Educação\nDEPG – Departamento de Pós-Graduação\nDEPMS – Departamento de Prospecção de Mercado e Sociedade\nDGI – Diretoria de Gestão e Infraestrutura\nDIGEPE – Diretoria de Gestão de Pessoas\nDIGTI – Diretoria de Gestão de Tecnologia da Informação\nDINOV – Departamento de Inovação\nDINTER – Doutorado Interinstitucional\nDIPIDH – Diretoria de Planejamento Institucional e Desenvolvimento Humano\nDIPPI – Diretoria de Programas e Projetos Institucionais\nDIRI – Diretoria de Relações Internacionais\nDPESQ – Diretoria de Pesquisa\nDPPI – Diretoria de Programas e Projetos Institucionais\nDS – Demanda Social\nDVP – Demonstração das Variações Patrimoniais",
+     "dica": "Uma sigla por linha."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pca-sge",
+     "titulo": "Siglas com a letra E",
+     "relatorio_2024": null,
+     "relatorio_2025": "EAC – Eficiência Acadêmica\nEAD – Educação à Distância\nEBTT – Ensino Básico, Técnico e Tecnológico\nEDIFMA – Editora do IFMA\nEGD – Estratégia de Governança Digital\nEJA – Educação de Jovens e Adultos\nENAD – Exame Nacional de Desempenho dos Estudantes\nENARTE – Encontro de Artes\nENCCEJA – Exame Nacional para Certificação de Competências de Jovens e Adultos\nENEM – Exame Nacional do Ensino Médio\nE-OUV – Ouvidoria\nE-SIC – Sistema Eletrônico do Serviço de Informação ao Cidadão",
+     "dica": "Confira o nome do Encontro (ENARTE) e do ENADE."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pca-sgf",
+     "titulo": "Siglas com a letra F",
+     "relatorio_2024": "FIEMA – Federação das Indústrias do Estado do Maranhão",
+     "relatorio_2025": "FCC – Funções Comissionadas\nFG – Funções Gratificadas\nFIEMA – Federação das Indústrias do Estado do Maranhão",
+     "dica": "No relatório, FCC são as Funções Comissionadas de Cursos."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pca-sgg",
+     "titulo": "Siglas com a letra G",
+     "relatorio_2024": null,
+     "relatorio_2025": "GARTNER – Grupo de Consultoria e Aconselhamento na Área de TI\nGCA – Gastos Correntes por Aluno\nGCI – Gastos com Investimento\nGCO – Gastos com Outros Custeios\nGCP – Gastos com Pessoal\nGD – Gestão e Desenvolvimento Empresarial Ltda.\nGND – Grupo de Natureza de Despesa",
+     "dica": "Uma sigla por linha."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pca-sgi",
+     "titulo": "Siglas com a letra I",
+     "relatorio_2024": null,
+     "relatorio_2025": "IDEB – Índice de Desenvolvimento da Educação Básica\nIEMA – Instituto Estadual de Educação, Ciência e Tecnologia do Maranhão\nIFMA – Instituto Federal de Educação, Ciência e Tecnologia do Maranhão\nIFRN – Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte\nIIA – The Institute of Internal Auditor\nIN – Instrução Normativa\nINEP – Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira\nINPI – Instituto Nacional da Propriedade Intelectual\nIPSAS – International Public Sector Accounting Standards\nISSAI – Normas Internacionais das Entidades Fiscalizadoras Superiores",
+     "dica": "Uma sigla por linha."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pca-sgl",
+     "titulo": "Siglas com a letra L",
+     "relatorio_2024": null,
+     "relatorio_2025": "LME – Limite para Movimentação e Empenho\nLOA – Lei Orçamentária Anual\nLTDA – Limitada",
+     "dica": "Uma sigla por linha."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pca-sgm",
+     "titulo": "Siglas com a letra M",
+     "relatorio_2024": null,
+     "relatorio_2025": "MCASP – Manual de Contabilidade Aplicada ao Setor Público\nMEC – Ministério da Educação\nMF – Ministério da Fazenda\nMINTER – Mestrado Interinstitucional\nMNPEF – Mestrado Nacional Profissional em Ensino de Física\nMP – Ministério Público\nMPOG – Ministério do Planejamento, Desenvolvimento e Gestão",
+     "dica": "Uma sigla por linha."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pca-sgn",
+     "titulo": "Siglas com a letra N",
+     "relatorio_2024": null,
+     "relatorio_2025": "NAE – Núcleo de Assistência ao Educando\nNAPNES – Núcleo de Atendimento às Pessoas com Necessidades Educacionais Específicas\nNBCASP – Normas Brasileiras de Contabilidade Aplicadas ao Setor Público\nND – Natureza de Despesa\nNEA’s – Núcleo de Educação Ambientais\nNEABI – Núcleo de Estudos e Pesquisas Afro-brasileiros e Indígenas",
+     "dica": "Uma sigla por linha."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pca-sgp",
+     "titulo": "Siglas com a letra P",
+     "relatorio_2024": "PDP – Plano de Desenvolvimento de Pessoas\nPDTIC – Plano Diretor de Tecnologia da Informação e Comunicação\nPEC – Projeto de Emenda Constitucional\nPES – Projeto Esplanada Sustentável\nPET – Programa de Educação Tutorial\nPETI – Plano Estratégico de TI\nPGRCI – Política de Gestão de Riscos e Controles Internos\nPI – Propriedade Intelectual\nPIBID – Programa Institucional de Bolsa de Iniciação à Docência\nPL – Patrimônio Líquido\nPLS – Plano de Gestão de Logística Sustentável\nPNE – Plano Nacional de Educação\nPNP – Plataforma Nilo Peçanha\nPOSIC – Política de Segurança da Informação e Comunicação\nPPA – Plano Plurianual\nPPGEM – Programa de Pós-Graduação de Engenharia de Materiais\nPPGMEC – Programa de Pós-Graduação em Engenharia Mecânica\nPRENAE – Pró-Reitoria de Ensino e Assuntos Estudantis\nPROAD – Pró-Reitoria de Administração\nPROEXT – Pró-Reitoria de Extensão\nPROFEPT – Profissional em Educação Profissional e Tecnológica em Rede Nacional\nPROJUR – Procuradoria Jurídica\nPRONATEC – Programa Nacional de Aceso ao Ensino Técnico e Emprego",
+     "relatorio_2025": "PARFOR – Plano Nacional de Formação de Professores da Educação Básica\nPCASP – Plano de Contas Aplicado ao Setor Público\nPCIFE – Carreira de Técnico Administrativo em Educação\nPDI – Plano de Desenvolvimento Institucional\nPDP – Plano de Desenvolvimento de Pessoas\nPDTIC – Plano Diretor de Tecnologia da Informação e Comunicação\nPEC – Projeto de Emenda Constitucional\nPES – Projeto Esplanada Sustentável\nPET – Programa de Educação Tutorial\nPETI – Plano Estratégico de TI\nPGRCI – Política de Gestão de Riscos e Controles Internos\nPI – Propriedade Intelectual\nPIBID – Programa Institucional de Bolsa de Iniciação à Docência\nPL – Patrimônio Líquido\nPLS – Plano de Gestão de Logística Sustentável\nPNE – Plano Nacional de Educação\nPNP – Plataforma Nilo Peçanha\nPOSIC – Política de Segurança da Informação e Comunicação\nPPA – Plano Plurianual\nPPGEM – Programa de Pós-Graduação de Engenharia de Materiais\nPPGMEC – Programa de Pós-Graduação em Engenharia Mecânica\nPRENAE – Pró-Reitoria de Ensino e Assuntos Estudantis\nPROAD – Pró-Reitoria de Administração\nPROEXT – Pró-Reitoria de Extensão\nPROFEPT – Profissional em Educação Profissional e Tecnológica em Rede Nacional\nPROJUR – Procuradoria Jurídica\nPRONATEC – Programa Nacional de Aceso ao Ensino Técnico e Emprego PRONERA – Programa Nacional de Educação na Reforma Agrária\nPROPLADI – Pró-Reitoria de Planejamento e Desenvolvimento Institucional\nPRPGI – Pró-Reitoria de Pesquisa, Pós-Graduação e Inovação",
+     "dica": "Uma sigla por linha."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pca-sgq",
+     "titulo": "Siglas com a letra Q",
+     "relatorio_2024": null,
+     "relatorio_2025": "QDD – Quadro de Detalhamento da Despesa",
+     "dica": "Uma sigla por linha."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pca-sgr",
+     "titulo": "Siglas com a letra R",
+     "relatorio_2024": null,
+     "relatorio_2025": "RAD – Relação de Aluno por Docente\nRAE – Reunião de Avaliação da Estratégia\nRAequi – Relação de Aluno Equivalente\nRAO – Reunião de Avaliação Operacional\nRAP – Restos a Pagar\nRC – Relação Candidato\nRCM – Relação de Concluintes por Matrículas\nRFE – Retenção do Fluxo Escolar\nRG – Relatório de Gestão\nRIM – Relação de Ingressantes por Matrículas\nRN – Rio Grande do Norte\nRPNP – Restos a Pagar Não Processados\nRPP – Restos a Pagar Processados\nRRT – Registro de Responsabilidade Técnica",
+     "dica": "Uma sigla por linha."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pca-sgs",
+     "titulo": "Siglas com a letra S",
+     "relatorio_2024": null,
+     "relatorio_2025": "SESI – Serviço Social da Indústria\nSETEC – Secretaria de Educação Profissional e Tecnológica\nScTIC – SubComitê de Tecnologia da Informação e Comunicação\nScSIC – SubComitê de Segurança da Informação e Comunicação\nSIAFI – Sistema Integrado de Administração Financeira do Governo Federal\nSIAPE – Sistema de Administração de Pessoal\nSIASG – Sistema Integrado de Administração de Serviços Gerais\nSIASS – Subsistema Integrado de Atenção à Saúde do Servidor\nSIMEC – Sistema Integrado de Monitoramento Execução e Controle do Ministério da Educação\nSISCON – Sistema de Contratação do IFMA\nSISTEC – Sistema Nacional de Informações da Educação Profissional e Tecnológica\nSISU – Sistema de Seleção Unificada - MEC\nSPIUnet – Sistema de Gerenciamento dos Imóveis de Uso Especial da União\nSPU – Secretaria de Patrimônio da União\nSTN – Secretaria do Tesouro Nacional\nSUAP – Sistema Unificado de Administração Pública",
+     "dica": "Uma sigla por linha."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pca-sgt",
+     "titulo": "Siglas com a letra T",
+     "relatorio_2024": null,
+     "relatorio_2025": "TAP – Termo de Abertura de Projeto\nTCD – Titulação do Corpo Docente\nTCU – Tribunal de Contas da União\nTDIC – Tecnologias Digitais da Informação e Comunicação\nTED – Termos de Execução Descentralizada\nTED’s – Transferências Eletrônicas Disponíveis\nTI – Tecnologia da Informação\nTIC – Tecnologia da Informação e Comunicação",
+     "dica": "TED’s aparece como “Transferências Eletrônicas Disponíveis”. No relatório, TED é Termo de Execução Descentralizada."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pca-sgu",
+     "titulo": "Siglas com a letra U",
+     "relatorio_2024": null,
+     "relatorio_2025": "UAB – Universidade Aberta do Brasil\nUEP’s – Unidades Educativas de Produção\nUFPB – Universidade Federal da Paraíba\nUG – Unidade Gestora\nUGE – Unidade Gestora Executora\nUGI - Unidade de Gestão da Integridade\nUNED – Unidade de Ensino Descentralizada\nUPC – Unidade Prestadora de Contas",
+     "dica": "Uma sigla por linha."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pca-sgv",
+     "titulo": "Siglas com a letra V",
+     "relatorio_2024": "VPA – Variações Patrimoniais Aumentativas",
+     "relatorio_2025": "VPA – Variações Patrimoniais Aumentativas\nVPD – Variações Patrimoniais Diminutivas",
+     "dica": "Uma sigla por linha."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "CAPÍTULOS",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-pca-cp1",
+     "titulo": "Capítulo 1",
+     "relatorio_2024": null,
+     "relatorio_2025": "Visão Geral da Organização e Ambiente Externo"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pca-cp2",
+     "titulo": "Capítulo 2",
+     "relatorio_2024": null,
+     "relatorio_2025": "Riscos, Oportunidades e Perspectivas"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pca-cp3",
+     "titulo": "Capítulo 3",
+     "relatorio_2024": null,
+     "relatorio_2025": "Governança, Estratégia e Desempenho"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pca-cp4",
+     "titulo": "Capítulo 4",
+     "relatorio_2024": null,
+     "relatorio_2025": "Informações orçamentárias, Financeiras e Contábeis"
+    }
+   ]
+  }
+ ]
+}

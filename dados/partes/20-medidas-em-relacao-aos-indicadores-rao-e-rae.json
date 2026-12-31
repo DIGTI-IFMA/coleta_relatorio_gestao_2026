@@ -1,0 +1,205 @@
+{
+ "id": "g3r",
+ "item_do_sumario": "p-medidas",
+ "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+ "titulo": "Medidas em relação aos indicadores (RAO e RAE)",
+ "paginas_relatorio_2025": "54–56",
+ "alinea_do_sumario": "e",
+ "setor": {
+  "responde": "PROPLADI",
+  "validam": []
+ },
+ "descricao": "Traz as páginas 54 a 56 do Relatório 2025, na mesma ordem.",
+ "topicos": [
+  {
+   "titulo_do_slide": "MEDIDAS ADOTADAS EM RELAÇÃO AOS INDICADORES",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-g3r-fig54",
+     "titulo": "Figura do ciclo da RAO e RAE",
+     "arquivo_2025": "imagens/g3r-fig54.jpg",
+     "pagina_2025": 54,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3r-ci1",
+     "titulo": "Sistema Coleta de Indicadores (SUAP)",
+     "relatorio_2024": null,
+     "relatorio_2025": "Sistema centralizado para produção dos indicadores de desempenho de forma uniforme e padronizada"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3r-ci2",
+     "titulo": "Comitês Locais de Gestão da Estratégia",
+     "relatorio_2024": null,
+     "relatorio_2025": "Representantes dos Campi em áreas do ensino, pesquisa, extensão administração, comunicação e planejamento."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3r-ci3",
+     "titulo": "Comitê Central de Gestão da Estratégia",
+     "relatorio_2024": null,
+     "relatorio_2025": "Comitê na Reitoria que analisa e valida os dados dos Campi e insere informações sistêmicas"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3r-ci4",
+     "titulo": "Plataforma Nilo Peçanha (PNP)",
+     "relatorio_2024": null,
+     "relatorio_2025": "Coleta de dados Institucionais contemplando 11 indicadores específicos do ano-base."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3r-ci5",
+     "titulo": "Finalidade da RAO",
+     "relatorio_2024": null,
+     "relatorio_2025": "Realizada sempre anteriormente a Reunião de Avaliação da Estratégia, a RAO trata da avaliação de desempenho do IFMA. A Instituição utiliza um sistema, denominado de Coleta de Indicadores, disponível no SUAP, com o objetivo de produzir os seus indicadores de desempenho. Para garantir o preenchimento do Coleta de Indicadores de forma uniforme e padronizada, cada Campus do IFMA instituiu, através de Portaria, o seu Comitê Local de Gestão da Estratégia, com representantes das seguintes dimensões: administração, comunicação, ensino, pesquisa, extensão e planejamento."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3r-ci6",
+     "titulo": "Comitê Central",
+     "relatorio_2024": null,
+     "relatorio_2025": "Na Reitoria, também foi instituído, através de Portaria, o Comitê Central de Gestão da Estratégia, que analisa e valida os dados lançados no Coleta de Indicadores pelos Campus, além de realizar o lançamento de dados considerados sistêmicos."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3r-ci7",
+     "titulo": "Bases dos dados",
+     "relatorio_2024": null,
+     "relatorio_2025": "Os dados lançados no Coleta de Indicadores são extraídos de bases oficiais do Governo Federal (SISTEC – Sistema Nacional de Informações da Educação Profissional e Tecnológica; SIAFI – Sistema Integrado de Administração Financeira do Governo Federal; SIAPE – Sistema Integrado de Administração de Recursos Humanos do Governo Federal; e PNP – Plataforma Nilo Peçanha) e do próprio SUAP do IFMA."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "EVOLUÇÃO E PROCESSOS DAS REUNIÕES DE AVALIAÇÃO OPERACIONAL (RAO)",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-g3r-fig55",
+     "titulo": "Figura da evolução das RAO",
+     "arquivo_2025": "imagens/g3r-fig55.jpg",
+     "pagina_2025": 55,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3r-ra1",
+     "titulo": "Abertura",
+     "relatorio_2024": null,
+     "relatorio_2025": "As reuniões evoluíram desde 2017, fundamentando-se em dados oficiais e indicadores para o planejamento estratégico institucional."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3r-ra2",
+     "titulo": "Ciclo de consolidação (2017–2023)",
+     "relatorio_2024": null,
+     "relatorio_2025": "Abrange da 1ª à 7ª RAO, estabelecendo a base do planejamento estratégico"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3r-ra3",
+     "titulo": "Ciclo 2024",
+     "relatorio_2024": null,
+     "relatorio_2025": "Realização da 8ª e 9ª RAO para acompanhamento intensivo de indicadores e projetos estratégicos."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3r-ra4",
+     "titulo": "Ciclo 2025",
+     "relatorio_2024": null,
+     "relatorio_2025": "Marco da 10ª RAO focado nas metas e indicadores do ano.",
+     "dica": "Acrescente abaixo o ciclo 2026, com o número da RAO realizada no ano."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3r-ra5",
+     "titulo": "1º momento: dados locais no SUAP",
+     "relatorio_2024": null,
+     "relatorio_2025": "Comissões preenchem dados extraídos de bases oficiais do Governo Federal e do sistema SUAP."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3r-ra6",
+     "titulo": "2º momento: Plataforma Nilo Peçanha",
+     "relatorio_2024": null,
+     "relatorio_2025": "Coleta de dados Institucionais contemplando 11 indicadores específicos do ano-base."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3r-ra7",
+     "titulo": "Integração",
+     "relatorio_2024": null,
+     "relatorio_2025": "Análise técnica dos dados produzindo os resultados obtidos para apresentação na Reunião de Avaliação da Estratégia – RAE."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "EVOLUÇÃO DAS REUNIÕES DE AVALIAÇÃO DA ESTRATÉGIA (RAE)",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-g3r-fig56",
+     "titulo": "Figura da evolução das RAE",
+     "arquivo_2025": "imagens/g3r-fig56.jpg",
+     "pagina_2025": 56,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3r-ae1",
+     "titulo": "1ª RAE (2017): criação e tomada de decisão",
+     "relatorio_2024": null,
+     "relatorio_2025": "Reunião instituída para subsidiar o Colégio de Dirigentes (COLDIR) nas decisões sobre metas institucionais"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3r-ae2",
+     "titulo": "2ª e 3ª RAE (2018 e 2019): análise de desempenho e impacto",
+     "relatorio_2024": null,
+     "relatorio_2025": "Verificação dos impactos do Planejamento Estratégico e análise de desempenho dos indicadores."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3r-ae3",
+     "titulo": "5ª RAE (2020): definição de metas",
+     "relatorio_2024": null,
+     "relatorio_2025": "Estabelecimento de metas para o exercício seguinte fundamentado nos resultados de 2020.",
+     "dica": "O relatório pula a 4ª RAE. Confirme."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3r-ae4",
+     "titulo": "6ª e 7ª RAE (2021–2022): governança de projetos e metas",
+     "relatorio_2024": null,
+     "relatorio_2025": "Avaliação exclusiva de projetos estratégicos e alinhamento das metas institucionais para o próximo ano."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3r-ae5",
+     "titulo": "8ª RAE (2024): definição de metas",
+     "relatorio_2024": null,
+     "relatorio_2025": "Validação das metas 2023 e definição estratégica para o biênio 2024-2025.",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3r-ae6",
+     "titulo": "9ª RAE: avaliação dos resultados finais",
+     "relatorio_2024": null,
+     "relatorio_2025": "Análise abrangente dos resultados Institucionais, obtidos durante o ciclo 2024 e 2025. Análise dos novos indicadores para o ciclo 2026-2030",
+     "dica": "O relatório data a 9ª RAE de 2024, mas o texto fala do ciclo 2024 e 2025. Confirme o ano e acrescente a RAE de 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3r-ae9",
+     "titulo": "Link",
+     "relatorio_2024": null,
+     "relatorio_2025": "https://planejamentoestrategico.ifma.edu.br/rae"
+    }
+   ]
+  }
+ ]
+}

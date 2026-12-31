@@ -1,0 +1,161 @@
+{
+ "id": "c1g",
+ "item_do_sumario": "p-gov1",
+ "capitulo": "Capítulo 1. Visão geral da organização e ambiente externo",
+ "titulo": "Estrutura de governança",
+ "paginas_relatorio_2025": "15–16",
+ "alinea_do_sumario": "c",
+ "setor": {
+  "responde": "PROPLADI",
+  "validam": []
+ },
+ "descricao": "Traz as páginas 15 e 16 do Relatório 2025. O esquema da página 16 pode ser atualizado por imagem, por texto ou pelos dois.",
+ "topicos": [
+  {
+   "titulo_do_slide": "ESTRUTURA DE GOVERNANÇA DO IFMA",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-c1g-intro",
+     "titulo": "Fundamentos",
+     "relatorio_2024": "O Instituto Federal do Maranhão1 (IFMA) possui uma estrutura de governança composta por três grandes órgãos: os Órgãos Colegiados da Administração Superior, os Órgãos Executivos e os Órgãos de Fiscalização e Controle. A Figura 1.6 apresenta, de maneira esquemática, as principais instâncias de governança do IFMA.",
+     "relatorio_2025": "A estrutura de governança do IFMA fundamenta-se no Plano Nacional de Educação (PNE), instituído pela Lei nº 13.005, de 25 de junho de 2014; na Lei nº 11.892, de 29 de dezembro de 2008, que criou a Rede Federal de Educação Profissional, Científica e Tecnológica e os Institutos Federais; bem como no Estatuto¹ do IFMA e em seu Regimento Geral², aprovados pelo Conselho Superior (CONSUP)."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1g-cons",
+     "titulo": "Consolidação da estrutura",
+     "relatorio_2024": null,
+     "relatorio_2025": "A estrutura está formalmente consolidada, com definição clara de instâncias deliberativas, executivas e de controle. Essa organização favorece a segregação de funções, a transparência e o processo decisório institucional."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1g-desafio",
+     "titulo": "Desafio",
+     "relatorio_2024": null,
+     "relatorio_2025": "Como desafio, destaca-se o fortalecimento da atuação integrada dos comitês e instâncias de governança, especialmente no que se refere à articulação entre gestão de riscos, planejamento estratégico e monitoramento de resultados, de modo a ampliar a efetividade das decisões institucionais."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1g-consup",
+     "titulo": "CONSUP",
+     "relatorio_2024": "O CONSUP, órgão máximo, consultivo e deliberativo nas dimensões acadêmica, administrativa, financeira e patrimonial, tem a seguinte composição: A composição, competências, organização e funcionamento do CONSUP são definidos e regulados no Estatuto do IFMA, aprova- do pela Resolução CONSUP nº 68/2020, de 18.11.2020 (https://portal.ifma.edu.br/documentos/?id=14160), no Regimento Geral, aprovado pela Resolução CONSUP nº 03/2022, de 03.03.2022 (https://portal.ifma.edu.br/documentos/?id=15871) e em Regulamento próprio.",
+     "relatorio_2025": "O CONSUP é o órgão máximo, consultivo e deliberativo nas dimensões acadêmica, administrativa, financeira e patrimonial. A composição, competências, organização e funcionamento do CONSUP são definidos e regulados no Estatuto do IFMA, no Regimento Geral, em Regulamento próprio."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1g-coldir",
+     "titulo": "COLDIR",
+     "relatorio_2024": "A composição, competências, organização e funcionamento do COLDIR são definidos e regulados no Estatuto do IFMA, aprovado pela Resolução CONSUP nº 68/2020, de 18.11.2020 (https://portal.ifma.edu.br/docu- mentos/?id=14160) e no Regimento Geral, aprovado pela Resolução CONSUP nº 03/2022, de 03.03.2022 (https://portal.ifma.edu.br/documentos/?id=15871) e em Regulamento próprio.",
+     "relatorio_2025": "O COLDIR é um órgão de caráter consultivo. Sua composição, competências, organização e funcionamento são definidos e regulados no Estatuto do IFMA, no Regimento Geral em Regulamento próprio."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1g-audint",
+     "titulo": "Auditoria Interna",
+     "relatorio_2024": "A Auditoria Interna é órgão vinculado ao CONSUP, responsável por fortalecer e assessorar a gestão, bem como por racionalizar as ações de controle do IFMA e prestar apoio aos órgãos do Sistema de Controle Interno do Poder Executivo Federal e ao Tribunal de Contas da União, no âmbito institucional, respeitada a legislação pertinente. As competências da AUDINT podem ser vistas no Regimento Geral, aprovado pela Resolução CONSUP nº 03/2022, de 03.03.2022 (https://portal.ifma.edu.br/documentos/?id=15871).",
+     "relatorio_2025": "A AUDITORIA INTERNA é órgão vinculado ao CONSUP, responsável por fortalecer e assessorar a gestão, bem como por racionalizar as ações de controle do IFMA e prestar apoio aos órgãos do Sistema de Controle Interno do Poder Executivo Federal e ao Tribunal de Contas da União, no âmbito institucional, respeitada a legislação pertinente. As competências da AUDINT podem ser vistas no Regimento Geral."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1g-reitoria",
+     "titulo": "Reitoria",
+     "relatorio_2024": "A Reitoria, dirigida pelo Reitor, é o órgão executivo da administração superior que planeja, coordena, supervisiona e controla todas as atividades do IFMA. A Reitoria é composta pelo Gabinete do Reitor, Pró-Reitorias e Órgãos de Assessoramento. A estrutura do gabinete e das Pró-Reitorias, e as competências da Reitoria e dos seus Órgãos de Assessoramento podem ser vistas no Regimento Geral, aprovado pela Resolução CONSUP nº 03/2022, de 03.03.2022 (https://portal.ifma.edu.br/documentos/?id=15871).",
+     "relatorio_2025": "A REITORIA, dirigida pelo Reitor, é o órgão executivo da administração superior que planeja, coordena, supervisiona e controla todas as atividades do IFMA. A Reitoria é composta pelo Gabinete do Reitor, Pró-Reitorias e Órgãos de Assessoramento. A estrutura do gabinete e das Pró-Reitorias, e as competências da Reitoria e dos seus Órgãos de Assessoramento podem ser vistas no Regimento Geral."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1g-campi",
+     "titulo": "Campi e Campi Avançados",
+     "relatorio_2024": "Os Campi e Campi Avançados, dirigidos pelos Diretores Gerais, são unidades administrativas voltadas ao exercício das atividades permanentes de ensino, pesquisa aplicada, inovação e extensão e ao atendimento das demandas específicas nesse âmbito em sua área de abrangência territorial. A criação e funcionamento dos Campi estão condicionados a autorização do Ministro de Estado da Educação no Regimento Geral, aprovado pela Resolução CONSUP nº 03/2022, de 03.03.2022 (https://portal.ifma.edu.br/documentos/?id=15871).",
+     "relatorio_2025": "Os CAMPI e CAMPI AVANÇADOS, dirigidos pelos Diretores Gerais, são unidades administrativas voltadas ao exercício das atividades permanentes de ensino, pesquisa aplicada, inovação e extensão e ao atendimento das demandas específicas nesse âmbito em sua área de abrangência territorial. A criação e funcionamento dos Campi estão condicionados à autorização do Ministro de Estado da Educação."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1g-cref",
+     "titulo": "Centros de Referência",
+     "relatorio_2024": "Os Centros de Referência, dirigidos por Diretores, são unidades vinculadas administrativamente à Reitoria para o desenvolvimento de planos, programas e projetos relacionados à educação profissional e tecnológica. A criação e funcionamento dos Centros de Referência estão condicionados à autorização do Conselho Superior de IFMA. A descrição dos Centros de Referência pode ser vista no Regimento Geral, aprovado pela Resolução CONSUP nº 03/2022, de 03.03.2022 (https://portal.ifma.edu.br/documentos/?id=15871).",
+     "relatorio_2025": "Os CENTROS DE REFERÊNCIA, dirigidos por Diretores, são unidades vinculadas administrativamente à Reitoria para o desenvolvimento de planos, programas e projetos relacionados à educação profissional e tecnológica. A criação e funcionamento dos Centros de Referência estão condicionados à autorização do Conselho Superior do IFMA."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1g-nota1",
+     "titulo": "Nota 1: Estatuto",
+     "relatorio_2024": null,
+     "relatorio_2025": "¹ Aprovado pela Resolução CONSUP nº 00028/2009, de 17/08/2009 (originária), alterada pelas seguintes Resoluções: Resolução CONSUP nº 0051, de 27/03/2013, Resolução CONSUP nº 0076/2013, de 28/08/2013, Resolução CONSUP nº 120/2016, de 24/10/2016, Resolução CONSUP nº 149/2017, de 25/10/2017, Resolução CONSUP nº 105/2018, de 31/10/2018 e Resolução CONSUP nº 68/2020, de 18/11/2020 (https://portal.ifma.edu.br/documentos/?id=14160)."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1g-nota2",
+     "titulo": "Nota 2: Regimento Geral",
+     "relatorio_2024": null,
+     "relatorio_2025": "² Aprovado pela Resolução CONSUP nº 030/2014, de 11/06/2014 (originária), alterada pelas seguintes Resoluções: Resolução CONSUP nº 106/2018, de 31.10.2018 (https://portal.ifma.edu.br/documentos/?id=12803), Resolução CONSUP nº 03/2022, de 03 de março de 2022 e Resolução CONSUP nº34/2024, de 2 de julho de 2024 (https://portal.ifma.edu.br/documentos/?id=18158)."
+    },
+    {
+     "tipo": "figura",
+     "id": "n-c1g-fig",
+     "titulo": "Figura das instâncias de governança",
+     "arquivo_2025": "imagens/c1g-fig.jpg",
+     "pagina_2025": 16,
+     "aceita_imagem_ou_texto": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1g-cconsup",
+     "titulo": "Conselho Superior (CONSUP)",
+     "relatorio_2024": null,
+     "relatorio_2025": "Reitor (presidente); Ex-Reitores; Técnico-administrativos (5); Docentes (5); Discentes (5); Discentes egressos (2); Sociedade civil (6); Ministério da Educação (1); Diretores-Gerais (5)"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1g-ccoldir",
+     "titulo": "Colégio de Dirigentes (COLDIR)",
+     "relatorio_2024": null,
+     "relatorio_2025": "Reitor (presidente); Pró-Reitores; Diretores-Gerais de Campus"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1g-caud",
+     "titulo": "Controle e fiscalização",
+     "relatorio_2024": null,
+     "relatorio_2025": "Auditoria Interna"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1g-cgab",
+     "titulo": "Gabinete do Reitor: comissão e assessoramento",
+     "relatorio_2024": null,
+     "relatorio_2025": "Comissão de Ética; Comunicação; Procuradoria; Corregedoria; Ouvidoria; Integridade"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1g-cpro",
+     "titulo": "Pró-Reitorias",
+     "relatorio_2024": null,
+     "relatorio_2025": "Ensino e Assuntos Estudantis; Pesquisa, Pós-Graduação e Inovação; Extensão; Administração; Planejamento e Desenvolvimento Institucional"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1g-capoio",
+     "titulo": "Apoio especializado",
+     "relatorio_2024": null,
+     "relatorio_2025": "Conselho de Ensino, Pesquisa e Extensão; Comitê de Governança Digital; Comitê Científico; Comitê de Gestão Ambiental e Sustentabilidade; Comitê de Governança, Gestão de Risco e Controles"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1g-cmulti",
+     "titulo": "Estrutura multicampi",
+     "relatorio_2024": null,
+     "relatorio_2025": "Campi; Campi Avançados"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1g-ccr",
+     "titulo": "Centro de Referência",
+     "relatorio_2024": null,
+     "relatorio_2025": "Educacional; Tecnológico"
+    }
+   ]
+  }
+ ]
+}

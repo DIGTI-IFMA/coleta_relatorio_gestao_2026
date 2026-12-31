@@ -1,0 +1,428 @@
+{
+ "id": "c1p",
+ "item_do_sumario": "p-politicas",
+ "capitulo": "Capítulo 1. Visão geral da organização e ambiente externo",
+ "titulo": "Políticas e programas de governo",
+ "paginas_relatorio_2025": "22–24",
+ "alinea_do_sumario": "e",
+ "setor": {
+  "responde": "PROPLADI",
+  "validam": [
+   "PROAD",
+   "PRENAE",
+   "PROEXT",
+   "PRPGI",
+   "CERTEC"
+  ],
+  "a_confirmar": "O Sumário traz seis setores. Sugestão: a PROPLADI responde e os outros cinco validam."
+ },
+ "descricao": "Traz as páginas 22 a 24 do Relatório 2025, na mesma ordem.",
+ "topicos": [
+  {
+   "titulo_do_slide": "POLÍTICAS E PROGRAMAS DE GOVERNO",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-c1p-intro",
+     "titulo": "PPA e LOA",
+     "relatorio_2024": null,
+     "relatorio_2025": "O IFMA executa suas ações com base no Plano Plurianual (PPA) 2024-2027 e na Lei Orçamentária Anual (LOA). O orçamento é dividido entre a manutenção operacional da instituição e programas estratégicos voltados à transformação educacional."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1p-intro2",
+     "titulo": "Chamada para os programas",
+     "relatorio_2024": null,
+     "relatorio_2025": "No ano de 2025, destacam-se os seguintes programas:",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "figura",
+     "id": "n-c1p-fig1",
+     "titulo": "Figura dos programas do PPA",
+     "arquivo_2025": "imagens/c1p-fig1.jpg",
+     "pagina_2025": 22,
+     "opcional": true
+    },
+    {
+     "tipo": "tabela",
+     "id": "c1pprog",
+     "titulo": "Despesa empenhada por programa",
+     "referencia_no_relatorio": "Programas do PPA",
+     "unidade": "R$",
+     "fonte": "SIAFI/Tesouro Gerencial",
+     "titulo_da_primeira_coluna": "Programa",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k0032",
+       "nome": "Programa 0032 - Gestão e Manutenção do Poder Executivo",
+       "valores": {
+        "2024": 732077244.71,
+        "2025": 853800000
+       }
+      },
+      {
+       "id": "k0910",
+       "nome": "Programa 0910 - Operações Especiais: Gestão da Participação em Organismos e Entidades Nacionais e Internacionais",
+       "valores": {
+        "2024": 160392.32,
+        "2025": 164200
+       }
+      },
+      {
+       "id": "k5112",
+       "nome": "Programa 5112 - Educação Profissional e Tecnológica que Transforma",
+       "valores": {
+        "2024": 126684141.55,
+        "2025": 145200000
+       }
+      }
+     ],
+     "regras": {
+      "casas_decimais": 2,
+      "sem_total": true,
+      "acrescentar_linha": "sim"
+     },
+     "conferir_no_relatorio_2025": "O relatório traz os valores de 2025 arredondados (R$ 853,8 milhões, R$ 164,2 mil e R$ 145,2 milhões). Em 2026, informe o valor completo."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1p-d0032",
+     "titulo": "Programa 0032",
+     "relatorio_2024": "Programa 0032- Gestão e Manutenção do Poder Executivo – Formado pelo conjunto de ações orçamentárias relacionadas às despesas com a manutenção do MEC, especialmente gastos de pessoal e custeio indispensáveis ao funcionamento administrativo. Nesse contexto, não possui objetivo, meta e indicadores.\nDespesa empenhada: R$ 732.077.244,71",
+     "relatorio_2025": "Gestão e Manutenção do Poder Executivo. Abrange despesas com pessoal, encargos sociais e custeio operacional indispensáveis ao funcionamento institucional."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1p-d0910",
+     "titulo": "Programa 0910",
+     "relatorio_2024": "Programa 0910 - Operações Especiais: Gestão da Participação em Organismos e Entidades Nacionais e Internacionais – Contribuições a entidades nacionais sem exigência de programação específica, atender a anuidade do Conselho Nacional Das Instituições da Rede Federal de Educação Profissional, Científica e Tecnológica – CONIF. Não possui objetivo, meta e indicadores. \nDespesa empenhada: R$ 160.392,32",
+     "relatorio_2025": "Gestão da participação em organismos e entidades nacionais e internacionais. Inclui o pagamento de anuidades a organismos como o CONIF."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1p-d5112",
+     "titulo": "Programa 5112: objetivo",
+     "relatorio_2024": "OBJETIVO: 0166 - Expandir a oferta da Educação Profissional e Tecnológica, levando-se em conta as desigualdades regionais, raciais, de nível socioeconômico, bem como as especificidades sociais, culturais, territoriais e ambientais, de sustentabilidade, inclusão e acessibilidade. ",
+     "relatorio_2025": "O objetivo é expandir a oferta de educação profissional e tecnológica, considerando desigualdades regionais, raciais e socioeconômicas, bem como as especificidades territoriais, culturais e ambientais, com foco na inclusão, acessibilidade e sustentabilidade."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1p-lema",
+     "titulo": "Programa 5112: destaque da figura",
+     "relatorio_2024": null,
+     "relatorio_2025": "Expansão com qualidade, equidade e inclusão"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1p-meta",
+     "titulo": "Programa 5112: meta 068S",
+     "relatorio_2024": "META: 068S - Aumentar para 7,2 milhões o número de matrículas em cursos técnico de nível médio e em cursos de qualificação profissional, até 2027. \nUnidade de medida: número absoluto\nDescritor de desempenho: Número absoluto de matrículas de cursos técnicos e de cursos de qualificação profissional",
+     "relatorio_2025": "META: 068S - Aumentar para 7,2 milhões o número de matrículas em cursos técnicos de nível médio e em cursos de qualificação profissional, até 2027. \nUnidade de medida: número absoluto\nDescritor de desempenho: Número absoluto de matrículas de cursos técnicos e de cursos de qualificação profissional"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1p-pne",
+     "titulo": "Políticas alinhadas ao PNE",
+     "relatorio_2024": null,
+     "relatorio_2025": "O IFMA executa um conjunto estruturado de políticas e programas alinhados ao Plano Nacional de Educação (Lei nº 13.005/2014), contribuindo diretamente para o alcance das metas relacionadas à universalização do ensino, inclusão educacional, expansão da educação profissional e ampliação do acesso ao ensino superior e à pós-graduação. Essa atuação posiciona a instituição como agente estratégico na implementação das políticas públicas educacionais. No eixo da educação básica e formação docente, destacam-se ações voltadas à ampliação do acesso, permanência e qualidade do ensino, com ênfase na inclusão e na integração com a educação profissional. Na educação superior, pesquisa e pós-graduação, as iniciativas promovem a expansão do ensino público, a integração entre ensino, pesquisa e extensão e a formação de recursos humanos qualificados. Complementarmente, programas de inclusão social, permanência estudantil e qualificação profissional reforçam o compromisso institucional com a equidade, o desenvolvimento regional e o impacto social, consolidando uma atuação integrada e orientada a resultados."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1p-pnetit",
+     "titulo": "Chamada para o quadro de metas",
+     "relatorio_2024": "a) Plano Nacional de Educação, aprovado pela Lei 13.005/2014, em especial as metas de números 3, 4, 10, 11, 12, 12.7, 13, 15 e 15",
+     "relatorio_2025": "a) Plano Nacional de Educação, aprovado pela Lei 13.005/2014, em especial as metas de números 3, 4, 10, 11, 12, 12.7, 13, 15 e 16",
+     "dica": "A chamada cita a meta 13, mas o quadro traz a meta 14. Confira qual vale."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1p-m3",
+     "titulo": "Ensino médio",
+     "relatorio_2024": "Meta 3: Universalizar, até 2016, o atendimento escolar para toda a população de 15 a 17 anos e elevar, até o final do período de vigência deste PNE, a taxa líquida de matrículas no Ensino Médio para 85%.",
+     "relatorio_2025": "Meta 3: Universalizar, até 2016, o atendimento escolar para toda a população de 15 a 17 anos e elevar, até o final do período de vigência deste PNE, a taxa líquida de matrículas no Ensino Médio para 85%."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1p-m4",
+     "titulo": "Educação especial/inclusiva",
+     "relatorio_2024": "Meta 4: Universalizar, para a população de 4 a 17 anos com deficiência, transtornos globais do desenvolvimento e altas habilidades ou superdotação, o acesso à educação básica e ao atendimento educacional especializado, preferencialmente na rede regular de ensino, com a garantia de sistema educacional inclusivo, de salas de recursos multifuncionais, classes, escolas ou serviços especializados, públicos ou conveniados.",
+     "relatorio_2025": "Meta 4: Universalizar, para a população de 4 a 17 anos com deficiência, transtornos globais do desenvolvimento e altas habilidades ou superdotação, o acesso à educação básica e ao atendimento educacional especializado, preferencialmente na rede regular de ensino, com a garantia de sistema educacional inclusivo, de salas de recursos multifuncionais, classes, escolas ou serviços especializados, públicos ou conveniados."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1p-m10",
+     "titulo": "EJA integrada à educação profissional",
+     "relatorio_2024": "Meta 10: Oferecer, no mínimo, 25% das matrículas de educação de jovens e adultos, nos ensinos fundamental e médio, na forma integrada à educação profissional.",
+     "relatorio_2025": "Meta 10: Oferecer, no mínimo, 25% das matrículas de educação de jovens e adultos, nos ensinos fundamental e médio, na forma integrada à educação profissional."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1p-m11",
+     "titulo": "Educação profissional",
+     "relatorio_2024": "Meta 11: Triplicar as matrículas da Educação Profissional Técnica de nível médio, assegurando a qualidade da oferta e pelo menos 50% da expansão no segmento público.",
+     "relatorio_2025": "Meta 11: Triplicar as matrículas da Educação Profissional Técnica de nível médio, assegurando a qualidade da oferta e pelo menos 50% da expansão no segmento público."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1p-m12",
+     "titulo": "Educação superior",
+     "relatorio_2024": "Meta 12: Elevar a taxa bruta de matrícula na Educação Superior para 50% e a taxa líquida para 33% da população de 18 a 24 anos, assegurada a qualidade da oferta e expansão para, pelo menos, 40% das novas matrículas, no segmento público.",
+     "relatorio_2025": "Meta 12: Elevar a taxa bruta de matrícula na Educação Superior para 50% e a taxa líquida para 33% da população de 18 a 24 anos, assegurada a qualidade da oferta e expansão para, pelo menos, 40% das novas matrículas, no segmento público."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1p-m127",
+     "titulo": "Educação superior: extensão",
+     "relatorio_2024": "Meta 12.7: assegurar, no mínimo, 10% do total de créditos curriculares exigidos para a graduação em programas e projetos de extensão universitária, orientando sua ação, prioritariamente, para áreas de grande pertinência social. Regulamentação da Curricularização do Instituto Federal do Maranhão IFMA-Resolução n° 32 de 4 de novembro de 2021 (link)",
+     "relatorio_2025": "Meta 12.7: assegurar, no mínimo, 10% do total de créditos curriculares exigidos para a graduação em programas e projetos de extensão universitária, orientando sua ação, prioritariamente, para áreas de grande pertinência social. Regulamentação da Curricularização do Instituto Federal do Maranhão IFMA-Resolução n° 32 de 4 de novembro de 2021 (link)"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1p-m14",
+     "titulo": "Pós-graduação",
+     "relatorio_2024": "Meta 14: Elevar gradualmente o número de matrículas na pós-graduação stricto sensu, de modo a atingir a titulação anual de 60 mil mestres e 25 mil doutores.",
+     "relatorio_2025": "Meta 14: Elevar gradualmente o número de matrículas na pós-graduação stricto sensu, de modo a atingir a titulação anual de 60 mil mestres e 25 mil doutores."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1p-m15",
+     "titulo": "Formação de professores",
+     "relatorio_2024": "Meta 15: Garantir, em regime de colaboração entre a União, os Estados, o Distrito Federal e os Municípios, no prazo de 1 ano de vigência deste PNE, política nacional de formação dos profissionais da educação de que tratam os incisos I, II e III do caput do art. 61 da Lei Nº 9.394, de 20 de dezembro de 1996, assegurando que todos os professores e as professoras da educação básica possuam formação específica de nível superior, obtida em curso de licenciatura na área de conhecimento em que atuam.",
+     "relatorio_2025": "Meta 15: Garantir, em regime de colaboração entre a União, os Estados, o Distrito Federal e os Municípios, no prazo de 1 ano de vigência deste PNE, política nacional de formação dos profissionais da educação de que tratam os incisos I, II e III do caput do art. 61 da Lei Nº 9.394, de 20 de dezembro de 1996, assegurando que todos os professores e as professoras da educação básica possuam formação específica de nível superior, obtida em curso de licenciatura na área de conhecimento em que atuam."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1p-m16",
+     "titulo": "Formação continuada e pós-graduação de professores",
+     "relatorio_2024": "Meta 16: Formar, em nível de pós-graduação, 50% dos professores da Educação Básica, até o último ano de vigência deste PNE, e garantir a todos(as) os(as) profissionais da Educação Básica formação continuada em sua área de atuação, considerando as necessidades, demandas e contextualizações dos sistemas de ensino.",
+     "relatorio_2025": "Meta 16: Formar, em nível de pós-graduação, 50% dos professores da Educação Básica, até o último ano de vigência deste PNE, e garantir a todos(as) os(as) profissionais da Educação Básica formação continuada em sua área de atuação, considerando as necessidades, demandas e contextualizações dos sistemas de ensino."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1p-mgd",
+     "titulo": "Gestão democrática",
+     "relatorio_2024": null,
+     "relatorio_2025": "Sem descrição no Relatório 2025",
+     "dica": "O quadro de 2025 traz só o assunto, sem o texto da meta. Marque Muda para escrever ou Retirar."
+    },
+    {
+     "tipo": "figura",
+     "id": "n-c1p-fig2",
+     "titulo": "Figura das políticas e programas de governo",
+     "arquivo_2025": "imagens/c1p-fig2.jpg",
+     "pagina_2025": 24,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1p-gov1",
+     "titulo": "Alinhamento às diretrizes nacionais",
+     "relatorio_2024": null,
+     "relatorio_2025": "A atuação do IFMA nos programas de governo demonstra alinhamento às diretrizes nacionais de expansão e qualificação da educação profissional e tecnológica."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1p-gov2",
+     "titulo": "Contribuição no exercício",
+     "relatorio_2024": null,
+     "relatorio_2025": "As ações desenvolvidas no exercício de 2025 contribuíram para a ampliação do acesso à educação, o fortalecimento da formação profissional e a promoção da inclusão social, especialmente em regiões com menor oferta educacional.",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1p-gov3",
+     "titulo": "Entregas institucionais",
+     "relatorio_2024": null,
+     "relatorio_2025": "Dessa forma, observa-se que a execução dessas políticas se traduz em entregas institucionais concretas, reforçando o papel do IFMA como agente estratégico na implementação das políticas públicas educacionais."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1p-pibid",
+     "titulo": "PIBID (Iniciação à Docência) e Residência Pedagógica",
+     "relatorio_2024": "PIBID: Oferecer bolsas de iniciação à docência aos alunos de cursos presenciais que se dediquem ao estágio nas escolas públicas e que, quando graduados, se comprometam com o exercício do magistério na rede pública. Residência Pedagógica: Induzir o aperfeiçoamento da formação prática nos cursos de licenciatura, promovendo a imersão do licenciando na escola de educação básica, a partir da segunda metade de seu curso.",
+     "relatorio_2025": "Aperfeiçoar a formação prática dos licenciados na educação básica"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1p-parfor",
+     "titulo": "PARFOR e PET",
+     "relatorio_2024": "PARFOR: Induzir e fomentar a oferta de educação superior, gratuita e de qualidade, para profissionais do magistério que estejam no exercício da docência na rede pública de educação básica e que não possuem a formação específica na área em que atuam em sala de aula. PET: O PET é desenvolvido por grupos de estudantes, com tutoria de um docente, organizados a partir de formações em nível de graduação nas Instituições de Ensino Superior do País orientados pelo princípio da indissociabilidade entre ensino, pesquisa e extensão e da educação tutorial.",
+     "relatorio_2025": "O PARFOR forma professores sem licenciatura adequada, enquanto o PET integra ensino, pesquisa e extensão com grupos tutoreados"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1p-procampo",
+     "titulo": "Procampo e Pé-de-Meia Licenciaturas",
+     "relatorio_2024": "Procampo: Programa de Apoio à Formação Superior em Licenciatura em Educação do Campo tem o objetivo de apoiar a implementação de cursos regulares de Licenciatura em Educação do Campo nas Instituições Públicas de Ensino Superior de todo o país, voltados especificamente para a formação de educadores para a docência, na segunda fase do ensino fundamental (quatro anos finais) e ensino médio, nas escolas do campo.",
+     "relatorio_2025": "Procampo foca na licenciatura para educação do campo e Pé-de-Meia Licenciatura oferece incentivos financeiros para formação de novos professores"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1p-enem",
+     "titulo": "ENEM",
+     "relatorio_2024": "avaliar o desempenho escolar dos estudantes ao término da educação básica.",
+     "relatorio_2025": "Avalia o desempenho escolar"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1p-sisu",
+     "titulo": "SISU",
+     "relatorio_2024": "é um sistema informatizado gerenciado pelo MEC, que seleciona candidatos a vagas em cursos de graduação ofertadas pelas instituições públicas de educação superior. A seleção é feita com base nos resultados obtidos pelos estudantes do Exame Nacional do Ensino Médio (Enem).",
+     "relatorio_2025": "Seleção de estudantes para universidades públicas"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1p-pedemeia",
+     "titulo": "Pé-de-Meia",
+     "relatorio_2024": "O programa Pé-de-Meia do Governo Federal tem como objetivo: Incentivar a permanência e a conclusão do ensino médio, Promover a inclusão educacional, Reduzir a desigualdade social entre jovens, Estimular a mobilidade social, Fomentar a participação em exames educacionais.",
+     "relatorio_2025": "Incentivo financeiro para que o estudante conclua o ensino médio"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1p-encceja",
+     "titulo": "ENCCEJA",
+     "relatorio_2024": "Exame voluntário, gratuito e destinado a jovens e adultos que não tiveram oportunidade de concluir seus estudos na idade apropriada para cada nível de ensino.",
+     "relatorio_2025": "Exame focado na certificação de jovens e adultos que não concluíram os estudos na idade adequada"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1p-mediotec",
+     "titulo": "Mediotec",
+     "relatorio_2024": "Ofertar cursos de educação profissional técnica de nível médio na forma concomitante para o aluno das redes públicas estaduais e distrital de educação, matriculado no ensino médio regular.",
+     "relatorio_2025": "Cursos técnicos concomitantes ao ensino médio"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1p-jovem",
+     "titulo": "Jovem Aprendiz",
+     "relatorio_2024": "voltado para a preparação e inserção de jovens de 14 a 24 anos no mundo do trabalho. Previsto na Lei n. 10.097, de 19 de dezembro de 2000.",
+     "relatorio_2025": "Inserção de jovens no mercado de trabalho"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1p-crc",
+     "titulo": "CRC",
+     "relatorio_2024": "O Programa tem como objetivo apoiar e viabilizar iniciativas de promoção da inclusão digital por meio dos Centros de Recondicionamento de Computadores (CRC) — espaços físicos adaptados para o recondicionamento de equipamentos eletroeletrônicos, para a realização de cursos e oficinas e realiza o descarte correto de resíduos eletrônicos.",
+     "relatorio_2025": "Computadores para inclusão"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1p-mulheres",
+     "titulo": "Mulheres Mil",
+     "relatorio_2024": "A iniciativa vai ofertar 900 vagas em cursos de qualificação profissional voltados para trabalhadoras domésticas nos municípios de Aracaju, Salvador, São Luís, São Paulo, Recife, Mesquita (RJ) e Nilópolis (RJ), dentro do escopo do Programa Mulheres Mil e da Bolsa-Formação do Pronatec..",
+     "relatorio_2025": "Qualificação de mulheres em vulnerabilidade"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1p-pibic",
+     "titulo": "PIBIC/CNPq",
+     "relatorio_2024": "Programa destinado ao desenvolvimento do pensamento científico e iniciação à pesquisa de estudantes de graduação do ensino superior e do ensino médio. Até 2019, as bolsas eram distribuídas entre projetos das grandes áreas de conhecimento pelo CNPq. Em 2020, o Programa PIBIC passou a priorizar áreas de tecnologia conforme Portarias do MCTIC nº 1.122/2020, que depois foi parcialmente alterada pela Portaria MCTIC nº 1.329/2020.",
+     "relatorio_2025": "Foco na Iniciação Científica"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1p-capes",
+     "titulo": "CAPES",
+     "relatorio_2024": "Apoiar discentes de programas de pós-graduação stricto sensu oferecidos por Instituições de Ensino Superior (IES) públicas, por meio da concessão de bolsas de estudo, nos níveis de mestrado e doutorado.",
+     "relatorio_2025": "Financiam bolsas para mestrado e doutorado"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1p-pecg",
+     "titulo": "PEC-G",
+     "relatorio_2024": "Oferece oportunidades de formação superior a cidadãos de países em desenvolvimento com os quais o Brasil mantém acordos educacionais e culturais. Desenvolvido pelos ministérios das Relações Exteriores e da Educação, em parceria com universidades públicas - federais e estaduais - e particulares, o PEC-G seleciona estrangeiros, entre 18 e preferencialmente até 23 anos, com ensino médio completo, para realizar estudos de graduação no país",
+     "relatorio_2025": "Estudantes estrangeiros vêm para graduação"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1p-assist",
+     "titulo": "Programas de Assistentes (Franceses e Espanhol)",
+     "relatorio_2024": "Franceses: A parceria entre a Embaixada da França no Brasil e o Conselho Nacional das Instituições Federais de Educação Profissional, Científica e Tecnológica (Conif) possibilitou a participação do Instituto Federal do Maranhão - IFMA no Programa Assistentes Franceses, desde a edição 2014-2015, de modo a favorecerá a construção de conhecimentos e experiências pedagógicas e interculturais na área de língua estrangeira/francês, bem como fomentar a cooperação e mobilidade acadêmica com países de língua francesa, para alunos, servidores e comunidade externa. Espanhol: O Conselho Nacional das Instituições da Rede Federal de Educação Profissional, Científica e Tecnológica (Conif) torna público o processo para que instituições da Rede Federal de Educação Profissional, Científica e Tecnológica (Rede Federal) façam adesão à edição de 2024 do Programa de Mobilidade dos Assistentes de Espanhol no Brasil, na forma e condições estabelecidas no edital abaixo. No ano de 2023 foi a primeira vez que o IFMA foi selecionado para receber o assistente de Espanhol. sendo que suas atividades será iniciadas em 2024.",
+     "relatorio_2025": "Cooperação linguística"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1p-civique",
+     "titulo": "Service Civique",
+     "relatorio_2024": "O IFMA adere ao Serviço Cívico de Reciprocidade, da Agence du Service Civique, que assegura a seleção de estudantes brasileiros na França, com idade de 16 a 25 anos (ou até 30, para pessoas com deficiência) no período de 6 a 12 meses, para a realização de estágio de voluntariado, com pagamento de bolsa.",
+     "relatorio_2025": "Voluntariado na França"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1p-reamec",
+     "titulo": "REAMEC",
+     "relatorio_2024": "Constitui objeto do Convênio a cooperação acadêmica e o intercâmbio técnico, científico, cultural e tecnológico entre IES associadas da Amazônia Legal Brasileira, por intermédio da Rede Amazônica de Educação em Ciências- REAMEC, visando À criação e a implantação do Programa de Doutorado em Educação em Ciências e Matemática-PPGECEM/REAMEC, a fim de forma recursos humanos , em nível de doutorado, para atuar: na pesquisa, na docência e na formação de professores, na área de Educação em Ciências e Matemática, que contribuam para a produção de novos conhecimentos, para a melhoria do ensino e da aprendizagem e consequentemente, para o desenvolvimento da Rede Amazônica.",
+     "relatorio_2025": "Doutorado em Rede"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1p-futebol",
+     "titulo": "Academia & Futebol",
+     "relatorio_2024": "Garantir aos brasileiros o acesso a prática do futebol e futsal, bem como fomentar a produção e a difusão de conhecimentos sobre a modalidade e suas derivações.",
+     "relatorio_2025": "Acesso ao esporte e produção de conhecimento"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1p-pronera",
+     "titulo": "PRONERA",
+     "relatorio_2024": "O Programa Nacional de Educação na Reforma Agrária (Pronera) propõe e apoia projetos de educação voltados para o desenvolvimento das áreas de reforma agrária.",
+     "relatorio_2025": "Educação voltada para áreas de reforma agrária"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1p-astro",
+     "titulo": "Astronomia no Sertão",
+     "relatorio_2024": "Promover divulgação, popularização das interiorização das ciências e tecnologias através da astronomia nas comunidades tradicionais do Maranhão.",
+     "relatorio_2025": "Popularização da ciência em comunidades"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1p-egressos",
+     "titulo": "Observatório de Egressos",
+     "relatorio_2024": "O projeto do observatório de egressos da rede federal surgiu de um projeto interno denominado IFMA no Mundo, que respondia uma pergunta simples: onde estão atuando profissionalmente os alunos egressos do IFMA? O resultado foi tão positivo que o MEC solicitou ao IFMA a criação de um observatório da rede federal. Esse painel, apresenta os dados de egressos de todos os Institutos Federais do país, apresentando dados econômicos associados ao emprego e rede de nossos alunos",
+     "relatorio_2025": "Monitoramento da trajetória profissional dos egressos"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1p-uab",
+     "titulo": "UAB",
+     "relatorio_2024": "Contribuir para a Política Nacional de Formação de Professores do Ministério da Educação",
+     "relatorio_2025": "Formação de professores via EaD"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1p-proeja",
+     "titulo": "PROEJA",
+     "relatorio_2024": "oferecer oportunidade da conclusão da educação básica, juntamente com a formação profissional àqueles que não tiveram acesso ao ensino médio na idade regular.",
+     "relatorio_2025": null
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1p-enap",
+     "titulo": "ENAP em Rede",
+     "relatorio_2024": "O Programa Enap em Rede - capacitando servidores foi lançado em abril de 2015, como aperfeiçoamento do Programa de Parcerias criado em 1996. A iniciativa é uma estratégia de oferta descentralizada de capacitações da Enap, por meio de cursos de desenvolvimento técnico e gerencial. O objetivo é alcançar os servidores públicos do Executivo Federal distribuídos no território nacional e, complementarmente, os servidores dos executivos estaduais e municipais.",
+     "relatorio_2025": null
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1p-profept",
+     "titulo": "ProfEPT",
+     "relatorio_2024": "O Mestrado Profissional em Educação Profissional e Tecnológica em Rede Nacional (PROFEPT) tem como objetivo proporcionar formação em educação profissional e tecnológica aos profissionais da Rede Federal de Educação Profissional, Científica e Tecnológica (RFEPCT), visando tanto a produção de conhecimento como o desenvolvimento de produtos, por meio da realização de pesquisas que integrem os saberes inerentes ao mundo do trabalho e ao conhecimento sistematizado.",
+     "relatorio_2025": null
+    }
+   ]
+  }
+ ]
+}

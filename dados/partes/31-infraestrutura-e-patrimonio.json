@@ -1,0 +1,1755 @@
+{
+ "id": "pat",
+ "item_do_sumario": "p-patrimonio",
+ "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+ "titulo": "Infraestrutura e patrimônio",
+ "paginas_relatorio_2025": "218–225",
+ "alinea_do_sumario": "d.7",
+ "setor": {
+  "responde": "PROAD",
+  "validam": []
+ },
+ "descricao": "Traz as páginas 218 a 225 do Relatório 2025, na mesma ordem.",
+ "topicos": [
+  {
+   "titulo_do_slide": "GESTÃO DE INFRAESTRUTURA – Investimentos em Capital",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-pat-fig219",
+     "titulo": "Figura dos investimentos em infraestrutura",
+     "arquivo_2025": "imagens/pat-fig219.jpg",
+     "pagina_2025": 219,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-iv1",
+     "titulo": "Investimento do ano",
+     "relatorio_2024": "Em 2024 o IFMA investiu R$ 44 milhões em capital. Do montante empenhado, 13,38% (R$ 5,89 milhões) foram investidos na aquisição de novos equipamentos e materiais permanentes, enquanto 86,62% (R$ 38,15 milhões) foram aplicados em obras e instalações. Esses investimentos estão no âmbito do projeto estratégico “Campus Referência”, cujo objetivo é adequar e consolidar a infraestrutura acadêmica, física e tecnológica das unidades do IFMA (Campi e Centros de Referência)",
+     "relatorio_2025": "Em 2025 o IFMA investiu R$ 18,7 milhões em capital. Do montante empenhado, 44,74% (R$ 8,37 milhões) foram investidos na aquisição de novos equipamentos e materiais permanentes, enquanto 55,26% (R$ 10,35 milhões) foram aplicados em obras e instalações. Esses investimentos estão no âmbito do projeto estratégico “Campus Referência”, cujo objetivo é adequar e consolidar a infraestrutura acadêmica, física e tecnológica das unidades do IFMA (Campi e Centros de Referência).",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-iv2",
+     "titulo": "Comparação com o ano anterior",
+     "relatorio_2024": null,
+     "relatorio_2025": "O valor total investido em capital diminuiu 57,47% (R$ 25,31 milhões) em relação a 2024, sobretudo em razão da redução dos investimentos em obras e instalações, que caíram 72,87% (R$ 27,79 milhões), refletindo a conclusão do ciclo de estruturação da infraestrutura física. Em contrapartida, os investimentos em equipamentos e material permanente aumentaram 42,24% (R$ 2,48 milhões), indicando o direcionamento institucional para a consolidação e modernização dos ativos."
+    },
+    {
+     "tipo": "tabela",
+     "id": "patinv",
+     "titulo": "Comparativo de Investimentos em Capital",
+     "referencia_no_relatorio": "GESTÃO DE INFRAESTRUTURA – Investimentos em Capital",
+     "unidade": "R$",
+     "fonte": "Tesouro Gerencial",
+     "titulo_da_primeira_coluna": "Tipo",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kobr",
+       "nome": "Obras e instalações",
+       "valores": {
+        "2017": 17042188.45,
+        "2018": 17129623.32,
+        "2019": 7576294.41,
+        "2020": 11833143.22,
+        "2021": 4486061.04,
+        "2022": 16923835.98,
+        "2023": 27051380.42,
+        "2024": 38151336.04,
+        "2025": 10351666.9
+       }
+      },
+      {
+       "id": "kequ",
+       "nome": "Equipamentos e material permanente",
+       "valores": {
+        "2017": 7573674.72,
+        "2018": 6151499,
+        "2019": 5357810.24,
+        "2020": 3435287.1,
+        "2021": 17005014.13,
+        "2022": 13929881.16,
+        "2023": 6211680.08,
+        "2024": 5891498.76,
+        "2025": 8379899.35
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2017": 24615863.17,
+       "2018": 23281122.32,
+       "2019": 12934104.65,
+       "2020": 15268430.32,
+       "2021": 21491075.17,
+       "2022": 30853717.14,
+       "2023": 33263060.5,
+       "2024": 44042834.8,
+       "2025": 18731566.25
+      }
+     },
+     "regras": {
+      "casas_decimais": 2,
+      "acrescentar_linha": "sim"
+     },
+     "conferir_no_relatorio_2025": "O texto diz que os equipamentos de 2025 somam R$ 8,37 milhões e representam 44,74%. O valor é R$ 8.379.899,35 (R$ 8,38 milhões)."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gpatinv",
+     "titulo": "Comparativo de Investimentos em Capital",
+     "tabela": "patinv",
+     "forma": "colunas",
+     "unidade": "em R$ milhões",
+     "eixo": [
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Obras e instalações",
+       "valores": [
+        17.042188,
+        17.129623,
+        7.576294,
+        11.833143,
+        4.486061,
+        16.923836,
+        27.05138,
+        38.151336,
+        10.351667,
+        null
+       ]
+      },
+      {
+       "nome": "Equipamentos",
+       "valores": [
+        7.573675,
+        6.151499,
+        5.35781,
+        3.435287,
+        17.005014,
+        13.929881,
+        6.21168,
+        5.891499,
+        8.379899,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gpatinv",
+      "t": "patinv",
+      "n": "Comparativo de Investimentos em Capital",
+      "d": 1000000,
+      "dc": 1,
+      "lab": 2,
+      "s": [
+       [
+        "kobr",
+        "Obras e instalações"
+       ],
+       [
+        "kequ",
+        "Equipamentos"
+       ]
+      ],
+      "un": "em R$ milhões",
+      "k": "c",
+      "ls": [
+       [
+        "tot",
+        "Total",
+        {
+         "o": 1
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "patprj",
+     "titulo": "Projetos do Campus Referência",
+     "referencia_no_relatorio": "GESTÃO DE INFRAESTRUTURA – Investimentos em Capital",
+     "unidade": null,
+     "fonte": "PROAD",
+     "titulo_da_primeira_coluna": "Situação",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Projetos concluídos",
+       "valores": {
+        "2024": 16,
+        "2025": 10
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Projetos em execução",
+       "valores": {
+        "2024": 18,
+        "2025": 9
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim"
+     },
+     "conferir_no_relatorio_2025": "O Relatório 2024 fala em 16 obras concluídas e 18 em execução; o de 2025, em 10 e 9 projetos."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-pc1",
+     "titulo": "Expansão de Refeitórios",
+     "relatorio_2024": null,
+     "relatorio_2025": "Entrega de seis refeitórios: Buriticupu, Açailândia, Barra do Corda, Timon, São João dos Patos e Barreirinhas.",
+     "dica": "Entregas de 2025. Troque pelas de 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-pc2",
+     "titulo": "Infraestrutura Esportiva",
+     "relatorio_2024": null,
+     "relatorio_2025": "Entrega de quadras nos campi São Raimundo das Mangabeiras e Grajaú, que ainda recebeu um Campo de Futebol Society.",
+     "dica": "Entregas de 2025. Troque pelas de 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-pc3",
+     "titulo": "Rede Elétrica",
+     "relatorio_2024": null,
+     "relatorio_2025": "Obra de reforço da rede de distribuição elétrica do campus Maracanã.",
+     "dica": "Entregas de 2025. Troque pelas de 2026."
+    },
+    {
+     "tipo": "tabela",
+     "id": "patobr",
+     "titulo": "Projetos em execução: percentual executado",
+     "referencia_no_relatorio": "GESTÃO DE INFRAESTRUTURA – Investimentos em Capital",
+     "unidade": "%",
+     "fonte": "PROAD",
+     "titulo_da_primeira_coluna": "Obra",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Obra em estágio inicial: Campus Avançado Porto Franco",
+       "valores": {
+        "2024": 21.85,
+        "2025": 35.47
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Reforma: prédio central do Campus Zé Doca",
+       "valores": {
+        "2024": 48.8,
+        "2025": 87
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "Centro de Ciências Agrárias – Campus Maracanã",
+       "valores": {
+        "2024": 29.32,
+        "2025": 47
+       }
+      },
+      {
+       "id": "k4",
+       "nome": "Construção do ginásio poliesportivo do Campus Rosário",
+       "valores": {
+        "2024": null,
+        "2025": 83
+       }
+      },
+      {
+       "id": "k5",
+       "nome": "Blocos: Engenharia Civil em Imperatriz e Laboratório de Química/Informática em Timon",
+       "valores": {
+        "2024": null,
+        "2025": 84
+       }
+      },
+      {
+       "id": "k6",
+       "nome": "Campus Centro Histórico/Itaqui-Bacanga",
+       "valores": {
+        "2024": 89.23,
+        "2025": 98.97
+       }
+      },
+      {
+       "id": "k7",
+       "nome": "Quadra FNDE – Campus Presidente Dutra",
+       "valores": {
+        "2024": 54.42,
+        "2025": 98.95
+       }
+      },
+      {
+       "id": "k8",
+       "nome": "Sede do Campus Vitorino Freire",
+       "valores": {
+        "2024": 98.72,
+        "2025": 98.72
+       }
+      }
+     ],
+     "regras": {
+      "casas_decimais": 2,
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true,
+      "sem_coluna_de_variacao": true
+     },
+     "nota": "Em 2024 os dois blocos vinham separados: Imperatriz com 50,75% e Timon com 13,64%. Obra concluída em 2026: escreva 100. Obra nova: use Acrescentar linha."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gpatobr",
+     "titulo": "Percentual executado das obras",
+     "tabela": "patobr",
+     "forma": "barras",
+     "unidade": "em %",
+     "eixo": [
+      "Obra em estágio inicial: Campus Avançado Porto Franco",
+      "Reforma: prédio central do Campus Zé Doca",
+      "Centro de Ciências Agrárias – Campus Maracanã",
+      "Construção do ginásio poliesportivo do Campus Rosário",
+      "Blocos: Engenharia Civil em Imperatriz e Laboratório de Química/Informática em Timon",
+      "Campus Centro Histórico/Itaqui-Bacanga",
+      "Quadra FNDE – Campus Presidente Dutra",
+      "Sede do Campus Vitorino Freire"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        21.85,
+        48.8,
+        29.32,
+        null,
+        null,
+        89.23,
+        54.42,
+        98.72
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        35.47,
+        87,
+        47,
+        83,
+        84,
+        98.97,
+        98.95,
+        98.72
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gpatobr",
+      "t": "patobr",
+      "cat": 1,
+      "n": "Percentual executado das obras",
+      "un": "em %",
+      "d": 1,
+      "dc": 1,
+      "lab": 3,
+      "k": "h"
+     }
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "GESTÃO DE INFRAESTRUTURA – Custos com Gestão Predial",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-pat-gp1",
+     "titulo": "Texto",
+     "relatorio_2024": null,
+     "relatorio_2025": "Em 2025, o IFMA obteve custos de R$ 56,99 milhões de reais em gestão predial nas suas 41 instalações físicas (incluindo os Campi e edificações sob responsabilidade da Reitoria). Fazem parte desse grupo as despesas com vigilância, limpeza, manutenção predial, energia elétrica, manutenção de ar-condicionado, manutenção de equipamentos, telefonia/internet e fornecimento de água.",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "tabela",
+     "id": "patprd",
+     "titulo": "Custos com Gestão Predial",
+     "referencia_no_relatorio": "GESTÃO DE INFRAESTRUTURA – Custos com Gestão Predial",
+     "unidade": "R$",
+     "fonte": "Tesouro Gerencial",
+     "titulo_da_primeira_coluna": "Tipo de custo",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Água e esgoto",
+       "valores": {
+        "2024": 510035.6099999999,
+        "2025": 566717.15
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Energia Elétrica",
+       "valores": {
+        "2024": 10732226.79,
+        "2025": 12736065.64
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "Limpeza e Conservação",
+       "valores": {
+        "2024": 12424005.910000002,
+        "2025": 12989272.25
+       }
+      },
+      {
+       "id": "k4",
+       "nome": "Manutenção de Ar-Condicionado",
+       "valores": {
+        "2024": 1319645.21,
+        "2025": 2300556.64
+       }
+      },
+      {
+       "id": "k5",
+       "nome": "Manutenção de Equipamentos",
+       "valores": {
+        "2024": 461238.83999999997,
+        "2025": 112005.44
+       }
+      },
+      {
+       "id": "k6",
+       "nome": "Manutenção Predial",
+       "valores": {
+        "2024": 7651298.149999999,
+        "2025": 8177025.79
+       }
+      },
+      {
+       "id": "k7",
+       "nome": "Manutenção Veicular",
+       "valores": {
+        "2024": 2385143.3799999994,
+        "2025": 3293991.02
+       }
+      },
+      {
+       "id": "k8",
+       "nome": "Telefonia e internet",
+       "valores": {
+        "2024": 744706.83,
+        "2025": 284579.2
+       }
+      },
+      {
+       "id": "k9",
+       "nome": "Vigilância",
+       "valores": {
+        "2024": 15337315.08,
+        "2025": 16538698.6
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": 51565615.8,
+       "2025": 56998911.73
+      }
+     },
+     "regras": {
+      "casas_decimais": 2,
+      "acrescentar_linha": "sim"
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gpatprd",
+     "titulo": "Custos com gestão predial",
+     "tabela": "patprd",
+     "forma": "barras",
+     "unidade": "em R$",
+     "eixo": [
+      "Água e esgoto",
+      "Energia Elétrica",
+      "Limpeza e Conservação",
+      "Manutenção de Ar-Condicionado",
+      "Manutenção de Equipamentos",
+      "Manutenção Predial",
+      "Manutenção Veicular",
+      "Telefonia e internet",
+      "Vigilância"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        510035.61,
+        10732226.79,
+        12424005.91,
+        1319645.21,
+        461238.84,
+        7651298.15,
+        2385143.38,
+        744706.83,
+        15337315.08
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        566717.15,
+        12736065.64,
+        12989272.25,
+        2300556.64,
+        112005.44,
+        8177025.79,
+        3293991.02,
+        284579.2,
+        16538698.6
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gpatprd",
+      "t": "patprd",
+      "cat": 1,
+      "n": "Custos com gestão predial",
+      "d": 1,
+      "dc": 2,
+      "lab": 3,
+      "un": "em R$",
+      "k": "h"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "patprp",
+     "titulo": "Principais custos (participação no total)",
+     "referencia_no_relatorio": "GESTÃO DE INFRAESTRUTURA – Custos com Gestão Predial",
+     "unidade": "%",
+     "fonte": "Tesouro Gerencial",
+     "titulo_da_primeira_coluna": "Tipo de custo",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Energia Elétrica",
+       "valores": {
+        "2024": null,
+        "2025": 22.34
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Limpeza e Conservação",
+       "valores": {
+        "2024": null,
+        "2025": 22.79
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "Vigilância",
+       "valores": {
+        "2024": null,
+        "2025": 29.02
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "sem_coluna_de_variacao": true,
+      "coluna_2024_fechada_ate_abrir": true
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gpatprp",
+     "titulo": "Principais custos (participação no total)",
+     "tabela": "patprp",
+     "forma": "rosca",
+     "unidade": "em %",
+     "eixo": [
+      "Energia Elétrica",
+      "Limpeza e Conservação",
+      "Vigilância"
+     ],
+     "series": [
+      {
+       "nome": "2025",
+       "valores": [
+        22.34,
+        22.79,
+        29.02
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gpatprp",
+      "t": "patprp",
+      "cat": 1,
+      "n": "Principais custos (participação no total)",
+      "un": "em %",
+      "d": 1,
+      "dc": 1,
+      "lab": 3,
+      "k": "d"
+     }
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "GESTÃO DE INFRAESTRUTURA – Conformidade Legal",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-pat-cl1",
+     "titulo": "Licitações e Contratos",
+     "relatorio_2024": null,
+     "relatorio_2025": "Lei nº 14.133/2021; Decreto nº 11.246/2022; Decreto nº 11.462/2023; Decreto nº 10.024/2019",
+     "dica": "O Decreto nº 10.024/2019 trata do pregão eletrônico da lei antiga. Confirme se fica."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-cl2",
+     "titulo": "Planejamento das Contratações",
+     "relatorio_2024": null,
+     "relatorio_2025": "Decreto nº 10.947/2022 (PCA); IN SEGES nº 58/2022 (ETP); IN SEGES nº 81/2022 (TR); IN SEGES nº 65/2021 (Pesquisa de Preços)"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-cl3",
+     "titulo": "Serviços e Terceirização",
+     "relatorio_2024": null,
+     "relatorio_2025": "IN nº 5/2017; Decreto nº 9.507/2018"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-cl4",
+     "titulo": "Regime Diferenciado / Engenharia",
+     "relatorio_2024": null,
+     "relatorio_2025": "Decreto nº 10.306/2020 (BIM)"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-cl5",
+     "titulo": "Tratamento Diferenciado",
+     "relatorio_2024": null,
+     "relatorio_2025": "Lei Complementar nº 123/2006"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-cl6",
+     "titulo": "Patrimônio e Bens",
+     "relatorio_2024": null,
+     "relatorio_2025": "Decreto nº 9.373/2018"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-cl7",
+     "titulo": "Regulação Profissional",
+     "relatorio_2024": null,
+     "relatorio_2025": "Lei nº 5.194/1966; Lei nº 12.378/2010; Lei nº 7.410/1985; Resoluções CONFEA nº 1.010/2005 e nº 1.025/2009; Resolução CAU nº 21/2012"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-cl8",
+     "titulo": "Normas Técnicas",
+     "relatorio_2024": null,
+     "relatorio_2025": "ABNT NBR 5410:2004; ABNT NBR 14039:2005"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-pd1",
+     "titulo": "Construção de Novas Instalações",
+     "relatorio_2024": null,
+     "relatorio_2025": "Os atrasos nos repasses de recursos de investimento têm impactado diretamente o cronograma de execução das obras, ocasionando paralisações e redução no ritmo de construção. Esse cenário compromete a expansão planejada da infraestrutura institucional."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-pd2",
+     "titulo": "Reforma e Manutenção Predial",
+     "relatorio_2024": null,
+     "relatorio_2025": "A limitação orçamentária tem restringido a realização de reformas e manutenções prediais, especialmente diante da ampla distribuição geográfica das unidades. Como consequência, parte das demandas essenciais de engenharia não tem sido plenamente atendida."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-pd3",
+     "titulo": "Guarda do Patrimônio e Segurança das Pessoas",
+     "relatorio_2024": null,
+     "relatorio_2025": "A garantia da segurança patrimonial e das pessoas exige investimentos contínuos em vigilância e em tecnologias de monitoramento. A insuficiência de recursos compromete a ampliação e modernização desses mecanismos de proteção."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-pd4",
+     "titulo": "Gestão da Frota de Veículos Institucionais",
+     "relatorio_2024": null,
+     "relatorio_2025": "O aumento da demanda por deslocamentos, aliado à restrição orçamentária para custeio, tem afetado a eficiência dos serviços de transporte institucional. A ausência de renovação da frota, somada ao uso prolongado de veículos com elevada quilometragem, eleva custos de manutenção e riscos operacionais."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-pd5",
+     "titulo": "Recursos Humanos",
+     "relatorio_2024": null,
+     "relatorio_2025": "As atividades de infraestrutura demandam equipes técnicas multidisciplinares para atuação em projetos, obras, fiscalização e gestão de ativos. O quantitativo reduzido de profissionais e a limitação de especialidades disponíveis têm impactado a capacidade operacional da área."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-af1",
+     "titulo": "Ação 1",
+     "relatorio_2024": null,
+     "relatorio_2025": "Diagnóstico da Infraestrutura Física e Tecnológica"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-af2",
+     "titulo": "Ação 2",
+     "relatorio_2024": null,
+     "relatorio_2025": "Investimentos em Adaptações de Acessibilidade"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-af3",
+     "titulo": "Ação 3",
+     "relatorio_2024": null,
+     "relatorio_2025": "Projetos, Obras e Contratações com foco na Sustentabilidade Ambiental"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-af4",
+     "titulo": "Ação 4",
+     "relatorio_2024": null,
+     "relatorio_2025": "Continuar a captação de Investimentos Externos para Executar Ações de Infraestrutura"
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "GESTÃO DO PATRIMÔNIO – Bens Móveis",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-pat-bm1",
+     "titulo": "Incorporação de bens",
+     "relatorio_2024": "O IFMA incorporou R$ 6,4 milhões em materiais permanentes ao longo de 2024. Desse total, 80,2% (R$ 5,14 milhões) foram destinados a investimentos na aquisição de equipamentos e materiais permanentes. Dentre esses investimentos, 34,09% (R$ 1,75 milhões) correspondem a compras sistêmicas realizadas pela Reitoria para a estruturação de sua sede própria e dos campi vinculados. Os campi investiram 65,91% (R$ 3,38 milhões) do total em equipamentos e materiais permanentes. Além disso, 19,8% (R$ 1,26 milhões) do valor total foi proveniente de doações de órgãos da administração pública e de fomentos para projetos de pesquisa no IFMA.",
+     "relatorio_2025": "O IFMA incorporou R$ 6,9 milhões em materiais permanentes ao longo de 2025. Desse total, 75,2% (R$ 5,2 milhões) foram destinados a investimentos na aquisição de equipamentos e materiais permanentes. Dentre esses investimentos, 46,07% (R$ 2,4 milhões) correspondem a compras sistêmicas realizadas pela Reitoria para a estruturação de sua sede própria e dos campi vinculados. Os campi investiram 53,92% (R$ 2,8 milhões) do total em equipamentos e materiais permanentes. Além disso, 24,8% (R$ 1,7 milhões) do valor total foi proveniente de doações de órgãos da administração pública e de fomentos para projetos de pesquisa no IFMA",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "tabela",
+     "id": "patinc",
+     "titulo": "Valor de incorporação de bens materiais permanentes",
+     "referencia_no_relatorio": "GESTÃO DO PATRIMÔNIO – Bens Móveis",
+     "unidade": "R$",
+     "fonte": "SUAP – Módulo Patrimônio",
+     "titulo_da_primeira_coluna": "Origem",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kcom",
+       "nome": "Compras",
+       "valores": {
+        "2022": 14543405.74,
+        "2023": 15650388.63,
+        "2024": 5141328.64,
+        "2025": 5217495.78
+       }
+      },
+      {
+       "id": "kdoa",
+       "nome": "Doações",
+       "valores": {
+        "2022": 872980.77,
+        "2023": 1400665.01,
+        "2024": 1269117.74,
+        "2025": 1720267.9
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2022": 15416386.51,
+       "2023": 17051053.64,
+       "2024": 6410446.38,
+       "2025": 6937763.68
+      }
+     },
+     "regras": {
+      "casas_decimais": 2,
+      "acrescentar_linha": "sim"
+     },
+     "nota": "O total não está no relatório em reais: foi somado aqui (R$ 6,9 milhões em 2025)."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gpatinc",
+     "titulo": "Bens permanentes incorporados",
+     "tabela": "patinc",
+     "forma": "colunas",
+     "unidade": "em R$ milhões",
+     "eixo": [
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Compras",
+       "valores": [
+        14.543406,
+        15.650389,
+        5.141329,
+        5.217496,
+        null
+       ]
+      },
+      {
+       "nome": "Doações",
+       "valores": [
+        0.872981,
+        1.400665,
+        1.269118,
+        1.720268,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gpatinc",
+      "t": "patinc",
+      "n": "Bens permanentes incorporados",
+      "d": 1000000,
+      "dc": 1,
+      "lab": 2,
+      "s": [
+       [
+        "kcom",
+        "Compras"
+       ],
+       [
+        "kdoa",
+        "Doações"
+       ]
+      ],
+      "un": "em R$ milhões",
+      "k": "c",
+      "tp": 1
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-bl1",
+     "titulo": "Rede de gestão patrimonial",
+     "relatorio_2024": "Informações gerais sobre a rede de gestão patrimonial do IFMA, incluindo as equipes de gestores de todas as unidades, atribuições e legislações, estão disponíveis no link: https://proad.ifma.edu.br/patrimonio/",
+     "relatorio_2025": "Informações gerais sobre a rede de gestão patrimonial do IFMA, incluindo as equipes de gestores de todas as unidades, atribuições e legislações, estão disponíveis no link: https://proad.ifma.edu.br/patrimonio/"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-bl2",
+     "titulo": "Consulta aos dados",
+     "relatorio_2024": "Os dados estatísticos sobre os bens móveis de todas as unidades gestoras do IFMA podem ser consultados no link: https://suap.ifma.edu.br/patrimonio/total_inventarios_por_campus/",
+     "relatorio_2025": "Os dados estatísticos sobre os bens móveis de todas as unidades gestoras do IFMA podem ser consultados no link: https://suap.ifma.edu.br/patrimonio/total_inventarios_por_campus/"
+    },
+    {
+     "tipo": "tabela",
+     "id": "patbem",
+     "titulo": "Totalização de inventários (bens patrimoniais) existente no IFMA",
+     "referencia_no_relatorio": "GESTÃO DO PATRIMÔNIO – Bens Móveis",
+     "unidade": null,
+     "fonte": "SUAP – Módulo Patrimônio",
+     "titulo_da_primeira_coluna": "Unidade",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Reitoria",
+       "valores": {
+        "2024": 12154,
+        "2025": 13328
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Açailândia",
+       "valores": {
+        "2024": 12138,
+        "2025": 12228
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "Alcântara",
+       "valores": {
+        "2024": 2618,
+        "2025": 2613
+       }
+      },
+      {
+       "id": "k4",
+       "nome": "Araioses",
+       "valores": {
+        "2024": 2508,
+        "2025": 2327
+       }
+      },
+      {
+       "id": "k5",
+       "nome": "Porto Franco",
+       "valores": {
+        "2024": 620,
+        "2025": 644
+       }
+      },
+      {
+       "id": "k6",
+       "nome": "Rosário",
+       "valores": {
+        "2024": 1206,
+        "2025": 1264
+       }
+      },
+      {
+       "id": "k7",
+       "nome": "Bacabal",
+       "valores": {
+        "2024": 5057,
+        "2025": 5071
+       }
+      },
+      {
+       "id": "k8",
+       "nome": "Barra do Corda",
+       "valores": {
+        "2024": 4320,
+        "2025": 4287
+       }
+      },
+      {
+       "id": "k9",
+       "nome": "Barreirinhas",
+       "valores": {
+        "2024": 6021,
+        "2025": 5928
+       }
+      },
+      {
+       "id": "k10",
+       "nome": "Buriticupu",
+       "valores": {
+        "2024": 4471,
+        "2025": 4468
+       }
+      },
+      {
+       "id": "k11",
+       "nome": "Carolina",
+       "valores": {
+        "2024": 789,
+        "2025": 1480
+       }
+      },
+      {
+       "id": "k12",
+       "nome": "Caxias",
+       "valores": {
+        "2024": 9494,
+        "2025": 9148
+       }
+      },
+      {
+       "id": "k13",
+       "nome": "Codó",
+       "valores": {
+        "2024": 13269,
+        "2025": 12420
+       }
+      },
+      {
+       "id": "k14",
+       "nome": "Coelho Neto",
+       "valores": {
+        "2024": 3565,
+        "2025": 3076
+       }
+      },
+      {
+       "id": "k15",
+       "nome": "Grajaú",
+       "valores": {
+        "2024": 3660,
+        "2025": 3670
+       }
+      },
+      {
+       "id": "k16",
+       "nome": "Imperatriz",
+       "valores": {
+        "2024": 16177,
+        "2025": 15613
+       }
+      },
+      {
+       "id": "k17",
+       "nome": "Itapecuru Mirim",
+       "valores": {
+        "2024": 1357,
+        "2025": 795
+       }
+      },
+      {
+       "id": "k18",
+       "nome": "Mirinzal",
+       "valores": {
+        "2024": null,
+        "2025": 1
+       }
+      },
+      {
+       "id": "k19",
+       "nome": "Pedreiras",
+       "valores": {
+        "2024": 5080,
+        "2025": 5346
+       }
+      },
+      {
+       "id": "k20",
+       "nome": "Pinheiro",
+       "valores": {
+        "2024": 6061,
+        "2025": 6066
+       }
+      },
+      {
+       "id": "k21",
+       "nome": "Presidente Dutra",
+       "valores": {
+        "2024": 1445,
+        "2025": 1941
+       }
+      },
+      {
+       "id": "k22",
+       "nome": "Santa Inês",
+       "valores": {
+        "2024": 9881,
+        "2025": 10047
+       }
+      },
+      {
+       "id": "k23",
+       "nome": "São João dos Patos",
+       "valores": {
+        "2024": 7914,
+        "2025": 8109
+       }
+      },
+      {
+       "id": "k24",
+       "nome": "São José de Ribamar",
+       "valores": {
+        "2024": 2700,
+        "2025": 2881
+       }
+      },
+      {
+       "id": "k25",
+       "nome": "Centro Histórico",
+       "valores": {
+        "2024": 8075,
+        "2025": 7688
+       }
+      },
+      {
+       "id": "k26",
+       "nome": "Maracanã",
+       "valores": {
+        "2024": 16076,
+        "2025": 16258
+       }
+      },
+      {
+       "id": "k27",
+       "nome": "Monte Castelo",
+       "valores": {
+        "2024": 9047,
+        "2025": 10355
+       }
+      },
+      {
+       "id": "k28",
+       "nome": "São Raimundo das Mangabeiras",
+       "valores": {
+        "2024": 10952,
+        "2025": 10266
+       }
+      },
+      {
+       "id": "k29",
+       "nome": "Timon",
+       "valores": {
+        "2024": 10264,
+        "2025": 10229
+       }
+      },
+      {
+       "id": "k30",
+       "nome": "Viana",
+       "valores": {
+        "2024": 2371,
+        "2025": 2369
+       }
+      },
+      {
+       "id": "k31",
+       "nome": "Vitorino Freire",
+       "valores": {
+        "2024": 186,
+        "2025": 187
+       }
+      },
+      {
+       "id": "k32",
+       "nome": "Zé Doca",
+       "valores": {
+        "2024": 4375,
+        "2025": null
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": 193851,
+       "2025": 194451
+      }
+     },
+     "regras": {
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true
+     },
+     "conferir_no_relatorio_2025": "A lista por unidade de 2025 não traz o Campus Zé Doca e soma 190.103 bens; o total publicado é 194.451. A diferença, de 4.348, deve ser desse campus."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gpatbem",
+     "titulo": "Bens por unidade",
+     "tabela": "patbem",
+     "forma": "linha",
+     "unidade": null,
+     "eixo": [
+      "Reitoria",
+      "Açailândia",
+      "Alcântara",
+      "Araioses",
+      "Porto Franco",
+      "Rosário",
+      "Bacabal",
+      "Barra do Corda",
+      "Barreirinhas",
+      "Buriticupu",
+      "Carolina",
+      "Caxias",
+      "Codó",
+      "Coelho Neto",
+      "Grajaú",
+      "Imperatriz",
+      "Itapecuru Mirim",
+      "Mirinzal",
+      "Pedreiras",
+      "Pinheiro",
+      "Presidente Dutra",
+      "Santa Inês",
+      "São João dos Patos",
+      "São José de Ribamar",
+      "Centro Histórico",
+      "Maracanã",
+      "Monte Castelo",
+      "São Raimundo das Mangabeiras",
+      "Timon",
+      "Viana",
+      "Vitorino Freire",
+      "Zé Doca"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        12154,
+        12138,
+        2618,
+        2508,
+        620,
+        1206,
+        5057,
+        4320,
+        6021,
+        4471,
+        789,
+        9494,
+        13269,
+        3565,
+        3660,
+        16177,
+        1357,
+        null,
+        5080,
+        6061,
+        1445,
+        9881,
+        7914,
+        2700,
+        8075,
+        16076,
+        9047,
+        10952,
+        10264,
+        2371,
+        186,
+        4375
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        13328,
+        12228,
+        2613,
+        2327,
+        644,
+        1264,
+        5071,
+        4287,
+        5928,
+        4468,
+        1480,
+        9148,
+        12420,
+        3076,
+        3670,
+        15613,
+        795,
+        1,
+        5346,
+        6066,
+        1941,
+        10047,
+        8109,
+        2881,
+        7688,
+        16258,
+        10355,
+        10266,
+        10229,
+        2369,
+        187,
+        null
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gpatbem",
+      "t": "patbem",
+      "cat": 1,
+      "n": "Bens por unidade",
+      "d": 1,
+      "dc": 0,
+      "lab": 3,
+      "k": "l"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "patdsf",
+     "titulo": "Desfazimento",
+     "referencia_no_relatorio": "GESTÃO DO PATRIMÔNIO – Bens Móveis",
+     "unidade": "R$",
+     "fonte": "PROAD",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Desfazimento de bens",
+       "valores": {
+        "2024": 30736.66,
+        "2025": 28809.47
+       }
+      }
+     ],
+     "regras": {
+      "casas_decimais": 2,
+      "sem_total": true,
+      "acrescentar_linha": "sim"
+     }
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "GESTÃO DO PATRIMÔNIO – Bens Imóveis",
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "id": "patimo",
+     "titulo": "Patrimônio imobiliário do IFMA",
+     "referencia_no_relatorio": "GESTÃO DO PATRIMÔNIO – Bens Imóveis",
+     "unidade": "unidade da linha",
+     "fonte": "PROAD",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Patrimônio imobiliário (R$ milhões)",
+       "valores": {
+        "2024": 363.6,
+        "2025": 364.2
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Imóveis cadastrados no SPIUnet",
+       "valores": {
+        "2024": 38,
+        "2025": 44
+       }
+      }
+     ],
+     "regras": {
+      "casas_decimais": 1,
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "sem_coluna_de_variacao": true,
+      "sem_aviso_de_variacao": true
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-im1",
+     "titulo": "Infraestrutura",
+     "relatorio_2024": null,
+     "relatorio_2025": "Edificações, instalações e benfeitorias."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-im2",
+     "titulo": "Solo",
+     "relatorio_2024": null,
+     "relatorio_2025": "Terrenos, imóveis de uso educacional."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-im3",
+     "titulo": "Desenvolvimento",
+     "relatorio_2024": null,
+     "relatorio_2025": "Obras em andamento"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-im4",
+     "titulo": "Imóveis cadastrados no SPIUnet",
+     "relatorio_2024": null,
+     "relatorio_2025": "Total de propriedades gerenciadas, abrangendo a reitoria e os campi."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-im5",
+     "titulo": "Controle via SPIUnet",
+     "relatorio_2024": null,
+     "relatorio_2025": "Sistema oficial utilizado para manter atualizados os valores cadastrados dos bens da União"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-im6",
+     "titulo": "Monitoramento da CGU",
+     "relatorio_2024": null,
+     "relatorio_2025": "Acompanhamento trimestral de imóveis funcionais para garantir transparência na gestão."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-im7",
+     "titulo": "Sistema SUAP e Melhorias na Gestão",
+     "relatorio_2024": null,
+     "relatorio_2025": "A Diretoria de Gestão de Tecnologia da Informação (DGTI) implementou, no sistema SUAP no ano de 2025, no módulo de Patrimônio a opção de cadastro de bens sem registro na base do órgão. Essa iniciativa visa aprimorar o ajuste de bens localizados nas unidades, mas sem controle de inventário.",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-im8",
+     "titulo": "Necessidade de Capacitação",
+     "relatorio_2024": "Ainda há uma demanda significativa por capacitação dos servidores na avaliação de imóveis. A falta de conhecimento técnico adequado pode impactar a correta mensuração do valor dos bens, refletindo diretamente na precisão dos registros patrimoniais.",
+     "relatorio_2025": "Ainda há uma demanda significativa por capacitação dos servidores na avaliação de imóveis. A falta de conhecimento técnico adequado pode impactar a correta mensuração do valor dos bens, refletindo diretamente na precisão dos registros patrimoniais."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-im9",
+     "titulo": "Consulta aos imóveis",
+     "relatorio_2024": "O IFMA tem avançado na gestão patrimonial imobiliária por meio da implantação de sistemas de controle, normatização de procedimentos e acompanhamento dos imóveis institucionais. No entanto, é essencial continuar investindo em capacitação e aprimoramento dos processos para garantir maior transparência, eficiência e assertividade na avaliação do patrimônio imobiliário.\nAs informações dos imóveis vinculados ao Instituto Federal do Maranhão (IFMA) pode ser obtido no link:\nhttps://suap.ifma.edu.br/imoveis/consulta_publica_imoveis/",
+     "relatorio_2025": "O IFMA tem avançado na gestão patrimonial imobiliária por meio da implantação de sistemas de controle, normatização de procedimentos e acompanhamento dos imóveis institucionais. As informações dos imóveis vinculados ao Instituto Federal do Maranhão (IFMA) pode ser obtido no link: https://suap.ifma.edu.br/imoveis/consulta_publica_imoveis/"
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "GESTÃO DO PATRIMÔNIO – Principais dificuldades encontradas",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-pat-di1",
+     "titulo": "Deficiência na realização dos registros patrimoniais",
+     "relatorio_2024": "Deficiência na realização dos registros patrimoniais: Unidades do IFMA não realizam adequadamente os registros de bens nos processos de transferência, dificultando a localização dos ativos nos ambientes.",
+     "relatorio_2025": "Unidades do IFMA não realizam adequadamente os registros de bens nos processos de transferência, dificultando a localização dos ativos nos ambientes."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-di2",
+     "titulo": "Rotatividade e falta de capacitação dos servidores",
+     "relatorio_2024": "Rotatividade e falta de capacitação dos servidores: A alta rotatividade nos setores de patrimônio compromete a qualidade dos processos, uma vez que novos ocupantes carecem de experiência e formação específica.",
+     "relatorio_2025": "A alta rotatividade nos setores de patrimônio compromete a qualidade dos processos, uma vez que novos ocupantes carecem de experiência e formação específica."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-di3",
+     "titulo": "Infraestrutura inadequada",
+     "relatorio_2024": "Infraestrutura inadequada: Ausência de espaços apropriados para armazenamento e conservação de bens, resultando na depreciação permanente de ativos.",
+     "relatorio_2025": "Ausência de espaços apropriados para armazenamento e conservação de bens, resultando na inservibilidade de ativos."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-di4",
+     "titulo": "Mudanças recentes na gestão",
+     "relatorio_2024": "Mudanças recentes na gestão: Com a recente transição na administração das unidades, muitos servidores assumiram cargos de chefia sem treinamento adequado, agravando as dificuldades operacionais.",
+     "relatorio_2025": "Com a recente transição na administração das unidades, muitos servidores assumiram cargos de chefia sem treinamento adequado, agravando as dificuldades operacionais."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-di5",
+     "titulo": "Desatualização dos sistemas patrimoniais",
+     "relatorio_2024": null,
+     "relatorio_2025": "O cadastro no SIORG não foi implementado ou atualizado no IFMA, o que impede a migração do SUAP para os sistemas integrados do governo. Foi informado em reunião técnica com a setorial contábil que o sistema integrado de gestão de bens SIADS seria descontinuado em 2026 com a adoção de um novo sistema denominado PATRIM, mas até o presente momento não temos a definida informação de que este foi implementado pelos órgãos da esfera federal.",
+     "dica": "O texto cita a troca do SIADS pelo PATRIM em 2026. Atualize."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-di6",
+     "titulo": "Falta de normativas específicas",
+     "relatorio_2024": "Falta de normativas específicas: Não há uma Instrução Normativa interna para regulamentar a gestão de imóveis. Além disso, há carência de servidores capacitados para a avaliação de bens, especialmente imóveis, que não sofrem depreciação devido à ausência de reavaliação periódica.",
+     "relatorio_2025": "Não há uma Instrução Normativa interna para regulamentar a gestão de imóveis. Além disso, há carência de servidores capacitados para a avaliação de bens, especialmente imóveis, que não sofrem depreciação devido à ausência de reavaliação periódica."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-cp1",
+     "titulo": "Decreto nº 9.373/2018",
+     "relatorio_2024": null,
+     "relatorio_2025": "Dispõe sobre a alienação, cessão, transferência e destinação final de bens móveis no âmbito da Administração Pública Federal."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-cp2",
+     "titulo": "Lei nº 4.320/1964",
+     "relatorio_2024": null,
+     "relatorio_2025": "Estabelece normas gerais de direito financeiro para elaboração e controle dos orçamentos e balanços públicos."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-cp3",
+     "titulo": "Decreto-Lei nº 200/1967",
+     "relatorio_2024": null,
+     "relatorio_2025": "Define princípios da organização administrativa federal, incluindo diretrizes para gestão patrimonial."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-cp4",
+     "titulo": "Instrução Normativa nº 205/1988",
+     "relatorio_2024": null,
+     "relatorio_2025": "Dispõe sobre normas de administração de materiais e patrimônio no âmbito da Administração Pública Federal."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-cp5",
+     "titulo": "Lei nº 8.429/1992",
+     "relatorio_2024": null,
+     "relatorio_2025": "Trata dos atos de improbidade administrativa, incluindo a gestão e proteção do patrimônio público."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-cp6",
+     "titulo": "Portaria IFMA nº 3.518/2014",
+     "relatorio_2024": null,
+     "relatorio_2025": "Institui o uso do SUAP no IFMA e define diretrizes para sua implementação e operação."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-cp7",
+     "titulo": "Portaria MPOG nº 385/2018",
+     "relatorio_2024": null,
+     "relatorio_2025": "Institui o Sistema Integrado de Gestão Patrimonial (SIADS) no âmbito da Administração Pública Federal."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-cp8",
+     "titulo": "Portaria Conjunta STN/SPU nº 3/2014",
+     "relatorio_2024": null,
+     "relatorio_2025": "Estabelece procedimentos para mensuração, reavaliação e depreciação de bens imóveis da União (SPIUnet)."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-cp9",
+     "titulo": "Portaria IFMA nº 1.181/2020",
+     "relatorio_2024": null,
+     "relatorio_2025": "Institui a comissão responsável pela implementação do SIADS no IFMA."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-cp10",
+     "titulo": "Portaria IFMA nº 565/2022",
+     "relatorio_2024": "● Portaria IFMA Nº 565/2022, cria a Comissão Interna de Conservação de Energia - CICE.",
+     "relatorio_2025": "Cria a Comissão Interna de Conservação de Energia (CICE) no IFMA."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-ag1",
+     "titulo": "Ação 1",
+     "relatorio_2024": null,
+     "relatorio_2025": "Capacitação e Treinamento"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-ag2",
+     "titulo": "Ação 2",
+     "relatorio_2024": null,
+     "relatorio_2025": "Melhoria na Infraestrutura"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-ag3",
+     "titulo": "Ação 3",
+     "relatorio_2024": null,
+     "relatorio_2025": "Atualização dos Sistemas e Processos"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-ag4",
+     "titulo": "Ação 4",
+     "relatorio_2024": null,
+     "relatorio_2025": "Elaboração de Normativas Internas"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-ag5",
+     "titulo": "Ação 5",
+     "relatorio_2024": null,
+     "relatorio_2025": "Gestão Estratégica e Monitoramento Contínuo"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pat-ag6",
+     "titulo": "Ação 6",
+     "relatorio_2024": null,
+     "relatorio_2025": "Atualização Cartorial do Imóveis"
+    }
+   ]
+  }
+ ]
+}

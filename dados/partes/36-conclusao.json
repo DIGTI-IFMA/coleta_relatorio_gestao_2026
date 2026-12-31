@@ -1,0 +1,57 @@
+{
+ "id": "fcl",
+ "item_do_sumario": "p-conclusao",
+ "capitulo": "Fechamento",
+ "titulo": "Conclusão",
+ "paginas_relatorio_2025": "251",
+ "alinea_do_sumario": "não consta",
+ "setor": {
+  "responde": "PROPLADI",
+  "validam": [],
+  "a_confirmar": "A Conclusão não aparece no Sumário."
+ },
+ "descricao": "Traz a página 251 do Relatório 2025, na mesma ordem.",
+ "topicos": [
+  {
+   "titulo_do_slide": "CONCLUSÃO",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-fcl-co1",
+     "titulo": "Parágrafo 1",
+     "relatorio_2024": null,
+     "relatorio_2025": "O Relatório Integrado de Gestão do IFMA referente ao exercício de 2025 evidencia o compromisso institucional com a transparência, a governança e a geração de valor público.",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-fcl-co2",
+     "titulo": "Parágrafo 2",
+     "relatorio_2024": null,
+     "relatorio_2025": "Os resultados apresentados demonstram avanços na consolidação da estrutura organizacional, na expansão da oferta educacional e na melhoria das condições institucionais."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-fcl-co3",
+     "titulo": "Parágrafo 3",
+     "relatorio_2024": null,
+     "relatorio_2025": "Não obstante, foram identificados desafios relacionados à disponibilidade tempestiva de indicadores, à maturidade da gestão de riscos e à integração entre planejamento, orçamento e desempenho."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-fcl-co4",
+     "titulo": "Parágrafo 4",
+     "relatorio_2024": null,
+     "relatorio_2025": "Em resposta, o IFMA instituiu ações estruturantes voltadas ao aprimoramento da governança de dados, ao fortalecimento da gestão estratégica e à evolução dos mecanismos de monitoramento e avaliação."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-fcl-co5",
+     "titulo": "Parágrafo 5",
+     "relatorio_2024": null,
+     "relatorio_2025": "Dessa forma, a instituição reafirma seu compromisso com a melhoria contínua da gestão pública, em consonância com as diretrizes da IN TCU nº 84/2020 e com os princípios da accountability, eficiência e transparência."
+    }
+   ]
+  }
+ ]
+}

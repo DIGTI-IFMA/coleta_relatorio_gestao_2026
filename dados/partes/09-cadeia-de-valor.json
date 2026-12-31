@@ -1,0 +1,86 @@
+{
+ "id": "c1c",
+ "item_do_sumario": "p-cadeia",
+ "capitulo": "Capítulo 1. Visão geral da organização e ambiente externo",
+ "titulo": "Cadeia de valor",
+ "paginas_relatorio_2025": "20",
+ "alinea_do_sumario": "d",
+ "setor": {
+  "responde": "PROPLADI",
+  "validam": []
+ },
+ "descricao": "Traz a página 20 do Relatório 2025. A figura pode ser atualizada por imagem, por texto ou pelos dois.",
+ "topicos": [
+  {
+   "titulo_do_slide": "CADEIA DE VALOR",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-c1c-intro",
+     "titulo": "A cadeia de valor",
+     "relatorio_2024": null,
+     "relatorio_2025": "A cadeia de valor do IFMA demonstra como os recursos institucionais (humanos, financeiros e tecnológicos) são transformados em ações finalísticas de ensino, pesquisa e extensão, resultando em benefícios diretos à sociedade."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1c-modelo",
+     "titulo": "Insumos, processos e resultados",
+     "relatorio_2024": null,
+     "relatorio_2025": "Esse modelo evidencia a relação entre insumos, processos e resultados, permitindo compreender como a atuação institucional contribui para a formação cidadã, o desenvolvimento regional e a inclusão social."
+    },
+    {
+     "tipo": "figura",
+     "id": "n-c1c-fig",
+     "titulo": "Figura da cadeia de valor",
+     "arquivo_2025": "imagens/c1c-fig.jpg",
+     "pagina_2025": 20,
+     "aceita_imagem_ou_texto": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1c-missao",
+     "titulo": "Missão",
+     "relatorio_2024": null,
+     "relatorio_2025": "Promover educação profissional científica e tecnológica comprometida com a formação cidadã para o desenvolvimento sustentável",
+     "dica": "A missão também está em “Quem somos”. Os dois textos precisam ficar iguais."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1c-fin",
+     "titulo": "Macroprocessos finalísticos",
+     "relatorio_2024": null,
+     "relatorio_2025": "Gestão de Extensão; Gestão da Pós-Graduação, Pesquisa e Inovação; Gestão de Ensino"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1c-gov",
+     "titulo": "Governança",
+     "relatorio_2024": null,
+     "relatorio_2025": "Governança"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1c-apoio",
+     "titulo": "Macroprocessos de apoio",
+     "relatorio_2024": null,
+     "relatorio_2025": "Gestão de Pessoas; Gestão Administrativa; Gestão de Infraestrutura; Gestão de Tecnologia da Informação; Gestão da Comunicação; Gestão do Desenvolvimento Institucional; Gestão de Projetos"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1c-visao",
+     "titulo": "Visão",
+     "relatorio_2024": null,
+     "relatorio_2025": "Ser uma instituição de excelência em ensino, pesquisa e extensão, de referência nacional e internacional, indutora do desenvolvimento do Maranhão.",
+     "dica": "A visão também está em “Quem somos”. Os dois textos precisam ficar iguais."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1c-soc",
+     "titulo": "Sociedade",
+     "relatorio_2024": null,
+     "relatorio_2025": "Promover pesquisa e inovação tecnológica para o desenvolvimento local, regional e sustentável; Educação para formar cidadãos nas dimensões técnica, humana, social e cultural; Educação profissional, científica e tecnológica, pública, gratuita e qualificada em todos os níveis e modalidades; Interiorização da educação profissional, científica e tecnológica; Promoção do desenvolvimento social e difusão cultural"
+    }
+   ]
+  }
+ ]
+}

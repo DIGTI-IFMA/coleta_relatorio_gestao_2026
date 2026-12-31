@@ -1,0 +1,1069 @@
+{
+ "id": "lic",
+ "item_do_sumario": "p-licitacoes",
+ "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+ "titulo": "Licitações e contratos",
+ "paginas_relatorio_2025": "212–217",
+ "alinea_do_sumario": "d.6",
+ "setor": {
+  "responde": "PROAD",
+  "validam": []
+ },
+ "descricao": "Traz as páginas 212 a 217 do Relatório 2025, na mesma ordem: textos, tabelas e gráficos. Cada gráfico do relatório virou uma tabela com 2024, 2025 e 2026, e o gráfico é desenhado a partir dela.",
+ "topicos": [
+  {
+   "titulo_do_slide": "GESTÃO DE LICITAÇÕES E CONTRATOS",
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "id": "liccomp",
+     "titulo": "Resumo das contratações no IFMA: Comparativo entre valores estimados e homologados",
+     "referencia_no_relatorio": "Resumo das contratações",
+     "unidade": "R$",
+     "fonte": "PNCP",
+     "titulo_da_primeira_coluna": "Valor",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "est",
+       "nome": "Estimado",
+       "valores": {
+        "2024": 182303860.18,
+        "2025": 394189064.82
+       }
+      },
+      {
+       "id": "hom",
+       "nome": "Homologado",
+       "valores": {
+        "2024": 172198791.5,
+        "2025": 291997024.86
+       }
+      }
+     ],
+     "total": {
+      "nome": "Economia",
+      "valores": {
+       "2024": 10105068.68,
+       "2025": 102192039.97
+      }
+     },
+     "regras": {
+      "casas_decimais": 2,
+      "acrescentar_linha": "não",
+      "sinal_de_cada_linha_no_total": [
+       1,
+       -1
+      ],
+      "linha_percentual_extra": "Economia sobre o estimado (%)"
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gcomp",
+     "titulo": "Comparativo entre valores estimados e homologados",
+     "tabela": "liccomp",
+     "forma": "colunas",
+     "unidade": "em R$ milhões",
+     "eixo": [
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Estimado",
+       "valores": [
+        182.30386,
+        394.189065,
+        null
+       ]
+      },
+      {
+       "nome": "Homologado",
+       "valores": [
+        172.198792,
+        291.997025,
+        null
+       ]
+      },
+      {
+       "nome": "Economia",
+       "valores": [
+        10.105069,
+        102.19204,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gcomp",
+      "t": "liccomp",
+      "n": "Comparativo entre valores estimados e homologados",
+      "un": "em R$ milhões",
+      "d": 1000000,
+      "dc": 1,
+      "lab": 3,
+      "s": [
+       [
+        "est",
+        "Estimado"
+       ],
+       [
+        "hom",
+        "Homologado"
+       ],
+       [
+        "tot",
+        "Economia"
+       ]
+      ],
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-lic-economia",
+     "titulo": "Economia nas contratações",
+     "relatorio_2024": "No ano de 2024 o IFMA efetivou 222 contratações com valor homologado total de R$ 172.198.791,00. A figura 1 elenca um comparativo dos valores, onde se observa que o IFMA obteve uma economia nos processos licitatórios de aproximadamente 5,5% em comparação aos valores de estimados de mercado, o que resultou em um montante de aproximadamente R$ 10 milhões.",
+     "relatorio_2025": "O IFMA registrou, no exercício de 2025, uma economia aproximada de 25,9% nos processos licitatórios, em comparação aos valores estimados de mercado, resultando em uma economia total da ordem de R$ 102 milhões. Esse desempenho evidencia a eficiência das práticas adotadas na condução das contratações públicas, contribuindo para a otimização dos recursos institucionais.",
+     "dica": "Este texto cita números de 2025. Marque Muda e atualize com os valores de 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-lic-forma",
+     "titulo": "Forma de contratação",
+     "relatorio_2024": null,
+     "relatorio_2025": "No que se refere à forma de contratação, observa-se que 60,2% dos valores homologados foram executados por meio de dispensa de licitação, correspondendo a 261 dos 323 procedimentos realizados no período. Esse cenário reflete a predominância de instrumentos mais céleres de contratação, alinhados às necessidades operacionais da Instituição. As figuras a seguir apresentam o detalhamento desses resultados.",
+     "dica": "Este texto cita números de 2025. Marque Muda e atualize com os valores de 2026."
+    },
+    {
+     "tipo": "tabela",
+     "id": "licval",
+     "titulo": "Percentual do valor homologado por modalidade",
+     "referencia_no_relatorio": "Resumo das contratações",
+     "unidade": "R$",
+     "fonte": "PNCP",
+     "titulo_da_primeira_coluna": "Modalidade",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "conc",
+       "nome": "Concorrência eletrônica",
+       "valores": {
+        "2024": 994825.84,
+        "2025": 12511932.92
+       }
+      },
+      {
+       "id": "disp",
+       "nome": "Dispensa",
+       "valores": {
+        "2024": 121606848.32,
+        "2025": 175704221.63
+       }
+      },
+      {
+       "id": "inex",
+       "nome": "Inexigibilidade",
+       "valores": {
+        "2024": 15045932.29,
+        "2025": 1448724.72
+       }
+      },
+      {
+       "id": "ele",
+       "nome": "Pregão eletrônico",
+       "valores": {
+        "2024": 34551185.05,
+        "2025": 102332145.58
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": 172198791.5,
+       "2025": 291997024.86
+      }
+     },
+     "regras": {
+      "casas_decimais": 2,
+      "acrescentar_linha": "sim",
+      "mostra_participacao_percentual": true
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gval",
+     "titulo": "Valor homologado por modalidade",
+     "tabela": "licval",
+     "forma": "rosca",
+     "unidade": "em R$ milhões",
+     "eixo": [
+      "Concorrência eletrônica",
+      "Dispensa",
+      "Inexigibilidade",
+      "Pregão eletrônico"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        0.994826,
+        121.606848,
+        15.045932,
+        34.551185
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        12.511933,
+        175.704222,
+        1.448725,
+        102.332146
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gval",
+      "t": "licval",
+      "cat": 1,
+      "n": "Valor homologado por modalidade",
+      "un": "em R$ milhões",
+      "d": 1000000,
+      "dc": 1,
+      "lab": 3,
+      "k": "d",
+      "o": 3
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "licqtd",
+     "titulo": "Quantidade de contratações por modalidade de licitação",
+     "referencia_no_relatorio": "Resumo das contratações",
+     "unidade": null,
+     "fonte": "PNCP",
+     "titulo_da_primeira_coluna": "Modalidade",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "disp",
+       "nome": "Dispensa",
+       "valores": {
+        "2024": 170,
+        "2025": 261
+       }
+      },
+      {
+       "id": "inex",
+       "nome": "Inexigibilidade",
+       "valores": {
+        "2024": 35,
+        "2025": 35
+       }
+      },
+      {
+       "id": "ele",
+       "nome": "Pregão eletrônico",
+       "valores": {
+        "2024": 15,
+        "2025": 22
+       }
+      },
+      {
+       "id": "conc",
+       "nome": "Concorrência eletrônica",
+       "valores": {
+        "2024": 2,
+        "2025": null
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": 222,
+       "2025": 323
+      }
+     },
+     "regras": {
+      "acrescentar_linha": "sim",
+      "mostra_participacao_percentual": true
+     },
+     "conferir_no_relatorio_2025": "O gráfico desta página soma 318, mas o texto e o número em destaque dizem 323. Falta a concorrência eletrônica, que seria a diferença de 5."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gqtd",
+     "titulo": "Quantidade de contratações por modalidade de licitação",
+     "tabela": "licqtd",
+     "forma": "colunas",
+     "unidade": null,
+     "eixo": [
+      "Dispensa",
+      "Inexigibilidade",
+      "Pregão eletrônico",
+      "Concorrência eletrônica"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        170,
+        35,
+        15,
+        2
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        261,
+        35,
+        22,
+        null
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gqtd",
+      "t": "licqtd",
+      "cat": 1,
+      "n": "Quantidade de contratações por modalidade de licitação",
+      "d": 1,
+      "dc": 0,
+      "lab": 3,
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "figura",
+     "id": "n-lic-fig1",
+     "titulo": "Mapa das licitações por cidade",
+     "arquivo_2025": "imagens/lic-fig1.jpg",
+     "pagina_2025": 213,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-lic-areas",
+     "titulo": "Áreas favorecidas com as contratações",
+     "relatorio_2024": null,
+     "relatorio_2025": "As contratações foram demandadas para atender às atividades fim e meio, objetivando garantir o regular funcionamento das Unidades do IFMA em todas as áreas de atuação (ensino, pesquisa, extensão e administrativa). A figura ao lado elenca o mapa com a quantidade de licitações realizados por cidade, demonstrando a capilaridade no atendimento em diversas áreas e unidades.",
+     "dica": "Confira se o texto continua valendo em 2026."
+    },
+    {
+     "tipo": "tabela",
+     "id": "liccid",
+     "titulo": "Áreas favorecidas com as contratações",
+     "unidade": null,
+     "fonte": "PNCP",
+     "titulo_da_primeira_coluna": "Cidade",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [],
+     "ano_a_preencher": 2026,
+     "linhas": [],
+     "total": {
+      "nome": "Total",
+      "valores": {}
+     },
+     "regras": {
+      "acrescentar_linha": "sim"
+     },
+     "conferir_no_relatorio_2025": "No relatório, esta informação é uma imagem de mapa, sem o nome das cidades. Por isso não há histórico aqui. Acrescente uma linha por cidade: com ela o mapa de 2026 poderá ser refeito."
+    },
+    {
+     "tipo": "figura",
+     "id": "n-lic-fig2",
+     "titulo": "Figura das contratações por categoria",
+     "arquivo_2025": "imagens/lic-fig2.jpg",
+     "pagina_2025": 214,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-lic-cat-compras",
+     "titulo": "Compras",
+     "subtitulo": "Contratações por categoria",
+     "relatorio_2024": "Contratação de gêneros alimentícios para manutenção das atividades do refeitório e da agroindústria do IFMA Campus Codó",
+     "relatorio_2025": "Compras: Nutrição e Manejo Animal\nAquisição de rações e suplementos para setores de produção animal, garantindo o bem-estar do plantel utilizado em pesquisas e aulas práticas.",
+     "dica": "Marque Muda e escreva a contratação de destaque de 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-lic-cat-obras",
+     "titulo": "Obras",
+     "relatorio_2024": "Serviços remanescentes da construção da quadra poliesportiva padrão FNDE Tipo 1 no IFMA Campus Presidente Dutra.",
+     "relatorio_2025": "Obras: Novo Centro de Ciências Agrárias\nConstrução de instalações modernas no Campus São Luís/Maracanã para viabilizar o desenvolvimento de atividades teóricas e práticas na área agrária.",
+     "dica": "Marque Muda e escreva a contratação de destaque de 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-lic-cat-tic",
+     "titulo": "Informática",
+     "relatorio_2024": "Aquisição de material de TIC - para atualização de infraestrutura de rede.",
+     "relatorio_2025": "Informática: Software de Engenharia e Arquitetura\nFerramentas de ponta para o ensino nas áreas de engenharia e edificações, além de subsidiar o setor de infraestrutura da Reitoria na elaboração de projetos próprios.",
+     "dica": "Marque Muda e escreva a contratação de destaque de 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-lic-cat-servicos",
+     "titulo": "Serviços",
+     "relatorio_2024": "Prestação de apoio à pesquisa, desenvolvimento e extensão para implementação de novas tecnologias em geologia, recursos minerais, gestão territorial, hidrologia e hidrogeologia, em parceria com o Serviço Geológico do Brasil.",
+     "relatorio_2025": "Serviços: Condução Veicular\nServiços de condução veicular para atender às áreas administrativas e Pedagógicas do IFMA, executadas em regime de dedicação exclusiva de mão de obra.",
+     "dica": "Marque Muda e escreva a contratação de destaque de 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-lic-cat-cessao",
+     "titulo": "Cessão",
+     "relatorio_2024": null,
+     "relatorio_2025": "Cessão: Cantina Escolar\nConcessão de uso para cantina escolar, focando na assistência estudantil através de alimentação acessível e com segurança sanitária.",
+     "dica": "Marque Muda e escreva a contratação de destaque de 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-lic-dir-1",
+     "titulo": "Contratação direta 1",
+     "subtitulo": "Contratações diretas de relevância",
+     "relatorio_2024": "Prestação de apoio à pesquisa, desenvolvimento e extensão para implementação de novas tecnologias em geologia, recursos minerais, gestão territorial, hidrologia e hidrogeologia, em parceria com o Serviço Geológico do Brasil.",
+     "relatorio_2025": "Apoio a Povos Indígenas\nGestão de projeto de colaboração técnica e estudo científico para subsidiar a atuação do Ministério dos Povos Indígenas em quatro estados (PA, MA, RR, RO).",
+     "dica": "Marque Muda e escreva a contratação direta de relevância de 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-lic-dir-2",
+     "titulo": "Contratação direta 2",
+     "relatorio_2024": "Serviços remanescentes da construção da quadra poliesportiva padrão FNDE Tipo 1 no IFMA Campus Presidente Dutra.",
+     "relatorio_2025": "Continuidade de Eventos Acadêmicos\nContratação direta emergencial para organização de eventos, visando evitar prejuízos ao calendário institucional após a suspensão de pregão eletrônico pelo TCU.",
+     "dica": "Marque Muda e escreva a contratação direta de relevância de 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-lic-contratos",
+     "titulo": "Contratos firmados no ano",
+     "relatorio_2024": null,
+     "relatorio_2025": "No ano de 2025 o IFMA firmou 499 contratos, oriundos de diversas modalidades de licitação, conforme aponta a figura a seguir.",
+     "dica": "Este texto cita números de 2025. Marque Muda e atualize com os valores de 2026."
+    },
+    {
+     "tipo": "tabela",
+     "id": "licmod",
+     "titulo": "Panorama de contratos firmados no ano: Contratos firmados por modalidade de licitação",
+     "referencia_no_relatorio": "Panorama de contratos firmados no ano",
+     "unidade": null,
+     "fonte": "Compras Contratos",
+     "titulo_da_primeira_coluna": "Modalidade",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "disp",
+       "nome": "Dispensa",
+       "valores": {
+        "2024": 172,
+        "2025": 261
+       }
+      },
+      {
+       "id": "inex",
+       "nome": "Inexigibilidade",
+       "valores": {
+        "2024": 17,
+        "2025": 35
+       }
+      },
+      {
+       "id": "ele",
+       "nome": "Pregão eletrônico",
+       "valores": {
+        "2024": 101,
+        "2025": 22
+       }
+      },
+      {
+       "id": "conc",
+       "nome": "Concorrência eletrônica",
+       "valores": {
+        "2024": 1,
+        "2025": 5
+       }
+      },
+      {
+       "id": "rdc",
+       "nome": "Regime diferenciado de contratações",
+       "valores": {
+        "2024": 8,
+        "2025": null
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": 229,
+       "2025": 499
+      }
+     },
+     "regras": {
+      "acrescentar_linha": "sim",
+      "mostra_participacao_percentual": true
+     },
+     "conferir_no_relatorio_2025": "Em 2025 as modalidades somam 323, e não os 499 contratos. São os mesmos números do gráfico de contratações, o que sugere cópia. Em 2024 os dois gráficos de contratos somam 299, e o número em destaque é 229."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gmod",
+     "titulo": "Contratos firmados por modalidade de licitação",
+     "tabela": "licmod",
+     "forma": "colunas",
+     "unidade": null,
+     "eixo": [
+      "Dispensa",
+      "Inexigibilidade",
+      "Pregão eletrônico",
+      "Concorrência eletrônica",
+      "Regime diferenciado de contratações"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        172,
+        17,
+        101,
+        1,
+        8
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        261,
+        35,
+        22,
+        5,
+        null
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gmod",
+      "t": "licmod",
+      "cat": 1,
+      "n": "Contratos firmados por modalidade de licitação",
+      "d": 1,
+      "dc": 0,
+      "lab": 3,
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-lic-diverg",
+     "titulo": "Diferença entre contratos e licitações",
+     "relatorio_2024": "As divergências numéricas entre a quantidade e de licitações apresentadas na seção anterior e a quantidade de contratos deve-se ao fato de que a partir de um único certame, diversos contratos podem ser originados, considerando-se as contratações sistêmicas e a estrutura multicampi do IFMA. Além disso, contratos firmados em 2024 podem ter sido oriundos de contratações realizadas no final de 2023, bem como certames realizados em 2024 podem originar contratos que serão publicados apenas em 2025.",
+     "relatorio_2025": "As divergências numéricas entre as quantidades de contratos formalizados e de licitações apresentadas na seção anterior deve-se ao fato de que a partir de um único certame, diversos contratos podem ser originados, considerando-se as contratações sistêmicas e a estrutura multicampi do IFMA. Além disso, contratos firmados em 2025 podem ter sido oriundos de contratações realizadas no final de 2024, bem como certames realizados em 2025 podem originar contratos que serão publicados apenas em 2026.",
+     "dica": "Este texto cita 2024, 2025 e 2026. Marque Muda e avance um ano."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-lic-figcat",
+     "titulo": "Chamada da figura",
+     "relatorio_2024": null,
+     "relatorio_2025": "A figura abaixo elenca a quantidade de contratos por categoria."
+    },
+    {
+     "tipo": "tabela",
+     "id": "liccatg",
+     "titulo": "Contratos firmados por categoria",
+     "referencia_no_relatorio": "Panorama de contratos firmados no ano",
+     "unidade": null,
+     "fonte": "Compras Contratos",
+     "titulo_da_primeira_coluna": "Categoria",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "compras",
+       "nome": "Compras",
+       "valores": {
+        "2024": 140,
+        "2025": 273
+       }
+      },
+      {
+       "id": "serv",
+       "nome": "Serviços",
+       "valores": {
+        "2024": 122,
+        "2025": 197
+       }
+      },
+      {
+       "id": "mdo",
+       "nome": "Mão de obra",
+       "valores": {
+        "2024": 13,
+        "2025": 5
+       }
+      },
+      {
+       "id": "obras",
+       "nome": "Obras",
+       "valores": {
+        "2024": 12,
+        "2025": 3
+       }
+      },
+      {
+       "id": "tic",
+       "nome": "Informática (TIC)",
+       "valores": {
+        "2024": 8,
+        "2025": 11
+       }
+      },
+      {
+       "id": "cessao",
+       "nome": "Cessão",
+       "valores": {
+        "2024": 2,
+        "2025": 4
+       }
+      },
+      {
+       "id": "eng",
+       "nome": "Serviços de engenharia",
+       "valores": {
+        "2024": 2,
+        "2025": 5
+       }
+      },
+      {
+       "id": "loc",
+       "nome": "Locação de imóveis",
+       "valores": {
+        "2024": null,
+        "2025": 1
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": 229,
+       "2025": 499
+      }
+     },
+     "regras": {
+      "acrescentar_linha": "sim",
+      "mostra_participacao_percentual": true
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gcat",
+     "titulo": "Contratos firmados por categoria",
+     "tabela": "liccatg",
+     "forma": "colunas",
+     "unidade": null,
+     "eixo": [
+      "Compras",
+      "Serviços",
+      "Mão de obra",
+      "Obras",
+      "Informática (TIC)",
+      "Cessão",
+      "Serviços de engenharia",
+      "Locação de imóveis"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        140,
+        122,
+        13,
+        12,
+        8,
+        2,
+        2,
+        null
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        273,
+        197,
+        5,
+        3,
+        11,
+        4,
+        5,
+        1
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gcat",
+      "t": "liccatg",
+      "cat": 1,
+      "n": "Contratos firmados por categoria",
+      "d": 1,
+      "dc": 0,
+      "lab": 3,
+      "k": "c",
+      "o": 1
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "licges",
+     "titulo": "Contratos de gestão firmados",
+     "referencia_no_relatorio": "Contratos de gestão",
+     "formato": "lista_de_contratos",
+     "colunas": [
+      "Contrato nº",
+      "Objeto",
+      "Valor total (R$)"
+     ],
+     "historico": [
+      {
+       "ano": 2025,
+       "linhas": [
+        [
+         "00004/2025",
+         "Ampliação do Centro de Recondicionamento de Computadores do Maranhão, com criação de polos em Codó e Santa Inês.",
+         2500000
+        ],
+        [
+         "00009/2025",
+         "Diagnóstico e estruturação da cadeia produtiva da aquicultura no Maranhão, com formação e assistência técnica aos aquicultores.",
+         12176190
+        ],
+        [
+         "00003/2025",
+         "Apoio operacional para administração de recursos oriundos do Ministério Público do Trabalho.",
+         3890.92
+        ],
+        [
+         "00012/2025",
+         "Organização, planejamento e execução de concurso público do IFMA, com elaboração, impressão e aplicação de provas.",
+         1415627.86
+        ],
+        [
+         "00005/2025",
+         "Formação acadêmica superior e técnica em compras públicas para empregados da Conab, agricultores e população do campo.",
+         12000000
+        ],
+        [
+         "00041/2025",
+         "Pesquisa e estudos técnico-científicos para subsidiar a atuação do Ministério dos Povos Indígenas no Pará, Maranhão, Roraima e Rondônia.",
+         70000000
+        ],
+        [
+         "00028/2025",
+         "Realização do projeto “Encontro Estudantil de Ciência, Educação e Democracia”, em Goiânia/GO.",
+         1000000
+        ],
+        [
+         "00044/2025",
+         "Apoio à realização da 46ª edição do CONAP e às atividades de pesquisa vinculadas.",
+         500000
+        ],
+        [
+         "00035/2025",
+         "Desenvolvimento e implementação de ações integradas para promoção de inovações tecnológicas agrícolas.",
+         9347997.33
+        ],
+        [
+         "00025/2025",
+         "Formação de professores indígenas Awá Guajá para oferta de curso técnico em magistério intercultural indígena.",
+         4745600
+        ],
+        [
+         "00027/2025",
+         "Projeto de ensino, pesquisa e extensão para restauração produtiva em estabelecimentos rurais da agricultura familiar.",
+         13400000
+        ],
+        [
+         "00054/2025",
+         "Curso de aperfeiçoamento em alfabetização quilombola para comunidades de Alcântara e Mirinzal/MA.",
+         396000
+        ],
+        [
+         "00040/2025",
+         "Execução do projeto Instituto Cidadão: Caravana Fome e Sede de Justiça.",
+         4070588.2
+        ],
+        [
+         "00037/2025",
+         "Realização do projeto Centro de Formação em Educação Quilombola do Maranhão.",
+         458388
+        ],
+        [
+         "00045/2025",
+         "Projeto de divulgação e popularização da ciência por meio da astronomia em escolas do ensino básico do Maranhão.",
+         500000
+        ],
+        [
+         "00050/2025",
+         "Apoio à pesquisa, ensino e estudos sobre políticas de desenvolvimento regional e potencialidades no Centro-Oeste e na RIDE/DF.",
+         3000000
+        ],
+        [
+         "00049/2025",
+         "Qualificação profissional na área do turismo em municípios do Estado do Piauí.",
+         12500000
+        ],
+        [
+         "00047/2025",
+         "Ações integradas de apoio ao fortalecimento da comunicação institucional do Ministério dos Povos Indígenas.",
+         4000000
+        ],
+        [
+         "00048/2025",
+         "Apoio técnico-científico para pesquisas em políticas culturais, mapeamento e automação de fluxos de processos do MinC.",
+         6473529.41
+        ],
+        [
+         "00051/2025",
+         "Pesquisa aplicada e inovação para desenvolver e validar metodologia e arquitetura tecnológica de apoio à gestão integrada de processos da SNEAELIS.",
+         6628721.03
+        ],
+        [
+         "00016/2025",
+         "Realização dos Seminários de Educação Profissional e Povos Indígenas, em parceria com a Funai.",
+         176000
+        ],
+        [
+         "00018/2025",
+         "Revisão, editoração e consolidação dos documentos estratégicos institucionais do IFMA, com apoio logístico para reuniões e oficinas.",
+         320544
+        ]
+       ]
+      },
+      {
+       "ano": 2024,
+       "linhas": [
+        [
+         "00003/2024",
+         "Apoio ao projeto de pesquisa, desenvolvimento e extensão sobre direitos humanos e governança das políticas do MDHC.",
+         20470588.35
+        ],
+        [
+         "00007/2024",
+         "Apoio ao projeto de capacitação para agricultores dos programas PGPM e atuação das superintendências regionais na PGPM, em parceria com a CONAB.",
+         10000000
+        ],
+        [
+         "00009/2024",
+         "Apoio ao projeto de capacitação empreendedora, gestão de negócios, educação financeira e associativismo para agricultores familiares, em parceria com a CONAB.",
+         13500000
+        ],
+        [
+         "00018/2024",
+         "Apoio ao projeto de realização do Encontro Nacional dos Estudantes Secundaristas 2024, em parceria com a SECADI/MEC.",
+         2500000
+        ],
+        [
+         "00019/2024",
+         "Apoio ao projeto de seminários do Plano Juventude Negra Viva e do Plano Nacional da Juventude, em Belo Horizonte/MG.",
+         250000
+        ],
+        [
+         "00021/2024",
+         "Formação profissional e capacitação para jovens e adultos em São José de Ribamar, MA, em parceria com o MDS.",
+         300176
+        ],
+        [
+         "00022/2024",
+         "Apoio ao projeto de ação do Ministério dos Povos Indígenas para a emergência do povo Yanomami e Ye'kwana.",
+         7800000
+        ],
+        [
+         "00024/2024",
+         "Planejamento, organização e realização de processo seletivo para cursos técnicos de nível médio no IFMA, para os anos de 2025 e 2026.",
+         2338850.14
+        ],
+        [
+         "00025/2024",
+         "Apoio ao projeto de realização do 29º Congresso Nacional de Pós-Graduação, em parceria com o MCTI.",
+         1000000
+        ],
+        [
+         "00026/2024",
+         "Implementação de estratégias articuladas de assistência social e saúde para a operacionalização da Portaria Interministerial MDS e MS Nº 25/2023.",
+         6000000
+        ],
+        [
+         "00027/2024",
+         "Apoio ao projeto de extensão territoriais etno-educacionais Timbira e Guajajara no IFMA, em parceria com a SECADI-MEC.",
+         100000
+        ],
+        [
+         "00028/2024",
+         "Apoio ao projeto de gestão territorial e ambiental quilombola em Alcântara, em parceria com o MIR.",
+         13958703.78
+        ],
+        [
+         "00030/2024",
+         "Apoio ao projeto de elaboração dos Planos de Gestão Territorial e Ambiental, em parceria com o Ministério dos Povos Indígenas.",
+         8125000
+        ],
+        [
+         "00031/2024",
+         "Apoio ao projeto de realização dos seminários do Fórum de Territórios Ancestrais, em parceria com o Ministério dos Povos Indígenas.",
+         10250000
+        ],
+        [
+         "00032/2024",
+         "Apoio ao projeto de realização das pré-conferências regionais e Conferência Nacional de Mulheres Indígenas, em parceria com o Ministério das Mulheres.",
+         3750000
+        ],
+        [
+         "00033/2024",
+         "Apoio ao projeto de pesquisa e desenvolvimento para novas tecnologias em geologia, recursos minerais, e gestão territorial, em parceria com o Serviço Geológico do Brasil.",
+         23779380
+        ],
+        [
+         "00034/2024",
+         "Apoio ao projeto de formatação e posicionamento de produtos e roteiros turísticos em assentamentos rurais, em parceria com o Ministério do Turismo.",
+         4842875
+        ]
+       ]
+      }
+     ],
+     "fonte": "Compras Contratos"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-lic-metas",
+     "titulo": "Principais metas não alcançadas",
+     "subtitulo": "Principais metas não alcançadas",
+     "relatorio_2024": "1. Elaboração de manuais de gestão e fiscalização de contratos administrativos;\n2. Mapeamento do processo de pagamento/medição.",
+     "relatorio_2025": "1. Elaborar manuais de gestão e fiscalização de contratos administrativos;\n2. Desenvolver aplicativos voltados à gestão contratual;\n3. Mapear os fluxos dos processos de pagamento e medição.",
+     "dica": "Escreva uma meta por linha."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-lic-desafios",
+     "titulo": "Principais desafios",
+     "subtitulo": "Principais desafios",
+     "relatorio_2024": "1. Implementar o plano de centralização das contratações visando melhorar o ganho de escala, padronização de bens, serviços e procedimentos.\n2. Instituir normas internas para facilitar a gestão dos contratos e os processamentos de contratações no âmbito do IFMA.\n3. Uso da tecnologia da informação nos processos de contratações, para oferecer mais eficiência na gestão das compras e contratos.",
+     "relatorio_2025": "1. Implementar o plano de centralização de contratações, visando ao ganho de escala e à padronização de bens, serviços e procedimentos;\n2. Instituir normas internas para otimizar o processamento e a gestão de contratos no IFMA;\n3. Ampliar o uso de Tecnologia da Informação nos processos licitatórios para conferir maior eficiência e agilidade à gestão de compras.",
+     "dica": "Escreva um desafio por linha."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-lic-acoes",
+     "titulo": "Ações e perspectivas",
+     "subtitulo": "Ações e perspectivas para os próximos exercícios",
+     "relatorio_2024": "1. A elaboração e implantação de normas internas e manuais visando a padronização de procedimentos, modelos de documentos e formulários, tanto para as áreas de aquisições, como gestão de contratos.\n2. Adequação do Compras Contratos como ferramenta gerencial e de controle nos processos eletrônicos de compras e gestão de contratos, a ser implementada no âmbito de todas as Unidades do IFMA.\n3. A criação de aplicativo de gestão e fiscalização de contratos, visando facilitar as tomadas de decisões.\n4. Funcionamento do Comitê Gestor de Contratação como órgão deliberativo e consultivo sistêmico das contratações no âmbito do IFMA.\n5. Na área de contratação tem-se como meta executar todo Plano de Contratação Anual - PCA, planejado para o exercício de 2025.\n6. Intensificar as ações de capacitações nas áreas de planejamento, seleção de fornecedores, gestão e fiscalização de contratos de acordo com a Nova Lei de Licitações e Contratos (Lei 14.133/21).\n7. Incentivar as contratações sistêmicas no âmbito do IFMA.",
+     "relatorio_2025": "1. Avançar na implantação de normas e manuais, com foco na padronização de procedimentos, formulários e modelos de documentos para as áreas de aquisições e contratos;\n2. Implementar ferramentas de Inteligência Artificial para aprimorar o processo de contratação;\n3. Adequar o sistema Compras Contratos como ferramenta padronizada de controle gerencial em todas as unidades do IFMA;\n4. Criar um aplicativo para gestão e fiscalização de contratos, a fim de subsidiar e agilizar a tomada de decisão;\n5. Efetivar o funcionamento do Comitê Gestor de Contratações como órgão sistêmico, consultivo e deliberativo da instituição;\n6. Executar integralmente o Plano de Contratações Anual (PCA) aprovado para o exercício de 2026;\n7. Intensificar a capacitação dos servidores nas etapas de planejamento, seleção de fornecedores, gestão e fiscalização de contratos, em estrita conformidade com a Nova Lei de Licitações (Lei nº 14.133/2021);\n8. Fomentar a realização de contratações sistêmicas e conjuntas entre os campi do IFMA.",
+     "dica": "Este texto cita o PCA de 2026. Marque Muda e atualize, com uma ação por linha."
+    }
+   ]
+  }
+ ]
+}

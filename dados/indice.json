@@ -1,0 +1,430 @@
+[
+ {
+  "ordem": 1,
+  "arquivo": "dados/partes/01-capa-dirigentes-e-siglas.json",
+  "id": "pca",
+  "capitulo": "Partes pré-textuais",
+  "titulo": "Capa, dirigentes e siglas",
+  "setor": {
+   "responde": "PROPLADI",
+   "validam": [
+    "ASCOM"
+   ],
+   "a_confirmar": "O Sumário traz ASCOM/PROPLADI. Quem responde e quem valida?"
+  }
+ },
+ {
+  "ordem": 2,
+  "arquivo": "dados/partes/02-mensagem-do-reitor.json",
+  "id": "pms",
+  "capitulo": "Partes pré-textuais",
+  "titulo": "Mensagem do Reitor",
+  "setor": {
+   "responde": "ASCOM",
+   "validam": []
+  }
+ },
+ {
+  "ordem": 3,
+  "arquivo": "dados/partes/03-identificacao.json",
+  "id": "identificacao",
+  "capitulo": "Capítulo 1. Visão geral da organização e ambiente externo",
+  "titulo": "Identificação"
+ },
+ {
+  "ordem": 4,
+  "arquivo": "dados/partes/04-quem-somos.json",
+  "id": "c1q",
+  "capitulo": "Capítulo 1. Visão geral da organização e ambiente externo",
+  "titulo": "Quem somos",
+  "setor": {
+   "responde": "PROPLADI",
+   "validam": []
+  }
+ },
+ {
+  "ordem": 5,
+  "arquivo": "dados/partes/05-onde-estamos.json",
+  "id": "c1o",
+  "capitulo": "Capítulo 1. Visão geral da organização e ambiente externo",
+  "titulo": "Onde estamos",
+  "setor": {
+   "responde": "PROPLADI",
+   "validam": []
+  }
+ },
+ {
+  "ordem": 6,
+  "arquivo": "dados/partes/06-estrutura-organizacional.json",
+  "id": "c1e",
+  "capitulo": "Capítulo 1. Visão geral da organização e ambiente externo",
+  "titulo": "Estrutura organizacional",
+  "setor": {
+   "responde": "PROPLADI",
+   "validam": []
+  }
+ },
+ {
+  "ordem": 7,
+  "arquivo": "dados/partes/07-estrutura-de-governanca.json",
+  "id": "c1g",
+  "capitulo": "Capítulo 1. Visão geral da organização e ambiente externo",
+  "titulo": "Estrutura de governança",
+  "setor": {
+   "responde": "PROPLADI",
+   "validam": []
+  }
+ },
+ {
+  "ordem": 8,
+  "arquivo": "dados/partes/08-dirigentes.json",
+  "id": "c1d",
+  "capitulo": "Capítulo 1. Visão geral da organização e ambiente externo",
+  "titulo": "Dirigentes",
+  "setor": {
+   "responde": "PROPLADI",
+   "validam": [],
+   "a_confirmar": "O Sumário não cita os dirigentes. A planilha de coleta indicava o Gabinete."
+  }
+ },
+ {
+  "ordem": 9,
+  "arquivo": "dados/partes/09-cadeia-de-valor.json",
+  "id": "c1c",
+  "capitulo": "Capítulo 1. Visão geral da organização e ambiente externo",
+  "titulo": "Cadeia de valor",
+  "setor": {
+   "responde": "PROPLADI",
+   "validam": []
+  }
+ },
+ {
+  "ordem": 10,
+  "arquivo": "dados/partes/10-modelo-de-negocio.json",
+  "id": "c1m",
+  "capitulo": "Capítulo 1. Visão geral da organização e ambiente externo",
+  "titulo": "Modelo de negócio",
+  "setor": {
+   "responde": "PROPLADI",
+   "validam": []
+  }
+ },
+ {
+  "ordem": 11,
+  "arquivo": "dados/partes/11-politicas-e-programas-de-governo.json",
+  "id": "c1p",
+  "capitulo": "Capítulo 1. Visão geral da organização e ambiente externo",
+  "titulo": "Políticas e programas de governo",
+  "setor": {
+   "responde": "PROPLADI",
+   "validam": [
+    "PROAD",
+    "PRENAE",
+    "PROEXT",
+    "PRPGI",
+    "CERTEC"
+   ],
+   "a_confirmar": "O Sumário traz seis setores. Sugestão: a PROPLADI responde e os outros cinco validam."
+  }
+ },
+ {
+  "ordem": 12,
+  "arquivo": "dados/partes/12-contratos-e-geracao-de-valor.json",
+  "id": "c1k",
+  "capitulo": "Capítulo 1. Visão geral da organização e ambiente externo",
+  "titulo": "Contratos e geração de valor",
+  "setor": {
+   "responde": "PROAD",
+   "validam": []
+  }
+ },
+ {
+  "ordem": 13,
+  "arquivo": "dados/partes/13-ouvidoria.json",
+  "id": "c1v",
+  "capitulo": "Capítulo 1. Visão geral da organização e ambiente externo",
+  "titulo": "Ouvidoria",
+  "setor": {
+   "responde": "Ouvidoria",
+   "validam": [
+    "PROPLADI"
+   ],
+   "a_confirmar": "A alínea g é da PROPLADI, mas os dados são da Ouvidoria."
+  }
+ },
+ {
+  "ordem": 14,
+  "arquivo": "dados/partes/14-comunicacao-social.json",
+  "id": "c1a",
+  "capitulo": "Capítulo 1. Visão geral da organização e ambiente externo",
+  "titulo": "Comunicação social",
+  "setor": {
+   "responde": "ASCOM",
+   "validam": [
+    "PROPLADI"
+   ],
+   "a_confirmar": "A alínea g é da PROPLADI, mas os dados são da ASCOM."
+  }
+ },
+ {
+  "ordem": 15,
+  "arquivo": "dados/partes/15-riscos-oportunidades-e-linhas-de-defesa.json",
+  "id": "r2r",
+  "capitulo": "Capítulo 2. Riscos, oportunidades e perspectivas",
+  "titulo": "Riscos, oportunidades e linhas de defesa",
+  "setor": {
+   "responde": "PROPLADI",
+   "validam": [
+    "UGI"
+   ],
+   "a_confirmar": "O Sumário traz PROPLADI/UGI. Quem responde e quem valida?"
+  }
+ },
+ {
+  "ordem": 16,
+  "arquivo": "dados/partes/16-plano-de-integridade-e-acoes-da-ugi.json",
+  "id": "r2i",
+  "capitulo": "Capítulo 2. Riscos, oportunidades e perspectivas",
+  "titulo": "Plano de Integridade e ações da UGI",
+  "setor": {
+   "responde": "UGI",
+   "validam": [
+    "PROPLADI"
+   ],
+   "a_confirmar": "O Sumário traz PROPLADI/UGI. Quem responde e quem valida?"
+  }
+ },
+ {
+  "ordem": 17,
+  "arquivo": "dados/partes/17-outras-estruturas-de-integridade.json",
+  "id": "r2e",
+  "capitulo": "Capítulo 2. Riscos, oportunidades e perspectivas",
+  "titulo": "Outras estruturas de integridade",
+  "setor": {
+   "responde": "PROPLADI",
+   "validam": [
+    "UGI"
+   ],
+   "a_confirmar": "A página cita também Ética, Auditoria, Ouvidoria, ASCOM e Corregedoria."
+  }
+ },
+ {
+  "ordem": 18,
+  "arquivo": "dados/partes/18-estrutura-de-governanca-da-gestao-estrategica.json",
+  "id": "g3g",
+  "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+  "titulo": "Estrutura de governança da gestão estratégica",
+  "setor": {
+   "responde": "PROPLADI",
+   "validam": []
+  }
+ },
+ {
+  "ordem": 19,
+  "arquivo": "dados/partes/19-metas-e-indicadores.json",
+  "id": "g3m",
+  "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+  "titulo": "Metas e indicadores",
+  "setor": {
+   "responde": "PROPLADI",
+   "validam": []
+  }
+ },
+ {
+  "ordem": 20,
+  "arquivo": "dados/partes/20-medidas-em-relacao-aos-indicadores-rao-e-rae.json",
+  "id": "g3r",
+  "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+  "titulo": "Medidas em relação aos indicadores (RAO e RAE)",
+  "setor": {
+   "responde": "PROPLADI",
+   "validam": []
+  }
+ },
+ {
+  "ordem": 21,
+  "arquivo": "dados/partes/21-planejamento-mapa-e-gestao-da-estrategia.json",
+  "id": "g3p",
+  "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+  "titulo": "Planejamento, mapa e gestão da estratégia",
+  "setor": {
+   "responde": "PROPLADI",
+   "validam": []
+  }
+ },
+ {
+  "ordem": 22,
+  "arquivo": "dados/partes/22-resultados-frente-aos-objetivos-estrategicos.json",
+  "id": "g3o",
+  "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+  "titulo": "Resultados frente aos objetivos estratégicos",
+  "setor": {
+   "responde": "PROPLADI",
+   "validam": [
+    "PROAD",
+    "PRENAE",
+    "PROEXT",
+    "PRPGI",
+    "CERTEC"
+   ],
+   "a_confirmar": "A alínea c traz seis setores. Sugestão: a PROPLADI responde e os outros cinco validam."
+  }
+ },
+ {
+  "ordem": 23,
+  "arquivo": "dados/partes/23-indicadores-de-gestao-do-tcu.json",
+  "id": "g3t",
+  "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+  "titulo": "Indicadores de gestão do TCU",
+  "setor": {
+   "responde": "PROPLADI",
+   "validam": [],
+   "a_confirmar": "O Sumário cita outros acórdãos, não o 2.267 usado no relatório."
+  }
+ },
+ {
+  "ordem": 24,
+  "arquivo": "dados/partes/24-ensino-e-assuntos-estudantis.json",
+  "id": "ens",
+  "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+  "titulo": "Ensino e assuntos estudantis",
+  "setor": {
+   "responde": "PRENAE",
+   "validam": []
+  }
+ },
+ {
+  "ordem": 25,
+  "arquivo": "dados/partes/25-certec.json",
+  "id": "cer",
+  "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+  "titulo": "CERTEC",
+  "setor": {
+   "responde": "CERTEC",
+   "validam": []
+  }
+ },
+ {
+  "ordem": 26,
+  "arquivo": "dados/partes/26-pesquisa-pos-graduacao-e-inovacao.json",
+  "id": "pes",
+  "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+  "titulo": "Pesquisa, pós-graduação e inovação",
+  "setor": {
+   "responde": "PRPGI",
+   "validam": []
+  }
+ },
+ {
+  "ordem": 27,
+  "arquivo": "dados/partes/27-extensao-mundo-do-trabalho-e-relacoes-internacionais.json",
+  "id": "ext",
+  "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+  "titulo": "Extensão, mundo do trabalho e relações internacionais",
+  "setor": {
+   "responde": "PROEXT",
+   "validam": []
+  }
+ },
+ {
+  "ordem": 28,
+  "arquivo": "dados/partes/28-orcamento-e-execucao-orcamentaria.json",
+  "id": "orc",
+  "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+  "titulo": "Orçamento e execução orçamentária",
+  "setor": {
+   "responde": "PROAD",
+   "validam": []
+  }
+ },
+ {
+  "ordem": 29,
+  "arquivo": "dados/partes/29-gestao-de-pessoas.json",
+  "id": "gpe",
+  "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+  "titulo": "Gestão de pessoas",
+  "setor": {
+   "responde": "DIGEPE",
+   "validam": []
+  }
+ },
+ {
+  "ordem": 30,
+  "arquivo": "dados/partes/30-licitacoes-e-contratos.json",
+  "id": "lic",
+  "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+  "titulo": "Licitações e contratos",
+  "setor": {
+   "responde": "PROAD",
+   "validam": []
+  }
+ },
+ {
+  "ordem": 31,
+  "arquivo": "dados/partes/31-infraestrutura-e-patrimonio.json",
+  "id": "pat",
+  "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+  "titulo": "Infraestrutura e patrimônio",
+  "setor": {
+   "responde": "PROAD",
+   "validam": []
+  }
+ },
+ {
+  "ordem": 32,
+  "arquivo": "dados/partes/32-tecnologia-da-informacao-e-comunicacao.json",
+  "id": "tin",
+  "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+  "titulo": "Tecnologia da informação e comunicação",
+  "setor": {
+   "responde": "DIGTI",
+   "validam": []
+  }
+ },
+ {
+  "ordem": 33,
+  "arquivo": "dados/partes/33-sustentabilidade.json",
+  "id": "sus",
+  "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+  "titulo": "Sustentabilidade",
+  "setor": {
+   "responde": "PROPLADI",
+   "validam": [],
+   "a_confirmar": "O Sumário não diz qual setor responde. No Relatório 2025 está na parte da PROPLADI."
+  }
+ },
+ {
+  "ordem": 34,
+  "arquivo": "dados/partes/34-supervisao-controle-e-correicoes.json",
+  "id": "cor",
+  "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+  "titulo": "Supervisão, controle e correições",
+  "setor": {
+   "responde": "Corregedoria",
+   "validam": []
+  }
+ },
+ {
+  "ordem": 35,
+  "arquivo": "dados/partes/35-dados-contabeis.json",
+  "id": "cont",
+  "capitulo": "Capítulo 4. Informações orçamentárias, financeiras e contábeis",
+  "titulo": "Dados contábeis",
+  "setor": {
+   "responde": "PROAD",
+   "validam": []
+  }
+ },
+ {
+  "ordem": 36,
+  "arquivo": "dados/partes/36-conclusao.json",
+  "id": "fcl",
+  "capitulo": "Fechamento",
+  "titulo": "Conclusão",
+  "setor": {
+   "responde": "PROPLADI",
+   "validam": [],
+   "a_confirmar": "A Conclusão não aparece no Sumário."
+  }
+ }
+]

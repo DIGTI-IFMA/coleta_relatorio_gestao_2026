@@ -1,0 +1,552 @@
+{
+ "id": "g3m",
+ "item_do_sumario": "p-metas",
+ "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+ "titulo": "Metas e indicadores",
+ "paginas_relatorio_2025": "52–53",
+ "alinea_do_sumario": "b",
+ "setor": {
+  "responde": "PROPLADI",
+  "validam": []
+ },
+ "descricao": "Traz as páginas 52 e 53 do Relatório 2025. Aqui entram as metas de 2026; os resultados ficam na parte Resultados estratégicos.",
+ "topicos": [
+  {
+   "titulo_do_slide": "METAS E INDICADORES - 2026",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-g3m-me1",
+     "titulo": "Apresentação das metas",
+     "relatorio_2024": "A Tabela abaixo apresenta os objetivos estratégicos, com seus respectivos indicadores e as metas estabelecidas para 6 (seis) exercícios, em cada perspectiva contida no Mapa Estratégico Institucional. Informações complementares sobre a fórmula de cálculo de cada indicador, o objetivo dos indicadores, a descrição sucinta das variáveis para a composição dos indicadores, a polaridade e periodicidade do indicador, além da análise dos resultados alcançados no exercício 2024, para fins de cumprimento da missão institucional podem ser vistas no link (https://planejamentoestrategico.ifma.edu.br/avaliacao-estrategica/).",
+     "relatorio_2025": "As Tabelas abaixo apresenta os objetivos estratégicos, com seus respectivos indicadores e as metas estabelecidas para 6 (seis) exercícios, em cada perspectiva contida no Mapa Estratégico Institucional. Informações complementares sobre a fórmula de cálculo de cada indicador, o objetivo dos indicadores, a descrição sucinta das variáveis para a composição dos indicadores, a polaridade e periodicidade do indicador, além da análise dos resultados alcançados no exercício 2024, para fins de cumprimento da missão institucional podem ser vistas no link (https://planejamentoestrategico.ifma.edu.br/avaliacao-estrategica/).",
+     "dica": "O texto cita seis exercícios e a análise do exercício 2024. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "tabela",
+     "id": "g3mor",
+     "titulo": "PERSPECTIVA: ORÇAMENTO",
+     "referencia_no_relatorio": "Metas e indicadores",
+     "unidade": "unidade de cada indicador (% ou índice)",
+     "fonte": "Planejamento Estratégico do IFMA",
+     "titulo_da_primeira_coluna": "Indicador e objetivo",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kieope",
+       "nome": "Índice de execução orçamentária com projetos estratégicos (IEOPE[%]). Objetivo: Otimizar a aplicação de recursos orçamentários e captar recursos externos",
+       "valores": {
+        "2020": 100,
+        "2021": 100,
+        "2022": 100,
+        "2023": 100,
+        "2024": 100,
+        "2025": 100
+       }
+      },
+      {
+       "id": "kicre",
+       "nome": "Índice de impacto da captação de recursos externos sobre o orçamento total da instituição (ICRE[%]). Objetivo: Otimizar a aplicação de recursos orçamentários e captar recursos externos",
+       "valores": {
+        "2020": 3.5,
+        "2021": 10,
+        "2022": 10,
+        "2023": 15,
+        "2024": 20,
+        "2025": 20
+       }
+      }
+     ],
+     "regras": {
+      "casas_decimais": 2,
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true,
+      "sem_coluna_de_variacao": true
+     },
+     "nota": "O Planejamento Estratégico 2026–2030 trouxe novos indicadores. Se um indicador saiu, deixe a linha em branco; se entrou um novo, use Acrescentar linha."
+    },
+    {
+     "tipo": "tabela",
+     "id": "g3mgp",
+     "titulo": "PERSPECTIVA: GESTÃO DE PESSOAS E INFRAESTRUTURA",
+     "referencia_no_relatorio": "Metas e indicadores",
+     "unidade": "unidade de cada indicador (% ou índice)",
+     "fonte": "Planejamento Estratégico do IFMA",
+     "titulo_da_primeira_coluna": "Indicador e objetivo",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "keab",
+       "nome": "Eficiência do acervo bibliográfico das bibliotecas (EAB). Objetivo: Adequar e consolidar a infraestrutura acadêmica, administrativa e tecnológica",
+       "valores": {
+        "2020": 8,
+        "2021": 5,
+        "2022": 5,
+        "2023": 5,
+        "2024": 5,
+        "2025": 5
+       }
+      },
+      {
+       "id": "kiac",
+       "nome": "Índice de acessibilidade das Unidades do IFMA segundo a Norma ABNT/NBR 9050 (IAC[%]). Objetivo: Adequar e consolidar a infraestrutura acadêmica, administrativa e tecnológica",
+       "valores": {
+        "2020": 95,
+        "2021": 95,
+        "2022": 95,
+        "2023": 95,
+        "2024": 95,
+        "2025": 95
+       }
+      },
+      {
+       "id": "kbinfra",
+       "nome": "Percentual de blocos de infraestrutura física construída no Campus em relação ao Campus Referência/Padrão IFMA (BINFRA[%]). Objetivo: Adequar e consolidar a infraestrutura acadêmica, administrativa e tecnológica",
+       "valores": {
+        "2020": 90,
+        "2021": 80,
+        "2022": 80,
+        "2023": 80,
+        "2024": 85,
+        "2025": 85
+       }
+      },
+      {
+       "id": "kgiel",
+       "nome": "Percentual de gastos com investimentos em equipamentos de laboratórios em relação aos gastos com investimentos e inversões financeiras (GIEL[%]). Objetivo: Adequar e consolidar a infraestrutura acadêmica, administrativa e tecnológica",
+       "valores": {
+        "2020": 37.28,
+        "2021": 37.28,
+        "2022": 37.28,
+        "2023": 37.28,
+        "2024": 37.28,
+        "2025": 37.28
+       }
+      },
+      {
+       "id": "kpdtic",
+       "nome": "Taxa de implementação das ações sistêmicas do PDTIC (PDTIC[%]). Objetivo: Adequar e consolidar a infraestrutura acadêmica, administrativa e tecnológica",
+       "valores": {
+        "2020": 60,
+        "2021": 60,
+        "2022": 60,
+        "2023": 60,
+        "2024": 60,
+        "2025": 60
+       }
+      },
+      {
+       "id": "kima",
+       "nome": "Índice de Metas Alcançadas (IMA[%]). Objetivo: Desenvolver cultura orientada para resultados",
+       "valores": {
+        "2020": 70,
+        "2021": 70,
+        "2022": 70,
+        "2023": 70,
+        "2024": 70,
+        "2025": 70
+       }
+      },
+      {
+       "id": "kics",
+       "nome": "Índice de Capacitação de Servidores (ICS[%]). Objetivo: Promover formação continuada e adequada aos interesses institucionais",
+       "valores": {
+        "2020": 55,
+        "2021": 55,
+        "2022": 55,
+        "2023": 55,
+        "2024": 55,
+        "2025": 55
+       }
+      },
+      {
+       "id": "kitcd",
+       "nome": "Índice de Titulação do Corpo Docente (ITCD). Objetivo: Promover formação continuada e adequada aos interesses institucionais",
+       "valores": {
+        "2020": 4.2,
+        "2021": 4.2,
+        "2022": 4.2,
+        "2023": 4.2,
+        "2024": 4.5,
+        "2025": 4.5
+       }
+      },
+      {
+       "id": "kitctae",
+       "nome": "Índice de Titulação do Corpo Técnico Administrativo em Educação (ITCTAE). Objetivo: Promover formação continuada e adequada aos interesses institucionais",
+       "valores": {
+        "2020": 1.9,
+        "2021": 1.9,
+        "2022": 1.9,
+        "2023": 2.5,
+        "2024": 2.8,
+        "2025": 2.8
+       }
+      }
+     ],
+     "regras": {
+      "casas_decimais": 2,
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true,
+      "sem_coluna_de_variacao": true
+     },
+     "nota": "O Planejamento Estratégico 2026–2030 trouxe novos indicadores. Se um indicador saiu, deixe a linha em branco; se entrou um novo, use Acrescentar linha."
+    },
+    {
+     "tipo": "tabela",
+     "id": "g3mpi",
+     "titulo": "PERSPECTIVA: PROCESSOS INTERNOS",
+     "referencia_no_relatorio": "Metas e indicadores",
+     "unidade": "unidade de cada indicador (% ou índice)",
+     "fonte": "Planejamento Estratégico do IFMA",
+     "titulo_da_primeira_coluna": "Indicador e objetivo",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kbc",
+       "nome": "Banco de Competência (BC[%]). Objetivo: Implantar e desenvolver a gestão do conhecimento",
+       "valores": {
+        "2020": 80,
+        "2021": null,
+        "2022": null,
+        "2023": null,
+        "2024": null,
+        "2025": null
+       }
+      },
+      {
+       "id": "kiipc",
+       "nome": "Índice de informatização dos processos críticos (IIPC[%]). Objetivo: Mapear e simplificar processos de trabalho",
+       "valores": {
+        "2020": 100,
+        "2021": 100,
+        "2022": null,
+        "2023": null,
+        "2024": null,
+        "2025": null
+       }
+      },
+      {
+       "id": "kcultge",
+       "nome": "Cultura de gestão estratégica (CULTGE[%]). Objetivo: Integrar e otimizar as ações de planejamento e gestão",
+       "valores": {
+        "2020": 100,
+        "2021": 90,
+        "2022": 90,
+        "2023": 90,
+        "2024": 90,
+        "2025": 90
+       }
+      },
+      {
+       "id": "kiim",
+       "nome": "Índice de imagem institucional (IIM [%]). Objetivo: Fortalecer a imagem institucional",
+       "valores": {
+        "2020": null,
+        "2021": null,
+        "2022": null,
+        "2023": null,
+        "2024": null,
+        "2025": null
+       }
+      },
+      {
+       "id": "kiece",
+       "nome": "Índice de efetividade da comunicação externa (IECE [%]). Objetivo: Aprimorar a comunicação interna e externa",
+       "valores": {
+        "2020": 50,
+        "2021": 80,
+        "2022": 80,
+        "2023": 80,
+        "2024": 85,
+        "2025": 85
+       }
+      },
+      {
+       "id": "kieci",
+       "nome": "Índice de efetividade da comunicação interna (IECI [%]). Objetivo: Aprimorar a comunicação interna e externa",
+       "valores": {
+        "2020": 57.5,
+        "2021": 80,
+        "2022": 80,
+        "2023": 80,
+        "2024": 85,
+        "2025": 85
+       }
+      },
+      {
+       "id": "ktxfpapl",
+       "nome": "Taxa de fomento a projetos ligados aos arranjos locais (TXFPAPL[%]). Objetivo: Fortalecer e ampliar programas e projetos voltados aos arranjos locais",
+       "valores": {
+        "2020": 35,
+        "2021": 50,
+        "2022": 70,
+        "2023": 90,
+        "2024": 90,
+        "2025": 90
+       }
+      },
+      {
+       "id": "ktxprojtlr",
+       "nome": "Taxa de projetos voltados a temas locais e regionais (TXPROJTLR[%]). Objetivo: Fortalecer e ampliar programas e projetos voltados aos arranjos locais",
+       "valores": {
+        "2020": 100,
+        "2021": 80,
+        "2022": 80,
+        "2023": 90,
+        "2024": 95,
+        "2025": 95
+       }
+      },
+      {
+       "id": "kitme",
+       "nome": "Índice de novas tecnologias e metodologias de ensino (ITME[%]). Objetivo: Intensificar o uso de tecnologias e metodologias inovadoras no processo educacional",
+       "valores": {
+        "2020": 100,
+        "2021": 100,
+        "2022": 100,
+        "2023": 100,
+        "2024": 100,
+        "2025": 100
+       }
+      },
+      {
+       "id": "ktxeppei",
+       "nome": "Taxa de Estudantes Participantes em Projetos de Pesquisa, Extensão e Inovação (TXEPPEI[%]). Objetivo: Ampliar e integrar ensino, pesquisa e extensão",
+       "valores": {
+        "2020": 35,
+        "2021": 35,
+        "2022": 35,
+        "2023": 35,
+        "2024": 35,
+        "2025": 35
+       }
+      },
+      {
+       "id": "kipe",
+       "nome": "Índice de Parcerias Estabelecidas (IPE[%]). Objetivo: Desenvolver parcerias com o setor produtivo e instituições de ensino e pesquisa nacionais e internacional",
+       "valores": {
+        "2020": 100,
+        "2021": 100,
+        "2022": 100,
+        "2023": 100,
+        "2024": 100,
+        "2025": 100
+       }
+      },
+      {
+       "id": "kppe",
+       "nome": "Percentual de Projetos com Parceiros Externos (PPE[%]). Objetivo: Desenvolver parcerias com o setor produtivo e instituições de ensino e pesquisa nacionais e internacional",
+       "valores": {
+        "2020": 15,
+        "2021": 15,
+        "2022": 15,
+        "2023": 15,
+        "2024": 15,
+        "2025": 15
+       }
+      },
+      {
+       "id": "ktxpesq",
+       "nome": "Taxa de Projetos de Pesquisa Aplicada (TXPesqAplic[%]). Objetivo: Desenvolver parcerias com o setor produtivo e instituições de ensino e pesquisa nacionais e internacional",
+       "valores": {
+        "2020": 30,
+        "2021": 30,
+        "2022": 30,
+        "2023": 30,
+        "2024": 30,
+        "2025": 30
+       }
+      },
+      {
+       "id": "ktxrecl",
+       "nome": "Taxa de recursos levantados por meio de Projetos com Parceiros Externos (TXRECLPPE[%]). Objetivo: Desenvolver parcerias com o setor produtivo e instituições de ensino e pesquisa nacionais e internacional",
+       "valores": {
+        "2020": 40,
+        "2021": 40,
+        "2022": 40,
+        "2023": 40,
+        "2024": 40,
+        "2025": 40
+       }
+      },
+      {
+       "id": "kaee",
+       "nome": "Índice de ações voltadas à educação especial, inclusiva e a distância (AEE,EIeEAD[%]). Objetivo: Ampliar e diversificar as atividades voltadas à educação inclusiva e à distância",
+       "valores": {
+        "2020": 95,
+        "2021": 100,
+        "2022": 100,
+        "2023": 100,
+        "2024": 100,
+        "2025": 100
+       }
+      }
+     ],
+     "regras": {
+      "casas_decimais": 2,
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true,
+      "sem_coluna_de_variacao": true
+     },
+     "nota": "O Planejamento Estratégico 2026–2030 trouxe novos indicadores. Se um indicador saiu, deixe a linha em branco; se entrou um novo, use Acrescentar linha."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3m-me2",
+     "titulo": "Nota do Banco de Competência e da informatização",
+     "relatorio_2024": "* Após a reunião da 7º RAE ficou definido que este indicador atingiu seu objetivo, pois todos os processos do IFMA estão eletrônicos. Ainda está em estudo um novo indicador para este objetivo.",
+     "relatorio_2025": "* Após a reunião da 7º RAE ficou definido que este indicador atingiu seu objetivo, pois todos os processos do IFMA estão eletrônicos. Ainda está em estudo um novo indicador para este objetivo.",
+     "dica": "No relatório esta nota aparece como *: os indicadores Banco de Competência e Informatização dos processos críticos não têm meta desde 2021 e 2022."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3m-me3",
+     "titulo": "Nota da imagem institucional",
+     "relatorio_2024": "** Na última RAE foi definido que será contratada uma empresa para fazer a pesquisa de imagem da instituição",
+     "relatorio_2025": "** Na última RAE foi definido que será contratada uma empresa para fazer a pesquisa de imagem da instituição",
+     "dica": "No relatório esta nota aparece como **: o Índice de imagem institucional não tem meta definida."
+    },
+    {
+     "tipo": "tabela",
+     "id": "g3mri",
+     "titulo": "PERSPECTIVA: RESULTADOS INSTITUCIONAIS",
+     "referencia_no_relatorio": "Metas e indicadores",
+     "unidade": "unidade de cada indicador (% ou índice)",
+     "fonte": "Planejamento Estratégico do IFMA",
+     "titulo_da_primeira_coluna": "Indicador e objetivo",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kiaapl",
+       "nome": "Índice de Articulação dos Cursos com os Arranjos Produtivos Locais (IAAPL[%]). Objetivo: Desenvolvimento sócio econômico e cultural do Estado",
+       "valores": {
+        "2020": 100,
+        "2021": 100,
+        "2022": 100,
+        "2023": 100,
+        "2024": 100,
+        "2025": 100
+       }
+      },
+      {
+       "id": "ktximt",
+       "nome": "Taxa de Inserção no Mundo do Trabalho (TXIMT[%]). Objetivo: Desenvolvimento sócio econômico e cultural do Estado",
+       "valores": {
+        "2020": 60,
+        "2021": 60,
+        "2022": 60,
+        "2023": 60,
+        "2024": 60,
+        "2025": 60
+       }
+      },
+      {
+       "id": "kiea",
+       "nome": "Índice de Eficiência Acadêmica (IEA). Objetivo: Cidadãos críticos e qualificados para o mundo do trabalho",
+       "valores": {
+        "2020": 70,
+        "2021": 65,
+        "2022": 65,
+        "2023": 65,
+        "2024": 65,
+        "2025": 65
+       }
+      },
+      {
+       "id": "ktransf",
+       "nome": "Índice de transferência de tecnologias para o Mercado (TRANSFTecMerc[%]). Objetivo: Contribuições inovadoras para o avanço científico, tecnológico e produtivo",
+       "valores": {
+        "2020": 40,
+        "2021": 30,
+        "2022": 30,
+        "2023": 30,
+        "2024": 30,
+        "2025": 30
+       }
+      },
+      {
+       "id": "krpi",
+       "nome": "Registro de Propriedade Intelectual. Objetivo: Contribuições inovadoras para o avanço científico, tecnológico e produtivo",
+       "valores": {
+        "2020": 5,
+        "2021": 5,
+        "2022": 5,
+        "2023": 10,
+        "2024": 10,
+        "2025": 10
+       }
+      }
+     ],
+     "regras": {
+      "casas_decimais": 2,
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true,
+      "sem_coluna_de_variacao": true
+     },
+     "nota": "O Planejamento Estratégico 2026–2030 trouxe novos indicadores. Se um indicador saiu, deixe a linha em branco; se entrou um novo, use Acrescentar linha."
+    }
+   ]
+  }
+ ]
+}

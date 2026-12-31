@@ -1,0 +1,95 @@
+{
+ "id": "pms",
+ "item_do_sumario": "p-mensagem",
+ "capitulo": "Partes pré-textuais",
+ "titulo": "Mensagem do Reitor",
+ "paginas_relatorio_2025": "7–8",
+ "alinea_do_sumario": "Mensagem do dirigente máximo",
+ "setor": {
+  "responde": "ASCOM",
+  "validam": []
+ },
+ "descricao": "Traz as páginas 7 e 8 do Relatório 2025, na mesma ordem.",
+ "envio_de_word": true,
+ "topicos": [
+  {
+   "titulo_do_slide": "MENSAGEM DO REITOR",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-pms-fig",
+     "titulo": "Foto do Reitor",
+     "arquivo_2025": "imagens/pms-fig.jpg",
+     "pagina_2025": 8,
+     "opcional": true
+    },
+    {
+     "tipo": "mensagem_word",
+     "id": "n-pms-msg",
+     "titulo": "Mensagem completa",
+     "relatorio_2024": null,
+     "relatorio_2025": null
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pms-ms1",
+     "titulo": "Parágrafo 1: Expansão, infraestrutura e contratos",
+     "relatorio_2024": null,
+     "relatorio_2025": "Em 2025, o Instituto Federal de Educação, Ciência e Tecnologia do Maranhão (IFMA) avançou na sua expansão institucional, alcançando 35 unidades em funcionamento e ampliando sua presença no território maranhense com a implantação de novos campi em Amarante, Balsas, Chapadinha, Colinas, Mirinzal e Vitorino Freire. Esse movimento foi acompanhado por investimentos em infraestrutura que superaram as metas estabelecidas, com 89,66% de execução física, impulsionados por verbas do novo PAC, emendas parlamentares e recursos próprios, com prioridade para a modernização dos ambientes acadêmicos. Os laboratórios concentraram 63,52% dos investimentos e atingiram 170,36% da meta, elevando o padrão das atividades de ensino, pesquisa e inovação. A capacidade de articulação institucional resultou na formalização de 499 contratos, com destaque para R$ 70 milhões em projetos de pesquisa para o Ministério dos Povos Indígenas, R$ 12 milhões em iniciativas de aquicultura, R$ 12 milhões em formação em compras públicas e R$ 1,4 milhão destinados à organização de concurso público.",
+     "dica": "Atualize os números depois que os setores concluírem as partes deles.",
+     "opcional": true,
+     "paragrafo_da_mensagem": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pms-ms2",
+     "titulo": "Parágrafo 2: Ensino e assistência estudantil",
+     "relatorio_2024": null,
+     "relatorio_2025": "No ensino, o IFMA avançou na organização acadêmica com a reformulação de todos os cursos de licenciatura, que passaram a adotar matriz curricular sistêmica, garantindo unidade entre os campi. Foram aprovadas as diretrizes institucionais para a Educação de Jovens e Adultos, com implementação prevista para 2026, além do investimento de R$ 140 mil em projetos de fortalecimento da graduação. A inclusão educacional avançou, com atendimento a 778 estudantes com deficiência e a implantação de 27 salas de Atendimento Educacional Especializado, ampliando a cobertura institucional. As ações afirmativas também foram fortalecidas, com investimento para a implantação de cinco núcleos de estudos afro-brasileiros e indígenas, ampliando o debate e a valorização da diversidade. A assistência estudantil beneficiou 13.482 estudantes com auxílios diretos, além de apoiar 3.506 participações de estudantes em atividades técnico-científicas. O protagonismo estudantil também se destacou com a realização da etapa Nordeste dos Jogos dos Institutos Federais, reunindo cerca de 1.080 participantes, e com a conquista do terceiro lugar na RoboParty, em Portugal.",
+     "dica": "O texto usa número do ano que se repete nas outras partes. Confira antes de fechar.",
+     "opcional": true,
+     "paragrafo_da_mensagem": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pms-ms3",
+     "titulo": "Parágrafo 3: Pesquisa e inovação",
+     "relatorio_2024": null,
+     "relatorio_2025": "A produção científica e tecnológica manteve trajetória de crescimento, com 1.293 projetos de pesquisa aprovados, com destaque para o Programa Institucional de Bolsas de Iniciação Científica (PIBIC), além de editais estratégicos como o de produtividade e o Programa Interação com Ciência, em parceria com a FAPEMA. No campo da inovação, o IFMA alcançou um marco histórico com 112 projetos de startups apoiados, sendo 55 por meio da Agência de Inovação do IFMA (AGIFMA) e 57 no Programa Centelha. A captação de recursos externos atingiu R$ 12 milhões junto a agências como FAPEMA, CNPq e FINEP, contribuindo para o fortalecimento da infraestrutura científica. A difusão do conhecimento foi ampliada com o lançamento da coleção “Caminhos para a Diversidade”, em parceria com instituições da Rede Federal, abordando temas relacionados à inclusão e às comunidades tradicionais.",
+     "dica": "O texto usa número do ano que se repete nas outras partes. Confira antes de fechar.",
+     "opcional": true,
+     "paragrafo_da_mensagem": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pms-ms4",
+     "titulo": "Parágrafo 4: Extensão",
+     "relatorio_2024": null,
+     "relatorio_2025": "As ações de extensão consolidaram o papel do Instituto como agente de transformação social, com investimentos superiores a R$ 12 milhões, majoritariamente provenientes de recursos externos. Foram lançados 31 editais, com 457 projetos submetidos, 397 aprovados e 338 em execução ou concluídos, abrangendo projetos, cursos, eventos, prestação de serviços e ações formativas. Destacam-se a ampliação do Centro de Recondicionamento de Computadores, com novos polos em Santa Inês e Codó, o fortalecimento do projeto Astronomia no Sertão, com a aquisição de um planetário itinerante, e as ações no território quilombola de Alcântara, que resultaram na elaboração de oito planos de gestão territorial, na implantação de 79 módulos produtivos, na instalação de 10 usinas fotovoltaicas e na realização de 60 atividades formativas. Programas como Mulheres Mil e Jovem Aprendiz ampliaram as oportunidades de qualificação e inserção no mundo do trabalho, articulados a iniciativas institucionais de desenvolvimento territorial.",
+     "dica": "O texto usa número do ano que se repete nas outras partes. Confira antes de fechar.",
+     "opcional": true,
+     "paragrafo_da_mensagem": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pms-ms5",
+     "titulo": "Parágrafo 5: Internacionalização, pessoas e transparência",
+     "relatorio_2024": null,
+     "relatorio_2025": "A atuação internacional foi ampliada com a participação de 30 estudantes e 19 professores em missão acadêmica em Portugal, fortalecendo a cooperação científica. A valorização das pessoas ganhou centralidade, com investimento de R$ 1,05 milhão em ações de promoção à saúde e qualidade de vida, por meio de dois editais sistêmicos que contemplaram 62 projetos voltados à melhoria das condições de trabalho. Destaca-se a implantação de salas de convivência do servidor, com 16 propostas aprovadas, ampliando espaços de acolhimento, integração e bem-estar, com expansão prevista para 2026. O desenvolvimento profissional também foi fortalecido, com investimento de R$ 867 mil na qualificação de servidores, beneficiando 33 profissionais, além da execução do PROQUALIFICAR. Por fim, a comunicação institucional cresceu 168% entre 2020 e 2025, ampliando o diálogo com a sociedade, enquanto a transparência foi assegurada com 100% de atendimento aos 176 pedidos de acesso à informação, em tempo médio de 12,8 dias, além do reconhecimento nacional da Ouvidoria.",
+     "dica": "O texto usa número do ano que se repete nas outras partes. Confira antes de fechar.",
+     "opcional": true,
+     "paragrafo_da_mensagem": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pms-ms6",
+     "titulo": "Assinatura",
+     "relatorio_2024": null,
+     "relatorio_2025": "Carlos Cesar Teixeira Ferreira, Reitor do IFMA",
+     "opcional": true,
+     "paragrafo_da_mensagem": true
+    }
+   ]
+  }
+ ]
+}

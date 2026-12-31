@@ -1,0 +1,162 @@
+{
+ "explicacao": "Divergências que já existiam no Relatório 2025 publicado. Não corrigir: só avisar.",
+ "entre_tabelas": [
+  {
+   "a": {
+    "tabela": "c1vtipo",
+    "onde": "“Manifestação por Tipo”, Total",
+    "valor": "438"
+   },
+   "b": {
+    "tabela": "c1vpan",
+    "onde": "“Painel de manifestações”, Respondidas",
+    "valor": "445"
+   }
+  },
+  {
+   "a": {
+    "tabela": "ensmul",
+    "onde": "“ATENDIMENTOS MULTIPROFISSIONAIS AOS ESTUDANTES: Programa de Assistência à Saúde”, Saúde Mental e Prevenção do Suicídio",
+    "valor": "11.262"
+   },
+   "b": {
+    "tabela": "enssmn",
+    "onde": "“Impacto em Números (dados gerais)”, Estudantes alcançados",
+    "valor": "14.795"
+   }
+  },
+  {
+   "a": {
+    "tabela": "ensren",
+    "onde": "“PROGRAMA DE ALIMENTAÇÃO ESTUDANTIL”, Alunos atendidos",
+    "valor": "12.409"
+   },
+   "b": {
+    "tabela": "ensrec2",
+    "onde": "“Número de alunos atendidos pelo programa de alimentação estudantil do IFMA”, Total",
+    "valor": "15.669"
+   }
+  },
+  {
+   "a": {
+    "tabela": "ensrec",
+    "onde": "“Detalhamento dos recursos destinados a assistência estudantil”, Assistência IFMA",
+    "valor": "27.894.524,07"
+   },
+   "b": {
+    "tabela": "enslib",
+    "onde": "“Recursos da assistência IFMA liberado x planejado x recurso pago”, Total, Recebido",
+    "valor": "27.672.810,35"
+   }
+  },
+  {
+   "a": {
+    "tabela": "pesagi",
+    "onde": "“AGÊNCIA DE INOVAÇÃO – O impacto da AGIFMA em 2026 sintetizado em quatro eixos centrais”, Projetos de inovação submetidos",
+    "valor": "436"
+   },
+   "b": {
+    "tabela": "pesino",
+    "onde": "“AGÊNCIA DE INOVAÇÃO – Fomento à inovação: alocação estratégica de recursos”, Total, Projetos submetidos",
+    "valor": "293,00"
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpesau",
+    "onde": "“PROMOÇÃO DE SAÚDE E QUALIDADE DE VIDA – Resultados e Investimentos 2026”, Projetos aprovados no Edital 1",
+    "valor": "62"
+   },
+   "b": {
+    "tabela": "gpesap",
+    "onde": "“Projetos aprovados por unidade”, Total",
+    "valor": "60"
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "onde": "“Servidores por unidade”, Rosário, TAE",
+    "valor": "40"
+   },
+   "b": {
+    "tabela": "gpeatp",
+    "onde": "“Nº de TAE x Modelo de Dimensionamento das Unidades: vagas preenchidas”, Rosário, Total",
+    "valor": "7"
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "onde": "“Servidores por unidade”, Bacabal, TAE",
+    "valor": "37"
+   },
+   "b": {
+    "tabela": "gpeatp",
+    "onde": "“Nº de TAE x Modelo de Dimensionamento das Unidades: vagas preenchidas”, Bacabal, Total",
+    "valor": "40"
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "onde": "“Servidores por unidade”, Barra do Corda, TAE",
+    "valor": "33"
+   },
+   "b": {
+    "tabela": "gpeatp",
+    "onde": "“Nº de TAE x Modelo de Dimensionamento das Unidades: vagas preenchidas”, Barra do Corda, Total",
+    "valor": "37"
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "onde": "“Servidores por unidade”, Barreirinhas, TAE",
+    "valor": "34"
+   },
+   "b": {
+    "tabela": "gpeatp",
+    "onde": "“Nº de TAE x Modelo de Dimensionamento das Unidades: vagas preenchidas”, Barreirinhas, Total",
+    "valor": "33"
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "onde": "“Servidores por unidade”, Buriticupu, TAE",
+    "valor": "10"
+   },
+   "b": {
+    "tabela": "gpeatp",
+    "onde": "“Nº de TAE x Modelo de Dimensionamento das Unidades: vagas preenchidas”, Buriticupu, Total",
+    "valor": "34"
+   }
+  },
+  {
+   "a": {
+    "tabela": "gpeuni",
+    "onde": "“Servidores por unidade”, Carolina, TAE",
+    "valor": "7"
+   },
+   "b": {
+    "tabela": "gpeatp",
+    "onde": "“Nº de TAE x Modelo de Dimensionamento das Unidades: vagas preenchidas”, Carolina, Total",
+    "valor": "10"
+   }
+  },
+  {
+   "a": {
+    "tabela": "orcval",
+    "onde": "“Valores Executados de LOA e Descentralizações Externas”, LOA",
+    "valor": "999.239.956,86"
+   },
+   "b": {
+    "tabela": "orcaco",
+    "onde": "“Valores distribuídos e executados entre ações constantes em LOA/2026 IFMA”, Total, Execução",
+    "valor": "999.249.158,84"
+   }
+  }
+ ],
+ "entre_textos_e_tabelas": []
+}

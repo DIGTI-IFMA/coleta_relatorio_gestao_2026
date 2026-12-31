@@ -1,0 +1,384 @@
+{
+ "coordenacao": "PROPLADI",
+ "setores": [
+  "Gabinete",
+  "PROPLADI",
+  "PROAD",
+  "PRENAE",
+  "PRPGI",
+  "PROEXT",
+  "CERTEC",
+  "DIGEPE",
+  "DIGTI",
+  "Ouvidoria",
+  "ASCOM",
+  "UGI",
+  "AUDINT",
+  "Corregedoria",
+  "Campus",
+  "Outro"
+ ],
+ "observacao": "“responde” preenche; “validam” conferem; a PROPLADI decide quando há divergência. “a_confirmar” é dúvida ainda aberta.",
+ "itens": [
+  {
+   "id": "p-capa",
+   "capitulo": "Partes pré-textuais",
+   "item": "Capa, dirigentes, siglas e sumário",
+   "paginas_relatorio_2025": "1–6 e 9",
+   "alinea_do_sumario": "Elementos pré-textuais",
+   "responde": "PROPLADI",
+   "validam": [
+    "ASCOM"
+   ],
+   "a_confirmar": "O Sumário traz ASCOM/PROPLADI. Quem responde e quem valida?"
+  },
+  {
+   "id": "p-mensagem",
+   "capitulo": "Partes pré-textuais",
+   "item": "Mensagem do Reitor",
+   "paginas_relatorio_2025": "7–8",
+   "alinea_do_sumario": "Mensagem do dirigente máximo",
+   "responde": "ASCOM",
+   "validam": []
+  },
+  {
+   "id": "p-quem",
+   "capitulo": "Capítulo 1. Visão geral da organização e ambiente externo",
+   "item": "Quem somos",
+   "paginas_relatorio_2025": "12",
+   "alinea_do_sumario": "a",
+   "responde": "PROPLADI",
+   "validam": []
+  },
+  {
+   "id": "p-onde",
+   "capitulo": "Capítulo 1. Visão geral da organização e ambiente externo",
+   "item": "Onde estamos",
+   "paginas_relatorio_2025": "13",
+   "alinea_do_sumario": "a",
+   "responde": "PROPLADI",
+   "validam": []
+  },
+  {
+   "id": "p-estrutura",
+   "capitulo": "Capítulo 1. Visão geral da organização e ambiente externo",
+   "item": "Estrutura organizacional",
+   "paginas_relatorio_2025": "14",
+   "alinea_do_sumario": "c",
+   "responde": "PROPLADI",
+   "validam": []
+  },
+  {
+   "id": "p-gov1",
+   "capitulo": "Capítulo 1. Visão geral da organização e ambiente externo",
+   "item": "Estrutura de governança",
+   "paginas_relatorio_2025": "15–16",
+   "alinea_do_sumario": "c",
+   "responde": "PROPLADI",
+   "validam": []
+  },
+  {
+   "id": "p-dirigentes",
+   "capitulo": "Capítulo 1. Visão geral da organização e ambiente externo",
+   "item": "Dirigentes",
+   "paginas_relatorio_2025": "17–19",
+   "alinea_do_sumario": "c",
+   "responde": "PROPLADI",
+   "validam": [],
+   "a_confirmar": "O Sumário não cita os dirigentes. A planilha de coleta indicava o Gabinete."
+  },
+  {
+   "id": "p-cadeia",
+   "capitulo": "Capítulo 1. Visão geral da organização e ambiente externo",
+   "item": "Cadeia de valor",
+   "paginas_relatorio_2025": "20",
+   "alinea_do_sumario": "d",
+   "responde": "PROPLADI",
+   "validam": []
+  },
+  {
+   "id": "p-modelo",
+   "capitulo": "Capítulo 1. Visão geral da organização e ambiente externo",
+   "item": "Modelo de negócio",
+   "paginas_relatorio_2025": "21",
+   "alinea_do_sumario": "d",
+   "responde": "PROPLADI",
+   "validam": []
+  },
+  {
+   "id": "p-politicas",
+   "capitulo": "Capítulo 1. Visão geral da organização e ambiente externo",
+   "item": "Políticas e programas de governo",
+   "paginas_relatorio_2025": "22–24",
+   "alinea_do_sumario": "e",
+   "responde": "PROPLADI",
+   "validam": [
+    "PROAD",
+    "PRENAE",
+    "PROEXT",
+    "PRPGI",
+    "CERTEC"
+   ],
+   "a_confirmar": "O Sumário traz seis setores. Sugestão: a PROPLADI responde e os outros cinco validam."
+  },
+  {
+   "id": "p-contratos1",
+   "capitulo": "Capítulo 1. Visão geral da organização e ambiente externo",
+   "item": "Contratos e geração de valor",
+   "paginas_relatorio_2025": "25",
+   "alinea_do_sumario": "f",
+   "responde": "PROAD",
+   "validam": []
+  },
+  {
+   "id": "p-ouvidoria",
+   "capitulo": "Capítulo 1. Visão geral da organização e ambiente externo",
+   "item": "Relação com o ambiente externo: Ouvidoria",
+   "paginas_relatorio_2025": "26–36",
+   "alinea_do_sumario": "g; Cap. 3, d.10",
+   "responde": "Ouvidoria",
+   "validam": [
+    "PROPLADI"
+   ],
+   "a_confirmar": "A alínea g é da PROPLADI, mas os dados são da Ouvidoria."
+  },
+  {
+   "id": "p-ascom",
+   "capitulo": "Capítulo 1. Visão geral da organização e ambiente externo",
+   "item": "Relação com o ambiente externo: comunicação social",
+   "paginas_relatorio_2025": "37–40",
+   "alinea_do_sumario": "g; Cap. 3, d.10",
+   "responde": "ASCOM",
+   "validam": [
+    "PROPLADI"
+   ],
+   "a_confirmar": "A alínea g é da PROPLADI, mas os dados são da ASCOM."
+  },
+  {
+   "id": "p-riscos",
+   "capitulo": "Capítulo 2. Riscos, oportunidades e perspectivas",
+   "item": "Riscos, oportunidades e linhas de defesa",
+   "paginas_relatorio_2025": "42–46",
+   "alinea_do_sumario": "a a d",
+   "responde": "PROPLADI",
+   "validam": [
+    "UGI"
+   ],
+   "a_confirmar": "O Sumário traz PROPLADI/UGI. Quem responde e quem valida?"
+  },
+  {
+   "id": "p-integridade",
+   "capitulo": "Capítulo 2. Riscos, oportunidades e perspectivas",
+   "item": "Plano de Integridade e ações da UGI",
+   "paginas_relatorio_2025": "47–48",
+   "alinea_do_sumario": "a a d",
+   "responde": "UGI",
+   "validam": [
+    "PROPLADI"
+   ],
+   "a_confirmar": "O Sumário traz PROPLADI/UGI. Quem responde e quem valida?"
+  },
+  {
+   "id": "p-estruturas",
+   "capitulo": "Capítulo 2. Riscos, oportunidades e perspectivas",
+   "item": "Outras estruturas de integridade",
+   "paginas_relatorio_2025": "49",
+   "alinea_do_sumario": "a a d",
+   "responde": "PROPLADI",
+   "validam": [
+    "UGI"
+   ],
+   "a_confirmar": "A página cita também Ética, Auditoria, Ouvidoria, ASCOM e Corregedoria."
+  },
+  {
+   "id": "p-gov3",
+   "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+   "item": "Estrutura de governança",
+   "paginas_relatorio_2025": "51",
+   "alinea_do_sumario": "a",
+   "responde": "PROPLADI",
+   "validam": []
+  },
+  {
+   "id": "p-metas",
+   "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+   "item": "Metas e indicadores",
+   "paginas_relatorio_2025": "52–53",
+   "alinea_do_sumario": "b",
+   "responde": "PROPLADI",
+   "validam": []
+  },
+  {
+   "id": "p-medidas",
+   "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+   "item": "Medidas em relação aos indicadores (RAO e RAE)",
+   "paginas_relatorio_2025": "54–56",
+   "alinea_do_sumario": "e",
+   "responde": "PROPLADI",
+   "validam": []
+  },
+  {
+   "id": "p-planej",
+   "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+   "item": "Planejamento, mapa e gestão da estratégia",
+   "paginas_relatorio_2025": "57–59",
+   "alinea_do_sumario": "b",
+   "responde": "PROPLADI",
+   "validam": []
+  },
+  {
+   "id": "p-resultados",
+   "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+   "item": "Resultados frente aos objetivos estratégicos",
+   "paginas_relatorio_2025": "60–72",
+   "alinea_do_sumario": "b e c",
+   "responde": "PROPLADI",
+   "validam": [
+    "PROAD",
+    "PRENAE",
+    "PROEXT",
+    "PRPGI",
+    "CERTEC"
+   ],
+   "a_confirmar": "A alínea c traz seis setores. Sugestão: a PROPLADI responde e os outros cinco validam."
+  },
+  {
+   "id": "p-tcu",
+   "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+   "item": "Indicadores de gestão do TCU",
+   "paginas_relatorio_2025": "73–76",
+   "alinea_do_sumario": "e",
+   "responde": "PROPLADI",
+   "validam": [],
+   "a_confirmar": "O Sumário cita outros acórdãos, não o 2.267 usado no relatório."
+  },
+  {
+   "id": "p-ensino",
+   "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+   "item": "Ensino e assuntos estudantis",
+   "paginas_relatorio_2025": "77–115",
+   "alinea_do_sumario": "d.1",
+   "responde": "PRENAE",
+   "validam": []
+  },
+  {
+   "id": "p-certec",
+   "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+   "item": "CERTEC",
+   "paginas_relatorio_2025": "116–129",
+   "alinea_do_sumario": "d.1.1",
+   "responde": "CERTEC",
+   "validam": []
+  },
+  {
+   "id": "p-pesquisa",
+   "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+   "item": "Pesquisa, pós-graduação e inovação",
+   "paginas_relatorio_2025": "130–163",
+   "alinea_do_sumario": "d.2",
+   "responde": "PRPGI",
+   "validam": []
+  },
+  {
+   "id": "p-extensao",
+   "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+   "item": "Extensão e relações internacionais",
+   "paginas_relatorio_2025": "164–176",
+   "alinea_do_sumario": "d.3",
+   "responde": "PROEXT",
+   "validam": []
+  },
+  {
+   "id": "p-orcamento",
+   "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+   "item": "Gestão orçamentária e financeira",
+   "paginas_relatorio_2025": "177–186",
+   "alinea_do_sumario": "d.4",
+   "responde": "PROAD",
+   "validam": []
+  },
+  {
+   "id": "p-pessoas",
+   "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+   "item": "Gestão de pessoas",
+   "paginas_relatorio_2025": "187–211",
+   "alinea_do_sumario": "d.5",
+   "responde": "DIGEPE",
+   "validam": []
+  },
+  {
+   "id": "p-licitacoes",
+   "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+   "item": "Licitações e contratos",
+   "paginas_relatorio_2025": "212–217",
+   "alinea_do_sumario": "d.6",
+   "responde": "PROAD",
+   "validam": []
+  },
+  {
+   "id": "p-patrimonio",
+   "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+   "item": "Infraestrutura e patrimônio",
+   "paginas_relatorio_2025": "218–225",
+   "alinea_do_sumario": "d.7",
+   "responde": "PROAD",
+   "validam": []
+  },
+  {
+   "id": "p-ti",
+   "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+   "item": "Gestão de TI",
+   "paginas_relatorio_2025": "226–233",
+   "alinea_do_sumario": "d.8",
+   "responde": "DIGTI",
+   "validam": []
+  },
+  {
+   "id": "p-sustent",
+   "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+   "item": "Sustentabilidade ambiental",
+   "paginas_relatorio_2025": "234–235",
+   "alinea_do_sumario": "d.9",
+   "responde": "PROPLADI",
+   "validam": [],
+   "a_confirmar": "O Sumário não diz qual setor responde. No Relatório 2025 está na parte da PROPLADI."
+  },
+  {
+   "id": "p-correicao",
+   "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+   "item": "Supervisão, controle e correição",
+   "paginas_relatorio_2025": "236–238",
+   "alinea_do_sumario": "f",
+   "responde": "Corregedoria",
+   "validam": []
+  },
+  {
+   "id": "p-contabil",
+   "capitulo": "Capítulo 4. Informações orçamentárias, financeiras e contábeis",
+   "item": "Informações orçamentárias, financeiras e contábeis",
+   "paginas_relatorio_2025": "241–250",
+   "alinea_do_sumario": "a a f",
+   "responde": "PROAD",
+   "validam": []
+  },
+  {
+   "id": "p-conclusao",
+   "capitulo": "Fechamento",
+   "item": "Conclusão",
+   "paginas_relatorio_2025": "251",
+   "alinea_do_sumario": "não consta",
+   "responde": "PROPLADI",
+   "validam": [],
+   "a_confirmar": "A Conclusão não aparece no Sumário."
+  },
+  {
+   "id": "p-anexos",
+   "capitulo": "Fechamento",
+   "item": "Anexos, apêndices e links",
+   "paginas_relatorio_2025": "não consta",
+   "alinea_do_sumario": "Anexos, apêndices e links",
+   "responde": "AUDINT",
+   "validam": []
+  }
+ ]
+}

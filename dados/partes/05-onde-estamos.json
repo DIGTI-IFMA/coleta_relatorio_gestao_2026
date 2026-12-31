@@ -1,0 +1,105 @@
+{
+ "id": "c1o",
+ "item_do_sumario": "p-onde",
+ "capitulo": "Capítulo 1. Visão geral da organização e ambiente externo",
+ "titulo": "Onde estamos",
+ "paginas_relatorio_2025": "13",
+ "alinea_do_sumario": "a",
+ "setor": {
+  "responde": "PROPLADI",
+  "validam": []
+ },
+ "descricao": "Traz a página 13 do Relatório 2025. Os mapas aparecem como figura, e as listas que estavam dentro deles, como texto.",
+ "topicos": [
+  {
+   "titulo_do_slide": "ONDE ESTAMOS",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-c1o-fig1",
+     "titulo": "Mapa dos campi e centros de referência",
+     "arquivo_2025": "imagens/c1o-fig1.jpg",
+     "pagina_2025": 13,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1o-sede",
+     "titulo": "Sede e distribuição das unidades",
+     "relatorio_2024": "O Instituto Federal do Maranhão (IFMA) tem sua administração central sedada na Reitoria, localizada em São Luís - MA . Além disso, o IFMA conta com diversas unidades, indicadas campi, distribuídas por várias regiões do estado do Maranhão, conforme ilustrado nas figuras.",
+     "relatorio_2025": "O Instituto Federal do Maranhão (IFMA) tem sua administração central sediada na Reitoria, localizada em São Luís - MA. Além disso, o IFMA conta com diversas unidades denominadas campi, distribuídas por várias regiões do estado do Maranhão, conforme ilustrado a seguir:"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1o-campi",
+     "titulo": "Campi (29)",
+     "relatorio_2024": null,
+     "relatorio_2025": "São Luís – Monte Castelo; São Luís – Maracanã; Imperatriz; Codó; São Raimundo das Mangabeiras; Buriticupu; Zé Doca; Açailândia; Santa Inês; São Luís – Centro Histórico; Alcântara; Bacabal; Barreirinhas; Barra do Corda; Caxias; Pinheiro; São João dos Patos; Timon; Coelho Neto; Grajaú; Pedreiras; São José de Ribamar; Viana; Araioses; Itapecuru Mirim; Presidente Dutra; Carolina; Porto Franco; Rosário",
+     "dica": "Confira se algum dos novos campi passa para esta lista em 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1o-novos",
+     "titulo": "Novos campi (6)",
+     "relatorio_2024": null,
+     "relatorio_2025": "Amarante; Balsas; Chapadinha; Colinas; Mirinzal; Vitorino Freire"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1o-centros",
+     "titulo": "Centros de Referência (4)",
+     "relatorio_2024": null,
+     "relatorio_2025": "Centro de Referência Tecnológica; Centro de Referência em Ciências Ambientais do Itapiracó; Centro de Referência em Energia Verde Barreirinhas; Centro de Referência Educacional Parnarama Matões"
+    },
+    {
+     "tipo": "figura",
+     "id": "n-c1o-fig2",
+     "titulo": "Mapa dos polos EaD institucionais",
+     "arquivo_2025": "imagens/c1o-fig2.jpg",
+     "pagina_2025": 13,
+     "opcional": true
+    },
+    {
+     "tipo": "figura",
+     "id": "n-c1o-fig3",
+     "titulo": "Mapa dos polos UAB",
+     "arquivo_2025": "imagens/c1o-fig3.jpg",
+     "pagina_2025": 13,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1o-ead",
+     "titulo": "Polos EaD institucionais (99)",
+     "relatorio_2024": null,
+     "relatorio_2025": "Açailândia; Alcântara; Aldeias Altas; Alto Alegre do Maranhão; Alto Alegre do Pindaré; Alto Parnaíba; Araioses; Arame; Arari; Bacabal; Barra do Corda; Barreirinhas; Bela Vista do Maranhão; Bequimão; Bom Jesus das Selvas; Brejo; Buriti; Buriti Bravo; Buriticupu; Cajari; Cândido Mendes; Carolina; Carutapera; Caxias; Chapadinha; Codó; Coelho Neto; Colinas; Cururupu; Dom Pedro; Esperantinópolis; Formosa da Serra Negra; Fortaleza dos Nogueiras; Fortuna; Governador Archer; Governador Edison Lobão; Governador Eugênio Barros; Governador Newton Belo; Graça Aranha; Grajaú; Guimarães; Humberto de Campos; Igarapé do Meio; Imperatriz; Itapecuru-Mirim; Itinga do Maranhão; Jatobá; Lago da Pedra; Matinha; Matões do Norte; Médici; Miranda do Norte; Mirinzal; Montes Altos; Morros; Nina Rodrigues; Paço do Lumiar; Palmeirândia; Paraibano; Pastos Bons; Paulino Neves; Paulo Ramos; Pedreiras; Pedro do Rosário; Pinheiro; Porto Franco; Presidente Dutra; Presidente Sarney; Presidente Vargas; Riachão; Rosário; Santa Inês; Santa Luzia; Santa Luzia do Paruá; Santa Quitéria do Maranhão; Santa Rita; Santo Antônio dos Lopes; São Benedito do Rio Preto; São Bento; São Bernardo; São João Batista; São João dos Patos; São José de Ribamar; São Luís – Centro Histórico; São Luís – Maracanã; São Luís – Monte Castelo; São Luís Gonzaga do Maranhão; São Raimundo das Mangabeiras; São Roberto; São Vicente Férrer; Senador Alexandre Costa; Sítio Novo do Maranhão; Timbiras; Timon; Turilândia; Tutóia; Viana; Vitorino Freire; Zé Doca",
+     "dica": "Lista lida da imagem do mapa. Confira os nomes."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1o-eadnovos",
+     "titulo": "Novos polos 2023–2024 (16)",
+     "relatorio_2024": null,
+     "relatorio_2025": "Amarante do Maranhão; Boa Vista do Gurupi; Campestre do Maranhão; Centro do Guilherme; Centro Novo do Maranhão; Coroatá; Loreto; Magalhães de Almeida; Maracaçumé; Paço do Lumiar; Parnarama; Peri Mirim; Sambaíba; São Mateus; São Domingos do Azeitão; Serrano do Maranhão",
+     "dica": "Lista lida da imagem do mapa. Paço do Lumiar aparece também na lista dos 99 polos."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1o-uab",
+     "titulo": "Polos UAB (15)",
+     "relatorio_2024": null,
+     "relatorio_2025": "Açailândia; Barra do Corda; Caxias; Codó; Colinas; Dom Pedro; Fortaleza dos Nogueiras; Humberto de Campos; Imperatriz; Santa Inês; Santo Antônio dos Lopes; São João dos Patos; São Luís; Timbiras; Vitorino Freire",
+     "dica": "Lista lida da imagem do mapa. Confira os nomes."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1o-expansao",
+     "titulo": "Expansão da rede",
+     "relatorio_2024": null,
+     "relatorio_2025": "A expansão da rede institucional, ao alcançar 35 unidades em 2025, representa não apenas o crescimento físico da organização, mas a ampliação de sua capacidade de impacto social. Esse movimento, entretanto, exige o fortalecimento dos mecanismos de governança, planejamento e gestão de recursos, de modo a assegurar a sustentabilidade operacional e a manutenção da qualidade da oferta educacional.",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "id": "g3g",
+ "item_do_sumario": "p-gov3",
+ "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+ "titulo": "Estrutura de governança da gestão estratégica",
+ "paginas_relatorio_2025": "51",
+ "alinea_do_sumario": "a",
+ "setor": {
+  "responde": "PROPLADI",
+  "validam": []
+ },
+ "descricao": "Traz a página 51 do Relatório 2025.",
+ "topicos": [
+  {
+   "titulo_do_slide": "ESTRUTURA DE GOVERNANÇA",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-g3g-fig51",
+     "titulo": "Figura da governança da gestão estratégica",
+     "arquivo_2025": "imagens/g3g-fig51.jpg",
+     "pagina_2025": 51,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3g-go1",
+     "titulo": "Instâncias da governança",
+     "relatorio_2024": "A estrutura de governança do IFMA para a gestão estratégia reúne um conjunto de instâncias, sendo elas: o Reitor, o Colégio de Dirigentes (COLDIR), os Pró- Reitores, os Responsáveis pelos Indicadores de Desempenho e os Líderes de Projetos. A PROPLADI e a Unidade de Gestão da Estratégica (UGE) dão suporte técnico e metodológico ao monitoramento da estratégia e aos projetos, porém sem função de decisão sobre a estratégia.",
+     "relatorio_2025": "A estrutura de governança do IFMA para a gestão estratégia reúne um conjunto de instâncias, sendo elas: o Reitor, o Colégio de Dirigentes (COLDIR), os Pró- Reitores, os Responsáveis pelos Indicadores de Desempenho e os Líderes de Projetos. A PROPLADI e a Unidade de Gestão da Estratégica (UGE) dão suporte técnico e metodológico ao monitoramento da estratégia e aos projetos, porém sem função de decisão sobre a estratégia."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3g-gi1",
+     "titulo": "Reitor e COLDIR: o topo da estratégia",
+     "relatorio_2024": null,
+     "relatorio_2025": "O Reitor aprova as deliberações finais, enquanto o Coldir avalia o mapa estratégico, indicadores e metas institucionais."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3g-gi2",
+     "titulo": "Comitê de Pró-Reitores",
+     "relatorio_2024": null,
+     "relatorio_2025": "Possuem autonomia para validar informações e propor ajustes estratégicos específicos em áreas de competência."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3g-gi3",
+     "titulo": "Suporte metodológico (PROPLADI e UGE)",
+     "relatorio_2024": null,
+     "relatorio_2025": "Prestam apoio técnico e gerencial ao portfólio de projetos, mas não possuem poder de decisão estratégica."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3g-gi4",
+     "titulo": "Participação ampliada no COLDIR",
+     "relatorio_2024": null,
+     "relatorio_2025": "Inclui o Reitor, Pró-reitores e Diretores de Campus na avaliação periódica da estratégia (RAE)"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3g-gi5",
+     "titulo": "Gestão de projetos e indicadores",
+     "relatorio_2024": null,
+     "relatorio_2025": "Líderes garantem prazos e escopo dos projetos, enquanto os Responsáveis monitoram e analisam indicadores estratégicos."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3g-gi6",
+     "titulo": "Foco em valor e resultados",
+     "relatorio_2024": null,
+     "relatorio_2025": "Toda a estrutura é desenhada para apoiar o cumprimento de objetivos e a geração de valor institucional."
+    }
+   ]
+  }
+ ]
+}

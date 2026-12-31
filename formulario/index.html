@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Coleta 2026 IFMA</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<div id="app">
+<nav aria-label="Capítulos do relatório">
+<div class="tn"><div><b>Relatório de Gestão 2026</b><small>Coleta de dados das unidades</small></div><button data-mn>Abrir menu</button></div>
+<details><summary>Partes pré-textuais</summary><a href="#capa-dirigentes-e-siglas">Capa, dirigentes e siglas</a><a href="#mensagem-do-reitor">Mensagem do Reitor</a></details>
+<details open><summary>Capítulo 1. Visão geral da organização e ambiente externo</summary>
+<a href="#identificacao">Identificação</a>
+<div class="sub"><a href="#vinculacao"><b>Poder e órgão</b><i data-c="su-vinculacao"></i></a><a href="#unidade"><b>Dados da unidade</b><i data-c="su-unidade"></i></a><a href="#gestoes"><b>Gestões</b><i data-c="su-gestoes"></i></a><a href="#unidades-gestoras"><b>Unidades gestoras</b><i data-c="su-unidades-gestoras"></i></a><a href="#analise"><b>Texto de análise</b><i data-c="su-analise"></i></a></div>
+<a href="#quem-somos">Quem somos</a><a href="#onde-estamos">Onde estamos</a><a href="#estrutura-organizacional">Estrutura organizacional</a><a href="#governanca">Estrutura de governança</a><a href="#dirigentes">Dirigentes</a><a href="#cadeia-de-valor">Cadeia de valor</a><a href="#modelo-de-negocio">Modelo de negócio</a><a href="#politicas">Políticas e programas de governo</a><a href="#contratos-e-valor">Contratos e geração de valor</a><a href="#ouvidoria">Ouvidoria</a><a href="#comunicacao-social">Comunicação social</a></details>
+<details><summary>Capítulo 2. Riscos, oportunidades e perspectivas</summary><a href="#riscos">Riscos, oportunidades e linhas de defesa</a><a href="#integridade">Plano de Integridade e ações da UGI</a><a href="#estruturas-de-integridade">Outras estruturas de integridade</a></details>
+<details open><summary>Capítulo 3. Governança, estratégia e desempenho</summary><button type="button" class="gp" aria-expanded="false" data-gp>Estrutura de governança e planejamento</button><div class="gl" hidden><a href="#governanca-da-estrategia">Estrutura de governança da gestão estratégica</a><a href="#metas">Metas e indicadores</a><a href="#rao-e-rae">Medidas em relação aos indicadores (RAO e RAE)</a><a href="#planejamento-estrategico">Planejamento, mapa e gestão da estratégia</a><a href="#resultados-estrategicos">Resultados frente aos objetivos estratégicos</a><a href="#indicadores-tcu">Indicadores de gestão do TCU</a></div><a href="#ensino">Ensino e assuntos estudantis</a><a href="#certec">CERTEC</a><a href="#pesquisa">Pesquisa, pós-graduação e inovação</a><a href="#extensao">Extensão, mundo do trabalho e relações internacionais</a><a href="#orcamento">Orçamento e execução orçamentária</a><a href="#gestao-de-pessoas">Gestão de pessoas</a><a href="#licitacoes">Licitações e contratos</a><a href="#infraestrutura-e-patrimonio">Infraestrutura e patrimônio</a><a href="#tic">Tecnologia da informação e comunicação</a><a href="#sustentabilidade">Sustentabilidade</a><a href="#correicao">Supervisão, controle e correições</a></details>
+<details open><summary>Capítulo 4. Informações orçamentárias, financeiras e contábeis</summary><a href="#contabeis">Dados contábeis</a></details>
+<details><summary>Conclusão</summary><a href="#conclusao">Conclusão</a></details>
+</nav>
+<main id="identificacao">
+<h1 id="ttl">Identificação</h1>
+<p id="intro">Confira cada informação do Relatório 2025. Marque <b>Mantém</b> se ela continua igual em 2026, <b>Muda</b> para escrever como fica ou <b>Retirar</b> se não deve mais constar. O histórico não é apagado.</p>
+<div class="tabs" id="tabs"><button id="t-fill" data-view="fill">Preencher</button><button id="t-res" data-view="res">Resultado 2026</button><button id="t-own" data-view="own">Setores responsáveis</button></div>
+<div class="who"><label>Seu nome (obrigatório)<input id="nome" autocomplete="name" required></label><label>Seu setor (obrigatório)<select id="setor" required></select></label><p id="mode">Carregando as respostas já salvas…</p></div>
+<div class="tabs" id="filt"><button data-act="filt" data-f="meus">Itens do meu setor</button><button data-act="filt" data-f="todos">Todos os itens</button></div>
+<div class="bar"><i id="prog" style="width:0"></i></div><p id="progt" class="old"></p>
+<div id="fill"></div><div id="res" hidden></div><div id="own" hidden></div><div id="contabeis" hidden></div>
+<div class="foot"><p id="stat"></p><button id="irs" data-mn>Menu e sumário</button><button data-act="save">Salvar e voltar depois</button><button id="bres" data-act="jsonp">Baixar respostas</button><button class="main" id="fim" data-act="fim">Concluir minha parte</button></div>
+</main></div>
+<div id="toast" role="status"></div>
+<input type="file" id="arqw" accept=".docx,application/vnd.openxmlformats-officedocument.wordprocessingml.document" aria-label="Escolher arquivo Word" hidden>
+<input type="file" id="arqi" accept="image/png,image/jpeg,image/webp,image/gif,image/bmp,image/svg+xml" aria-label="Escolher imagem" hidden>
+<script src="js/imagens-2025.js"></script>
+<script src="js/01-identificacao-e-setores.js"></script>
+<script src="js/02-base.js"></script>
+<script src="js/03-dados-2025.js"></script>
+<script src="js/04-tabelas.js"></script>
+<script src="js/05-graficos.js"></script>
+<script src="js/06-partes-resultado-word.js"></script>
+<script src="js/planilha.js"></script>
+<script src="js/07-eventos-e-inicio.js"></script>
+</body></html>

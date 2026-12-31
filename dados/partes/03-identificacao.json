@@ -1,0 +1,483 @@
+{
+ "id": "identificacao",
+ "capitulo": "Capítulo 1. Visão geral da organização e ambiente externo",
+ "titulo": "Identificação",
+ "descricao": "Cada item tem seu próprio setor. Aqui a escolha Mantém, Muda ou Retirar é por item.",
+ "blocos": [
+  {
+   "id": "vinculacao",
+   "titulo": "Poder e órgão de vinculação",
+   "itens": [
+    {
+     "id": "f-upc",
+     "rotulo": "Unidade prestadora de contas",
+     "relatorio_2024": null,
+     "relatorio_2025": "Instituto Federal de Educação, Ciência e Tecnologia do Maranhão",
+     "setor": {
+      "responde": "PROPLADI",
+      "validam": [
+       "PROAD"
+      ]
+     }
+    },
+    {
+     "id": "f-poder",
+     "rotulo": "Poder",
+     "relatorio_2024": "Executivo",
+     "relatorio_2025": "Executivo",
+     "setor": {
+      "responde": "PROPLADI",
+      "validam": [
+       "PROAD"
+      ]
+     }
+    },
+    {
+     "id": "f-orgao",
+     "rotulo": "Órgão de vinculação",
+     "relatorio_2024": "Ministério da Educação",
+     "relatorio_2025": "Ministério da Educação",
+     "setor": {
+      "responde": "PROPLADI",
+      "validam": [
+       "PROAD"
+      ]
+     }
+    },
+    {
+     "id": "f-siorg-orgao",
+     "rotulo": "Código SIORG do órgão",
+     "relatorio_2024": "244",
+     "relatorio_2025": "244",
+     "setor": {
+      "responde": "PROPLADI",
+      "validam": [
+       "PROAD"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "unidade",
+   "titulo": "Identificação da unidade",
+   "itens": [
+    {
+     "id": "f-denominacao",
+     "rotulo": "Denominação completa",
+     "relatorio_2024": "Instituto Federal de Educação, Ciência e Tecnologia do Maranhão",
+     "relatorio_2025": "Instituto Federal de Educação, Ciência e Tecnologia do Maranhão",
+     "setor": {
+      "responde": "PROPLADI",
+      "validam": [
+       "PROAD"
+      ]
+     }
+    },
+    {
+     "id": "f-sigla",
+     "rotulo": "Denominação abreviada",
+     "relatorio_2024": "IFMA",
+     "relatorio_2025": "IFMA",
+     "setor": {
+      "responde": "PROPLADI",
+      "validam": [
+       "PROAD"
+      ]
+     }
+    },
+    {
+     "id": "f-siorg",
+     "rotulo": "Código SIORG",
+     "relatorio_2024": "100921",
+     "relatorio_2025": "100921",
+     "setor": {
+      "responde": "PROPLADI",
+      "validam": [
+       "PROAD"
+      ]
+     }
+    },
+    {
+     "id": "f-loa",
+     "rotulo": "Código da LOA",
+     "relatorio_2024": "26408",
+     "relatorio_2025": "26408",
+     "setor": {
+      "responde": "PROPLADI",
+      "validam": [
+       "PROAD"
+      ]
+     }
+    },
+    {
+     "id": "f-siafi",
+     "rotulo": "Código SIAFI",
+     "relatorio_2024": "158128",
+     "relatorio_2025": "158128",
+     "setor": {
+      "responde": "PROAD",
+      "validam": [
+       "PROPLADI"
+      ]
+     }
+    },
+    {
+     "id": "f-natureza",
+     "rotulo": "Natureza jurídica",
+     "relatorio_2024": "Autarquia Federal",
+     "relatorio_2025": "Autarquia Federal",
+     "setor": {
+      "responde": "PROPLADI",
+      "validam": [
+       "PROAD"
+      ]
+     }
+    },
+    {
+     "id": "f-cnpj",
+     "rotulo": "CNPJ",
+     "relatorio_2024": "10.735.145/0001-94",
+     "relatorio_2025": "10.735.145/0001-94",
+     "setor": {
+      "responde": "PROAD",
+      "validam": [
+       "PROPLADI"
+      ]
+     }
+    },
+    {
+     "id": "f-cnae",
+     "rotulo": "Código CNAE",
+     "relatorio_2024": "8542-2/00",
+     "relatorio_2025": "8542-2/00",
+     "setor": {
+      "responde": "PROAD",
+      "validam": [
+       "PROPLADI"
+      ]
+     }
+    },
+    {
+     "id": "f-telefones",
+     "rotulo": "Telefones de contato",
+     "relatorio_2024": "(98) 98408-9520 / (98) 98405-7361 / (98) 98421-1007",
+     "relatorio_2025": "(98) 98408-9520 / (98) 98405-7361 / (98) 98421-1007",
+     "setor": {
+      "responde": "PROPLADI",
+      "validam": [
+       "PROAD"
+      ]
+     }
+    },
+    {
+     "id": "f-email",
+     "rotulo": "Endereço eletrônico",
+     "relatorio_2024": "gabinete@ifma.edu.br",
+     "relatorio_2025": "gabinete@ifma.edu.br",
+     "setor": {
+      "responde": "PROPLADI",
+      "validam": [
+       "PROAD"
+      ]
+     }
+    },
+    {
+     "id": "f-site",
+     "rotulo": "Página na internet",
+     "relatorio_2024": "http://portal.ifma.edu.br/",
+     "relatorio_2025": null,
+     "setor": {
+      "responde": "PROPLADI",
+      "validam": [
+       "PROAD"
+      ]
+     }
+    },
+    {
+     "id": "f-endereco",
+     "rotulo": "Endereço postal",
+     "relatorio_2024": "Avenida Colares Moreira, 477, Renascença, São Luís – MA, CEP 65075-441",
+     "relatorio_2025": null,
+     "setor": {
+      "responde": "PROPLADI",
+      "validam": [
+       "PROAD"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "gestoes",
+   "titulo": "Gestões relacionadas à unidade",
+   "itens": [
+    {
+     "id": "f-gestao-siafi",
+     "rotulo": "Código SIAFI da gestão",
+     "relatorio_2024": "26408",
+     "relatorio_2025": "26408",
+     "setor": {
+      "responde": "PROAD",
+      "validam": [
+       "PROPLADI"
+      ]
+     }
+    },
+    {
+     "id": "f-gestao-nome",
+     "rotulo": "Nome da gestão",
+     "relatorio_2024": "Instituto Federal de Educação, Ciência e Tecnologia do Maranhão – IFMA",
+     "relatorio_2025": "Instituto Federal de Educação, Ciência e Tecnologia do Maranhão",
+     "setor": {
+      "responde": "PROAD",
+      "validam": [
+       "PROPLADI"
+      ]
+     }
+    },
+    {
+     "id": "f-gestao-rel",
+     "rotulo": "Relação entre unidades gestoras e gestão",
+     "relatorio_2024": "O IFMA possui gestão única, com código 26408.",
+     "relatorio_2025": "O IFMA possui gestão única, com código 26408.",
+     "setor": {
+      "responde": "PROAD",
+      "validam": [
+       "PROPLADI"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "unidades-gestoras",
+   "titulo": "Unidades gestoras relacionadas à unidade",
+   "tipo": "tabela_unidades_gestoras",
+   "setor": {
+    "responde": "PROAD",
+    "validam": [
+     "PROPLADI"
+    ]
+   },
+   "unidades": [
+    {
+     "id": "ug-158128",
+     "codigo": "158128",
+     "nome_2025": "Reitoria",
+     "situacao_2024": "igual"
+    },
+    {
+     "id": "ug-158295",
+     "codigo": "158295",
+     "nome_2025": "Campus Açailândia",
+     "situacao_2024": "igual"
+    },
+    {
+     "id": "ug-158292",
+     "codigo": "158292",
+     "nome_2025": "Campus Alcântara",
+     "situacao_2024": "igual"
+    },
+    {
+     "id": "ug-154858",
+     "codigo": "154858",
+     "nome_2025": "Campus Araioses",
+     "situacao_2024": "igual"
+    },
+    {
+     "id": "ug-155112",
+     "codigo": "155112",
+     "nome_2025": "Campus Avançado Porto Franco",
+     "situacao_2024": "igual"
+    },
+    {
+     "id": "ug-155113",
+     "codigo": "155113",
+     "nome_2025": "Campus Avançado Rosário",
+     "situacao_2024": "igual"
+    },
+    {
+     "id": "ug-158297",
+     "codigo": "158297",
+     "nome_2025": "Campus Bacabal",
+     "situacao_2024": "igual"
+    },
+    {
+     "id": "ug-158284",
+     "codigo": "158284",
+     "nome_2025": "Campus Barra do Corda",
+     "situacao_2024": "igual"
+    },
+    {
+     "id": "ug-158285",
+     "codigo": "158285",
+     "nome_2025": "Campus Barreirinhas",
+     "situacao_2024": "igual"
+    },
+    {
+     "id": "ug-158283",
+     "codigo": "158283",
+     "nome_2025": "Campus Buriticupu",
+     "situacao_2024": "igual"
+    },
+    {
+     "id": "ug-155111",
+     "codigo": "155111",
+     "nome_2025": "Campus Carolina",
+     "situacao_2024": "Campus Avançado Carolina"
+    },
+    {
+     "id": "ug-158456",
+     "codigo": "158456",
+     "nome_2025": "Campus Caxias",
+     "situacao_2024": "igual"
+    },
+    {
+     "id": "ug-158293",
+     "codigo": "158293",
+     "nome_2025": "Campus Codó",
+     "situacao_2024": "igual"
+    },
+    {
+     "id": "ug-158455",
+     "codigo": "158455",
+     "nome_2025": "Campus Coelho Neto",
+     "situacao_2024": "igual"
+    },
+    {
+     "id": "ug-154854",
+     "codigo": "154854",
+     "nome_2025": "Campus Grajaú",
+     "situacao_2024": "igual"
+    },
+    {
+     "id": "ug-158294",
+     "codigo": "158294",
+     "nome_2025": "Campus Imperatriz",
+     "situacao_2024": "igual"
+    },
+    {
+     "id": "ug-154857",
+     "codigo": "154857",
+     "nome_2025": "Campus Itapecuru Mirim",
+     "situacao_2024": "igual"
+    },
+    {
+     "id": "ug-155569",
+     "codigo": "155569",
+     "nome_2025": "Campus Mirinzal",
+     "situacao_2024": "não constava"
+    },
+    {
+     "id": "ug-154855",
+     "codigo": "154855",
+     "nome_2025": "Campus Pedreiras",
+     "situacao_2024": "igual"
+    },
+    {
+     "id": "ug-158282",
+     "codigo": "158282",
+     "nome_2025": "Campus Pinheiro",
+     "situacao_2024": "igual"
+    },
+    {
+     "id": "ug-154860",
+     "codigo": "154860",
+     "nome_2025": "Campus Presidente Dutra",
+     "situacao_2024": "igual"
+    },
+    {
+     "id": "ug-158290",
+     "codigo": "158290",
+     "nome_2025": "Campus Santa Inês",
+     "situacao_2024": "igual"
+    },
+    {
+     "id": "ug-158291",
+     "codigo": "158291",
+     "nome_2025": "Campus São João dos Patos",
+     "situacao_2024": "igual"
+    },
+    {
+     "id": "ug-154859",
+     "codigo": "154859",
+     "nome_2025": "Campus São José de Ribamar",
+     "situacao_2024": "igual"
+    },
+    {
+     "id": "ug-158288",
+     "codigo": "158288",
+     "nome_2025": "Campus São Luís-Centro Histórico",
+     "situacao_2024": "igual"
+    },
+    {
+     "id": "ug-158276",
+     "codigo": "158276",
+     "nome_2025": "Campus São Luís-Maracanã",
+     "situacao_2024": "igual"
+    },
+    {
+     "id": "ug-158286",
+     "codigo": "158286",
+     "nome_2025": "Campus São Luís-Monte Castelo",
+     "situacao_2024": "igual"
+    },
+    {
+     "id": "ug-158296",
+     "codigo": "158296",
+     "nome_2025": "Campus São Raimundo das Mangabeiras",
+     "situacao_2024": "igual"
+    },
+    {
+     "id": "ug-158457",
+     "codigo": "158457",
+     "nome_2025": "Campus Timon",
+     "situacao_2024": "igual"
+    },
+    {
+     "id": "ug-154856",
+     "codigo": "154856",
+     "nome_2025": "Campus Viana",
+     "situacao_2024": "igual"
+    },
+    {
+     "id": "ug-156448",
+     "codigo": "156448",
+     "nome_2025": "Campus Vitorino Freire",
+     "situacao_2024": "não constava"
+    },
+    {
+     "id": "ug-158289",
+     "codigo": "158289",
+     "nome_2025": "Campus Zé Doca",
+     "situacao_2024": "igual"
+    }
+   ],
+   "sugestoes_de_inclusao_sem_codigo": [
+    "Campus Amarante do Maranhão",
+    "Campus Balsas",
+    "Campus Chapadinha",
+    "Campus Colinas"
+   ]
+  },
+  {
+   "id": "analise",
+   "titulo": "Texto de análise",
+   "itens": [
+    {
+     "id": "f-analise",
+     "rotulo": "Texto de análise",
+     "relatorio_2024": null,
+     "relatorio_2025": "A estrutura organizacional e a configuração multicampi do IFMA evidenciam a complexidade de sua atuação institucional, marcada pela descentralização administrativa e pela ampla capilaridade territorial. Esse modelo impõe desafios de coordenação, padronização de processos e alocação eficiente de recursos, ao mesmo tempo em que amplia a capacidade de atendimento às demandas regionais e de promoção do desenvolvimento socioeconômico do estado do Maranhão.",
+     "setor": {
+      "responde": "PROPLADI",
+      "validam": [
+       "PROAD"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

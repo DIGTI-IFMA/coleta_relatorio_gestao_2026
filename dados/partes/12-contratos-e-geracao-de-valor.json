@@ -1,0 +1,195 @@
+{
+ "id": "c1k",
+ "item_do_sumario": "p-contratos1",
+ "capitulo": "Capítulo 1. Visão geral da organização e ambiente externo",
+ "titulo": "Contratos e geração de valor",
+ "paginas_relatorio_2025": "25",
+ "alinea_do_sumario": "f",
+ "setor": {
+  "responde": "PROAD",
+  "validam": []
+ },
+ "descricao": "Traz a página 25 do Relatório 2025. A figura aparece como imagem e também em texto.",
+ "topicos": [
+  {
+   "titulo_do_slide": "CONTRATOS E GERAÇÃO DE VALOR",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-c1k-intro",
+     "titulo": "Planejamento das contratações",
+     "relatorio_2024": "As contratações realizadas pelo Instituto Federal do Maranhão (IFMA) são estrategicamente planejadas para garantir o cumprimento dos objetivos institucionais , alinhando-se aos princípios e critérios da Administração Pública . Esse processo assegura a continuidade das operações institucionais , contribuindo para a expansão da oferta de cursos e a otimização dos serviços prestados à sociedade.",
+     "relatorio_2025": "As contratações são planejadas com o intuito de alcançar os objetivos estratégicos da Instituição e seu processamento atende os critérios e princípios que regem a Administração Pública, garantindo o funcionamento contínuo do Órgão, contribuindo para a expansão da oferta de cursos e a otimização dos serviços prestados à sociedade. As entregas resultantes dessas contratações não apenas asseguram o cumprimento da missão institucional, mas também aproximam os usuários da proposta de valor estabelecida na sua cadeia de valores, evidenciando a importância dessas ações para o desenvolvimento educacional regional, conforme ilustrado na figura ao lado."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1k-link",
+     "titulo": "Consulta aos contratos",
+     "relatorio_2024": "Para garantir a transparência e o acesso às informações sobre os contratos firmados , o IFMA disponibiliza, por meio do portal Comprasnet, um banco de dados com os registros das contratações realizadas. Os documentos podem ser consultados no seguinte link:🔗 https://contratos.comprasnet.gov.br/transparencia?orgao=26408",
+     "relatorio_2025": "No link: https://contratos.comprasnet.gov.br/transparencia?orgao=26408, estão disponibilizados os contratos resultantes dos processos das contratações realizadas no âmbito do IFMA."
+    },
+    {
+     "tipo": "figura",
+     "id": "n-c1k-fig",
+     "titulo": "Figura da cadeia de valor das contratações",
+     "arquivo_2025": "imagens/c1k-fig.jpg",
+     "pagina_2025": 25,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1k-fig1",
+     "titulo": "Do planejamento ao usuário",
+     "relatorio_2024": null,
+     "relatorio_2025": "Contratações (recursos estratégicos); Objetivos (metas institucionais); Missão (expansão do ensino); Proposta de valor (resultado final); Usuário (sociedade beneficiada)"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1k-fig2",
+     "titulo": "Alinhamento estratégico",
+     "relatorio_2024": null,
+     "relatorio_2025": "As compras garantem o funcionamento contínuo e a expansão da oferta de cursos."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1k-fig3",
+     "titulo": "Resultado final",
+     "relatorio_2024": null,
+     "relatorio_2025": "É o resultado final que conecta os serviços do IFMA às necessidades da sociedade."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1k-real",
+     "titulo": "Contratações realizadas no ano",
+     "relatorio_2024": null,
+     "relatorio_2025": "As contratações realizadas pelo IFMA em 2025 demonstram alinhamento com os objetivos estratégicos institucionais, contribuindo para a manutenção das atividades finalísticas e para a expansão da oferta educacional. A centralização e o planejamento das aquisições favoreceram a otimização dos recursos públicos, evidenciando ganhos de eficiência administrativa e reforçando a capacidade institucional de geração de valor público.",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1k-escala",
+     "titulo": "Economia de escala",
+     "relatorio_2024": null,
+     "relatorio_2025": "A centralização das licitações visa padronizar processos e reduzir custos institucionais"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1k-pad0",
+     "titulo": "Medidas",
+     "subtitulo": "Objetivo: Padronizar e favorecer a economia de escala",
+     "relatorio_2024": null,
+     "relatorio_2025": "Levantamento de contratações  passíveis de centralização, definição de metodologia"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1k-pad1",
+     "titulo": "Prazos",
+     "relatorio_2024": null,
+     "relatorio_2025": "12 meses"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1k-pad2",
+     "titulo": "Responsáveis",
+     "relatorio_2024": null,
+     "relatorio_2025": "Comitê gestor de contratações"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1k-pad3",
+     "titulo": "Metas",
+     "relatorio_2024": null,
+     "relatorio_2025": "Centralizar as licitações  dos Campi em Polos e na Reitoria"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1k-pad4",
+     "titulo": "Resultados",
+     "relatorio_2024": null,
+     "relatorio_2025": "Concentração das contratações nos polos e Reitoria. Economia do recurso humanos e financeiros"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1k-dem0",
+     "titulo": "Medidas",
+     "subtitulo": "Objetivo: Levantar as demandas a serem contratadas",
+     "relatorio_2024": null,
+     "relatorio_2025": "Reuniões com Campi; Apreciação e aprovação dos PCAs"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1k-dem1",
+     "titulo": "Prazos",
+     "relatorio_2024": null,
+     "relatorio_2025": "4 meses"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1k-dem2",
+     "titulo": "Responsáveis",
+     "relatorio_2024": null,
+     "relatorio_2025": "Requisitantes das unidades administrativas; Ter as demandas no PAC"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1k-dem3",
+     "titulo": "Metas",
+     "relatorio_2024": null,
+     "relatorio_2025": "Obter as demandas levantadas e adequadas ao orçamento"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1k-dem4",
+     "titulo": "Resultados",
+     "relatorio_2024": null,
+     "relatorio_2025": "PCA pronto para executar em 2026"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1k-pca0",
+     "titulo": "Medidas",
+     "subtitulo": "Objetivo: Execução do PCA 2025",
+     "relatorio_2024": null,
+     "relatorio_2025": "Estabelecer calendário das licitações; Destinar aos polos as licitações passíveis de descentralização; Indicação de comissões de planejamento; Elaboração de artefatos de licitação.",
+     "dica": "O objetivo cita o PCA 2025. Em 2026, trata-se do PCA 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1k-pca1",
+     "titulo": "Prazos",
+     "relatorio_2024": null,
+     "relatorio_2025": "12 meses"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1k-pca2",
+     "titulo": "Responsáveis",
+     "relatorio_2024": null,
+     "relatorio_2025": "Comitê gestor de contratações; Campus; Comissões de planejamento e agente de contratação"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1k-pca3",
+     "titulo": "Metas",
+     "relatorio_2024": null,
+     "relatorio_2025": "Suprir o órgão de bens e serviços necessários ao desenvolvimento de suas atividades finalísticas"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1k-pca4",
+     "titulo": "Resultados",
+     "relatorio_2024": null,
+     "relatorio_2025": "Algumas demandas não foram possíveis de execução devido às limitações orçamentárias"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1k-integra",
+     "titulo": "Integração de valores",
+     "subtitulo": "Integração de valores",
+     "relatorio_2024": null,
+     "relatorio_2025": "Alinha metas organizacionais com a racionalização de recursos humanos e financeiros"
+    }
+   ]
+  }
+ ]
+}

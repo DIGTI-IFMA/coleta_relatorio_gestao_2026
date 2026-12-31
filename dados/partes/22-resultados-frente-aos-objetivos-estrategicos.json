@@ -1,0 +1,2875 @@
+{
+ "id": "g3o",
+ "item_do_sumario": "p-resultados",
+ "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+ "titulo": "Resultados frente aos objetivos estratégicos",
+ "paginas_relatorio_2025": "60–72",
+ "alinea_do_sumario": "b e c",
+ "setor": {
+  "responde": "PROPLADI",
+  "validam": [
+   "PROAD",
+   "PRENAE",
+   "PROEXT",
+   "PRPGI",
+   "CERTEC"
+  ],
+  "a_confirmar": "A alínea c traz seis setores. Sugestão: a PROPLADI responde e os outros cinco validam."
+ },
+ "descricao": "Traz as páginas 60 a 72 do Relatório 2025. Cada velocímetro e cada gráfico virou uma tabela com resultado e meta; o percentual da meta é calculado.",
+ "topicos": [
+  {
+   "titulo_do_slide": "RESULTADOS ALCANÇADOS FRENTE AOS OBJETIVOS ESTRATÉGICOS – OBJETIVO ESTRATÉGICO 1: otimizar a aplicação de recursos orçamentários e captar recursos externos",
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "id": "g3oie",
+     "titulo": "Índice de execução orçamentária com projetos estratégicos",
+     "referencia_no_relatorio": "RESULTADOS ALCANÇADOS FRENTE AOS OBJETIVOS ESTRATÉGICOS – OBJETIVO ESTRATÉGICO 1: otimizar a aplicação de recursos orçamentários e captar recursos externos",
+     "unidade": "%",
+     "fonte": "SUAP",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kres",
+       "nome": "Resultado",
+       "valores": {
+        "2021": 132.06,
+        "2022": 100,
+        "2023": 100,
+        "2024": 100,
+        "2025": 100
+       }
+      },
+      {
+       "id": "kmet",
+       "nome": "Meta",
+       "valores": {
+        "2021": 100,
+        "2022": 100,
+        "2023": 100,
+        "2024": 100,
+        "2025": 100
+       }
+      },
+      {
+       "id": "kpct",
+       "nome": "% da meta alcançada",
+       "valores": {
+        "2021": 132.06,
+        "2022": 100,
+        "2023": 100,
+        "2024": 100,
+        "2025": 100
+       },
+       "calculo": {
+        "regra": "percentual",
+        "numerador": "kres",
+        "denominador": "kmet",
+        "digitavel": false
+       }
+      }
+     ],
+     "regras": {
+      "casas_decimais": 2,
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "sem_coluna_de_variacao": true
+     },
+     "nota": "Se este indicador não existe no ciclo 2026–2030, clique em “Não se aplica em 2026”."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gg3oie",
+     "titulo": "Índice de execução orçamentária com projetos estratégicos",
+     "tabela": "g3oie",
+     "forma": "colunas",
+     "unidade": "em %",
+     "eixo": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Resultado",
+       "valores": [
+        132.06,
+        100,
+        100,
+        100,
+        100,
+        null
+       ]
+      },
+      {
+       "nome": "Meta",
+       "valores": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gg3oie",
+      "t": "g3oie",
+      "n": "Índice de execução orçamentária com projetos estratégicos",
+      "un": "em %",
+      "d": 1,
+      "dc": 2,
+      "lab": 2,
+      "s": [
+       [
+        "kres",
+        "Resultado"
+       ],
+       [
+        "kmet",
+        "Meta"
+       ]
+      ],
+      "k": "c",
+      "ls": [
+       [
+        "kpct",
+        "Atingiu da meta",
+        {
+         "un": "em %",
+         "d": 1,
+         "dc": 2
+        }
+       ]
+      ],
+      "os": 1
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "g3oic",
+     "titulo": "Índice de impacto da captação de recursos externos sobre o orçamento total",
+     "referencia_no_relatorio": "RESULTADOS ALCANÇADOS FRENTE AOS OBJETIVOS ESTRATÉGICOS – OBJETIVO ESTRATÉGICO 1: otimizar a aplicação de recursos orçamentários e captar recursos externos",
+     "unidade": "%",
+     "fonte": "SUAP",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kres",
+       "nome": "Resultado",
+       "valores": {
+        "2021": 12.7,
+        "2022": 20.79,
+        "2023": 50.85,
+        "2024": 52.5,
+        "2025": 58.1
+       }
+      },
+      {
+       "id": "kmet",
+       "nome": "Meta",
+       "valores": {
+        "2021": 10,
+        "2022": 10,
+        "2023": 15,
+        "2024": 20,
+        "2025": 20
+       }
+      },
+      {
+       "id": "kpct",
+       "nome": "% da meta alcançada",
+       "valores": {
+        "2021": 127,
+        "2022": 207.9,
+        "2023": 339,
+        "2024": 262.5,
+        "2025": 290.5
+       },
+       "calculo": {
+        "regra": "percentual",
+        "numerador": "kres",
+        "denominador": "kmet",
+        "digitavel": false
+       }
+      }
+     ],
+     "regras": {
+      "casas_decimais": 2,
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "sem_coluna_de_variacao": true
+     },
+     "nota": "Se este indicador não existe no ciclo 2026–2030, clique em “Não se aplica em 2026”."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gg3oic",
+     "titulo": "Índice de impacto da captação de recursos externos sobre o orçamento total",
+     "tabela": "g3oic",
+     "forma": "colunas",
+     "unidade": "em %",
+     "eixo": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Resultado",
+       "valores": [
+        12.7,
+        20.79,
+        50.85,
+        52.5,
+        58.1,
+        null
+       ]
+      },
+      {
+       "nome": "Meta",
+       "valores": [
+        10,
+        10,
+        15,
+        20,
+        20,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gg3oic",
+      "t": "g3oic",
+      "n": "Índice de impacto da captação de recursos externos sobre o orçamento total",
+      "un": "em %",
+      "d": 1,
+      "dc": 2,
+      "lab": 2,
+      "s": [
+       [
+        "kres",
+        "Resultado"
+       ],
+       [
+        "kmet",
+        "Meta"
+       ]
+      ],
+      "k": "c",
+      "ls": [
+       [
+        "kpct",
+        "Atingiu da meta",
+        {
+         "un": "em %",
+         "d": 1,
+         "dc": 2
+        }
+       ]
+      ],
+      "os": 1
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3o-an1",
+     "titulo": "Análise crítica",
+     "relatorio_2024": null,
+     "relatorio_2025": "Em 2025, o indicador “Índice de Execução Orçamentária com Projetos Estratégicos” manteve o atingimento integral da meta estabelecida (100%) pelo quarto ano consecutivo, evidenciando o alinhamento entre a execução orçamentária e as prioridades institucionais do IFMA. Entre os projetos estratégicos com maior contribuição para esse resultado destacam-se Campus Referência, Fábrica de Inovação, Mulheres Mil e IFMA Sustentável, reforçando a capacidade institucional de transformar planejamento em entregas efetivas. No mesmo período, o IFMA ampliou sua capacidade de captação de recursos externos, alcançando 58,1% no indicador “Índice de Impacto da Captação de Recursos Externos”, equivalente a 290,5% da meta fixada (20%) e superior ao resultado obtido em 2024 (52,5%). O desempenho consolida um ciclo contínuo de crescimento iniciado em 2023 e reflete o fortalecimento da articulação institucional com entes federativos e parlamentares, a qualificação dos projetos apresentados e a consolidação de mecanismos internos de planejamento, monitoramento e captação de recursos extraordinários. Destaca-se, nesse contexto, a relevância das emendas parlamentares, especialmente as de bancada, como importante fonte de financiamento complementar para a expansão e melhoria das ações institucionais. Paralelamente, iniciativas como o IFMA+ Parlamentares reforçam a governança, a transparência e a rastreabilidade dos recursos captados, alinhando a instituição às boas práticas de accountability e controle social. Em conjunto, os resultados observados entre 2023 e 2025 demonstram a consolidação de uma política institucional eficaz de captação de recursos externos, com impacto direto na sustentabilidade financeira e na capacidade de investimento do IFMA.",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "RESULTADOS ALCANÇADOS FRENTE AOS OBJETIVOS ESTRATÉGICOS – OBJETIVO ESTRATÉGICO 2: adequar e consolidar a infraestrutura acadêmica, administrativa e tecnológica",
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "id": "g3oea",
+     "titulo": "Eficiência do acervo bibliográfico das bibliotecas",
+     "referencia_no_relatorio": "RESULTADOS ALCANÇADOS FRENTE AOS OBJETIVOS ESTRATÉGICOS – OBJETIVO ESTRATÉGICO 2: adequar e consolidar a infraestrutura acadêmica, administrativa e tecnológica",
+     "unidade": "índice",
+     "fonte": "SUAP",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kres",
+       "nome": "Resultado",
+       "valores": {
+        "2021": 4.58,
+        "2022": 3.15,
+        "2023": 3,
+        "2024": 3.71,
+        "2025": 6.16
+       }
+      },
+      {
+       "id": "kmet",
+       "nome": "Meta",
+       "valores": {
+        "2021": 5,
+        "2022": 5,
+        "2023": 5,
+        "2024": 5,
+        "2025": 5
+       }
+      },
+      {
+       "id": "kpct",
+       "nome": "% da meta alcançada",
+       "valores": {
+        "2021": 91.6,
+        "2022": 63,
+        "2023": 60,
+        "2024": 74.2,
+        "2025": 123.2
+       },
+       "calculo": {
+        "regra": "percentual",
+        "numerador": "kres",
+        "denominador": "kmet",
+        "digitavel": false
+       }
+      }
+     ],
+     "regras": {
+      "casas_decimais": 2,
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "sem_coluna_de_variacao": true
+     },
+     "nota": "Se este indicador não existe no ciclo 2026–2030, clique em “Não se aplica em 2026”."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gg3oea",
+     "titulo": "Eficiência do acervo bibliográfico das bibliotecas",
+     "tabela": "g3oea",
+     "forma": "colunas",
+     "unidade": null,
+     "eixo": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Resultado",
+       "valores": [
+        4.58,
+        3.15,
+        3,
+        3.71,
+        6.16,
+        null
+       ]
+      },
+      {
+       "nome": "Meta",
+       "valores": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gg3oea",
+      "t": "g3oea",
+      "n": "Eficiência do acervo bibliográfico das bibliotecas",
+      "un": "",
+      "d": 1,
+      "dc": 2,
+      "lab": 2,
+      "s": [
+       [
+        "kres",
+        "Resultado"
+       ],
+       [
+        "kmet",
+        "Meta"
+       ]
+      ],
+      "k": "c",
+      "ls": [
+       [
+        "kpct",
+        "Atingiu da meta",
+        {
+         "un": "em %",
+         "d": 1,
+         "dc": 2
+        }
+       ]
+      ],
+      "os": 1
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "g3oia",
+     "titulo": "Índice de acessibilidade das unidades (ABNT/NBR 9050)",
+     "referencia_no_relatorio": "RESULTADOS ALCANÇADOS FRENTE AOS OBJETIVOS ESTRATÉGICOS – OBJETIVO ESTRATÉGICO 2: adequar e consolidar a infraestrutura acadêmica, administrativa e tecnológica",
+     "unidade": "%",
+     "fonte": "SUAP",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kres",
+       "nome": "Resultado",
+       "valores": {
+        "2021": 65.1,
+        "2022": 66.61,
+        "2023": 67.72,
+        "2024": 65.93,
+        "2025": 71.19
+       }
+      },
+      {
+       "id": "kmet",
+       "nome": "Meta",
+       "valores": {
+        "2021": 95,
+        "2022": 95,
+        "2023": 95,
+        "2024": 95,
+        "2025": 95
+       }
+      },
+      {
+       "id": "kpct",
+       "nome": "% da meta alcançada",
+       "valores": {
+        "2021": 68.53,
+        "2022": 70.12,
+        "2023": 71.28,
+        "2024": 69.4,
+        "2025": 74.94
+       },
+       "calculo": {
+        "regra": "percentual",
+        "numerador": "kres",
+        "denominador": "kmet",
+        "digitavel": false
+       }
+      }
+     ],
+     "regras": {
+      "casas_decimais": 2,
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "sem_coluna_de_variacao": true
+     },
+     "nota": "Se este indicador não existe no ciclo 2026–2030, clique em “Não se aplica em 2026”."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gg3oia",
+     "titulo": "Índice de acessibilidade das unidades (ABNT/NBR 9050)",
+     "tabela": "g3oia",
+     "forma": "colunas",
+     "unidade": "em %",
+     "eixo": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Resultado",
+       "valores": [
+        65.1,
+        66.61,
+        67.72,
+        65.93,
+        71.19,
+        null
+       ]
+      },
+      {
+       "nome": "Meta",
+       "valores": [
+        95,
+        95,
+        95,
+        95,
+        95,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gg3oia",
+      "t": "g3oia",
+      "n": "Índice de acessibilidade das unidades (ABNT/NBR 9050)",
+      "un": "em %",
+      "d": 1,
+      "dc": 2,
+      "lab": 2,
+      "s": [
+       [
+        "kres",
+        "Resultado"
+       ],
+       [
+        "kmet",
+        "Meta"
+       ]
+      ],
+      "k": "c",
+      "ls": [
+       [
+        "kpct",
+        "Atingiu da meta",
+        {
+         "un": "em %",
+         "d": 1,
+         "dc": 2
+        }
+       ]
+      ],
+      "os": 1
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3o-an2",
+     "titulo": "Análise crítica",
+     "relatorio_2024": null,
+     "relatorio_2025": "Em 2025, o indicador de Eficiência do Acervo Bibliográfico apresentou desempenho superior ao esperado, alcançando o valor de 6,16, o que corresponde a 123,20% da meta estabelecida (5,0). O resultado representa uma inflexão positiva em relação ao exercício anterior e evidencia o avanço na gestão e qualificação do acervo institucional, impulsionado, sobretudo, pela consolidação da Rede de Bibliotecas Integradas do IFMA (REDEBI), cujas ações estruturantes contribuíram para a padronização de processos, o planejamento sistêmico e a ampliação da disponibilidade de recursos informacionais. Por outro lado, o Índice de Acessibilidade das Unidades do IFMA atingiu 71,19%, correspondendo a 74,94% da meta fixada (95%), apresentando evolução em relação a 2024, porém ainda aquém do desempenho esperado. Embora a melhora sinalize a efetividade inicial das ações corretivas implementadas, o indicador permanece como ponto de atenção institucional, tendo em vista os desafios estruturais associados à adequação de edificações existentes, que demandam investimentos contínuos e de maior vulto, ao passo que os novos projetos já incorporam requisitos de acessibilidade alinhados ao padrão de Campus Referência, com tendência de impacto positivo nos ciclos futuros.",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "tabela",
+     "id": "g3obi",
+     "titulo": "Blocos de infraestrutura física construída em relação ao Campus Referência",
+     "referencia_no_relatorio": "RESULTADOS ALCANÇADOS FRENTE AOS OBJETIVOS ESTRATÉGICOS – OBJETIVO ESTRATÉGICO 2: adequar e consolidar a infraestrutura acadêmica, administrativa e tecnológica",
+     "unidade": "%",
+     "fonte": "SUAP",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kres",
+       "nome": "Resultado",
+       "valores": {
+        "2021": 72.69,
+        "2022": 74.02,
+        "2023": 78.3,
+        "2024": 77.41,
+        "2025": 89.66
+       }
+      },
+      {
+       "id": "kmet",
+       "nome": "Meta",
+       "valores": {
+        "2021": 80,
+        "2022": 80,
+        "2023": 80,
+        "2024": 85,
+        "2025": 85
+       }
+      },
+      {
+       "id": "kpct",
+       "nome": "% da meta alcançada",
+       "valores": {
+        "2021": 90.86,
+        "2022": 92.52,
+        "2023": 97.88,
+        "2024": 91.07,
+        "2025": 105.48
+       },
+       "calculo": {
+        "regra": "percentual",
+        "numerador": "kres",
+        "denominador": "kmet",
+        "digitavel": false
+       }
+      }
+     ],
+     "regras": {
+      "casas_decimais": 2,
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "sem_coluna_de_variacao": true
+     },
+     "nota": "Se este indicador não existe no ciclo 2026–2030, clique em “Não se aplica em 2026”."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gg3obi",
+     "titulo": "Blocos de infraestrutura física construída em relação ao Campus Referência",
+     "tabela": "g3obi",
+     "forma": "colunas",
+     "unidade": "em %",
+     "eixo": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Resultado",
+       "valores": [
+        72.69,
+        74.02,
+        78.3,
+        77.41,
+        89.66,
+        null
+       ]
+      },
+      {
+       "nome": "Meta",
+       "valores": [
+        80,
+        80,
+        80,
+        85,
+        85,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gg3obi",
+      "t": "g3obi",
+      "n": "Blocos de infraestrutura física construída em relação ao Campus Referência",
+      "un": "em %",
+      "d": 1,
+      "dc": 2,
+      "lab": 2,
+      "s": [
+       [
+        "kres",
+        "Resultado"
+       ],
+       [
+        "kmet",
+        "Meta"
+       ]
+      ],
+      "k": "c",
+      "ls": [
+       [
+        "kpct",
+        "Atingiu da meta",
+        {
+         "un": "em %",
+         "d": 1,
+         "dc": 2
+        }
+       ]
+      ],
+      "os": 1
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "g3ogi",
+     "titulo": "Investimentos em equipamentos de laboratórios",
+     "referencia_no_relatorio": "RESULTADOS ALCANÇADOS FRENTE AOS OBJETIVOS ESTRATÉGICOS – OBJETIVO ESTRATÉGICO 2: adequar e consolidar a infraestrutura acadêmica, administrativa e tecnológica",
+     "unidade": "%",
+     "fonte": "SUAP",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kres",
+       "nome": "Resultado",
+       "valores": {
+        "2021": 35.21,
+        "2022": 24.39,
+        "2023": 18.82,
+        "2024": 23.09,
+        "2025": 63.52
+       }
+      },
+      {
+       "id": "kmet",
+       "nome": "Meta",
+       "valores": {
+        "2021": 37.28,
+        "2022": 37.28,
+        "2023": 37.28,
+        "2024": 37.28,
+        "2025": 37.28
+       }
+      },
+      {
+       "id": "kpct",
+       "nome": "% da meta alcançada",
+       "valores": {
+        "2021": 94.45,
+        "2022": 65.42,
+        "2023": 50.48,
+        "2024": 61.94,
+        "2025": 170.39
+       },
+       "calculo": {
+        "regra": "percentual",
+        "numerador": "kres",
+        "denominador": "kmet",
+        "digitavel": false
+       }
+      }
+     ],
+     "regras": {
+      "casas_decimais": 2,
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "sem_coluna_de_variacao": true
+     },
+     "conferir_no_relatorio_2025": "O gráfico da página 62 traz 105,48% como percentual da meta de 2025. O velocímetro e a conta dão 170%.",
+     "nota": "Se este indicador não existe no ciclo 2026–2030, clique em “Não se aplica em 2026”."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gg3ogi",
+     "titulo": "Investimentos em equipamentos de laboratórios",
+     "tabela": "g3ogi",
+     "forma": "colunas",
+     "unidade": "em %",
+     "eixo": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Resultado",
+       "valores": [
+        35.21,
+        24.39,
+        18.82,
+        23.09,
+        63.52,
+        null
+       ]
+      },
+      {
+       "nome": "Meta",
+       "valores": [
+        37.28,
+        37.28,
+        37.28,
+        37.28,
+        37.28,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gg3ogi",
+      "t": "g3ogi",
+      "n": "Investimentos em equipamentos de laboratórios",
+      "un": "em %",
+      "d": 1,
+      "dc": 2,
+      "lab": 2,
+      "s": [
+       [
+        "kres",
+        "Resultado"
+       ],
+       [
+        "kmet",
+        "Meta"
+       ]
+      ],
+      "k": "c",
+      "ls": [
+       [
+        "kpct",
+        "Atingiu da meta",
+        {
+         "un": "em %",
+         "d": 1,
+         "dc": 2
+        }
+       ]
+      ],
+      "os": 1
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3o-an3",
+     "titulo": "Análise crítica",
+     "relatorio_2024": null,
+     "relatorio_2025": "Em 2025, os indicadores relacionados à infraestrutura institucional evidenciam avanço alinhamento estratégico das ações de investimento do IFMA. O indicador de Percentual de Blocos de Infraestrutura Física Construída atingiu 89,66%, superando a meta estabelecida (85%) e revertendo a tendência de queda observada no exercício anterior, refletindo a retomada da capacidade de investimento em obras, impulsionada, sobretudo, pela captação de recursos extraordinários, com destaque para emendas parlamentares, e pelo direcionamento estratégico dos investimentos para projetos prioritários. Esse resultado contribui diretamente para o alinhamento dos campi ao padrão de Campus Referência, promovendo a padronização e a melhoria das condições físicas para o desenvolvimento das atividades acadêmicas. De forma complementar, o indicador de Investimentos em Equipamentos de Laboratórios apresentou desempenho expressivo, alcançando 63,52%, o que corresponde a 170,36% da meta estabelecida, evidenciando uma inflexão relevante na priorização dos recursos de capital, com forte direcionamento para a modernização e ampliação da infraestrutura laboratorial. Esse desempenho reflete o êxito das estratégias de captação de recursos e da política institucional de fortalecimento das atividades de ensino, pesquisa e extensão.",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "tabela",
+     "id": "g3opd",
+     "titulo": "Taxa de implementação das ações sistêmicas do PDTIC",
+     "referencia_no_relatorio": "RESULTADOS ALCANÇADOS FRENTE AOS OBJETIVOS ESTRATÉGICOS – OBJETIVO ESTRATÉGICO 2: adequar e consolidar a infraestrutura acadêmica, administrativa e tecnológica",
+     "unidade": "%",
+     "fonte": "SUAP",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kres",
+       "nome": "Resultado",
+       "valores": {
+        "2021": 59.52,
+        "2022": 58.82,
+        "2023": 62.07,
+        "2024": 81.82,
+        "2025": 83.33
+       }
+      },
+      {
+       "id": "kmet",
+       "nome": "Meta",
+       "valores": {
+        "2021": 60,
+        "2022": 60,
+        "2023": 60,
+        "2024": 60,
+        "2025": 60
+       }
+      },
+      {
+       "id": "kpct",
+       "nome": "% da meta alcançada",
+       "valores": {
+        "2021": 99.2,
+        "2022": 98.03,
+        "2023": 103.45,
+        "2024": 136.37,
+        "2025": 138.88
+       },
+       "calculo": {
+        "regra": "percentual",
+        "numerador": "kres",
+        "denominador": "kmet",
+        "digitavel": false
+       }
+      }
+     ],
+     "regras": {
+      "casas_decimais": 2,
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "sem_coluna_de_variacao": true
+     },
+     "nota": "Se este indicador não existe no ciclo 2026–2030, clique em “Não se aplica em 2026”."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gg3opd",
+     "titulo": "Taxa de implementação das ações sistêmicas do PDTIC",
+     "tabela": "g3opd",
+     "forma": "colunas",
+     "unidade": "em %",
+     "eixo": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Resultado",
+       "valores": [
+        59.52,
+        58.82,
+        62.07,
+        81.82,
+        83.33,
+        null
+       ]
+      },
+      {
+       "nome": "Meta",
+       "valores": [
+        60,
+        60,
+        60,
+        60,
+        60,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gg3opd",
+      "t": "g3opd",
+      "n": "Taxa de implementação das ações sistêmicas do PDTIC",
+      "un": "em %",
+      "d": 1,
+      "dc": 2,
+      "lab": 2,
+      "s": [
+       [
+        "kres",
+        "Resultado"
+       ],
+       [
+        "kmet",
+        "Meta"
+       ]
+      ],
+      "k": "c",
+      "ls": [
+       [
+        "kpct",
+        "Atingiu da meta",
+        {
+         "un": "em %",
+         "d": 1,
+         "dc": 2
+        }
+       ]
+      ],
+      "os": 1
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3o-an4",
+     "titulo": "Análise crítica",
+     "relatorio_2024": null,
+     "relatorio_2025": "Em 2025, o indicador Taxa de Implementação de Ações Sistêmicas do PDTIC alcançou 83,33%, correspondendo a 138,89% da meta estabelecida (60%), mantendo o elevado desempenho observado no exercício anterior. O resultado evidencia a continuidade e a consistência das ações de transformação digital no âmbito do IFMA, com destaque para o fortalecimento da infraestrutura tecnológica, a ampliação da oferta de serviços digitais e o aprimoramento das políticas de segurança da informação. A manutenção do indicador em patamar superior ao referencial estabelecido sinaliza a institucionalização das práticas de governança de Tecnologia da Informação e Comunicação, com impactos positivos na eficiência operacional e no suporte às atividades acadêmicas e administrativas, consolidando o papel estratégico da TIC no processo de modernização da gestão institucional.",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "RESULTADOS ALCANÇADOS FRENTE AOS OBJETIVOS ESTRATÉGICOS – OBJETIVO ESTRATÉGICO 3: aprimorar a comunicação interna e externa",
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "id": "g3oce",
+     "titulo": "Índice de comunicação externa",
+     "referencia_no_relatorio": "RESULTADOS ALCANÇADOS FRENTE AOS OBJETIVOS ESTRATÉGICOS – OBJETIVO ESTRATÉGICO 3: aprimorar a comunicação interna e externa",
+     "unidade": "%",
+     "fonte": "SUAP",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kres",
+       "nome": "Resultado",
+       "valores": {
+        "2021": 77.78,
+        "2022": 77.78,
+        "2023": 77.78,
+        "2024": 55.56,
+        "2025": 55.56
+       }
+      },
+      {
+       "id": "kmet",
+       "nome": "Meta",
+       "valores": {
+        "2021": 80,
+        "2022": 80,
+        "2023": 80,
+        "2024": 85,
+        "2025": 85
+       }
+      },
+      {
+       "id": "kpct",
+       "nome": "% da meta alcançada",
+       "valores": {
+        "2021": 97.23,
+        "2022": 97.23,
+        "2023": 97.23,
+        "2024": 65.36,
+        "2025": 65.36
+       },
+       "calculo": {
+        "regra": "percentual",
+        "numerador": "kres",
+        "denominador": "kmet",
+        "digitavel": false
+       }
+      }
+     ],
+     "regras": {
+      "casas_decimais": 2,
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "sem_coluna_de_variacao": true
+     },
+     "nota": "Se este indicador não existe no ciclo 2026–2030, clique em “Não se aplica em 2026”."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gg3oce",
+     "titulo": "Índice de comunicação externa",
+     "tabela": "g3oce",
+     "forma": "colunas",
+     "unidade": "em %",
+     "eixo": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Resultado",
+       "valores": [
+        77.78,
+        77.78,
+        77.78,
+        55.56,
+        55.56,
+        null
+       ]
+      },
+      {
+       "nome": "Meta",
+       "valores": [
+        80,
+        80,
+        80,
+        85,
+        85,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gg3oce",
+      "t": "g3oce",
+      "n": "Índice de comunicação externa",
+      "un": "em %",
+      "d": 1,
+      "dc": 2,
+      "lab": 2,
+      "s": [
+       [
+        "kres",
+        "Resultado"
+       ],
+       [
+        "kmet",
+        "Meta"
+       ]
+      ],
+      "k": "c",
+      "ls": [
+       [
+        "kpct",
+        "Atingiu da meta",
+        {
+         "un": "em %",
+         "d": 1,
+         "dc": 2
+        }
+       ]
+      ],
+      "os": 1
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "g3oco",
+     "titulo": "Índice de comunicação interna",
+     "referencia_no_relatorio": "RESULTADOS ALCANÇADOS FRENTE AOS OBJETIVOS ESTRATÉGICOS – OBJETIVO ESTRATÉGICO 3: aprimorar a comunicação interna e externa",
+     "unidade": "%",
+     "fonte": "SUAP",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kres",
+       "nome": "Resultado",
+       "valores": {
+        "2021": 75.78,
+        "2022": 79.08,
+        "2023": 79.56,
+        "2024": 77.11,
+        "2025": 81.15
+       }
+      },
+      {
+       "id": "kmet",
+       "nome": "Meta",
+       "valores": {
+        "2021": 80,
+        "2022": 80,
+        "2023": 80,
+        "2024": 85,
+        "2025": 85
+       }
+      },
+      {
+       "id": "kpct",
+       "nome": "% da meta alcançada",
+       "valores": {
+        "2021": 94.73,
+        "2022": 98.85,
+        "2023": 99.45,
+        "2024": 90.72,
+        "2025": 95.47
+       },
+       "calculo": {
+        "regra": "percentual",
+        "numerador": "kres",
+        "denominador": "kmet",
+        "digitavel": false
+       }
+      }
+     ],
+     "regras": {
+      "casas_decimais": 2,
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "sem_coluna_de_variacao": true
+     },
+     "nota": "Se este indicador não existe no ciclo 2026–2030, clique em “Não se aplica em 2026”."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gg3oco",
+     "titulo": "Índice de comunicação interna",
+     "tabela": "g3oco",
+     "forma": "colunas",
+     "unidade": "em %",
+     "eixo": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Resultado",
+       "valores": [
+        75.78,
+        79.08,
+        79.56,
+        77.11,
+        81.15,
+        null
+       ]
+      },
+      {
+       "nome": "Meta",
+       "valores": [
+        80,
+        80,
+        80,
+        85,
+        85,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gg3oco",
+      "t": "g3oco",
+      "n": "Índice de comunicação interna",
+      "un": "em %",
+      "d": 1,
+      "dc": 2,
+      "lab": 2,
+      "s": [
+       [
+        "kres",
+        "Resultado"
+       ],
+       [
+        "kmet",
+        "Meta"
+       ]
+      ],
+      "k": "c",
+      "ls": [
+       [
+        "kpct",
+        "Atingiu da meta",
+        {
+         "un": "em %",
+         "d": 1,
+         "dc": 2
+        }
+       ]
+      ],
+      "os": 1
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3o-an5",
+     "titulo": "Análise crítica",
+     "relatorio_2024": null,
+     "relatorio_2025": "Em 2025, os indicadores de comunicação institucional apresentaram comportamentos distintos, evidenciando avanços no âmbito interno e desafios na comunicação externa. O Índice de Efetividade da Comunicação Externa registrou 55,56%, correspondendo a 65,36% da meta estabelecida (85%), mantendo-se em patamar inferior ao esperado e indicando a necessidade de aprimoramento das estratégias de engajamento com o público externo, com maior uso de dados, segmentação de públicos e diversificação de canais e formatos, especialmente diante da dispersão territorial e da heterogeneidade dos públicos atendidos pela instituição. Por outro lado, o Índice de Efetividade da Comunicação Interna alcançou 81,15%, equivalente a 95,47% da meta, apresentando evolução em relação ao exercício anterior e refletindo o fortalecimento dos canais institucionais, como o sítio eletrônico, o SUAP e os e-mails institucionais, bem como a intensificação das ações de comunicação interna. Apesar do avanço, o indicador ainda se posiciona ligeiramente abaixo da meta, especialmente em razão do aumento do nível de exigência estabelecido, reforçando a necessidade de continuidade das ações para consolidação de um fluxo comunicacional mais eficiente e integrado.",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "RESULTADOS ALCANÇADOS FRENTE AOS OBJETIVOS ESTRATÉGICOS – OBJETIVO ESTRATÉGICO 4: fortalecer e ampliar programas e projetos voltados aos arranjos produtivos locais",
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "id": "g3ofo",
+     "titulo": "Taxa de fomento a projetos ligados aos arranjos produtivos locais",
+     "referencia_no_relatorio": "RESULTADOS ALCANÇADOS FRENTE AOS OBJETIVOS ESTRATÉGICOS – OBJETIVO ESTRATÉGICO 4: fortalecer e ampliar programas e projetos voltados aos arranjos produtivos locais",
+     "unidade": "%",
+     "fonte": "SUAP",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kres",
+       "nome": "Resultado",
+       "valores": {
+        "2021": 297.54,
+        "2022": 118.54,
+        "2023": 126.11,
+        "2024": 99.49,
+        "2025": 164.68
+       }
+      },
+      {
+       "id": "kmet",
+       "nome": "Meta",
+       "valores": {
+        "2021": 50,
+        "2022": 70,
+        "2023": 90,
+        "2024": 90,
+        "2025": 90
+       }
+      },
+      {
+       "id": "kpct",
+       "nome": "% da meta alcançada",
+       "valores": {
+        "2021": 595.08,
+        "2022": 169.34,
+        "2023": 140.12,
+        "2024": 110.54,
+        "2025": 182.98
+       },
+       "calculo": {
+        "regra": "percentual",
+        "numerador": "kres",
+        "denominador": "kmet",
+        "digitavel": false
+       }
+      }
+     ],
+     "regras": {
+      "casas_decimais": 2,
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "sem_coluna_de_variacao": true
+     },
+     "conferir_no_relatorio_2025": "O gráfico traz 164,68% e o texto da análise, 164,58%. A meta diverge dentro do próprio relatório (2024: 95 no gráfico e 90 na tabela de metas; 2025: 95 no gráfico e 90 na tabela de metas). Usei a tabela de metas (páginas 52 e 53).",
+     "nota": "Se este indicador não existe no ciclo 2026–2030, clique em “Não se aplica em 2026”."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gg3ofo",
+     "titulo": "Taxa de fomento a projetos ligados aos arranjos produtivos locais",
+     "tabela": "g3ofo",
+     "forma": "colunas",
+     "unidade": "em %",
+     "eixo": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Resultado",
+       "valores": [
+        297.54,
+        118.54,
+        126.11,
+        99.49,
+        164.68,
+        null
+       ]
+      },
+      {
+       "nome": "Meta",
+       "valores": [
+        50,
+        70,
+        90,
+        90,
+        90,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gg3ofo",
+      "t": "g3ofo",
+      "n": "Taxa de fomento a projetos ligados aos arranjos produtivos locais",
+      "un": "em %",
+      "d": 1,
+      "dc": 2,
+      "lab": 2,
+      "s": [
+       [
+        "kres",
+        "Resultado"
+       ],
+       [
+        "kmet",
+        "Meta"
+       ]
+      ],
+      "k": "c",
+      "ls": [
+       [
+        "kpct",
+        "Atingiu da meta",
+        {
+         "un": "em %",
+         "d": 1,
+         "dc": 2
+        }
+       ]
+      ],
+      "os": 1
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "g3ote",
+     "titulo": "Taxa de projetos voltados a temas locais e regionais",
+     "referencia_no_relatorio": "RESULTADOS ALCANÇADOS FRENTE AOS OBJETIVOS ESTRATÉGICOS – OBJETIVO ESTRATÉGICO 4: fortalecer e ampliar programas e projetos voltados aos arranjos produtivos locais",
+     "unidade": "%",
+     "fonte": "SUAP",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kres",
+       "nome": "Resultado",
+       "valores": {
+        "2021": 102.38,
+        "2022": 98.13,
+        "2023": 99.48,
+        "2024": 179.83,
+        "2025": 100
+       }
+      },
+      {
+       "id": "kmet",
+       "nome": "Meta",
+       "valores": {
+        "2021": 80,
+        "2022": 80,
+        "2023": 90,
+        "2024": 95,
+        "2025": 95
+       }
+      },
+      {
+       "id": "kpct",
+       "nome": "% da meta alcançada",
+       "valores": {
+        "2021": 127.97,
+        "2022": 122.66,
+        "2023": 110.53,
+        "2024": 189.29,
+        "2025": 105.26
+       },
+       "calculo": {
+        "regra": "percentual",
+        "numerador": "kres",
+        "denominador": "kmet",
+        "digitavel": false
+       }
+      }
+     ],
+     "regras": {
+      "casas_decimais": 2,
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "sem_coluna_de_variacao": true
+     },
+     "conferir_no_relatorio_2025": "A meta diverge dentro do próprio relatório (2024: 90 no gráfico e 95 na tabela de metas; 2025: 90 no gráfico e 95 na tabela de metas). Usei a tabela de metas (páginas 52 e 53).",
+     "nota": "Se este indicador não existe no ciclo 2026–2030, clique em “Não se aplica em 2026”."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gg3ote",
+     "titulo": "Taxa de projetos voltados a temas locais e regionais",
+     "tabela": "g3ote",
+     "forma": "colunas",
+     "unidade": "em %",
+     "eixo": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Resultado",
+       "valores": [
+        102.38,
+        98.13,
+        99.48,
+        179.83,
+        100,
+        null
+       ]
+      },
+      {
+       "nome": "Meta",
+       "valores": [
+        80,
+        80,
+        90,
+        95,
+        95,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gg3ote",
+      "t": "g3ote",
+      "n": "Taxa de projetos voltados a temas locais e regionais",
+      "un": "em %",
+      "d": 1,
+      "dc": 2,
+      "lab": 2,
+      "s": [
+       [
+        "kres",
+        "Resultado"
+       ],
+       [
+        "kmet",
+        "Meta"
+       ]
+      ],
+      "k": "c",
+      "ls": [
+       [
+        "kpct",
+        "Atingiu da meta",
+        {
+         "un": "em %",
+         "d": 1,
+         "dc": 2
+        }
+       ]
+      ],
+      "os": 1
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3o-an6",
+     "titulo": "Análise crítica",
+     "relatorio_2024": null,
+     "relatorio_2025": "Em 2025, os indicadores relacionados ao fortalecimento dos arranjos produtivos locais evidenciaram desempenho positivo e alinhamento estratégico das ações institucionais. A Taxa de Fomento a Projetos Ligados aos Arranjos Produtivos Locais atingiu 164,58%, superando de forma expressiva a meta estabelecida (95%), o que demonstra a efetividade das políticas institucionais de incentivo à pesquisa e extensão articuladas às demandas regionais, com destaque para o fortalecimento das parcerias com agências de fomento. Por sua vez, a Taxa de Projetos Voltados a Temas Locais e Regionais alcançou 100%, evidenciando o cumprimento integral da meta estabelecida e indicando elevado grau de aderência das iniciativas institucionais às necessidades socioeconômicas dos territórios de atuação do IFMA. De forma integrada, os resultados reforçam o papel estratégico da instituição na promoção do desenvolvimento regional, por meio da geração de conhecimento, inovação e soluções aplicadas, consolidando sua atuação como agente indutor do crescimento econômico e social das comunidades atendidas.",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "RESULTADOS ALCANÇADOS FRENTE AOS OBJETIVOS ESTRATÉGICOS – OBJETIVO ESTRATÉGICO 5: intensificar o uso de tecnologias e metodologias inovadoras no processo educacional",
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "id": "g3ont",
+     "titulo": "Índice de novas tecnologias e metodologias de ensino",
+     "referencia_no_relatorio": "RESULTADOS ALCANÇADOS FRENTE AOS OBJETIVOS ESTRATÉGICOS – OBJETIVO ESTRATÉGICO 5: intensificar o uso de tecnologias e metodologias inovadoras no processo educacional",
+     "unidade": "%",
+     "fonte": "SUAP",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kres",
+       "nome": "Resultado",
+       "valores": {
+        "2021": 96.81,
+        "2022": 110.16,
+        "2023": 107.41,
+        "2024": 100.03,
+        "2025": 99.91
+       }
+      },
+      {
+       "id": "kmet",
+       "nome": "Meta",
+       "valores": {
+        "2021": 100,
+        "2022": 100,
+        "2023": 100,
+        "2024": 100,
+        "2025": 100
+       }
+      },
+      {
+       "id": "kpct",
+       "nome": "% da meta alcançada",
+       "valores": {
+        "2021": 96.81,
+        "2022": 110.16,
+        "2023": 107.41,
+        "2024": 100.03,
+        "2025": 99.91
+       },
+       "calculo": {
+        "regra": "percentual",
+        "numerador": "kres",
+        "denominador": "kmet",
+        "digitavel": false
+       }
+      }
+     ],
+     "regras": {
+      "casas_decimais": 2,
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "sem_coluna_de_variacao": true
+     },
+     "nota": "Se este indicador não existe no ciclo 2026–2030, clique em “Não se aplica em 2026”."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gg3ont",
+     "titulo": "Índice de novas tecnologias e metodologias de ensino",
+     "tabela": "g3ont",
+     "forma": "colunas",
+     "unidade": "em %",
+     "eixo": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Resultado",
+       "valores": [
+        96.81,
+        110.16,
+        107.41,
+        100.03,
+        99.91,
+        null
+       ]
+      },
+      {
+       "nome": "Meta",
+       "valores": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gg3ont",
+      "t": "g3ont",
+      "n": "Índice de novas tecnologias e metodologias de ensino",
+      "un": "em %",
+      "d": 1,
+      "dc": 2,
+      "lab": 2,
+      "s": [
+       [
+        "kres",
+        "Resultado"
+       ],
+       [
+        "kmet",
+        "Meta"
+       ]
+      ],
+      "k": "c",
+      "ls": [
+       [
+        "kpct",
+        "Atingiu da meta",
+        {
+         "un": "em %",
+         "d": 1,
+         "dc": 2
+        }
+       ]
+      ],
+      "os": 1
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3o-an7",
+     "titulo": "Análise crítica",
+     "relatorio_2024": null,
+     "relatorio_2025": "Em 2025, o Índice de Novas Tecnologias e Metodologias de Ensino atingiu o resultado de 99,91%, mantendo um desempenho positivo, ainda que ligeiramente abaixo da meta estabelecida (100%). O resultado evidencia a continuidade dos esforços institucionais voltados à modernização dos processos educacionais, com destaque para a adoção de práticas pedagógicas inovadoras e o uso de tecnologias no ambiente de ensino. Esse desempenho contribui para o aprimoramento do desempenho acadêmico, a otimização dos processos pedagógicos e administrativos e a integração dos dados educacionais aos sistemas institucionais, favorecendo a tomada de decisão. Ademais, as iniciativas implementadas reforçam o compromisso do IFMA com a inovação e a qualidade do ensino, com potencial impacto na redução da evasão escolar e na formação de estudantes mais preparados para as demandas do mundo do trabalho.",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "RESULTADOS ALCANÇADOS FRENTE AOS OBJETIVOS ESTRATÉGICOS – OBJETIVO ESTRATÉGICO 6: desenvolver parcerias com o setor produtivo e instituições de ensino e pesquisa",
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "id": "g3opa",
+     "titulo": "Índice de parcerias estabelecidas",
+     "referencia_no_relatorio": "RESULTADOS ALCANÇADOS FRENTE AOS OBJETIVOS ESTRATÉGICOS – OBJETIVO ESTRATÉGICO 6: desenvolver parcerias com o setor produtivo e instituições de ensino e pesquisa",
+     "unidade": "%",
+     "fonte": "SUAP",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kres",
+       "nome": "Resultado",
+       "valores": {
+        "2021": 117.17,
+        "2022": 99.86,
+        "2023": 98.66,
+        "2024": 99.71,
+        "2025": 99.69
+       }
+      },
+      {
+       "id": "kmet",
+       "nome": "Meta",
+       "valores": {
+        "2021": 100,
+        "2022": 100,
+        "2023": 100,
+        "2024": 100,
+        "2025": 100
+       }
+      },
+      {
+       "id": "kpct",
+       "nome": "% da meta alcançada",
+       "valores": {
+        "2021": 117.17,
+        "2022": 99.86,
+        "2023": 98.66,
+        "2024": 99.71,
+        "2025": 99.69
+       },
+       "calculo": {
+        "regra": "percentual",
+        "numerador": "kres",
+        "denominador": "kmet",
+        "digitavel": false
+       }
+      }
+     ],
+     "regras": {
+      "casas_decimais": 2,
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "sem_coluna_de_variacao": true
+     },
+     "nota": "Se este indicador não existe no ciclo 2026–2030, clique em “Não se aplica em 2026”."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gg3opa",
+     "titulo": "Índice de parcerias estabelecidas",
+     "tabela": "g3opa",
+     "forma": "colunas",
+     "unidade": "em %",
+     "eixo": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Resultado",
+       "valores": [
+        117.17,
+        99.86,
+        98.66,
+        99.71,
+        99.69,
+        null
+       ]
+      },
+      {
+       "nome": "Meta",
+       "valores": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gg3opa",
+      "t": "g3opa",
+      "n": "Índice de parcerias estabelecidas",
+      "un": "em %",
+      "d": 1,
+      "dc": 2,
+      "lab": 2,
+      "s": [
+       [
+        "kres",
+        "Resultado"
+       ],
+       [
+        "kmet",
+        "Meta"
+       ]
+      ],
+      "k": "c",
+      "ls": [
+       [
+        "kpct",
+        "Atingiu da meta",
+        {
+         "un": "em %",
+         "d": 1,
+         "dc": 2
+        }
+       ]
+      ],
+      "os": 1
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "g3opp",
+     "titulo": "Percentual de projetos com parcerias externas",
+     "referencia_no_relatorio": "RESULTADOS ALCANÇADOS FRENTE AOS OBJETIVOS ESTRATÉGICOS – OBJETIVO ESTRATÉGICO 6: desenvolver parcerias com o setor produtivo e instituições de ensino e pesquisa",
+     "unidade": "%",
+     "fonte": "SUAP",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kres",
+       "nome": "Resultado",
+       "valores": {
+        "2021": 9.7,
+        "2022": 12.39,
+        "2023": 18.49,
+        "2024": 6.51,
+        "2025": 62.61
+       }
+      },
+      {
+       "id": "kmet",
+       "nome": "Meta",
+       "valores": {
+        "2021": 15,
+        "2022": 15,
+        "2023": 15,
+        "2024": 15,
+        "2025": 15
+       }
+      },
+      {
+       "id": "kpct",
+       "nome": "% da meta alcançada",
+       "valores": {
+        "2021": 64.67,
+        "2022": 82.6,
+        "2023": 123.27,
+        "2024": 43.4,
+        "2025": 417.4
+       },
+       "calculo": {
+        "regra": "percentual",
+        "numerador": "kres",
+        "denominador": "kmet",
+        "digitavel": false
+       }
+      }
+     ],
+     "regras": {
+      "casas_decimais": 2,
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "sem_coluna_de_variacao": true
+     },
+     "nota": "Se este indicador não existe no ciclo 2026–2030, clique em “Não se aplica em 2026”."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gg3opp",
+     "titulo": "Percentual de projetos com parcerias externas",
+     "tabela": "g3opp",
+     "forma": "colunas",
+     "unidade": "em %",
+     "eixo": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Resultado",
+       "valores": [
+        9.7,
+        12.39,
+        18.49,
+        6.51,
+        62.61,
+        null
+       ]
+      },
+      {
+       "nome": "Meta",
+       "valores": [
+        15,
+        15,
+        15,
+        15,
+        15,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gg3opp",
+      "t": "g3opp",
+      "n": "Percentual de projetos com parcerias externas",
+      "un": "em %",
+      "d": 1,
+      "dc": 2,
+      "lab": 2,
+      "s": [
+       [
+        "kres",
+        "Resultado"
+       ],
+       [
+        "kmet",
+        "Meta"
+       ]
+      ],
+      "k": "c",
+      "ls": [
+       [
+        "kpct",
+        "Atingiu da meta",
+        {
+         "un": "em %",
+         "d": 1,
+         "dc": 2
+        }
+       ]
+      ],
+      "os": 1
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3o-an8",
+     "titulo": "Análise crítica",
+     "relatorio_2024": null,
+     "relatorio_2025": "Em 2025, os indicadores relacionados ao desenvolvimento de parcerias com o setor produtivo e instituições de ensino e pesquisa evidenciaram desempenho positivo e fortalecimento da articulação institucional do IFMA. O Índice de Parcerias Estabelecidas alcançou 99,69%, resultado muito próximo da meta fixada em 100%, demonstrando a consolidação das estratégias voltadas à formalização de instrumentos de cooperação e a capacidade institucional de manter uma rede sólida de parcerias. Por sua vez, o Percentual de Projetos com Parceiros Externos atingiu 62,61%, superando de forma expressiva a meta estabelecida de 15%, o que revela avanço significativo na inserção de atores externos nas iniciativas institucionais e reforça a efetividade das ações voltadas ao fomento de projetos colaborativos. Em conjunto, os resultados evidenciam o fortalecimento das relações interinstitucionais do IFMA e sua maior capacidade de integração com o ambiente externo, ampliando o potencial de impacto de suas ações de ensino, pesquisa e extensão.",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "tabela",
+     "id": "g3orl",
+     "titulo": "Taxa de recursos levantados por meio de projetos com parceiros externos",
+     "referencia_no_relatorio": "RESULTADOS ALCANÇADOS FRENTE AOS OBJETIVOS ESTRATÉGICOS – OBJETIVO ESTRATÉGICO 6: desenvolver parcerias com o setor produtivo e instituições de ensino e pesquisa",
+     "unidade": "%",
+     "fonte": "SUAP",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kres",
+       "nome": "Resultado",
+       "valores": {
+        "2021": -100,
+        "2022": -99.42,
+        "2023": -27.31,
+        "2024": 9907,
+        "2025": 123.38
+       }
+      },
+      {
+       "id": "kmet",
+       "nome": "Meta",
+       "valores": {
+        "2021": 40,
+        "2022": 40,
+        "2023": 40,
+        "2024": 40,
+        "2025": 40
+       }
+      },
+      {
+       "id": "kpct",
+       "nome": "% da meta alcançada",
+       "valores": {
+        "2021": -250,
+        "2022": -248.55,
+        "2023": -68.27,
+        "2024": 24767.5,
+        "2025": 308.45
+       },
+       "calculo": {
+        "regra": "percentual",
+        "numerador": "kres",
+        "denominador": "kmet",
+        "digitavel": false
+       }
+      }
+     ],
+     "regras": {
+      "casas_decimais": 2,
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "sem_coluna_de_variacao": true
+     },
+     "conferir_no_relatorio_2025": "O resultado de 2024 (9.907%) destoa de toda a série, que é negativa até 2023. Confirme a fórmula e o valor.",
+     "nota": "Se este indicador não existe no ciclo 2026–2030, clique em “Não se aplica em 2026”."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gg3orl",
+     "titulo": "Taxa de recursos levantados por meio de projetos com parceiros externos",
+     "tabela": "g3orl",
+     "forma": "colunas",
+     "unidade": "em %",
+     "eixo": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Resultado",
+       "valores": [
+        -100,
+        -99.42,
+        -27.31,
+        9907,
+        123.38,
+        null
+       ]
+      },
+      {
+       "nome": "Meta",
+       "valores": [
+        40,
+        40,
+        40,
+        40,
+        40,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gg3orl",
+      "t": "g3orl",
+      "n": "Taxa de recursos levantados por meio de projetos com parceiros externos",
+      "un": "em %",
+      "d": 1,
+      "dc": 2,
+      "lab": 2,
+      "s": [
+       [
+        "kres",
+        "Resultado"
+       ],
+       [
+        "kmet",
+        "Meta"
+       ]
+      ],
+      "k": "c",
+      "ls": [
+       [
+        "kpct",
+        "Atingiu da meta",
+        {
+         "un": "em %",
+         "d": 1,
+         "dc": 2
+        }
+       ]
+      ],
+      "os": 1
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "g3opq",
+     "titulo": "Taxa de projetos de pesquisa aplicada",
+     "referencia_no_relatorio": "RESULTADOS ALCANÇADOS FRENTE AOS OBJETIVOS ESTRATÉGICOS – OBJETIVO ESTRATÉGICO 6: desenvolver parcerias com o setor produtivo e instituições de ensino e pesquisa",
+     "unidade": "%",
+     "fonte": "SUAP",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kres",
+       "nome": "Resultado",
+       "valores": {
+        "2021": 4.55,
+        "2022": 13.04,
+        "2023": 20.91,
+        "2024": 11.51,
+        "2025": 33.5
+       }
+      },
+      {
+       "id": "kmet",
+       "nome": "Meta",
+       "valores": {
+        "2021": 30,
+        "2022": 30,
+        "2023": 30,
+        "2024": 30,
+        "2025": 30
+       }
+      },
+      {
+       "id": "kpct",
+       "nome": "% da meta alcançada",
+       "valores": {
+        "2021": 15.17,
+        "2022": 43.47,
+        "2023": 69.7,
+        "2024": 38.37,
+        "2025": 111.67
+       },
+       "calculo": {
+        "regra": "percentual",
+        "numerador": "kres",
+        "denominador": "kmet",
+        "digitavel": false
+       }
+      }
+     ],
+     "regras": {
+      "casas_decimais": 2,
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "sem_coluna_de_variacao": true
+     },
+     "nota": "Se este indicador não existe no ciclo 2026–2030, clique em “Não se aplica em 2026”."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gg3opq",
+     "titulo": "Taxa de projetos de pesquisa aplicada",
+     "tabela": "g3opq",
+     "forma": "colunas",
+     "unidade": "em %",
+     "eixo": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Resultado",
+       "valores": [
+        4.55,
+        13.04,
+        20.91,
+        11.51,
+        33.5,
+        null
+       ]
+      },
+      {
+       "nome": "Meta",
+       "valores": [
+        30,
+        30,
+        30,
+        30,
+        30,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gg3opq",
+      "t": "g3opq",
+      "n": "Taxa de projetos de pesquisa aplicada",
+      "un": "em %",
+      "d": 1,
+      "dc": 2,
+      "lab": 2,
+      "s": [
+       [
+        "kres",
+        "Resultado"
+       ],
+       [
+        "kmet",
+        "Meta"
+       ]
+      ],
+      "k": "c",
+      "ls": [
+       [
+        "kpct",
+        "Atingiu da meta",
+        {
+         "un": "em %",
+         "d": 1,
+         "dc": 2
+        }
+       ]
+      ],
+      "os": 1
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3o-an9",
+     "titulo": "Análise crítica",
+     "relatorio_2024": null,
+     "relatorio_2025": "Em relação ao indicador “Taxa de Recursos Levantados por Meio de Projetos Cooperativos com Parceiros Externos”, verifica-se desempenho amplamente superior à meta, com resultado de 123,38% frente ao objetivo de 40%, representando superação de 308,45%. Esse resultado evidencia um avanço significativo na capacidade institucional de captação de recursos externos, indicando maior maturidade na estruturação de projetos cooperativos com potencial de financiamento. Tal desempenho pode estar associado à aprovação e execução de projetos estratégicos de maior porte, ao fortalecimento da articulação com parceiros externos e à melhoria nos processos de elaboração e submissão de propostas. O resultado reforça a efetividade das estratégias adotadas e demonstra alinhamento entre a expansão das parcerias e a sustentabilidade financeira das iniciativas desenvolvidas. No que se refere ao indicador “Taxa de Projetos de Pesquisa Aplicada”, o IFMA superou a meta estabelecida, alcançando 33,50% frente ao objetivo de 30%. Esse desempenho evidencia um avanço na orientação das atividades de pesquisa para demandas práticas e alinhadas ao setor produtivo, contribuindo para o desenvolvimento regional e para a inovação tecnológica. A análise conjunta dos indicadores revela um cenário amplamente positivo e consistente: há elevado desempenho na formalização de parcerias, expressiva participação de atores externos nos projetos, avanço na pesquisa aplicada e, sobretudo, forte crescimento na captação de recursos por meio dessas cooperações. Esse alinhamento demonstra maior maturidade institucional na gestão de parcerias, indicando que o IFMA não apenas amplia suas redes de cooperação, mas também consegue convertê-las em resultados concretos e sustentáveis."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "RESULTADOS ALCANÇADOS FRENTE AOS OBJETIVOS ESTRATÉGICOS – OBJETIVO ESTRATÉGICO 7: ampliar e diversificar as atividades voltadas à educação inclusiva e à distância",
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "id": "g3oae",
+     "titulo": "Índice de ações voltadas à educação especial, inclusiva e a distância",
+     "referencia_no_relatorio": "RESULTADOS ALCANÇADOS FRENTE AOS OBJETIVOS ESTRATÉGICOS – OBJETIVO ESTRATÉGICO 7: ampliar e diversificar as atividades voltadas à educação inclusiva e à distância",
+     "unidade": "%",
+     "fonte": "SUAP",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kres",
+       "nome": "Resultado",
+       "valores": {
+        "2021": 88.64,
+        "2022": 95.82,
+        "2023": 131.14,
+        "2024": 102.93,
+        "2025": 103.64
+       }
+      },
+      {
+       "id": "kmet",
+       "nome": "Meta",
+       "valores": {
+        "2021": 100,
+        "2022": 100,
+        "2023": 100,
+        "2024": 100,
+        "2025": 100
+       }
+      },
+      {
+       "id": "kpct",
+       "nome": "% da meta alcançada",
+       "valores": {
+        "2021": 88.64,
+        "2022": 95.82,
+        "2023": 131.14,
+        "2024": 102.93,
+        "2025": 103.64
+       },
+       "calculo": {
+        "regra": "percentual",
+        "numerador": "kres",
+        "denominador": "kmet",
+        "digitavel": false
+       }
+      }
+     ],
+     "regras": {
+      "casas_decimais": 2,
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "sem_coluna_de_variacao": true
+     },
+     "conferir_no_relatorio_2025": "O velocímetro da página 69 traz 163,64%. O resultado de 103,64% sobre a meta de 100% dá 103,64%.",
+     "nota": "Se este indicador não existe no ciclo 2026–2030, clique em “Não se aplica em 2026”."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gg3oae",
+     "titulo": "Índice de ações voltadas à educação especial, inclusiva e a distância",
+     "tabela": "g3oae",
+     "forma": "colunas",
+     "unidade": "em %",
+     "eixo": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Resultado",
+       "valores": [
+        88.64,
+        95.82,
+        131.14,
+        102.93,
+        103.64,
+        null
+       ]
+      },
+      {
+       "nome": "Meta",
+       "valores": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gg3oae",
+      "t": "g3oae",
+      "n": "Índice de ações voltadas à educação especial, inclusiva e a distância",
+      "un": "em %",
+      "d": 1,
+      "dc": 2,
+      "lab": 2,
+      "s": [
+       [
+        "kres",
+        "Resultado"
+       ],
+       [
+        "kmet",
+        "Meta"
+       ]
+      ],
+      "k": "c",
+      "ls": [
+       [
+        "kpct",
+        "Atingiu da meta",
+        {
+         "un": "em %",
+         "d": 1,
+         "dc": 2
+        }
+       ]
+      ],
+      "os": 1
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3o-an10",
+     "titulo": "Análise crítica",
+     "relatorio_2024": null,
+     "relatorio_2025": "Em 2025, o indicador Índice de Ações Voltadas à Educação Especial, Inclusiva e a Distância apresentou desempenho superior à meta, alcançando 103,64%, frente ao objetivo estabelecido de 100%, evidenciando a continuidade e o fortalecimento das políticas institucionais voltadas à inclusão e à ampliação do acesso à educação. O resultado está diretamente associado à consolidação de iniciativas estratégicas, como os projetos “IFMA Livre de Violência de Gênero” e “IFMA Afirmativo”, bem como às ações alinhadas às diretrizes da PRENAE no acompanhamento de estudantes em situação de vulnerabilidade socioeconômica. Destaca-se, ainda, a ampliação da infraestrutura de apoio à educação especial, com a expansão das salas de Atendimento Educacional Especializado (AEE), além da realização contínua de eventos, formações e projetos voltados à inclusão. No âmbito da Educação a Distância, a atuação do CERTEC tem sido fundamental para a manutenção e expansão da rede de polos, contribuindo para a interiorização do ensino e a democratização do acesso à educação. Em conjunto, os resultados refletem a consolidação de uma cultura institucional orientada à inclusão, à equidade e à valorização da diversidade, com impactos positivos na ampliação do acesso e na qualidade da formação ofertada.",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "RESULTADOS ALCANÇADOS FRENTE AOS OBJETIVOS ESTRATÉGICOS – OBJETIVO ESTRATÉGICO 8: desenvolvimento socioeconômico e cultural do Estado",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-g3o-fig70",
+     "titulo": "Figura do Observatório de Egressos",
+     "arquivo_2025": "imagens/g3o-fig70.jpg",
+     "pagina_2025": 70,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3o-eg1",
+     "titulo": "O que é o IFMA no Mundo",
+     "relatorio_2024": "O IFMA no Mundo é uma plataforma que disponibiliza informações acerca da inserção dos egresso do IFMA no mundo do trabalho, apresentando indicadores de empregabilidade, remuneração, regionalização e distorções entre formação/ocupação.",
+     "relatorio_2025": "O IFMA no Mundo é uma plataforma que disponibiliza informações acerca da inserção dos egressos do IFMA no mundo do trabalho, apresentando indicadores de empregabilidade, remuneração, regionalização e distorções entre formação/ocupação."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3o-eg2",
+     "titulo": "Link",
+     "relatorio_2024": "https://proext.ifma.edu.br/acompanhamento-de-egressos/",
+     "relatorio_2025": "https://proext.ifma.edu.br/acompanhamento-de-egressos/"
+    },
+    {
+     "tipo": "tabela",
+     "id": "g3oeg",
+     "titulo": "Inserção de egressos no mundo do trabalho (IFMA no Mundo)",
+     "referencia_no_relatorio": "RESULTADOS ALCANÇADOS FRENTE AOS OBJETIVOS ESTRATÉGICOS – OBJETIVO ESTRATÉGICO 8: desenvolvimento socioeconômico e cultural do Estado",
+     "unidade": "unidade da linha",
+     "fonte": "IFMA no Mundo",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kegr",
+       "nome": "Total de egressos",
+       "valores": {
+        "2024": null,
+        "2025": 28986
+       }
+      },
+      {
+       "id": "kocu",
+       "nome": "Total de ocupados",
+       "valores": {
+        "2024": null,
+        "2025": 11321
+       }
+      },
+      {
+       "id": "ktax",
+       "nome": "Taxa de ocupação formal (%)",
+       "valores": {
+        "2024": null,
+        "2025": 39.06
+       },
+       "calculo": {
+        "regra": "percentual",
+        "numerador": "kocu",
+        "denominador": "kegr",
+        "digitavel": false
+       }
+      }
+     ],
+     "regras": {
+      "casas_decimais": 2,
+      "sem_total": true,
+      "acrescentar_linha": "não",
+      "sem_coluna_de_variacao": true,
+      "coluna_2024_fechada_ate_abrir": true
+     }
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "RESULTADOS ALCANÇADOS FRENTE AOS OBJETIVOS ESTRATÉGICOS – OBJETIVO ESTRATÉGICO 9: contribuições inovadoras para o avanço científico, tecnológico e produtivo",
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "id": "g3opt",
+     "titulo": "Registro de propriedade intelectual",
+     "referencia_no_relatorio": "RESULTADOS ALCANÇADOS FRENTE AOS OBJETIVOS ESTRATÉGICOS – OBJETIVO ESTRATÉGICO 9: contribuições inovadoras para o avanço científico, tecnológico e produtivo",
+     "unidade": "número de registros",
+     "fonte": "SUAP",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kres",
+       "nome": "Resultado",
+       "valores": {
+        "2021": 15,
+        "2022": 11,
+        "2023": 34,
+        "2024": 17,
+        "2025": 10
+       }
+      },
+      {
+       "id": "kmet",
+       "nome": "Meta",
+       "valores": {
+        "2021": 5,
+        "2022": 5,
+        "2023": 10,
+        "2024": 10,
+        "2025": 10
+       }
+      },
+      {
+       "id": "kpct",
+       "nome": "% da meta alcançada",
+       "valores": {
+        "2021": 300,
+        "2022": 220,
+        "2023": 340,
+        "2024": 170,
+        "2025": 100
+       },
+       "calculo": {
+        "regra": "percentual",
+        "numerador": "kres",
+        "denominador": "kmet",
+        "digitavel": false
+       }
+      }
+     ],
+     "regras": {
+      "casas_decimais": 2,
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "sem_coluna_de_variacao": true
+     },
+     "nota": "Se este indicador não existe no ciclo 2026–2030, clique em “Não se aplica em 2026”."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gg3opt",
+     "titulo": "Registro de propriedade intelectual",
+     "tabela": "g3opt",
+     "forma": "colunas",
+     "unidade": null,
+     "eixo": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Resultado",
+       "valores": [
+        15,
+        11,
+        34,
+        17,
+        10,
+        null
+       ]
+      },
+      {
+       "nome": "Meta",
+       "valores": [
+        5,
+        5,
+        10,
+        10,
+        10,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gg3opt",
+      "t": "g3opt",
+      "n": "Registro de propriedade intelectual",
+      "un": "",
+      "d": 1,
+      "dc": 2,
+      "lab": 2,
+      "s": [
+       [
+        "kres",
+        "Resultado"
+       ],
+       [
+        "kmet",
+        "Meta"
+       ]
+      ],
+      "k": "c",
+      "ls": [
+       [
+        "kpct",
+        "Atingiu da meta",
+        {
+         "un": "em %",
+         "d": 1,
+         "dc": 2
+        }
+       ]
+      ],
+      "os": 1
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3o-an11",
+     "titulo": "Análise crítica",
+     "relatorio_2024": null,
+     "relatorio_2025": "Em 2025, o indicador Registro de Propriedade Intelectual do IFMA atingiu o valor de 10 depósitos, alcançando integralmente a meta estabelecida, o que demonstra a manutenção do desempenho institucional em nível satisfatório no que se refere à proteção e valorização dos ativos intelectuais gerados no âmbito da instituição. Embora represente uma redução em relação ao exercício anterior, quando houve superação expressiva da meta, o resultado evidencia estabilidade nas ações voltadas ao registro de propriedade intelectual e a continuidade das iniciativas institucionais de estímulo à inovação e à formalização da produção científica e tecnológica. O indicador reafirma seu papel estratégico na promoção da transferência de tecnologia, no fortalecimento da pesquisa aplicada e na ampliação do impacto institucional no desenvolvimento científico, tecnológico e produtivo. Como perspectiva de aprimoramento, a instituição planeja intensificar ações de capacitação e sensibilização junto à comunidade acadêmica, fortalecer o suporte institucional por meio dos Núcleos de Inovação Tecnológica (NITs), estimular a geração de produtos e processos passíveis de proteção e ampliar parcerias com o setor produtivo, consolidando a cultura de inovação no IFMA.",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "RESULTADOS ALCANÇADOS FRENTE AOS OBJETIVOS ESTRATÉGICOS",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-g3o-si1",
+     "titulo": "Desenvolver cultura orientada para resultados",
+     "relatorio_2024": "Observação: Este indicador será obtido após a disponibilização dos dados da Plataforma Nilo Peçanha, endereço: https://www.gov.br/mec/pt-br/pnp, ano base 2024, com previsão para o final do mês de abril de 2025.",
+     "relatorio_2025": "Objetivo estratégico – Desenvolver cultura orientada para resultados.\nIndicador: Índice de Metas Alcançadas\nObservação: Este indicador será obtido após a disponibilização dos dados da Plataforma Nilo Peçanha, endereço: https://www.gov.br/mec/pt-br/pnp, ano base 2024, com previsão para o final do mês de abril de 2025.",
+     "dica": "O texto de 2025 ainda cita o ano-base 2024 e o prazo de abril. Marque Muda e informe o resultado ou o novo prazo."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3o-si2",
+     "titulo": "Promover formação continuada e adequada aos interesses institucionais",
+     "relatorio_2024": null,
+     "relatorio_2025": "Objetivo estratégico – Promover formação continuada e adequada aos interesses institucionais.\nIndicador: Índice de Capacitação de Servidores.\nIndicador: Índice de Titulação do Corpo Docente. \nIndicador: Índice de Titulação do Corpo Técnico Administrativo em Educação.\nObservação: Estes indicadores serão obtidos após a disponibilização dos dados da Plataforma Nilo Peçanha, endereço: https://www.gov.br/mec/pt-br/pnp, ano base 2024, com previsão para o final do mês de abril de 2025.",
+     "dica": "O texto de 2025 ainda cita o ano-base 2024 e o prazo de abril. Marque Muda e informe o resultado ou o novo prazo."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3o-si3",
+     "titulo": "Implantar e desenvolver a gestão do conhecimento",
+     "relatorio_2024": "Observação: Este indicador leva em consideração as varáveis “Número de currículos cadastrados para o Banco de Competência” e “Total de servidores efetivos”, extraídos, respectivamente, do Portal do pesquisador IFMA (https://pesquisador.ifma.edu.br) e da Plataforma Nilo Peçanha (https://www.gov.br/mec/pt-br/pnp). Portanto, este indicador será obtido após a disponibilização dos dados da Plataforma Nilo Peçanha, endereço: https://www.gov.br/mec/pt-br/pnp, ano base 2024, com previsão para o final do mês de abril de 2024. Para o ano de 2025 será feita a solicitação dos currículos cadastrados pelos servidores do IFMA no Banco de Talentos da plataforma SOUGOV.BR.",
+     "relatorio_2025": "Objetivo estratégico – Implantar e desenvolver a gestão do conhecimento.\nIndicador: Banco de Competências\nObservação: Este indicador leva em consideração as varáveis “Número de currículos cadastrados para o Banco de Competência” e “Total de servidores efetivos”, extraídos, respectivamente, do Portal do pesquisador IFMA (https://pesquisador.ifma.edu.br) e da Plataforma Nilo Peçanha (https://www.gov.br/mec/pt-br/pnp). Portanto, este indicador será obtido após a disponibilização dos dados da Plataforma Nilo Peçanha, endereço: https://www.gov.br/mec/pt-br/pnp, ano base 2024, com previsão para o final do mês de abril de 2024. Para o ano de 2025 será feita a solicitação dos currículos cadastrados pelos servidores do IFMA no Banco de Talentos da plataforma SOUGOV.BR.",
+     "dica": "O texto de 2025 ainda cita o ano-base 2024 e o prazo de abril. Marque Muda e informe o resultado ou o novo prazo."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3o-si4",
+     "titulo": "Mapear e simplificar processos de trabalho",
+     "relatorio_2024": "Análise Crítica: Em 2024 foi definido que deverá haver um estudo dos processos que já constam do SUAP para que seja adotada uma nova metodologia de aferição deste indicador, porém ainda precisa ser efetivamente mensurado.",
+     "relatorio_2025": "Objetivo estratégico – Mapear e simplificar processos de trabalho.\nIndicador: Indicador Índice de informatização dos processos críticos\nAnálise Crítica: Em 2024 foi definido que deverá haver um estudo dos processos que já constam do SUAP para que seja adotada uma nova metodologia de aferição deste indicador, porém ainda precisa ser efetivamente mensurado.",
+     "dica": "O texto de 2025 ainda cita o ano-base 2024 e o prazo de abril. Marque Muda e informe o resultado ou o novo prazo."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3o-si5",
+     "titulo": "Integrar e otimizar as ações de planejamento e gestão",
+     "relatorio_2024": "Observação: Este indicador será obtido após a disponibilização dos dados da Plataforma Nilo Peçanha, endereço: https://www.gov.br/mec/pt-br/pnp, ano base 2024, com previsão para o final do mês de abril de 2025.",
+     "relatorio_2025": "Objetivo estratégico – Integrar e otimizar as ações de planejamento e gestão.\nIndicador: Cultura de Gestão Estratégica\nObservação: Este indicador será obtido após a disponibilização dos dados da Plataforma Nilo Peçanha, endereço: https://www.gov.br/mec/pt-br/pnp, ano base 2024, com previsão para o final do mês de abril de 2025.",
+     "dica": "O texto de 2025 ainda cita o ano-base 2024 e o prazo de abril. Marque Muda e informe o resultado ou o novo prazo."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3o-si6",
+     "titulo": "Fortalecer a imagem institucional",
+     "relatorio_2024": "Observação: Este indicador ainda não pode ser medido e será verificada a possibilidade de aplicação primeiramente de uma pesquisa interna, por meio do SUAP e posteriormente uma pesquisa externa com metodologia a ser estudada.",
+     "relatorio_2025": "Objetivo estratégico – Fortalecer a imagem institucional.\nIndicador: Pesquisa de Imagem\nObservação: Este indicador ainda não pode ser medido e será verificada a possibilidade de aplicação primeiramente de uma pesquisa interna, por meio do SUAP e posteriormente uma pesquisa externa com metodologia a ser estudada.",
+     "dica": "O texto de 2025 ainda cita o ano-base 2024 e o prazo de abril. Marque Muda e informe o resultado ou o novo prazo."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-g3o-si7",
+     "titulo": "Ampliar e integrar ensino, pesquisa e extensão",
+     "relatorio_2024": "Observação: Este indicador será obtido após a disponibilização dos dados da Plataforma Nilo Peçanha, endereço: https://www.gov.br/mec/pt-br/pnp, ano base 2024, com previsão para o final do mês de abril de 2025.",
+     "relatorio_2025": "Objetivo estratégico –Ampliar e integrar ensino, pesquisa e extensão.\nIndicador: Taxa de estudantes participantes em projetos de Pesquisa, Extensão e Inovação\nObservação: Este indicador será obtido após a disponibilização dos dados da Plataforma Nilo Peçanha, endereço: https://www.gov.br/mec/pt-br/pnp, ano base 2024, com previsão para o final do mês de abril de 2025.",
+     "dica": "O texto de 2025 ainda cita o ano-base 2024 e o prazo de abril. Marque Muda e informe o resultado ou o novo prazo."
+    }
+   ]
+  }
+ ]
+}

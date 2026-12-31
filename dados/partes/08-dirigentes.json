@@ -1,0 +1,326 @@
+{
+ "id": "c1d",
+ "item_do_sumario": "p-dirigentes",
+ "capitulo": "Capítulo 1. Visão geral da organização e ambiente externo",
+ "titulo": "Dirigentes",
+ "paginas_relatorio_2025": "17–19",
+ "alinea_do_sumario": "c",
+ "setor": {
+  "responde": "PROPLADI",
+  "validam": [],
+  "a_confirmar": "O Sumário não cita os dirigentes. A planilha de coleta indicava o Gabinete."
+ },
+ "descricao": "Traz as páginas 17 a 19 do Relatório 2025. Se o dirigente mudou, marque Muda e escreva o nome.",
+ "topicos": [
+  {
+   "titulo_do_slide": "DIRIGENTES",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-c1d-intro",
+     "titulo": "Composição da equipe dirigente",
+     "relatorio_2024": null,
+     "relatorio_2025": "A composição da equipe dirigente do IFMA reflete a estrutura multicampi e a descentralização administrativa da instituição, permitindo maior proximidade da gestão com as realidades locais. Esse modelo contribui para a capilaridade das ações institucionais, embora exija mecanismos robustos de coordenação e alinhamento estratégico para assegurar a uniformidade na execução das políticas institucionais."
+    },
+    {
+     "tipo": "figura",
+     "id": "n-c1d-fig1",
+     "titulo": "Fotos da Reitoria",
+     "arquivo_2025": "imagens/c1d-fig1.jpg",
+     "pagina_2025": 17,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1d-reitor",
+     "titulo": "Reitor",
+     "relatorio_2024": "Carlos Cesar Teixeira Ferreira",
+     "relatorio_2025": "Carlos Cesar Teixeira Ferreira"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1d-propladi",
+     "titulo": "PROPLADI",
+     "relatorio_2024": "Clarisse Cordeiro Medeiros Mondego",
+     "relatorio_2025": "Clarisse Cordeiro Medeiros Mondego"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1d-proext",
+     "titulo": "PROEXT",
+     "relatorio_2024": "Carlos Alexandre Amaral Araújo",
+     "relatorio_2025": "Carlos Alexandre Amaral Araújo"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1d-prpgi",
+     "titulo": "PRPGI",
+     "relatorio_2024": "Rogério Mesquita Teles",
+     "relatorio_2025": "Rogério Mesquita Teles"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1d-proad",
+     "titulo": "PROAD",
+     "relatorio_2024": "Lucimeire Amorim Castro",
+     "relatorio_2025": "Lucimeire Amorim Castro"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1d-prenae",
+     "titulo": "PRENAE",
+     "relatorio_2024": "Maron Stanley Gomes",
+     "relatorio_2025": "Maron Stanley Gomes"
+    },
+    {
+     "tipo": "figura",
+     "id": "n-c1d-fig2",
+     "titulo": "Fotos dos dirigentes dos campi (de Açailândia a Pedreiras)",
+     "arquivo_2025": "imagens/c1d-fig2.jpg",
+     "pagina_2025": 18,
+     "opcional": true
+    },
+    {
+     "tipo": "figura",
+     "id": "n-c1d-fig3",
+     "titulo": "Fotos dos dirigentes dos campi (de Pinheiro a Zé Doca)",
+     "arquivo_2025": "imagens/c1d-fig3.jpg",
+     "pagina_2025": 19,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1d-dacailandia",
+     "titulo": "Açailândia",
+     "relatorio_2024": "Suzenilde Costa Maciel",
+     "relatorio_2025": "Suzenilde Costa Maciel"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1d-dalcantara",
+     "titulo": "Alcântara",
+     "relatorio_2024": "Francisco Jadilson dos Santos Silva",
+     "relatorio_2025": "Francisco Jadilson dos Santos Silva"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1d-daraioses",
+     "titulo": "Araioses",
+     "relatorio_2024": "Rafael Castelo Branco Ciarlini",
+     "relatorio_2025": "Rafael Casteloo Branco Ciarlini",
+     "dica": "O Relatório 2025 traz “Casteloo”; o de 2024, “Castelo”. Confira a grafia."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1d-dbacabal",
+     "titulo": "Bacabal",
+     "relatorio_2024": "Isa Prazeres Pestana",
+     "relatorio_2025": "Isa Prazeres Pestana"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1d-dbarradocorda",
+     "titulo": "Barra do Corda",
+     "relatorio_2024": "Antônio Vitor Ribeiro dos Santos",
+     "relatorio_2025": "Antônio Vitor Ribeiro dos Santos"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1d-dbarreirinhas",
+     "titulo": "Barreirinhas",
+     "relatorio_2024": "Marinelma Costa Meireles",
+     "relatorio_2025": "Marinelma Costa Meireles"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1d-dburiticupu",
+     "titulo": "Buriticupu",
+     "relatorio_2024": "Elson Silva de Sousa",
+     "relatorio_2025": "Elson Silva de Sousa"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1d-dcarolina",
+     "titulo": "Carolina",
+     "relatorio_2024": "Fernando Silva Lima",
+     "relatorio_2025": "Fernando Silva Lima"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1d-dcolinas",
+     "titulo": "Colinas",
+     "relatorio_2024": "Ronilson Pinheiro da Silva",
+     "relatorio_2025": "Ronilson Pinheiro da Silva"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1d-dcoelhoneto",
+     "titulo": "Coelho Neto",
+     "relatorio_2024": "Anderson Oliveira Silva",
+     "relatorio_2025": "Anderson Oliveira Silva"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1d-dcaxias",
+     "titulo": "Caxias",
+     "relatorio_2024": "Raimundo Nonato Assunção de Sousa",
+     "relatorio_2025": "Raimundo Nonato Assunção de Sousa"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1d-dcertec",
+     "titulo": "CERTEC",
+     "relatorio_2024": "Fernando Carvalho de Lima",
+     "relatorio_2025": "Fernando Carvalho de Lima"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1d-dcodo",
+     "titulo": "Codó",
+     "relatorio_2024": "Jandherson Moura Silva",
+     "relatorio_2025": "Jandherson Moura Silva"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1d-dgrajau",
+     "titulo": "Grajaú",
+     "relatorio_2024": "Francisco Alberto Gonçalves Filho",
+     "relatorio_2025": "Francisco Alberto Gonçalves Filho"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1d-dimperatriz",
+     "titulo": "Imperatriz",
+     "relatorio_2024": "Lauro Santos Pinheiro",
+     "relatorio_2025": "Lauro Santos Pinheiro"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1d-ditapecurumirim",
+     "titulo": "Itapecuru Mirim",
+     "relatorio_2024": "José Eduardo Bandeira de Melo Marques",
+     "relatorio_2025": "José Eduardo Bandeira de Melo Marques"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1d-dmirinzal",
+     "titulo": "Mirinzal",
+     "relatorio_2024": "Washington Luis Ferreira Conceição",
+     "relatorio_2025": "Washington Luis Ferreira Conceição"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1d-dpedreiras",
+     "titulo": "Pedreiras",
+     "relatorio_2024": "José Cardoso de Souza Filho",
+     "relatorio_2025": "José Cardoso de Souza Filho"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1d-dpinheiro",
+     "titulo": "Pinheiro",
+     "relatorio_2024": "Danilo Rafael Santos de Brito",
+     "relatorio_2025": "Danilo Rafael Santos de Brito"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1d-dportofranco",
+     "titulo": "Porto Franco",
+     "relatorio_2024": "Lindemberg Costa Júnior",
+     "relatorio_2025": "Lindemberg Costa Júnior"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1d-dpresidentedutra",
+     "titulo": "Presidente Dutra",
+     "relatorio_2024": "Antônio Barbosa Firmino",
+     "relatorio_2025": "Antônio Barbosa Firmino"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1d-drosario",
+     "titulo": "Rosário",
+     "relatorio_2024": "Marcos Torreão Filho",
+     "relatorio_2025": "Marcos Torreão Filho"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1d-dsantaines",
+     "titulo": "Santa Inês",
+     "relatorio_2024": "Djelma Vasconcelos Bispo",
+     "relatorio_2025": "Djelma Vasconcelos Bispo"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1d-dsaojoaodospatos",
+     "titulo": "São João dos Patos",
+     "relatorio_2024": "Renato Dárcio Noleto",
+     "relatorio_2025": "Renato Dárcio Noleto"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1d-dsaojosederibamar",
+     "titulo": "São José de Ribamar",
+     "relatorio_2024": "Izolina Ângela da Silva Borges Lima",
+     "relatorio_2025": "Izolina Ângela da Silva Borges Lima"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1d-dsaoluiscentrohistorico",
+     "titulo": "São Luís – Centro Histórico",
+     "relatorio_2024": "Nataniel Mendes de Silva",
+     "relatorio_2025": "Nataniel Mendes de Silva"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1d-dsaoluismaracana",
+     "titulo": "São Luís – Maracanã",
+     "relatorio_2024": "Joevani Machado Rodrigues",
+     "relatorio_2025": "Joevani Machado Rodrigues"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1d-dsaoluismontecastelo",
+     "titulo": "São Luís – Monte Castelo",
+     "relatorio_2024": "José Edilson do Nascimento",
+     "relatorio_2025": "José Edilson do Nascimento"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1d-dsaoraimundodasmangabeiras",
+     "titulo": "São Raimundo das Mangabeiras",
+     "relatorio_2024": "Clemeson Cardoso Vale",
+     "relatorio_2025": "Clemeson Cardoso Vale"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1d-dtimon",
+     "titulo": "Timon",
+     "relatorio_2024": "Rommel de Souza Neves",
+     "relatorio_2025": "Rommel de Souza Neves"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1d-dviana",
+     "titulo": "Viana",
+     "relatorio_2024": "Leovegildo Branco Dominica Neto",
+     "relatorio_2025": "Leovegildo Branco Dominica Neto"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1d-dvitorinofreire",
+     "titulo": "Vitorino Freire",
+     "relatorio_2024": "Ebenezer de Almeida Araújo",
+     "relatorio_2025": "Ebenezer de Almeida Araújo"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1d-dzedoca",
+     "titulo": "Zé Doca",
+     "relatorio_2024": "Vera Rejane Gomes",
+     "relatorio_2025": "Vera Rejane Gomes"
+    }
+   ]
+  }
+ ]
+}

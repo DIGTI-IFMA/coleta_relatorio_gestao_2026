@@ -1,0 +1,114 @@
+{
+ "id": "c1m",
+ "item_do_sumario": "p-modelo",
+ "capitulo": "Capítulo 1. Visão geral da organização e ambiente externo",
+ "titulo": "Modelo de negócio",
+ "paginas_relatorio_2025": "21",
+ "alinea_do_sumario": "d",
+ "setor": {
+  "responde": "PROPLADI",
+  "validam": []
+ },
+ "descricao": "Traz a página 21 do Relatório 2025. A figura pode ser atualizada por imagem, por texto ou pelos dois.",
+ "topicos": [
+  {
+   "titulo_do_slide": "MODELO DE NEGÓCIO",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-c1m-intro",
+     "titulo": "O modelo de negócio",
+     "relatorio_2024": null,
+     "relatorio_2025": "O modelo de negócio do IFMA evidencia a forma como a instituição organiza seus recursos, parcerias e processos para gerar valor público, tendo como foco principal a oferta de educação profissional, científica e tecnológica gratuita e de qualidade."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1m-analise",
+     "titulo": "Análise do modelo",
+     "relatorio_2024": null,
+     "relatorio_2025": "A análise desse modelo permite identificar os principais públicos atendidos, os canais de entrega dos serviços educacionais e os desafios institucionais, especialmente no que se refere à sustentabilidade financeira, à inovação e à ampliação do impacto social."
+    },
+    {
+     "tipo": "figura",
+     "id": "n-c1m-fig",
+     "titulo": "Figura do modelo de negócio",
+     "arquivo_2025": "imagens/c1m-fig.jpg",
+     "pagina_2025": 21,
+     "aceita_imagem_ou_texto": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1m-parc",
+     "titulo": "Parceiros principais",
+     "relatorio_2024": null,
+     "relatorio_2025": "Governos Federal, Estadual e Municipal; Terceiro setor; Órgãos de controle interno e externo; Agências de fomento; Instituições de ensino e pesquisa nacionais e internacionais; Empresas públicas, privadas e de economia mista; Sistema S; Entidades de classe; Bancada Parlamentar",
+     "dica": "Texto lido da imagem do relatório. Confira a redação."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1m-macro",
+     "titulo": "Macroprocesso (cadeia de valor)",
+     "relatorio_2024": null,
+     "relatorio_2025": "Gestão de Pesquisa, Pós-graduação e Inovação; Gestão de Desenvolvimento Institucional; Gestão de Tecnologia da Informação; Gestão de Infraestrutura; Gestão Administrativa; Gestão da Comunicação; Gestão da Extensão; Gestão do Ensino; Gestão de Pessoas; Gestão de Projetos",
+     "dica": "Texto lido da imagem do relatório. Confira a redação."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1m-pilar",
+     "titulo": "Pilares da estratégia futura",
+     "relatorio_2024": null,
+     "relatorio_2025": "Consolidação da integração entre ensino, pesquisa, extensão e inovação; Interação com a sociedade; Eficiência na execução dos processos internos; Eficiência na gestão; Interação com a sociedade articulada com os APLs; Qualidade da educação",
+     "dica": "Texto lido da imagem do relatório. Confira a redação."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1m-prop",
+     "titulo": "Proposta de valor",
+     "relatorio_2024": null,
+     "relatorio_2025": "Promover pesquisa/inovação tecnológica para desenvolvimento regional e local e sustentabilidade; Educação para formar cidadãos nas dimensões técnica, humana, social e cultural; Educação profissional, científica e tecnológica, pública, gratuita e qualificada em todos os níveis e modalidades; Interiorização da educação profissional, científica e tecnológica; Promoção do desenvolvimento social e difusão cultural",
+     "dica": "Texto lido da imagem do relatório. Confira a redação."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1m-rel",
+     "titulo": "Relacionamento com o público-alvo",
+     "relatorio_2024": null,
+     "relatorio_2025": "Interação entre escola, empresa, poder público e comunidade; Participação democrática no processo de gestão; Atendimento personalizado; Serviço automatizado",
+     "dica": "Texto lido da imagem do relatório. Confira a redação."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1m-seg",
+     "titulo": "Segmentação do público-alvo",
+     "relatorio_2024": null,
+     "relatorio_2025": "Egressos da graduação; Egressos do ensino médio; Egressos do ensino fundamental; Egressos da educação de jovens e adultos; Pessoas interessadas em formação docente; Cidadãos, comunidades e organizações da sociedade; Empreendedores e organizações interessadas em serviços e soluções tecnológicas; Empresas interessadas em educação profissional e tecnológica; Egressos do ensino público em vulnerabilidade econômica",
+     "dica": "Texto lido da imagem do relatório. Confira a redação."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1m-canal",
+     "titulo": "Canais",
+     "relatorio_2024": null,
+     "relatorio_2025": "Conhecimento: mídia impressa institucional; mídia espontânea; site institucional e redes sociais; participação, organização de eventos; divulgação informal e espontânea. Avaliação: Ouvidoria; autoavaliação institucional. Aquisição: termos de cooperação e convênio; editais e chamadas públicas. Entrega: polo de apoio presencial; distribuição dos campi nas regiões; ambiente virtual de aprendizagem. Assessoria: prêmio e resultados de avaliações externas (Enem, Enade, Inep e Ideb).",
+     "dica": "Texto lido da imagem do relatório. Confira a redação."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1m-desint",
+     "titulo": "Desafios internos para cumprir o papel institucional",
+     "relatorio_2024": null,
+     "relatorio_2025": "Implementar junto aos servidores uma cultura de responsabilidade e compromisso com a instituição; Reduzir a evasão e retenção escolar identificando as causas e buscando soluções; Efetivar a política de egressos tanto na empregabilidade quanto no empreendedorismo; Redefinir e implementar processos de comunicação institucional; Fortalecer a credibilidade da educação colocando-a como referência; Execução do planejamento institucional e avaliação dos resultados; Implementar controle eficiente de assiduidade e pontualidade; Efetivar o planejamento pedagógico (inclusive o interdisciplinar); Implantação do plano de capacitação dos servidores; Fomentar cultura de alcance de metas institucionais; Otimização e divulgação do fluxo de processos; Padronização dos procedimentos; Implementar os regimentos internos dos campi; Melhorar as relações interpessoais; Mudança do processo seletivo",
+     "dica": "Texto lido da imagem do relatório. Confira a redação."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-c1m-desfin",
+     "titulo": "Desafios da gestão de recursos financeiros",
+     "relatorio_2024": null,
+     "relatorio_2025": "Fontes: LOA; Fundos setoriais; Emendas parlamentares; Parceria público-privada; Arrecadação própria (prestação de serviços, vendas de produtos etc.); Programas de governo (esferas federal, estadual e municipal). Desafios: Otimizar a utilização dos recursos; Racionalizar os gastos com manutenção; Otimizar a gestão de recursos dos espaços físicos; Minimização de custos; Incentivar a regulamentação e criação de incubadoras, empresas juniores e cooperativas; Difundir e estimular a adesão aos editais das agências de fomento nacionais e internacionais; Melhorar a relação de trabalho com as empresas públicas e privadas para atender às necessidades dessas organizações; Implantar a fundação de apoio do IFMA; Criar canais de viabilização de gestão de recursos de parcerias público-privadas e arrecadações próprias; Estimular a utilização de mecanismos para a transparência na gestão dos recursos; Criação de procedimentos para ampliar a obtenção de emendas parlamentares; Implantar fontes de registro de patentes; Implantar a gestão de recursos das produções agrícolas",
+     "dica": "Texto lido da imagem do relatório. Confira a redação."
+    }
+   ]
+  }
+ ]
+}

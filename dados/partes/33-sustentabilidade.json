@@ -1,0 +1,183 @@
+{
+ "id": "sus",
+ "item_do_sumario": "p-sustent",
+ "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+ "titulo": "Sustentabilidade",
+ "paginas_relatorio_2025": "234–235",
+ "alinea_do_sumario": "d.9",
+ "setor": {
+  "responde": "PROPLADI",
+  "validam": [],
+  "a_confirmar": "O Sumário não diz qual setor responde. No Relatório 2025 está na parte da PROPLADI."
+ },
+ "descricao": "Traz as páginas 234 e 235 do Relatório 2025, na mesma ordem.",
+ "topicos": [
+  {
+   "titulo_do_slide": "SUSTENTABILIDADE – Ações",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-sus-fig234",
+     "titulo": "Figura das ações de sustentabilidade",
+     "arquivo_2025": "imagens/sus-fig234.jpg",
+     "pagina_2025": 234,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-sus-ac1",
+     "titulo": "Governança e Eficiência Operacional: Gestão Estratégica e PLS",
+     "relatorio_2024": null,
+     "relatorio_2025": "Institucionalização do Comitê de Gestão Ambiental e atualização do Plano de Logística Sustentável.",
+     "dica": "Texto lido de dentro da figura."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-sus-ac2",
+     "titulo": "Governança e Eficiência Operacional: Transformação Digital “Papel Zero”",
+     "relatorio_2024": null,
+     "relatorio_2025": "Uso integral do SUAP e Gov.br eliminou a tramitação física de documentos institucionais."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-sus-ac3",
+     "titulo": "Governança e Eficiência Operacional: Novo Monitoramento Energético",
+     "relatorio_2024": null,
+     "relatorio_2025": "Adoção de faturas agrupadoras para controle centralizado e identificação ágil de desperdícios."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-sus-ac4",
+     "titulo": "Matriz Energética e Recursos: Energia Solar",
+     "relatorio_2024": null,
+     "relatorio_2025": "Investimento para instalação de 77 novas usinas fotovoltaicas com conclusão prevista para 2026.",
+     "dica": "A conclusão das usinas estava prevista para 2026. Informe a situação."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-sus-ac5",
+     "titulo": "Matriz Energética e Recursos: Expansão e Impacto no Consumo",
+     "relatorio_2024": null,
+     "relatorio_2025": "Aumento de 8,5% no consumo de água devido à ampliação da infraestrutura física."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-sus-ac6",
+     "titulo": "Matriz Energética e Recursos: Cooperação Técnica Regional",
+     "relatorio_2024": null,
+     "relatorio_2025": "Acordo com UFMA, UEMA e UEMASUL para gestão conjunta de resíduos sólidos."
+    },
+    {
+     "tipo": "tabela",
+     "id": "susnum",
+     "titulo": "Números da figura",
+     "referencia_no_relatorio": "SUSTENTABILIDADE – Ações",
+     "unidade": "unidade da linha",
+     "fonte": "PROPLADI/PROAD",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Novas usinas fotovoltaicas",
+       "valores": {
+        "2024": null,
+        "2025": 77
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Investimento em energia solar (R$)",
+       "valores": {
+        "2024": null,
+        "2025": 9378600
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "Aumento no consumo de água (%)",
+       "valores": {
+        "2024": null,
+        "2025": 8.5
+       }
+      }
+     ],
+     "regras": {
+      "casas_decimais": 2,
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "sem_coluna_de_variacao": true,
+      "sem_aviso_de_variacao": true,
+      "coluna_2024_fechada_ate_abrir": true
+     }
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "SUSTENTABILIDADE – Caminhos para 2027",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-sus-fig235",
+     "titulo": "Figura dos caminhos da sustentabilidade",
+     "arquivo_2025": "imagens/sus-fig235.jpg",
+     "pagina_2025": 235,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-sus-cm1",
+     "titulo": "Texto",
+     "relatorio_2024": null,
+     "relatorio_2025": "Apesar dos avanços observados, a instituição ainda enfrenta desafios relacionados à consolidação de uma política ambiental estruturada, integração das diretrizes de sustentabilidade aos processos institucionais e ampliação da cultura organizacional voltada à responsabilidade socioambiental."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-sus-cs1",
+     "titulo": "PLS",
+     "relatorio_2024": null,
+     "relatorio_2025": "Conclusão e implementação definitiva do Plano de Logística Sustentável.",
+     "dica": "Era o caminho para 2026. Informe se foi feito e o que fica para 2027."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-sus-cs2",
+     "titulo": "Governança Ativa",
+     "relatorio_2024": null,
+     "relatorio_2025": "Operacionalização plena do Comitê de Gestão Ambiental e Sustentabilidade."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-sus-cs3",
+     "titulo": "Matriz Limpa",
+     "relatorio_2024": null,
+     "relatorio_2025": "Ampliação contínua da geração de energia fotovoltaica."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-sus-cs4",
+     "titulo": "Métricas e TCU",
+     "relatorio_2024": null,
+     "relatorio_2025": "Alinhamento Institucional às exigências do iESGo."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-sus-cm2",
+     "titulo": "Mensagem de destaque",
+     "relatorio_2024": null,
+     "relatorio_2025": "Para o IFMA a Sustentabilidade Ambiental é prioridade para embasar as ações de gestão"
+    }
+   ]
+  }
+ ]
+}

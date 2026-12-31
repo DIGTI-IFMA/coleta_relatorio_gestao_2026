@@ -1,0 +1,5845 @@
+{
+ "id": "pes",
+ "item_do_sumario": "p-pesquisa",
+ "capitulo": "Capítulo 3. Governança, estratégia e desempenho",
+ "titulo": "Pesquisa, pós-graduação e inovação",
+ "paginas_relatorio_2025": "130–163",
+ "alinea_do_sumario": "d.2",
+ "setor": {
+  "responde": "PRPGI",
+  "validam": []
+ },
+ "descricao": "Traz as páginas 130 a 163 do Relatório 2025, na mesma ordem.",
+ "topicos": [
+  {
+   "titulo_do_slide": "PESQUISA – Apresentação",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-pes-ap1",
+     "titulo": "A pesquisa no PDI",
+     "relatorio_2024": "A pesquisa no IFMA de acordo com o Plano de Desenvolvimento Institucional (PDI) deve oportunizar o avanço do conhecimento científico e tecnológico, bem como sua aplicação, uma condição essencial para a consecução do fazer e ainda uma forma de garantir a articulação entre educação, ciência, tecnologia e desenvolvimento social, pois é necessário que o desenvolvimento de projetos representem função vital na operacionalização e no desenvolvimento dos programas de pesquisa e assim assumam ações de parcerias com empresas, organizações não estatais que atendam as agências de fomento e aproximem o fazer científico do IFMA às demandas desses setores (PDI 2019-2023).",
+     "relatorio_2025": "A pesquisa no IFMA de acordo com o Plano de Desenvolvimento Institucional (PDI) deve oportunizar o avanço do conhecimento científico e tecnológico, bem como sua aplicação, uma condição essencial para a consecução do fazer e ainda uma forma de garantir a articulação entre educação, ciência, tecnologia e desenvolvimento social, pois é necessário que o desenvolvimento de projetos representem função vital na operacionalização e no desenvolvimento dos programas de pesquisa e assim assumam ações de parcerias com empresas, organizações não estatais que atendam as agências de fomento e aproximem o fazer científico do IFMA às demandas desses setores (PDI 2019-2023).",
+     "dica": "O texto cita o PDI 2019–2023. Confirme se vale o PDI novo."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-ap2",
+     "titulo": "Ações do ano",
+     "relatorio_2024": "As ações desenvolvidas em 2024 visaram o atendimento das ações institucionais elencadas abaixo e foram desenvolvidas pelos setores que compõem está Pró-Reitoria (Diretoria de Pesquisa, Agência de Inovação do IFMA, Departamento de Pós-Graduação e Editora IFMA). Também para planejamento e execução destas ações foram integrados os Departamentos de Pesquisa e Inovação dos campi e comitês de assessoramento da PRPGI com suas diversas finalidades.",
+     "relatorio_2025": "As ações desenvolvidas em 2025 visaram o atendimento das ações institucionais elencadas abaixo e foram desenvolvidas pelos setores que compõem está Pró-Reitoria (Diretoria de Pesquisa, Agência de Inovação do IFMA, Departamento de Pós-Graduação e Editora IFMA). Também para planejamento e execução destas ações foram integrados os Departamentos de Pesquisa e Inovação dos campi e comitês de assessoramento da PRPGI com suas diversas finalidades.",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "figura",
+     "id": "n-pes-fig130",
+     "titulo": "Figura dos programas de incentivo à pesquisa",
+     "arquivo_2025": "imagens/pes-fig130.jpg",
+     "pagina_2025": 130,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-pp0",
+     "titulo": "Link",
+     "relatorio_2024": null,
+     "relatorio_2025": "https://prpgi.ifma.edu.br/programas-de-bolsas"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-pp1",
+     "titulo": "Legenda",
+     "relatorio_2024": null,
+     "relatorio_2025": "Levantamento quantitativo das atividades de pesquisa do IFMA, destacando o volume de projetos de iniciação científica (PIBIC), fomento, intercâmbio e publicações acadêmicas"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-pf1",
+     "titulo": "Projetos de Iniciação Científica (PIBIC)",
+     "relatorio_2024": null,
+     "relatorio_2025": "1.164. Abrange as modalidades de Ensino Médio e Ensino Superior (Graduação).",
+     "dica": "Texto lido de dentro da figura. Os números se repetem nas tabelas abaixo."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-pf2",
+     "titulo": "Projetos de Pesquisa Voluntária",
+     "relatorio_2024": null,
+     "relatorio_2025": "33. Atividades científicas realizadas sem o suporte de bolsas remuneradas."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-pf3",
+     "titulo": "Bolsas de Desenvolvimento Institucional (BDI)",
+     "relatorio_2024": null,
+     "relatorio_2025": "14. Programa focado no crescimento e suporte às estruturas institucionais."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-pf4",
+     "titulo": "Artigos Científicos Publicados",
+     "relatorio_2024": null,
+     "relatorio_2025": "20. Produção intelectual de discentes e servidores que receberam auxílio publicação."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-pf5",
+     "titulo": "Projetos Aprovados em Editais Externos",
+     "relatorio_2024": null,
+     "relatorio_2025": "14. Projetos que conquistaram financiamento fora do orçamento interno do IFMA."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-pf6",
+     "titulo": "Servidores e Alunos em Intercâmbios",
+     "relatorio_2024": null,
+     "relatorio_2025": "25. Soma de 16 intercâmbios nacionais e 9 participações em eventos internacionais."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-pf7",
+     "titulo": "Produtividade",
+     "relatorio_2024": null,
+     "relatorio_2025": "12 projetos"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-pf8",
+     "titulo": "Escolas Parceiras (Ensino Médio)",
+     "relatorio_2024": null,
+     "relatorio_2025": "11 projetos"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-pf9",
+     "titulo": "Eventos Internacionais (Servidores)",
+     "relatorio_2024": null,
+     "relatorio_2025": "9 servidores"
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "PESQUISA – Orçamento",
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "id": "pesorc",
+     "titulo": "Recursos destinados em bolsas de pesquisa para discentes e servidores: Detalhamento dos recursos",
+     "referencia_no_relatorio": "PESQUISA – Orçamento",
+     "unidade": "R$",
+     "fonte": "PRPGI",
+     "titulo_da_primeira_coluna": "Origem",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "PRPGI",
+       "valores": {
+        "2024": 1555839.74,
+        "2025": 1624340
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Campi",
+       "valores": {
+        "2024": 595000,
+        "2025": 376240
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "CNPq",
+       "valores": {
+        "2024": 578000,
+        "2025": 981600
+       }
+      },
+      {
+       "id": "k4",
+       "nome": "FAPEMA",
+       "valores": {
+        "2024": 1752900,
+        "2025": 1996000
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": 4481739.74,
+       "2025": 4978180
+      }
+     },
+     "regras": {
+      "casas_decimais": 2,
+      "acrescentar_linha": "sim",
+      "mostra_participacao_percentual": true
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gpesorc",
+     "titulo": "Recursos em bolsas de pesquisa",
+     "tabela": "pesorc",
+     "forma": "colunas",
+     "unidade": "em R$ milhões",
+     "eixo": [
+      "PRPGI",
+      "Campi",
+      "CNPq",
+      "FAPEMA"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        1.55584,
+        0.595,
+        0.578,
+        1.7529
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        1.62434,
+        0.37624,
+        0.9816,
+        1.996
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gpesorc",
+      "t": "pesorc",
+      "cat": 1,
+      "n": "Recursos em bolsas de pesquisa",
+      "d": 1000000,
+      "dc": 2,
+      "lab": 3,
+      "un": "em R$ milhões",
+      "k": "c",
+      "pt": 1
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "pescpt",
+     "titulo": "Captação de recursos por pesquisadores do IFMA: Detalhamento dos recursos captados por pesquisadores",
+     "referencia_no_relatorio": "PESQUISA – Orçamento",
+     "unidade": "R$",
+     "fonte": "PRPGI",
+     "titulo_da_primeira_coluna": "Origem",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "FINEP",
+       "valores": {
+        "2024": 12663312.51,
+        "2025": 7925864.45
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "CNPq",
+       "valores": {
+        "2024": 1566111.52,
+        "2025": 2822900
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "Outras",
+       "valores": {
+        "2024": null,
+        "2025": 99980
+       }
+      },
+      {
+       "id": "k4",
+       "nome": "FAPEMA",
+       "valores": {
+        "2024": 242584.86,
+        "2025": 1215013.53
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": 14472008.89,
+       "2025": 12063757.98
+      }
+     },
+     "regras": {
+      "casas_decimais": 2,
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true,
+      "mostra_participacao_percentual": true
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gpescpt",
+     "titulo": "Captação de recursos por pesquisadores",
+     "tabela": "pescpt",
+     "forma": "colunas",
+     "unidade": "em R$ milhões",
+     "eixo": [
+      "FINEP",
+      "CNPq",
+      "Outras",
+      "FAPEMA"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        12.663313,
+        1.566112,
+        null,
+        0.242585
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        7.925864,
+        2.8229,
+        0.09998,
+        1.215014
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gpescpt",
+      "t": "pescpt",
+      "cat": 1,
+      "n": "Captação de recursos por pesquisadores",
+      "d": 1000000,
+      "dc": 2,
+      "lab": 3,
+      "un": "em R$ milhões",
+      "k": "c",
+      "pt": 1
+     }
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "PESQUISA – Ações de destaque",
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "id": "pesbic",
+     "titulo": "Bolsas de Iniciação Científica: Bolsas IC",
+     "referencia_no_relatorio": "PESQUISA – Ações de destaque",
+     "unidade": null,
+     "fonte": "PRPGI",
+     "titulo_da_primeira_coluna": "Modalidade",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "PIBIC EM",
+       "valores": {
+        "2024": 422,
+        "2025": 476
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "PIBIC ES",
+       "valores": {
+        "2024": 660,
+        "2025": 688
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": 1082,
+       "2025": 1164
+      }
+     },
+     "regras": {
+      "acrescentar_linha": "sim"
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gpesbic",
+     "titulo": "Bolsas de Iniciação Científica: Bolsas IC",
+     "tabela": "pesbic",
+     "forma": "colunas",
+     "unidade": null,
+     "eixo": [
+      "PIBIC EM",
+      "PIBIC ES"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        422,
+        660
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        476,
+        688
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gpesbic",
+      "t": "pesbic",
+      "cat": 1,
+      "n": "Bolsas de Iniciação Científica: Bolsas IC",
+      "d": 1,
+      "dc": 0,
+      "lab": 3,
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "pesbif",
+     "titulo": "Número de bolsas PIBIC x Instituição Financiadora",
+     "referencia_no_relatorio": "PESQUISA – Ações de destaque",
+     "unidade": null,
+     "fonte": "PRPGI",
+     "titulo_da_primeira_coluna": "Instituição",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "FAPEMA",
+       "valores": {
+        "2024": 550,
+        "2025": 675
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "CNPq",
+       "valores": {
+        "2024": 205,
+        "2025": 182
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "IFMA PRPGI",
+       "valores": {
+        "2024": 184,
+        "2025": 208
+       }
+      },
+      {
+       "id": "k4",
+       "nome": "IFMA Campi",
+       "valores": {
+        "2024": 143,
+        "2025": 99
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": 1082,
+       "2025": 1164
+      }
+     },
+     "regras": {
+      "acrescentar_linha": "sim"
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gpesbif",
+     "titulo": "Número de bolsas PIBIC x Instituição Financiadora",
+     "tabela": "pesbif",
+     "forma": "colunas",
+     "unidade": null,
+     "eixo": [
+      "FAPEMA",
+      "CNPq",
+      "IFMA PRPGI",
+      "IFMA Campi"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        550,
+        205,
+        184,
+        143
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        675,
+        182,
+        208,
+        99
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gpesbif",
+      "t": "pesbif",
+      "cat": 1,
+      "n": "Número de bolsas PIBIC x Instituição Financiadora",
+      "d": 1,
+      "dc": 0,
+      "lab": 3,
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "pesprg",
+     "titulo": "Projetos de pesquisa: Projetos por programa",
+     "referencia_no_relatorio": "PESQUISA – Ações de destaque",
+     "unidade": null,
+     "fonte": "PRPGI",
+     "titulo_da_primeira_coluna": "Programa",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "PIBIC",
+       "valores": {
+        "2024": 1082,
+        "2025": 1164
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "BDI",
+       "valores": {
+        "2024": 23,
+        "2025": 14
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "Registro de projetos",
+       "valores": {
+        "2024": 18,
+        "2025": 14
+       }
+      },
+      {
+       "id": "k4",
+       "nome": "Voluntário",
+       "valores": {
+        "2024": 65,
+        "2025": 33
+       }
+      },
+      {
+       "id": "k5",
+       "nome": "Produtividade",
+       "valores": {
+        "2024": null,
+        "2025": 12
+       }
+      },
+      {
+       "id": "k6",
+       "nome": "Intercâmbio nacional",
+       "valores": {
+        "2024": 26,
+        "2025": 16
+       }
+      },
+      {
+       "id": "k7",
+       "nome": "Eventos internacionais",
+       "valores": {
+        "2024": null,
+        "2025": 9
+       }
+      },
+      {
+       "id": "k8",
+       "nome": "Artigos",
+       "valores": {
+        "2024": null,
+        "2025": 20
+       }
+      },
+      {
+       "id": "k9",
+       "nome": "Parceria com escolas parceiras",
+       "valores": {
+        "2024": null,
+        "2025": 11
+       }
+      },
+      {
+       "id": "k10",
+       "nome": "Apoio a grupo de pesquisa",
+       "valores": {
+        "2024": 19,
+        "2025": null
+       }
+      },
+      {
+       "id": "k11",
+       "nome": "Robótica",
+       "valores": {
+        "2024": 19,
+        "2025": null
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": 1258,
+       "2025": 1293
+      }
+     },
+     "regras": {
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true
+     },
+     "conferir_no_relatorio_2025": "O Relatório 2024 informa 1.258 projetos, e o gráfico dele soma 1.252."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gpesprg",
+     "titulo": "Projetos de pesquisa: Projetos por programa",
+     "tabela": "pesprg",
+     "forma": "colunas",
+     "unidade": null,
+     "eixo": [
+      "PIBIC",
+      "BDI",
+      "Registro de projetos",
+      "Voluntário",
+      "Produtividade",
+      "Intercâmbio nacional",
+      "Eventos internacionais",
+      "Artigos",
+      "Parceria com escolas parceiras",
+      "Apoio a grupo de pesquisa",
+      "Robótica"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        1082,
+        23,
+        18,
+        65,
+        null,
+        26,
+        null,
+        null,
+        null,
+        19,
+        19
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        1164,
+        14,
+        14,
+        33,
+        12,
+        16,
+        9,
+        20,
+        11,
+        null,
+        null
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gpesprg",
+      "t": "pesprg",
+      "cat": 1,
+      "n": "Projetos de pesquisa: Projetos por programa",
+      "d": 1,
+      "dc": 0,
+      "lab": 3,
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "pespca",
+     "titulo": "Projetos por campus",
+     "referencia_no_relatorio": "PESQUISA – Ações de destaque",
+     "unidade": null,
+     "fonte": "PRPGI",
+     "titulo_da_primeira_coluna": "Campus",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kaca",
+       "nome": "Açailândia",
+       "valores": {
+        "2024": 35,
+        "2025": 44
+       }
+      },
+      {
+       "id": "kalc",
+       "nome": "Alcântara",
+       "valores": {
+        "2024": 14,
+        "2025": 13
+       }
+      },
+      {
+       "id": "kara",
+       "nome": "Araioses",
+       "valores": {
+        "2024": 8,
+        "2025": 13
+       }
+      },
+      {
+       "id": "kbac",
+       "nome": "Bacabal",
+       "valores": {
+        "2024": 32,
+        "2025": 34
+       }
+      },
+      {
+       "id": "kbar",
+       "nome": "Barreirinhas",
+       "valores": {
+        "2024": 51,
+        "2025": 21
+       }
+      },
+      {
+       "id": "kbco",
+       "nome": "Barra do Corda",
+       "valores": {
+        "2024": 19,
+        "2025": 54
+       }
+      },
+      {
+       "id": "kbur",
+       "nome": "Buriticupu",
+       "valores": {
+        "2024": 44,
+        "2025": 45
+       }
+      },
+      {
+       "id": "kcar",
+       "nome": "Carolina",
+       "valores": {
+        "2024": 13,
+        "2025": 100
+       }
+      },
+      {
+       "id": "kcax",
+       "nome": "Caxias",
+       "valores": {
+        "2024": 93,
+        "2025": 6
+       }
+      },
+      {
+       "id": "kcod",
+       "nome": "Codó",
+       "valores": {
+        "2024": 108,
+        "2025": 23
+       }
+      },
+      {
+       "id": "kcch",
+       "nome": "Centro Histórico",
+       "valores": {
+        "2024": 48,
+        "2025": 23
+       }
+      },
+      {
+       "id": "kcne",
+       "nome": "Coelho Neto",
+       "valores": {
+        "2024": 20,
+        "2025": 122
+       }
+      },
+      {
+       "id": "kgra",
+       "nome": "Grajaú",
+       "valores": {
+        "2024": 22,
+        "2025": 32
+       }
+      },
+      {
+       "id": "kitz",
+       "nome": "Imperatriz",
+       "valores": {
+        "2024": 57,
+        "2025": 10
+       }
+      },
+      {
+       "id": "kitp",
+       "nome": "Itapecuru",
+       "valores": {
+        "2024": 7,
+        "2025": 83
+       }
+      },
+      {
+       "id": "kmrc",
+       "nome": "Maracanã",
+       "valores": {
+        "2024": 129,
+        "2025": 27
+       }
+      },
+      {
+       "id": "kmtc",
+       "nome": "Monte Castelo",
+       "valores": {
+        "2024": 161,
+        "2025": 10
+       }
+      },
+      {
+       "id": "kped",
+       "nome": "Pedreiras",
+       "valores": {
+        "2024": 17,
+        "2025": 8
+       }
+      },
+      {
+       "id": "kpfr",
+       "nome": "Porto Franco",
+       "valores": {
+        "2024": 10,
+        "2025": 32
+       }
+      },
+      {
+       "id": "kpdu",
+       "nome": "Presidente Dutra",
+       "valores": {
+        "2024": 12,
+        "2025": 13
+       }
+      },
+      {
+       "id": "kpin",
+       "nome": "Pinheiro",
+       "valores": {
+        "2024": 31,
+        "2025": 36
+       }
+      },
+      {
+       "id": "kros",
+       "nome": "Rosário",
+       "valores": {
+        "2024": 4,
+        "2025": 18
+       }
+      },
+      {
+       "id": "ksin",
+       "nome": "Santa Inês",
+       "valores": {
+        "2024": 26,
+        "2025": 61
+       }
+      },
+      {
+       "id": "ksjr",
+       "nome": "São José de Ribamar",
+       "valores": {
+        "2024": 26,
+        "2025": 182
+       }
+      },
+      {
+       "id": "ksjp",
+       "nome": "São João dos Patos",
+       "valores": {
+        "2024": 30,
+        "2025": 126
+       }
+      },
+      {
+       "id": "ksrm",
+       "nome": "São Raimundo das Mangabeiras",
+       "valores": {
+        "2024": 73,
+        "2025": 86
+       }
+      },
+      {
+       "id": "ktim",
+       "nome": "Timon",
+       "valores": {
+        "2024": 30,
+        "2025": 32
+       }
+      },
+      {
+       "id": "kvia",
+       "nome": "Viana",
+       "valores": {
+        "2024": 9,
+        "2025": 12
+       }
+      },
+      {
+       "id": "kzdc",
+       "nome": "Zé Doca",
+       "valores": {
+        "2024": 28,
+        "2025": 20
+       }
+      },
+      {
+       "id": "krei",
+       "nome": "Reitoria",
+       "valores": {
+        "2024": 6,
+        "2025": 7
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": 1163,
+       "2025": 1293
+      }
+     },
+     "regras": {
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true
+     },
+     "conferir_no_relatorio_2025": "Os valores de 2025 parecem trocados entre campi vizinhos na lista: Caxias cai de 93 para 6 e Carolina sobe de 13 para 100; Monte Castelo cai de 161 para 10 e São José de Ribamar sobe de 26 para 182. Mantive o que está no relatório: confirme campus a campus. A lista de 2024 soma 1.163, e o total publicado é 1.258."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gpespca",
+     "titulo": "Projetos por campus",
+     "tabela": "pespca",
+     "forma": "colunas",
+     "unidade": null,
+     "eixo": [
+      "Açailândia",
+      "Alcântara",
+      "Araioses",
+      "Bacabal",
+      "Barreirinhas",
+      "Barra do Corda",
+      "Buriticupu",
+      "Carolina",
+      "Caxias",
+      "Codó",
+      "Centro Histórico",
+      "Coelho Neto",
+      "Grajaú",
+      "Imperatriz",
+      "Itapecuru",
+      "Maracanã",
+      "Monte Castelo",
+      "Pedreiras",
+      "Porto Franco",
+      "Presidente Dutra",
+      "Pinheiro",
+      "Rosário",
+      "Santa Inês",
+      "São José de Ribamar",
+      "São João dos Patos",
+      "São Raimundo das Mangabeiras",
+      "Timon",
+      "Viana",
+      "Zé Doca",
+      "Reitoria"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        35,
+        14,
+        8,
+        32,
+        51,
+        19,
+        44,
+        13,
+        93,
+        108,
+        48,
+        20,
+        22,
+        57,
+        7,
+        129,
+        161,
+        17,
+        10,
+        12,
+        31,
+        4,
+        26,
+        26,
+        30,
+        73,
+        30,
+        9,
+        28,
+        6
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        44,
+        13,
+        13,
+        34,
+        21,
+        54,
+        45,
+        100,
+        6,
+        23,
+        23,
+        122,
+        32,
+        10,
+        83,
+        27,
+        10,
+        8,
+        32,
+        13,
+        36,
+        18,
+        61,
+        182,
+        126,
+        86,
+        32,
+        12,
+        20,
+        7
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gpespca",
+      "t": "pespca",
+      "cat": 1,
+      "n": "Projetos por campus",
+      "d": 1,
+      "dc": 0,
+      "lab": 3,
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-ed0",
+     "titulo": "Texto",
+     "relatorio_2024": "Em 2024, o IFMA desenvolveu ações para fomentar a pesquisa não só com a oferta de bolsas de pesquisa a estudantes, mas também por meio de oferta de auxílios financeiros. Para tanto, foram publicados editais nas temáticas apresentadas abaixo:",
+     "relatorio_2025": "Em 2025, o IFMA desenvolveu ações para fomentar a pesquisa não só com a oferta de bolsas de pesquisa a estudantes, mas também por meio de oferta de auxílios financeiros. Para tanto, foram publicados editais nas temáticas apresentadas abaixo:",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "tabela",
+     "id": "pesedt",
+     "titulo": "Fomento a pesquisa: editais. Áreas temáticas dos editais",
+     "referencia_no_relatorio": "PESQUISA – Ações de destaque",
+     "unidade": "%",
+     "fonte": "PRPGI",
+     "titulo_da_primeira_coluna": "Área Temática / Edital",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Programa PIBIC",
+       "valores": {
+        "2024": null,
+        "2025": 41.7
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Auxílio Universo",
+       "valores": {
+        "2024": null,
+        "2025": 24.9
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "Programa BDI",
+       "valores": {
+        "2024": null,
+        "2025": 10.8
+       }
+      },
+      {
+       "id": "k4",
+       "nome": "Produtividade",
+       "valores": {
+        "2024": null,
+        "2025": 6.3
+       }
+      },
+      {
+       "id": "k5",
+       "nome": "Eventos",
+       "valores": {
+        "2024": null,
+        "2025": 5.5
+       }
+      },
+      {
+       "id": "k6",
+       "nome": "Intercâmbio",
+       "valores": {
+        "2024": null,
+        "2025": 4.4
+       }
+      },
+      {
+       "id": "k7",
+       "nome": "Fomento PIBIC",
+       "valores": {
+        "2024": null,
+        "2025": 2.7
+       }
+      },
+      {
+       "id": "k8",
+       "nome": "Artigo Servidor",
+       "valores": {
+        "2024": null,
+        "2025": 1.8
+       }
+      },
+      {
+       "id": "k9",
+       "nome": "Artigo Discente",
+       "valores": {
+        "2024": null,
+        "2025": 1.8
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "deve_somar_100": true,
+      "sem_coluna_de_variacao": true,
+      "coluna_2024_fechada_ate_abrir": true
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gpesedt",
+     "titulo": "Áreas temáticas dos editais",
+     "tabela": "pesedt",
+     "forma": "colunas",
+     "unidade": "em %",
+     "eixo": [
+      "Programa PIBIC",
+      "Auxílio Universo",
+      "Programa BDI",
+      "Produtividade",
+      "Eventos",
+      "Intercâmbio",
+      "Fomento PIBIC",
+      "Artigo Servidor",
+      "Artigo Discente"
+     ],
+     "series": [
+      {
+       "nome": "2025",
+       "valores": [
+        41.7,
+        24.9,
+        10.8,
+        6.3,
+        5.5,
+        4.4,
+        2.7,
+        1.8,
+        1.8
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gpesedt",
+      "t": "pesedt",
+      "cat": 1,
+      "n": "Áreas temáticas dos editais",
+      "un": "em %",
+      "d": 1,
+      "dc": 1,
+      "lab": 3,
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "pesdis",
+     "titulo": "Participantes em projetos de pesquisa: Discentes. Série histórica do tipo de participação dos discentes",
+     "referencia_no_relatorio": "PESQUISA – Ações de destaque",
+     "unidade": null,
+     "fonte": "SUAP",
+     "titulo_da_primeira_coluna": "Tipo",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kbol",
+       "nome": "Bolsista",
+       "valores": {
+        "2019": 522,
+        "2020": 962,
+        "2021": 507,
+        "2022": 547,
+        "2023": 890,
+        "2024": 1437,
+        "2025": 2159
+       }
+      },
+      {
+       "id": "kvol",
+       "nome": "Voluntário",
+       "valores": {
+        "2019": 1846,
+        "2020": 306,
+        "2021": 525,
+        "2022": 692,
+        "2023": 1105,
+        "2024": 2138,
+        "2025": 1311
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2019": 2368,
+       "2020": 1268,
+       "2021": 1032,
+       "2022": 1239,
+       "2023": 1995,
+       "2024": 3775,
+       "2025": 3470
+      }
+     },
+     "regras": {
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true
+     },
+     "conferir_no_relatorio_2025": "Em 2024 os tipos somam 3.575, e o total publicado é 3.775."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gpesdist",
+     "titulo": "Série histórica do nº de participação dos discentes em projetos de pesquisa",
+     "tabela": "pesdis",
+     "forma": "linha",
+     "unidade": null,
+     "eixo": [
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Discentes",
+       "valores": [
+        2368,
+        1268,
+        1032,
+        1239,
+        1995,
+        3775,
+        3470,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gpesdist",
+      "t": "pesdis",
+      "n": "Série histórica do nº de participação dos discentes em projetos de pesquisa",
+      "d": 1,
+      "dc": 0,
+      "lab": 1,
+      "s": [
+       [
+        "tot",
+        "Discentes"
+       ]
+      ],
+      "k": "l"
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gpesdis",
+     "titulo": "Discentes por tipo de participação",
+     "tabela": "pesdis",
+     "forma": "colunas",
+     "unidade": null,
+     "eixo": [
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Bolsista",
+       "valores": [
+        522,
+        962,
+        507,
+        547,
+        890,
+        1437,
+        2159,
+        null
+       ]
+      },
+      {
+       "nome": "Voluntário",
+       "valores": [
+        1846,
+        306,
+        525,
+        692,
+        1105,
+        2138,
+        1311,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gpesdis",
+      "t": "pesdis",
+      "n": "Discentes por tipo de participação",
+      "d": 1,
+      "dc": 0,
+      "lab": 2,
+      "s": [
+       [
+        "kbol",
+        "Bolsista"
+       ],
+       [
+        "kvol",
+        "Voluntário"
+       ]
+      ],
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "pesser",
+     "titulo": "Servidores participantes em projetos de pesquisa. Série histórica do nº de participação de servidores em projetos de pesquisa",
+     "referencia_no_relatorio": "PESQUISA – Ações de destaque",
+     "unidade": null,
+     "fonte": "SUAP",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "ksrv",
+       "nome": "Servidores",
+       "valores": {
+        "2019": 1447,
+        "2020": 726,
+        "2021": 722,
+        "2022": 641,
+        "2023": 775,
+        "2024": 725,
+        "2025": 984
+       },
+       "calculo": {
+        "regra": "soma_de_outras_tabelas",
+        "origens": [
+         {
+          "tabela": "pessca",
+          "linha": "tot",
+          "multiplicador": 1
+         }
+        ],
+        "digitavel": true
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim"
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gpesser",
+     "titulo": "Servidores em projetos de pesquisa",
+     "tabela": "pesser",
+     "forma": "linha",
+     "unidade": null,
+     "eixo": [
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Servidores",
+       "valores": [
+        1447,
+        726,
+        722,
+        641,
+        775,
+        725,
+        984,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gpesser",
+      "t": "pesser",
+      "n": "Servidores em projetos de pesquisa",
+      "d": 1,
+      "dc": 0,
+      "lab": 1,
+      "s": [
+       [
+        "ksrv",
+        "Servidores"
+       ]
+      ],
+      "k": "l"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "pesgen",
+     "titulo": "Percentual de projetos coordenados pelos servidores e servidoras",
+     "referencia_no_relatorio": "PESQUISA – Ações de destaque",
+     "unidade": "%",
+     "fonte": "SUAP",
+     "titulo_da_primeira_coluna": "Gênero",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Servidores",
+       "valores": {
+        "2024": 59.5,
+        "2025": 56.8
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Servidoras",
+       "valores": {
+        "2024": 40.5,
+        "2025": 43.2
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "deve_somar_100": true,
+      "sem_coluna_de_variacao": true
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gpesgen",
+     "titulo": "Projetos coordenados por servidores e servidoras",
+     "tabela": "pesgen",
+     "forma": "rosca",
+     "unidade": "em %",
+     "eixo": [
+      "Servidores",
+      "Servidoras"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        59.5,
+        40.5
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        56.8,
+        43.2
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gpesgen",
+      "t": "pesgen",
+      "cat": 1,
+      "n": "Projetos coordenados por servidores e servidoras",
+      "un": "em %",
+      "d": 1,
+      "dc": 1,
+      "lab": 3,
+      "k": "d"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "pessca",
+     "titulo": "Série histórica de participação dos servidores por carreira",
+     "referencia_no_relatorio": "PESQUISA – Ações de destaque",
+     "unidade": null,
+     "fonte": "SUAP",
+     "titulo_da_primeira_coluna": "Carreira",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kdoc",
+       "nome": "Docentes",
+       "valores": {
+        "2022": 554,
+        "2023": 743,
+        "2024": 698,
+        "2025": 882
+       }
+      },
+      {
+       "id": "ktae",
+       "nome": "TAE",
+       "valores": {
+        "2022": 87,
+        "2023": 32,
+        "2024": 27,
+        "2025": 102
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2022": 641,
+       "2023": 775,
+       "2024": 725,
+       "2025": 984
+      }
+     },
+     "regras": {
+      "acrescentar_linha": "sim"
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gpessca",
+     "titulo": "Servidores por carreira",
+     "tabela": "pessca",
+     "forma": "colunas",
+     "unidade": null,
+     "eixo": [
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Docentes",
+       "valores": [
+        554,
+        743,
+        698,
+        882,
+        null
+       ]
+      },
+      {
+       "nome": "TAE",
+       "valores": [
+        87,
+        32,
+        27,
+        102,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gpessca",
+      "t": "pessca",
+      "n": "Servidores por carreira",
+      "d": 1,
+      "dc": 0,
+      "lab": 2,
+      "s": [
+       [
+        "kdoc",
+        "Docentes"
+       ],
+       [
+        "ktae",
+        "TAE"
+       ]
+      ],
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "pesprd",
+     "titulo": "Produção científica: Registro no currículo lattes dos pesquisadores",
+     "referencia_no_relatorio": "PESQUISA – Ações de destaque",
+     "unidade": null,
+     "fonte": "Plataforma Lattes",
+     "titulo_da_primeira_coluna": "Tipo de produção",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Livros",
+       "valores": {
+        "2024": 119,
+        "2025": 406
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Capítulos de livros",
+       "valores": {
+        "2024": 367,
+        "2025": null
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "Trabalhos completos",
+       "valores": {
+        "2024": null,
+        "2025": 296
+       }
+      },
+      {
+       "id": "k4",
+       "nome": "Artigos publicados",
+       "valores": {
+        "2024": 619,
+        "2025": 984
+       }
+      },
+      {
+       "id": "k5",
+       "nome": "Resumos em eventos",
+       "valores": {
+        "2024": null,
+        "2025": 138
+       }
+      },
+      {
+       "id": "k6",
+       "nome": "Trabalhos publicados em eventos",
+       "valores": {
+        "2024": 546,
+        "2025": null
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": 1651,
+       "2025": 1524
+      }
+     },
+     "regras": {
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true
+     },
+     "conferir_no_relatorio_2025": "Em 2025 o destaque traz 1.524 produções, mas as quatro linhas somam 1.824. Os tipos mudaram entre 2024 e 2025: confirme quais usar."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gpesprd",
+     "titulo": "Produção científica: Registro no currículo lattes dos pesquisadores",
+     "tabela": "pesprd",
+     "forma": "colunas",
+     "unidade": null,
+     "eixo": [
+      "Livros",
+      "Capítulos de livros",
+      "Trabalhos completos",
+      "Artigos publicados",
+      "Resumos em eventos",
+      "Trabalhos publicados em eventos"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        119,
+        367,
+        null,
+        619,
+        null,
+        546
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        406,
+        null,
+        296,
+        984,
+        138,
+        null
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gpesprd",
+      "t": "pesprd",
+      "cat": 1,
+      "n": "Produção científica: Registro no currículo lattes dos pesquisadores",
+      "d": 1,
+      "dc": 0,
+      "lab": 3,
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-ev0",
+     "titulo": "Texto",
+     "relatorio_2024": "Aporte financeiro para custear despesas de deslocamento (passagens), hospedagem e alimentação (discentes) e confecção de banner.",
+     "relatorio_2025": "Aporte financeiro para custear despesas de deslocamento (passagens), hospedagem e alimentação (discentes) e confecção de banner."
+    },
+    {
+     "tipo": "tabela",
+     "id": "pesapo",
+     "titulo": "Participação em eventos nacionais",
+     "referencia_no_relatorio": "PESQUISA – Ações de destaque",
+     "unidade": "R$",
+     "fonte": "PRPGI",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Aporte financeiro",
+       "valores": {
+        "2024": 365540,
+        "2025": 403820
+       }
+      }
+     ],
+     "regras": {
+      "casas_decimais": 2,
+      "sem_total": true,
+      "acrescentar_linha": "sim"
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-ev1",
+     "titulo": "Eventos do ano (evento, período e link)",
+     "relatorio_2024": null,
+     "relatorio_2025": "Lançamento dos PIBIC/PIBITI 2025 – 05 fev. – https://portal.ifma.edu.br/2025/01/20/ifma-promove-live-para-apresentar-editais-da-prpgi-2025/\nSeminário de escrita científica – 11 e 12 fev. – https://www.even3.com.br/sec2025-522918/\nLançamento dos Semic 2025 – 29 ago. – https://portal.ifma.edu.br/2025/08/15/ifma-realiza-lancamento-do-semic-com-palestra-de-ex-aluna-que-participou-de-evento-da-nasa/\nUniverso IF – 11 a 13 nov. – https://portal.ifma.edu.br/2025/11/14/universo-if-2025-encerra-tres-dias-de-integracao-cientifica-inovacao-e-cultura-no-ifma-monte-castelo/\nSemana Nacional de Ciência e Tecnologia do Maranhão – 22 a 24 out. – https://portal.ifma.edu.br/2025/10/22/estudantes-e-professores-do-ifma-monte-castelo-apresentam-projetos-de-inovacao-e-sustentabilidade-na-snct-2025/",
+     "dica": "Lista de 2025. Troque pelos eventos de 2026."
+    },
+    {
+     "tipo": "figura",
+     "id": "n-pes-fig135a",
+     "titulo": "Foto da Semana Nacional de Educação Profissional e Tecnológica",
+     "arquivo_2025": "imagens/pes-fig135a.jpg",
+     "pagina_2025": 135,
+     "opcional": true
+    },
+    {
+     "tipo": "figura",
+     "id": "n-pes-fig135b",
+     "titulo": "Foto da Semana Nacional de Ciência e Tecnologia",
+     "arquivo_2025": "imagens/pes-fig135b.jpg",
+     "pagina_2025": 135,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-ev2",
+     "titulo": "Semana Nacional de Educação Profissional e Tecnológica",
+     "relatorio_2024": null,
+     "relatorio_2025": "Período: 07 a 09 de outubro de 2025. Local: Brasília-DF. Participação: 11 estudantes e 02 servidores.\nO IFMA apresentou 8 projetos desenvolvidos pela instituição, que podem ser vistos pelos link: https://portal.ifma.edu.br/2025/10/15/ifma-participa-da-5a-semana-nacional-de-educacao-profissional-e-tecnologica-em-brasilia/",
+     "dica": "Atualize para a edição de 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-ev3",
+     "titulo": "Semana Nacional de Ciência e Tecnologia do Maranhão",
+     "relatorio_2024": null,
+     "relatorio_2025": "22ª edição. Período: 21 a 24 de outubro de 2025. Local: São Luís-MA. Participação: cerca de 20 projetos apresentados.\nO IFMA apresentou 20 projetos desenvolvidos pela instituição, que podem ser vistos pelos link: https://portal.ifma.edu.br/2025/10/21/ifma-participa-da-semana-nacional-de-ciencia-e-tecnologia-2025-com-foco-no-tema-planeta-agua/",
+     "dica": "Atualize para a edição de 2026."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "PESQUISA – Resultados alcançados frente aos objetivos estratégicos do IFMA",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-pes-fig136",
+     "titulo": "Figura dos resultados frente aos objetivos",
+     "arquivo_2025": "imagens/pes-fig136.jpg",
+     "pagina_2025": 136,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-ob1",
+     "titulo": "APRIMORAR A COMUNICAÇÃO INTERNA E EXTERNA",
+     "relatorio_2024": null,
+     "relatorio_2025": "Criação de perfis nas redes sociais; Grupos de trabalho no WhatsApp; Parceria com a ASCOM.",
+     "dica": "Texto lido de dentro da figura."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-ob2",
+     "titulo": "INTEGRAR E OTIMIZAR AÇÕES DE PLANEJAMENTO E GESTÃO",
+     "relatorio_2024": null,
+     "relatorio_2025": "Planejamento anual da PRPGI; Adesão ao PGD; Fórum dos Chefes de setores de Pesquisa (ForPRPGI).",
+     "dica": "Atualize os números de 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-ob3",
+     "titulo": "FORTALECER E AMPLIAR PROGRAMAS E PROJETOS LIGADOS AOS ARRANJOS PRODUTIVOS LOCAIS",
+     "relatorio_2024": null,
+     "relatorio_2025": "1.293 projetos de pesquisa desenvolvidos; 10 editais: bolsas, fomento a projetos de pesquisa científica e auxílio financeiro a pesquisadores (discentes e servidores).",
+     "dica": "A figura fala em 10 editais, e a página 140 traz 13."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-ob4",
+     "titulo": "OTIMIZAR A APLICAÇÃO DE RECURSOS ORÇAMENTÁRIOS E CAPTAR RECURSOS EXTERNOS",
+     "relatorio_2024": null,
+     "relatorio_2025": "73,86% do financiamento de bolsas de IC: CNPq e FAPEMA; Cerca de R$ 12 milhões captados em editais externos pelos pesquisadores do IFMA.",
+     "dica": "Atualize os números de 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-ob5",
+     "titulo": "AMPLIAR E DIVERSIFICAR AS ATIVIDADES VOLTADAS PARA A EDUCAÇÃO INCLUSIVA E A DISTÂNCIA",
+     "relatorio_2024": null,
+     "relatorio_2025": "Reserva de 5% das bolsas para projetos voltados para ações afirmativas; 110 projetos desenvolvidos no âmbito de ações afirmativas; 10 quotas PIBIC CNPq para discentes que entraram no IFMA por ação afirmativa (vigência 2024/2025).",
+     "dica": "Atualize os números de 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-ob6",
+     "titulo": "DESENVOLVER PARCERIAS COM INSTITUIÇÕES NACIONAIS E INTERNACIONAIS",
+     "relatorio_2024": null,
+     "relatorio_2025": "Intercâmbio Nacional (16 discentes) Pesquisa Científica; Programa Dupla Diplomação; Participação de 09 servidores em eventos científicos internacionais.",
+     "dica": "Atualize os números de 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-ob7",
+     "titulo": "Módulo Pesquisa do SUAP",
+     "relatorio_2024": "O Módulo “Pesquisa” do Sistema SUAP é usado para informar os dados da Coleta de Indicadores e para acompanhar os projetos de pesquisa do IFMA. As informações também são registradas em arquivos na nuvem. A Diretoria de Pesquisa utiliza o Trello para acompanhar as atividades. O setor continuará propondo melhorias no SUAP para melhor adequação às necessidades dos processos seletivos e otimizar o monitoramento interno das metas.",
+     "relatorio_2025": "O Módulo “Pesquisa” do Sistema SUAP é usado para informar os dados da Coleta de Indicadores e para acompanhar os projetos de pesquisa do IFMA. As informações também são registradas em arquivos na nuvem. A Diretoria de Pesquisa utiliza o Trello para acompanhar as atividades. O setor continuará propondo melhorias no SUAP para melhor adequação às necessidades dos processos seletivos e otimizar o monitoramento interno das metas."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "PESQUISA – Principais produtos e serviços pesquisa",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-pes-fig137",
+     "titulo": "Figura dos produtos e serviços da pesquisa",
+     "arquivo_2025": "imagens/pes-fig137.jpg",
+     "pagina_2025": 137,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-ps1",
+     "titulo": "Editais e Fomento à Pesquisa: Apoio Direto a Infraestrutura e Projetos",
+     "relatorio_2024": null,
+     "relatorio_2025": "Inclui seleções internas de grande porte como o FINEP PROINFRA EXPANSÃO e programas de bolsas de produtividade científica para pesquisadores.",
+     "dica": "Texto lido de dentro da figura."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-ps2",
+     "titulo": "Editais e Fomento à Pesquisa: Iniciação Científica e Tecnológica",
+     "relatorio_2024": null,
+     "relatorio_2025": "Chamadas voltadas para o PIBIC (Ensino Médio e Superior) 2025/2026 e projetos em escolas parceiras.",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-ps3",
+     "titulo": "Editais e Fomento à Pesquisa: Internacionalização e Publicação",
+     "relatorio_2024": null,
+     "relatorio_2025": "Auxílio financeiro para servidores em eventos internacionais e suporte para a publicação de artigos científicos de servidores e discentes."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-ps4",
+     "titulo": "Reconhecimento e Governança",
+     "relatorio_2024": null,
+     "relatorio_2025": "Gestão do Prêmio Destaque CNPq e seleção de membros para o Comitê de Pesquisa e Inovação."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-ps5",
+     "titulo": "Eventos e Disseminação do Conhecimento: Lançamentos e Ciclos",
+     "relatorio_2024": null,
+     "relatorio_2025": "Eventos de lançamento dos programas PIBIC/PIBITI e Semic 2025 (Universo IF).",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-ps6",
+     "titulo": "Eventos e Disseminação do Conhecimento: Eventos de Grande Porte",
+     "relatorio_2024": "21º SEMANA NACIONAL DE CIÊNCIA E TECNOLOGIA DO MARANHÃO",
+     "relatorio_2025": "Realização da Semana Nacional de Ciência e Tecnologia do Maranhão (SNCT-MA)."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-ps7",
+     "titulo": "Eventos e Disseminação do Conhecimento: Escrita Científica",
+     "relatorio_2024": null,
+     "relatorio_2025": "Seminários focados em capacitar a comunidade para a redação de textos e artigos acadêmicos."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-ps8",
+     "titulo": "Capacitação e Suporte Técnico: Comitês e Ética",
+     "relatorio_2024": null,
+     "relatorio_2025": "Reuniões e assessoramento em temas críticos como Biossegurança, SISGEN e Comitê de Ética em Pesquisa."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-ps9",
+     "titulo": "Capacitação e Suporte Técnico: Governança de Chefias",
+     "relatorio_2024": null,
+     "relatorio_2025": "Reuniões de Fórum de Chefes de Pesquisa e Inovação para alinhamento estratégico."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-ps10",
+     "titulo": "Capacitação e Suporte Técnico: Produção de Materiais Didáticos",
+     "relatorio_2024": null,
+     "relatorio_2025": "Criação de manuais, tutoriais e participação em eventos regionais e nacionais de pesquisa."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-ps11",
+     "titulo": "Gestão e Atividades Administrativas: Controle Orçamentário e de Projetos",
+     "relatorio_2024": null,
+     "relatorio_2025": "Monitoramento rigoroso de projetos através do sistema SUAP e acompanhamento de execuções orçamentárias."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-ps12",
+     "titulo": "Gestão e Atividades Administrativas: Prestação de Contas",
+     "relatorio_2024": null,
+     "relatorio_2025": "Monitoramento contínuo da transparência e correta aplicação dos recursos recebidos."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-ps13",
+     "titulo": "Gestão e Atividades Administrativas: Parcerias e Representação Externa",
+     "relatorio_2024": null,
+     "relatorio_2025": "Formalização de acordos com agências de fomento e representação institucional do IFMA em fóruns de pesquisa."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "PESQUISA – Rede de apoio à pesquisa",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-pes-fig138",
+     "titulo": "Mapa do Ecossistema Colaborativo de Pesquisa",
+     "arquivo_2025": "imagens/pes-fig138.jpg",
+     "pagina_2025": 138,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-rd1",
+     "titulo": "Pesquisadores do IFMA",
+     "relatorio_2024": null,
+     "relatorio_2025": "Discentes; Docentes; Técnicos"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-rd2",
+     "titulo": "Reitoria",
+     "relatorio_2024": null,
+     "relatorio_2025": "PROAD, PROPLADI, PROJUR, ASCOM, PRENAE, PROEXT"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-rd3",
+     "titulo": "DPPGIs",
+     "relatorio_2024": null,
+     "relatorio_2025": "Setores de Pesquisa nos Campi"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-rd4",
+     "titulo": "Agências de Fomento",
+     "relatorio_2024": null,
+     "relatorio_2025": "CNPq, FAPEMA, FINEP"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-rd5",
+     "titulo": "Comissões",
+     "relatorio_2024": null,
+     "relatorio_2025": "Inovação, CEP, SISGEN, Plágio"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-rd6",
+     "titulo": "Rede Federal e Estadual",
+     "relatorio_2024": null,
+     "relatorio_2025": "FORPOG, UFMA, UEMA"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-cep",
+     "titulo": "Texto",
+     "relatorio_2024": "Destaca-se o processo de implementação do Comitê de Ética em Pesquisa (CEP) do IFMA. Em 2024, foram realizadas ações para a entrega de um espaço físico específico para a atuação do CEP. Realizaram-se reuniões do Fórum PRPGI composto pelos representantes dos setores de pesquisa, pós-graduação e inovação dos Campi do IFMA visando praticar uma gestão mais colaborativa e participativa.",
+     "relatorio_2025": "Destaca-se o processo de implementação do Comitê de Ética em Pesquisa (CEP) do IFMA. Em 2025, foram realizadas ações para a entrega de um espaço físico específico para a atuação do CEP. Realizaram-se reuniões do Fórum PRPGI composto pelos representantes dos setores de pesquisa, pós-graduação e inovação dos Campi do IFMA visando praticar uma gestão mais colaborativa e participativa.",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "PESQUISA",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-pes-rg0",
+     "titulo": "Introdução",
+     "relatorio_2024": "Em 2024, foram aprovadas as seguintes resoluções relacionadas à pesquisa no IFMA:",
+     "relatorio_2025": "Em 2025, foram aprovadas as seguintes resoluções relacionadas à pesquisa no IFMA:",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-rg1",
+     "titulo": "Resolução 1",
+     "relatorio_2024": null,
+     "relatorio_2025": "Regimento Interno do Comitê de Biossegurança (CIBio) do Instituto Federal de Educação, Ciência e Tecnologia do Maranhão (IFMA)",
+     "dica": "Resolução de 2025. Marque Muda e troque pela de 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-rg2",
+     "titulo": "Resolução 2",
+     "relatorio_2024": "IFMA – Instituto Federal de Educação, Ciência e Tecnologia do Maranhão",
+     "relatorio_2025": "Programa Institucional de Bolsas do Instituto Federal de Educação, Ciência e Tecnologia do Maranhão",
+     "dica": "Resolução de 2025. Marque Muda e troque pela de 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-rg3",
+     "titulo": "Resolução 3",
+     "relatorio_2024": null,
+     "relatorio_2025": "Regulamento para outorga dos títulos honoríficos de Professor Emérito, Professor Honoris Causa e de Doutor Honoris Causa",
+     "dica": "Resolução de 2025. Marque Muda e troque pela de 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-rg4",
+     "titulo": "Resolução 4",
+     "relatorio_2024": null,
+     "relatorio_2025": "Regulamento do Programa Instrucional de Auxílio Individual para Participação em Eventos e Intercâmbios Internacionais",
+     "dica": "Resolução de 2025. Marque Muda e troque pela de 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-rg5",
+     "titulo": "Resolução 5",
+     "relatorio_2024": null,
+     "relatorio_2025": "Programa Institucional de Bolsa de Desenvolvimento da Pesquisa do Instituto Federal de Educação, Ciência e Tecnologia do Maranhão",
+     "dica": "Resolução de 2025. Marque Muda e troque pela de 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-rgl",
+     "titulo": "Disponível em",
+     "relatorio_2024": null,
+     "relatorio_2025": "https://portal.ifma.edu.br/documentos/?id=18158"
+    },
+    {
+     "tipo": "figura",
+     "id": "n-pes-fig139",
+     "titulo": "Figura do plano dos laboratórios multiusuários",
+     "arquivo_2025": "imagens/pes-fig139.jpg",
+     "pagina_2025": 139,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-lab",
+     "titulo": "Texto",
+     "relatorio_2024": null,
+     "relatorio_2025": "Em 2025, o IFMA aprovou a RESOLUÇÃO N° 3/2025 de 30 de maio de 2025 que trata das normas para a gestão e o uso dos equipamentos localizados nos laboratórios caracterizados como multiusuários, na qual há uma comissão gestora conforme a Portaria nº1378/2025."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "PESQUISA – Editais lançados em 2026",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-pes-ei0",
+     "titulo": "Texto",
+     "relatorio_2024": "Em 2024, foram publicados 12 editais relacionados à pesquisa no IFMA, conforme lista apresentada no Anexo I, que são os editais de bolsa de pesquisa para discentes e os editais de fomento à pesquisa, com a oferta de auxílio financeiro aos pesquisadores do IFMA (servidores e discentes) para o incentivo e o desenvolvimento de projetos de natureza científica no âmbito institucional.",
+     "relatorio_2025": "Em 2025, foram publicados 13 editais relacionados à pesquisa no IFMA, conforme lista apresentada no Anexo I, que são os editais de bolsa de pesquisa para discentes e os editais de fomento à pesquisa, com a oferta de auxílio financeiro aos pesquisadores do IFMA (servidores e discentes) para o incentivo e o desenvolvimento de projetos de natureza científica no âmbito institucional.",
+     "dica": "Atualize o ano e a quantidade de editais (13 em 2025)."
+    },
+    {
+     "tipo": "tabela",
+     "id": "pesedi",
+     "titulo": "PESQUISA – Editais lançados em 2026",
+     "unidade": "unidade da coluna",
+     "fonte": "PRPGI",
+     "titulo_da_primeira_coluna": "Edital",
+     "colunas": [
+      "Submetidas",
+      "Aprovadas",
+      "Implementados",
+      "Recurso (R$)"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "PIBIC EM",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Submetidas": 256,
+         "Aprovadas": 230,
+         "Implementados": 230,
+         "Recurso (R$)": 76800
+        }
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "PIBIC ES",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Submetidas": 515,
+         "Aprovadas": 372,
+         "Implementados": 372,
+         "Recurso (R$)": 224000
+        }
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "Apoio à Participação em Eventos Internacionais (servidores)",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Submetidas": 22,
+         "Aprovadas": 9,
+         "Implementados": 9,
+         "Recurso (R$)": 90000
+        }
+       }
+      },
+      {
+       "id": "k4",
+       "nome": "Fomento a PIBIC",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Submetidas": null,
+         "Aprovadas": null,
+         "Implementados": 12,
+         "Recurso (R$)": 44000
+        }
+       }
+      },
+      {
+       "id": "k5",
+       "nome": "Programa Institucional Voluntário de Pesquisa Científica",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Submetidas": 58,
+         "Aprovadas": 33,
+         "Implementados": 33,
+         "Recurso (R$)": null
+        }
+       }
+      },
+      {
+       "id": "k6",
+       "nome": "Prêmio Destaque CNPq na Iniciação Científica e Tecnológica",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Submetidas": 0,
+         "Aprovadas": 0,
+         "Implementados": 0,
+         "Recurso (R$)": null
+        }
+       }
+      },
+      {
+       "id": "k7",
+       "nome": "Seleção Interna para Vídeos Institucionais",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Submetidas": 0,
+         "Aprovadas": 0,
+         "Implementados": 0,
+         "Recurso (R$)": null
+        }
+       }
+      },
+      {
+       "id": "k8",
+       "nome": "Intercâmbio Nacional",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Submetidas": 19,
+         "Aprovadas": 16,
+         "Implementados": 10,
+         "Recurso (R$)": 72000
+        }
+       }
+      },
+      {
+       "id": "k9",
+       "nome": "Apoio à Publicação de Artigos (servidores)",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Submetidas": 17,
+         "Aprovadas": 14,
+         "Implementados": 14,
+         "Recurso (R$)": 30000
+        }
+       }
+      },
+      {
+       "id": "k10",
+       "nome": "Apoio à Publicação de Artigos (discentes)",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Submetidas": 8,
+         "Aprovadas": 6,
+         "Implementados": 6,
+         "Recurso (R$)": 30000
+        }
+       }
+      },
+      {
+       "id": "k11",
+       "nome": "Bolsa de Produtividade Científica",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Submetidas": 31,
+         "Aprovadas": 12,
+         "Implementados": 12,
+         "Recurso (R$)": 102000
+        }
+       }
+      },
+      {
+       "id": "k12",
+       "nome": "Projetos para o Ensino Médio/Técnico em Escolas Parceiras (FAPEMA)",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Submetidas": 14,
+         "Aprovadas": 11,
+         "Implementados": 11,
+         "Recurso (R$)": null
+        }
+       }
+      },
+      {
+       "id": "k13",
+       "nome": "Seleção do Comitê de Pesquisa e Inovação",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Submetidas": 0,
+         "Aprovadas": 0,
+         "Implementados": 0,
+         "Recurso (R$)": null
+        }
+       }
+      }
+     ],
+     "regras": {
+      "casas_decimais": 2,
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true,
+      "sem_coluna_de_variacao": true,
+      "coluna_2024_fechada_ate_abrir": true
+     },
+     "nota": "Linha em branco fica como “não se aplica”. O Relatório 2025 lançou 13 editais e o de 2024, 12."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-eil",
+     "titulo": "Número e link de cada edital",
+     "relatorio_2024": null,
+     "relatorio_2025": "Edital PRPGI nº 06/2025 - PIBIC EM 2025/2025: https://portal.ifma.edu.br/concursos-e-seletivos/?id=19094\nEdital PRPGI nº 07/2025 - PIBIC ES 2025/2026: https://portal.ifma.edu.br/concursos-e-seletivos/?id=19095\nEdital PRPGI Nº 50/2025 - Apoio à Participação em Eventos Internacionais (servidores): https://portal.ifma.edu.br/concursos-e-seletivos/?id=19554\nFomento a PIBIC\nEDITAL PRPGI Nº 13/2025 - Programa Institucional Voluntário De Pesquisa Científica: https://portal.ifma.edu.br/concursos-e-seletivos/?id=19103\nEdital PRPGI nº 38/2025 - Prêmio Destaque CNPq na Iniciação Científica e Tecnológica 2024: https://portal.ifma.edu.br/concursos-e-seletivos/?id=19477\nEdital PRPGI Nº 52/2025 - Seleção Interna Para a Apresentação de Vídeos Institucionais: https://portal.ifma.edu.br/concursos-e-seletivos/?id=19556\nEdital PRPGI Nº 51/2025 - Intercâmbio Nacional: https://portal.ifma.edu.br/concursos-e-seletivos/?id=19555\nEdital PRPGI Nº 49/2025 - Apoio à Publicação de Artigos Científicos (servidores): https://portal.ifma.edu.br/concursos-e-seletivos/?id=19553\nEdital PRPGI Nº 48/2025 - Apoio à Publicação de Artigos Científicos (discentes): https://portal.ifma.edu.br/concursos-e-seletivos/?id=19552\nEdital PRPGI Nº 149/2025 - Bolsa de Produtividade Científica: https://portal.ifma.edu.br/concursos-e-seletivos/?id=19869\nEDITAL PRPGI/FAPEMA Nº 185/2025 - Projetos para o Ens. Médio/Técnico em Escolas Parceiras: https://portal.ifma.edu.br/concursos-e-seletivos/?id=19976\nEDITAL N° 258/2025 - PRPGI/REITORIA/IFMA - Seleção para Composição do Comitê de Pesquisa e Inovação: https://portal.ifma.edu.br/concursos-e-seletivos/?id=20173",
+     "dica": "Lista de 2025. Troque pelos editais de 2026."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "PESQUISA – Edital FINEP",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-pes-fi1",
+     "titulo": "Captação do ano",
+     "relatorio_2024": "Em 2024, o IFMA obteve um importante avanço na captação de recursos para o fortalecimento da sua infraestrutura de pesquisa, com a aprovação de cinco propostas em editais da Financiadora de Estudos e Projetos (FINEP). O montante total captado, de R$ 12.663.312,51, representa um investimento significativo na ampliação e modernização dos espaços e equipamentos voltados à pesquisa científica e tecnológica na instituição. Os projetos contemplados, conforme detalhamento do Anexo III, estão distribuídos entre os campi Açailândia, São Raimundo das Mangabeiras, Zé Doca e São Luís-Monte Castelo, contribuindo para a descentralização do desenvolvimento científico no Estado.",
+     "relatorio_2025": "Em 2025, o IFMA obteve um importante avanço na captação de recursos para o fortalecimento da sua infraestrutura de pesquisa, com a aprovação de cinco propostas em editais da Financiadora de Estudos e Projetos (FINEP). O montante total captado, de R$7.925.864,45, representa um investimento significativo na ampliação e modernização dos espaços e equipamentos voltados à pesquisa científica e tecnológica na instituição. Os projetos contemplados, conforme detalhamento do Anexo III, estão distribuídos entre os campi São Luís-Monte Castelo e Timon, contribuindo para a descentralização do desenvolvimento científico no Estado.",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-fi2",
+     "titulo": "Importância",
+     "relatorio_2024": "A obtenção desses recursos reforça o compromisso do IFMA com a excelência acadêmica e a inovação, permitindo a criação de condições mais adequadas para a produção de conhecimento e o desenvolvimento de soluções tecnológicas que impactam diretamente a sociedade maranhense. Além de fortalecer a infraestrutura de pesquisa, a captação de recursos via editais da FINEP eleva a competitividade da instituição no cenário nacional, incentivando parcerias estratégicas e ampliando as oportunidades para alunos e pesquisadores. Dessa forma, os investimentos aprovados consolidam o papel do IFMA como um centro de referência no ensino, pesquisa e inovação na região.",
+     "relatorio_2025": "A obtenção desses recursos reforça o compromisso do IFMA com a excelência acadêmica e a inovação, permitindo a criação de condições mais adequadas para a produção de conhecimento e o desenvolvimento de soluções tecnológicas que impactam diretamente a sociedade maranhense. Além de fortalecer a infraestrutura de pesquisa, a captação de recursos via editais da FINEP eleva a competitividade da instituição no cenário nacional, incentivando parcerias estratégicas e ampliando as oportunidades para alunos e pesquisadores. Dessa forma, os investimentos aprovados consolidam o papel do IFMA como um centro de referência no ensino, pesquisa e inovação na região."
+    },
+    {
+     "tipo": "tabela",
+     "id": "pesfin",
+     "titulo": "PROJETOS APROVADOS NO FINEP",
+     "referencia_no_relatorio": "PESQUISA – Edital FINEP",
+     "unidade": "R$",
+     "fonte": "FINEP",
+     "titulo_da_primeira_coluna": "Projeto",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Fortalecimento das ações de pesquisa científica e tecnológica do IFMA. Georgiana Eurides de Carvalho Marques, Reitoria",
+       "valores": {
+        "2024": null,
+        "2025": 2491335.22
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Rede IFMA de Infraestrutura Acadêmica para a Inovação Industrial e Competitividade Regional. Samuel Filgueiras Rodrigues, Monte Castelo",
+       "valores": {
+        "2024": null,
+        "2025": 5434529.23
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": null,
+       "2025": 7925864.45
+      }
+     },
+     "regras": {
+      "casas_decimais": 2,
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true,
+      "coluna_2024_fechada_ate_abrir": true
+     },
+     "conferir_no_relatorio_2025": "O texto fala em cinco propostas, nos campi Monte Castelo e Timon, que é o texto de 2024. A tabela de 2025 traz duas, da Reitoria e do Monte Castelo.",
+     "nota": "Em 2024 foram R$ 12.663.312,51. Em 2026, use Acrescentar linha e escreva projeto, coordenador e campus."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-fi3",
+     "titulo": "Editais de aprovação",
+     "relatorio_2024": null,
+     "relatorio_2025": "Carta Convite Manutenção IFES 2025: http://www.finep.gov.br/chamadas-publicas/chamadapublica/761\nProinfra Desenvolvimento Regional - Norte, Nordeste e Centro-Oeste: http://www.finep.gov.br/chamadas-publicas/chamadapublica/749",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "AGÊNCIA DE INOVAÇÃO – O impacto da AGIFMA em 2026 sintetizado em quatro eixos centrais",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-pes-fig142",
+     "titulo": "Figura do impacto da AGIFMA",
+     "arquivo_2025": "imagens/pes-fig142.jpg",
+     "pagina_2025": 142,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-ag1",
+     "titulo": "Papel da Agência",
+     "relatorio_2024": "A Agência tem desempenhado um papel importante ao auxiliar pesquisadores na busca autônoma por demandas específicas em cada expertise de campus e de laboratórios. Essa abordagem alinha-se com as diretrizes incentivadas pelo governo federal nos últimos anos, respaldadas tanto pelo Marco da Inovação (Lei 13.243/2016) quanto por seu decreto regulamentador de 2018.",
+     "relatorio_2025": "A Agência tem desempenhado um papel importante ao auxiliar pesquisadores na busca autônoma por demandas específicas em cada expertise de campus e de laboratórios. Essa abordagem alinha-se com as diretrizes incentivadas pelo governo federal nos últimos anos, respaldadas tanto pelo Marco da Inovação (Lei 13.243/2016) quanto por seu decreto regulamentador de 2018."
+    },
+    {
+     "tipo": "tabela",
+     "id": "pesagi",
+     "titulo": "AGÊNCIA DE INOVAÇÃO – O impacto da AGIFMA em 2026 sintetizado em quatro eixos centrais",
+     "unidade": "unidade da linha",
+     "fonte": "AGIFMA",
+     "titulo_da_primeira_coluna": "Eixo",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Fomento aplicado (R$)",
+       "valores": {
+        "2024": null,
+        "2025": 626000
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Registros: patentes, softwares e marcas protegidas",
+       "valores": {
+        "2024": null,
+        "2025": 168
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "Projetos de inovação submetidos",
+       "valores": {
+        "2024": null,
+        "2025": 436
+       }
+      },
+      {
+       "id": "k4",
+       "nome": "Fábricas: laboratórios especializados operando no Maranhão",
+       "valores": {
+        "2024": null,
+        "2025": 42
+       }
+      },
+      {
+       "id": "k5",
+       "nome": "Acordos de PD&I ativos com parceiros estratégicos (ex.: Vale, Softex)",
+       "valores": {
+        "2024": null,
+        "2025": 10
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true,
+      "sem_aviso_de_variacao": true,
+      "coluna_2024_fechada_ate_abrir": true
+     },
+     "conferir_no_relatorio_2025": "A figura traz 436 projetos submetidos. Na tabela da página 145, 436 são os servidores envolvidos; os projetos submetidos são 293."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "AGÊNCIA DE INOVAÇÃO – Fomento à inovação",
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "id": "pesfom",
+     "titulo": "Fomento Interno para Inovação: Série histórica do fomento interno para inovação",
+     "referencia_no_relatorio": "AGÊNCIA DE INOVAÇÃO – Fomento à inovação",
+     "unidade": "R$",
+     "fonte": "AGIFMA",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kfom",
+       "nome": "Fomento interno",
+       "valores": {
+        "2022": 318360,
+        "2023": 205160,
+        "2024": 358780,
+        "2025": 626000
+       }
+      }
+     ],
+     "regras": {
+      "casas_decimais": 2,
+      "sem_total": true,
+      "acrescentar_linha": "sim"
+     },
+     "conferir_no_relatorio_2025": "O relatório diz +205% em relação a 2024. A conta dá +74,5% sobre 2024; os 205% são sobre 2023."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gpesfom",
+     "titulo": "Fomento interno para inovação",
+     "tabela": "pesfom",
+     "forma": "colunas",
+     "unidade": "em R$ milhões",
+     "eixo": [
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Fomento interno",
+       "valores": [
+        0.31836,
+        0.20516,
+        0.35878,
+        0.626,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gpesfom",
+      "t": "pesfom",
+      "n": "Fomento interno para inovação",
+      "un": "em R$ milhões",
+      "d": 1000000,
+      "dc": 2,
+      "lab": 1,
+      "s": [
+       [
+        "kfom",
+        "Fomento interno"
+       ]
+      ],
+      "k": "c",
+      "tl": 1
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-fo1",
+     "titulo": "Texto",
+     "relatorio_2024": null,
+     "relatorio_2025": "O crescimento de +205% em relação a 2024 representa o maio ciclo de investimento interno já registrado pela Pró-Reitoria de Pesquisa, Pós-graduação e Inovação - PRPGI"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-la1",
+     "titulo": "Texto",
+     "relatorio_2024": null,
+     "relatorio_2025": "A AGIFMA atua proativamente não apenas gerenciando editais, mas auxiliando pesquisadores na busca autônoma por demandas de mercado, alinhando as expertises dos laboratórios ao Marco Legal da Inovação."
+    },
+    {
+     "tipo": "figura",
+     "id": "n-pes-fig143",
+     "titulo": "Figura dos editais internos e externos",
+     "arquivo_2025": "imagens/pes-fig143.jpg",
+     "pagina_2025": 143,
+     "opcional": true
+    },
+    {
+     "tipo": "tabela",
+     "id": "peslan",
+     "titulo": "Editais internos e externos",
+     "referencia_no_relatorio": "AGÊNCIA DE INOVAÇÃO – Fomento à inovação",
+     "unidade": null,
+     "fonte": "AGIFMA",
+     "titulo_da_primeira_coluna": "Tipo",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Editais Internos (vigentes)",
+       "valores": {
+        "2024": null,
+        "2025": 12
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Editais externos prospectados",
+       "valores": {
+        "2024": null,
+        "2025": 3
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "coluna_2024_fechada_ate_abrir": true
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-la2",
+     "titulo": "Editais internos",
+     "relatorio_2024": null,
+     "relatorio_2025": "PIBITI (médio e superior); Startups; Inovação Social; Registro PI; Fábrica de Jogos; Voluntário em Inovação (PIVIT); Equipe Técnica das Fábricas"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-la3",
+     "titulo": "Editais externos",
+     "relatorio_2024": null,
+     "relatorio_2025": "Startup Nordeste; Catalisa ICT; Centelha"
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "AGÊNCIA DE INOVAÇÃO – Fomento à inovação: alocação estratégica de recursos",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-pes-fig144",
+     "titulo": "Figura da alocação de recursos da inovação",
+     "arquivo_2025": "imagens/pes-fig144.jpg",
+     "pagina_2025": 144,
+     "opcional": true
+    },
+    {
+     "tipo": "tabela",
+     "id": "pesino",
+     "titulo": "AGÊNCIA DE INOVAÇÃO – Fomento à inovação: alocação estratégica de recursos",
+     "unidade": "unidade da coluna",
+     "fonte": "AGIFMA",
+     "titulo_da_primeira_coluna": "Edital de inovação",
+     "colunas": [
+      "Projetos submetidos",
+      "Projetos aprovados",
+      "Servidores",
+      "Alunos",
+      "Bolsistas",
+      "Recurso PRPGI (R$)",
+      "Recurso externo (R$)"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "PIBITI Ensino Médio",
+       "valores": {
+        "2024": {
+         "Projetos submetidos": 73,
+         "Projetos aprovados": 53,
+         "Servidores": 118,
+         "Alunos": 180,
+         "Bolsistas": null,
+         "Recurso PRPGI (R$)": 9720,
+         "Recurso externo (R$)": 233100
+        },
+        "2025": {
+         "Projetos submetidos": 57,
+         "Projetos aprovados": 53,
+         "Servidores": 93,
+         "Alunos": 182,
+         "Bolsistas": 100,
+         "Recurso PRPGI (R$)": 22000,
+         "Recurso externo (R$)": 360000
+        }
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "PIBITI Ensino Superior",
+       "valores": {
+        "2024": {
+         "Projetos submetidos": 130,
+         "Projetos aprovados": 96,
+         "Servidores": 141,
+         "Alunos": 230,
+         "Bolsistas": null,
+         "Recurso PRPGI (R$)": 85000,
+         "Recurso externo (R$)": 154000
+        },
+        "2025": {
+         "Projetos submetidos": 117,
+         "Projetos aprovados": 80,
+         "Servidores": 153,
+         "Alunos": 253,
+         "Bolsistas": 80,
+         "Recurso PRPGI (R$)": 232000,
+         "Recurso externo (R$)": 462000
+        }
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "Voluntário em Inovação",
+       "valores": {
+        "2024": {
+         "Projetos submetidos": 21,
+         "Projetos aprovados": 18,
+         "Servidores": 23,
+         "Alunos": 47,
+         "Bolsistas": null,
+         "Recurso PRPGI (R$)": 0,
+         "Recurso externo (R$)": 0
+        },
+        "2025": {
+         "Projetos submetidos": 21,
+         "Projetos aprovados": 17,
+         "Servidores": 12,
+         "Alunos": 55,
+         "Bolsistas": null,
+         "Recurso PRPGI (R$)": null,
+         "Recurso externo (R$)": null
+        }
+       }
+      },
+      {
+       "id": "k4",
+       "nome": "Depósito ou Registro de PI",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Projetos submetidos": 16,
+         "Projetos aprovados": 9,
+         "Servidores": 34,
+         "Alunos": 23,
+         "Bolsistas": null,
+         "Recurso PRPGI (R$)": null,
+         "Recurso externo (R$)": null
+        }
+       }
+      },
+      {
+       "id": "k5",
+       "nome": "Inovação Social",
+       "valores": {
+        "2024": {
+         "Projetos submetidos": 31,
+         "Projetos aprovados": 30,
+         "Servidores": 48,
+         "Alunos": 91,
+         "Bolsistas": null,
+         "Recurso PRPGI (R$)": 42000,
+         "Recurso externo (R$)": 0
+        },
+        "2025": {
+         "Projetos submetidos": 44,
+         "Projetos aprovados": 30,
+         "Servidores": 87,
+         "Alunos": 119,
+         "Bolsistas": 30,
+         "Recurso PRPGI (R$)": 186000,
+         "Recurso externo (R$)": null
+        }
+       }
+      },
+      {
+       "id": "k6",
+       "nome": "Fábrica de Jogos",
+       "valores": {
+        "2024": {
+         "Projetos submetidos": 33,
+         "Projetos aprovados": 31,
+         "Servidores": 37,
+         "Alunos": 77,
+         "Bolsistas": null,
+         "Recurso PRPGI (R$)": 42000,
+         "Recurso externo (R$)": 0
+        },
+        "2025": {
+         "Projetos submetidos": 38,
+         "Projetos aprovados": 30,
+         "Servidores": 57,
+         "Alunos": 101,
+         "Bolsistas": 30,
+         "Recurso PRPGI (R$)": 186000,
+         "Recurso externo (R$)": null
+        }
+       }
+      },
+      {
+       "id": "k7",
+       "nome": "Criação e/ou Consolidação de Startups",
+       "valores": {
+        "2024": {
+         "Projetos submetidos": 37,
+         "Projetos aprovados": 30,
+         "Servidores": 61,
+         "Alunos": 178,
+         "Bolsistas": null,
+         "Recurso PRPGI (R$)": 78300,
+         "Recurso externo (R$)": 282600
+        },
+        "2025": null
+       }
+      },
+      {
+       "id": "k8",
+       "nome": "Novas Unidades das Fábricas de Inovação",
+       "valores": {
+        "2024": {
+         "Projetos submetidos": 4,
+         "Projetos aprovados": 4,
+         "Servidores": 19,
+         "Alunos": 0,
+         "Bolsistas": null,
+         "Recurso PRPGI (R$)": 0,
+         "Recurso externo (R$)": 0
+        },
+        "2025": null
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": {
+        "Projetos submetidos": 329,
+        "Projetos aprovados": 262,
+        "Servidores": 447,
+        "Alunos": 803,
+        "Bolsistas": null,
+        "Recurso PRPGI (R$)": 257020,
+        "Recurso externo (R$)": 669700
+       },
+       "2025": {
+        "Projetos submetidos": 293,
+        "Projetos aprovados": 219,
+        "Servidores": 436,
+        "Alunos": 733,
+        "Bolsistas": 240,
+        "Recurso PRPGI (R$)": 626000,
+        "Recurso externo (R$)": 822000
+       }
+      }
+     },
+     "regras": {
+      "casas_decimais": 2,
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true,
+      "sem_coluna_de_variacao": true
+     },
+     "nota": "O total de 2024 não está no relatório: foi somado aqui. Em 2025 os editais foram os PRPGI nº 08, 09, 10, 11, 26 e 27/2025."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gpesinos",
+     "titulo": "Projetos submetidos por edital",
+     "tabela": "pesino",
+     "forma": "colunas",
+     "unidade": null,
+     "eixo": [
+      "PIBITI Ensino Médio",
+      "PIBITI Ensino Superior",
+      "Voluntário em Inovação",
+      "Depósito ou Registro de PI",
+      "Inovação Social",
+      "Fábrica de Jogos",
+      "Criação e/ou Consolidação de Startups",
+      "Novas Unidades das Fábricas de Inovação"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        73,
+        130,
+        21,
+        null,
+        31,
+        33,
+        37,
+        4
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        57,
+        117,
+        21,
+        16,
+        44,
+        38,
+        null,
+        null
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gpesinos",
+      "t": "pesino",
+      "cat": 1,
+      "n": "Projetos submetidos por edital",
+      "d": 1,
+      "dc": 0,
+      "lab": 3,
+      "m": 0,
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gpesinoa",
+     "titulo": "Projetos aprovados por edital",
+     "tabela": "pesino",
+     "forma": "colunas",
+     "unidade": null,
+     "eixo": [
+      "PIBITI Ensino Médio",
+      "PIBITI Ensino Superior",
+      "Voluntário em Inovação",
+      "Depósito ou Registro de PI",
+      "Inovação Social",
+      "Fábrica de Jogos",
+      "Criação e/ou Consolidação de Startups",
+      "Novas Unidades das Fábricas de Inovação"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        53,
+        96,
+        18,
+        null,
+        30,
+        31,
+        30,
+        4
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        53,
+        80,
+        17,
+        9,
+        30,
+        30,
+        null,
+        null
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gpesinoa",
+      "t": "pesino",
+      "cat": 1,
+      "n": "Projetos aprovados por edital",
+      "d": 1,
+      "dc": 0,
+      "lab": 3,
+      "m": 1,
+      "k": "c"
+     }
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "AGÊNCIA DE INOVAÇÃO – Portfólio de Propriedade Intelectual do IFMA",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-pes-fig146",
+     "titulo": "Figura do portfólio de propriedade intelectual",
+     "arquivo_2025": "imagens/pes-fig146.jpg",
+     "pagina_2025": 146,
+     "opcional": true
+    },
+    {
+     "tipo": "tabela",
+     "id": "pespin",
+     "titulo": "Total de Depósitos",
+     "referencia_no_relatorio": "AGÊNCIA DE INOVAÇÃO – Portfólio de Propriedade Intelectual do IFMA",
+     "unidade": null,
+     "fonte": "AGIFMA",
+     "titulo_da_primeira_coluna": "Tipo de ativo",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Software (Programas de Computador)",
+       "valores": {
+        "2024": null,
+        "2025": 82
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Patentes de Invenção",
+       "valores": {
+        "2024": null,
+        "2025": 36
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "Marcas",
+       "valores": {
+        "2024": null,
+        "2025": 33
+       }
+      },
+      {
+       "id": "k4",
+       "nome": "Modelo de Utilidade",
+       "valores": {
+        "2024": null,
+        "2025": 13
+       }
+      },
+      {
+       "id": "k5",
+       "nome": "Desenho Industrial",
+       "valores": {
+        "2024": null,
+        "2025": 4
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": null,
+       "2025": 168
+      }
+     },
+     "regras": {
+      "acrescentar_linha": "sim",
+      "mostra_participacao_percentual": true,
+      "coluna_2024_fechada_ate_abrir": true
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gpespin",
+     "titulo": "Total de Depósitos",
+     "tabela": "pespin",
+     "forma": "colunas",
+     "unidade": null,
+     "eixo": [
+      "Software (Programas de Computador)",
+      "Patentes de Invenção",
+      "Marcas",
+      "Modelo de Utilidade",
+      "Desenho Industrial"
+     ],
+     "series": [
+      {
+       "nome": "2025",
+       "valores": [
+        82,
+        36,
+        33,
+        13,
+        4
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gpespin",
+      "t": "pespin",
+      "cat": 1,
+      "n": "Total de Depósitos",
+      "d": 1,
+      "dc": 0,
+      "lab": 3,
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-pi1",
+     "titulo": "Texto",
+     "relatorio_2024": null,
+     "relatorio_2025": "Até 2018, o IFMA possuía apenas 11 depósitos. O salto para 168 representa o amadurecimento acelerado do núcleo de inovação."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "AGÊNCIA DE INOVAÇÃO – Fábrica de Inovação",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-pes-fig147",
+     "titulo": "Mapa das fábricas de inovação",
+     "arquivo_2025": "imagens/pes-fig147.jpg",
+     "pagina_2025": 147,
+     "opcional": true
+    },
+    {
+     "tipo": "tabela",
+     "id": "pesfab",
+     "titulo": "Fábricas de Inovação no Maranhão",
+     "referencia_no_relatorio": "AGÊNCIA DE INOVAÇÃO – Fábrica de Inovação",
+     "unidade": null,
+     "fonte": "AGIFMA",
+     "titulo_da_primeira_coluna": "Unidade",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Açailândia",
+       "valores": {
+        "2024": null,
+        "2025": 1
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Alcântara",
+       "valores": {
+        "2024": null,
+        "2025": 1
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "Araioses",
+       "valores": {
+        "2024": null,
+        "2025": 1
+       }
+      },
+      {
+       "id": "k4",
+       "nome": "Bacabal",
+       "valores": {
+        "2024": null,
+        "2025": 1
+       }
+      },
+      {
+       "id": "k5",
+       "nome": "Barra do Corda",
+       "valores": {
+        "2024": null,
+        "2025": 1
+       }
+      },
+      {
+       "id": "k6",
+       "nome": "Barreirinhas",
+       "valores": {
+        "2024": null,
+        "2025": 1
+       }
+      },
+      {
+       "id": "k7",
+       "nome": "Buriticupu",
+       "valores": {
+        "2024": null,
+        "2025": 1
+       }
+      },
+      {
+       "id": "k8",
+       "nome": "Carolina",
+       "valores": {
+        "2024": null,
+        "2025": 1
+       }
+      },
+      {
+       "id": "k9",
+       "nome": "Caxias",
+       "valores": {
+        "2024": null,
+        "2025": 2
+       }
+      },
+      {
+       "id": "k10",
+       "nome": "Codó",
+       "valores": {
+        "2024": null,
+        "2025": 1
+       }
+      },
+      {
+       "id": "k11",
+       "nome": "Coelho Neto",
+       "valores": {
+        "2024": null,
+        "2025": 1
+       }
+      },
+      {
+       "id": "k12",
+       "nome": "Colinas",
+       "valores": {
+        "2024": null,
+        "2025": 1
+       }
+      },
+      {
+       "id": "k13",
+       "nome": "Grajaú",
+       "valores": {
+        "2024": null,
+        "2025": 1
+       }
+      },
+      {
+       "id": "k14",
+       "nome": "Imperatriz",
+       "valores": {
+        "2024": null,
+        "2025": 1
+       }
+      },
+      {
+       "id": "k15",
+       "nome": "Itapecuru Mirim",
+       "valores": {
+        "2024": null,
+        "2025": 1
+       }
+      },
+      {
+       "id": "k16",
+       "nome": "Mirinzal",
+       "valores": {
+        "2024": null,
+        "2025": 1
+       }
+      },
+      {
+       "id": "k17",
+       "nome": "Pedreiras",
+       "valores": {
+        "2024": null,
+        "2025": 1
+       }
+      },
+      {
+       "id": "k18",
+       "nome": "Pinheiro",
+       "valores": {
+        "2024": null,
+        "2025": 1
+       }
+      },
+      {
+       "id": "k19",
+       "nome": "Presidente Dutra",
+       "valores": {
+        "2024": null,
+        "2025": 1
+       }
+      },
+      {
+       "id": "k20",
+       "nome": "Rosário",
+       "valores": {
+        "2024": null,
+        "2025": 1
+       }
+      },
+      {
+       "id": "k21",
+       "nome": "Santa Inês",
+       "valores": {
+        "2024": null,
+        "2025": 4
+       }
+      },
+      {
+       "id": "k22",
+       "nome": "São João dos Patos",
+       "valores": {
+        "2024": null,
+        "2025": 1
+       }
+      },
+      {
+       "id": "k23",
+       "nome": "São José de Ribamar",
+       "valores": {
+        "2024": null,
+        "2025": 1
+       }
+      },
+      {
+       "id": "k24",
+       "nome": "São Luís – Monte Castelo",
+       "valores": {
+        "2024": null,
+        "2025": 10
+       }
+      },
+      {
+       "id": "k25",
+       "nome": "São Raimundo das Mangabeiras",
+       "valores": {
+        "2024": null,
+        "2025": 1
+       }
+      },
+      {
+       "id": "k26",
+       "nome": "Timon",
+       "valores": {
+        "2024": null,
+        "2025": 1
+       }
+      },
+      {
+       "id": "k27",
+       "nome": "Viana",
+       "valores": {
+        "2024": null,
+        "2025": 1
+       }
+      },
+      {
+       "id": "k28",
+       "nome": "Vitorino Freire",
+       "valores": {
+        "2024": null,
+        "2025": 1
+       }
+      },
+      {
+       "id": "k29",
+       "nome": "Zé Doca",
+       "valores": {
+        "2024": null,
+        "2025": 1
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": null,
+       "2025": 42
+      }
+     },
+     "regras": {
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true,
+      "coluna_2024_fechada_ate_abrir": true
+     }
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "AGÊNCIA DE INOVAÇÃO – Parque Tecnológico",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-pes-fig148",
+     "titulo": "Figura do Parque Tecnológico",
+     "arquivo_2025": "imagens/pes-fig148.jpg",
+     "pagina_2025": 148,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-pq1",
+     "titulo": "Título da figura",
+     "relatorio_2024": null,
+     "relatorio_2025": "O Parque Tecnológico exige uma nova infraestrutura de gestão de projetos"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-pq2",
+     "titulo": "O Próximo Passo",
+     "relatorio_2024": null,
+     "relatorio_2025": "Proposta submetida e homologada no Edital de Parques Tecnológicos da FINEP. O objetivo é integrar as 42 fábricas para potencializar P&D via Lei de Informática e Lei do Bem."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-pq3",
+     "titulo": "Escritório de Projetos",
+     "relatorio_2024": null,
+     "relatorio_2025": "Para escalar a captação de recursos externos e sustentar os acordos com gigantes da indústria, a AGIFMA necessita da criação de um Escritório de Projetos dedicado, garantindo o suporte jurídico e administrativo à crescente carteira de propriedade intelectual e inovação."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-pq4",
+     "titulo": "Parceiros da figura",
+     "relatorio_2024": null,
+     "relatorio_2025": "AWS; Meta; Huawei; Softex; Vale"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-pq5",
+     "titulo": "Componentes",
+     "relatorio_2024": null,
+     "relatorio_2025": "Startups; Spin-offs; Laboratórios; Projetos de PD&I"
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "PÓS-GRADUAÇÃO – Evolução dos programas de pós-graduação stricto sensu do IFMA",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-pes-fig149",
+     "titulo": "Figura da evolução dos programas de pós-graduação",
+     "arquivo_2025": "imagens/pes-fig149.jpg",
+     "pagina_2025": 149,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-pg1",
+     "titulo": "Atuação do DEPG",
+     "relatorio_2024": null,
+     "relatorio_2025": "O Departamento de Pós-graduação (DEPG) do IFMA atua na governança e suporte técnico-administrativo dos cursos lato e stricto sensu. O foco atual concentra-se na expansão dos programas, rigor regulatório e transparência institucional através da consolidação de indicadores."
+    },
+    {
+     "tipo": "tabela",
+     "id": "pesevo",
+     "titulo": "PÓS-GRADUAÇÃO – Evolução dos programas de pós-graduação stricto sensu do IFMA",
+     "unidade": null,
+     "fonte": "DEPG/PRPGI",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2014,
+      2019,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kprg",
+       "nome": "Programas stricto sensu",
+       "valores": {
+        "2014": 1,
+        "2019": 6,
+        "2024": null,
+        "2025": 9
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "coluna_2024_fechada_ate_abrir": true
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gpesevo",
+     "titulo": "Programas de pós-graduação stricto sensu",
+     "tabela": "pesevo",
+     "forma": "colunas",
+     "unidade": null,
+     "eixo": [
+      "2014",
+      "2019",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Programas",
+       "valores": [
+        1,
+        6,
+        9,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gpesevo",
+      "t": "pesevo",
+      "n": "Programas de pós-graduação stricto sensu",
+      "d": 1,
+      "dc": 0,
+      "lab": 1,
+      "s": [
+       [
+        "kprg",
+        "Programas"
+       ]
+      ],
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-pe1",
+     "titulo": "Início com 1 Programa em 2014",
+     "relatorio_2024": null,
+     "relatorio_2025": "O marco inicial ocorreu com o Mestrado em Engenharia de Materiais."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-pe2",
+     "titulo": "Expansão para 9 Programas em 2025",
+     "relatorio_2024": null,
+     "relatorio_2025": "Crescimento consistente atingindo mestrados e doutorados em diversas áreas do conhecimento."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-pe3",
+     "titulo": "Diversificação Acadêmica",
+     "relatorio_2024": null,
+     "relatorio_2025": "Inclusão de áreas como Química, Biotecnologia, Mecânica, Produção Animal e Educação."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-pe4",
+     "titulo": "Prioridades: Aprimoramento de Rotinas e Fluxos",
+     "relatorio_2024": null,
+     "relatorio_2025": "Otimização de processos de seleção, matrícula, registro e certificação de alunos."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-pe5",
+     "titulo": "Prioridades: Fortalecimento Regulatório",
+     "relatorio_2024": null,
+     "relatorio_2025": "Foco no acompanhamento acadêmico e suporte direto aos programas de pós-graduação."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-pe6",
+     "titulo": "Prioridades: Governança e Transparência",
+     "relatorio_2024": null,
+     "relatorio_2025": "Consolidação de indicadores para aprimorar a prestação de contas institucional."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "PÓS-GRADUAÇÃO – Atos publicados vinculados à Pós-graduação lato sensu do IFMA em 2026",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-pes-fig150",
+     "titulo": "Figura dos atos publicados da pós-graduação",
+     "arquivo_2025": "imagens/pes-fig150.jpg",
+     "pagina_2025": 150,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-at1",
+     "titulo": "Texto",
+     "relatorio_2024": null,
+     "relatorio_2025": "O Conselho Superior do IFMA (CONSUP), em 2025, aprovou resoluções referentes à pós-graduação lato sensu, contemplando criação e reformulação de cursos em diferentes campi, conforme publicações oficiais no Portal do IFMA. (https://portal.ifma.edu.br/documentos/?id=19200)",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "tabela",
+     "id": "pesato",
+     "titulo": "Total de Ações Estratégicas",
+     "referencia_no_relatorio": "PÓS-GRADUAÇÃO – Atos publicados vinculados à Pós-graduação lato sensu do IFMA em 2026",
+     "unidade": null,
+     "fonte": "DEPG/PRPGI",
+     "titulo_da_primeira_coluna": "Tipo de ato",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Criação de Cursos: inovação e expansão do portfólio",
+       "valores": {
+        "2024": null,
+        "2025": 9
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Reformulações de Cursos: atualização e melhoria contínua",
+       "valores": {
+        "2024": null,
+        "2025": 4
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": null,
+       "2025": 13
+      }
+     },
+     "regras": {
+      "acrescentar_linha": "sim",
+      "coluna_2024_fechada_ate_abrir": true
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-at2",
+     "titulo": "Criação: novos cursos",
+     "relatorio_2024": null,
+     "relatorio_2025": "Educação para as Relações Étnico-Raciais (Pinheiro); Educação em Tecnologias Digitais (Carolina); Educação Ambiental (Itapecuru); Informática na Educação (Itapecuru); Agroecologia e Educação do Campo (São Raimundo das Mangabeiras); Empreendedorismo e Inovação (Timon); Educação Especial e Inclusiva (Timon); Gestão Educação Profissional Tecnológica (Barra do Corda); Gestão Escolar (Codó)",
+     "dica": "Lista de 2025, lida da figura."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-at3",
+     "titulo": "Reformulação: cursos atualizados",
+     "relatorio_2024": null,
+     "relatorio_2025": "Informática na Educação (São Raimundo das Mangabeiras); Arte, Mídia e Educação (Centro Histórico); Gestão Pública (Imperatriz); Ensino de Matemática (Monte Castelo)",
+     "dica": "Lista de 2025, lida da figura."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "PÓS-GRADUAÇÃO – Total de recursos investidos na Pós-graduação Stricto Sensu do IFMA",
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "id": "pesinv",
+     "titulo": "Série Histórica do montante de recursos investidos",
+     "referencia_no_relatorio": "PÓS-GRADUAÇÃO – Total de recursos investidos na Pós-graduação Stricto Sensu do IFMA",
+     "unidade": "R$",
+     "fonte": "DEPG/PRPGI",
+     "titulo_da_primeira_coluna": "Origem",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kins",
+       "nome": "Recurso institucional (Editais + Bolsas)",
+       "valores": {
+        "2023": 486920,
+        "2024": 882760,
+        "2025": 420860
+       }
+      },
+      {
+       "id": "kext",
+       "nome": "Recursos externos (Editais + Bolsas)",
+       "valores": {
+        "2023": 1405275,
+        "2024": 1784800,
+        "2025": 2505900
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2023": 1892195,
+       "2024": 2667560,
+       "2025": 2926760
+      }
+     },
+     "regras": {
+      "casas_decimais": 2,
+      "acrescentar_linha": "sim"
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gpesinv",
+     "titulo": "Total investido na pós-graduação",
+     "tabela": "pesinv",
+     "forma": "colunas",
+     "unidade": "em R$ milhões",
+     "eixo": [
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Total executado",
+       "valores": [
+        1.892195,
+        2.66756,
+        2.92676,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gpesinv",
+      "t": "pesinv",
+      "n": "Total investido na pós-graduação",
+      "un": "em R$ milhões",
+      "d": 1000000,
+      "dc": 2,
+      "lab": 1,
+      "s": [
+       [
+        "tot",
+        "Total executado"
+       ]
+      ],
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gpesinvo",
+     "titulo": "Recursos por origem",
+     "tabela": "pesinv",
+     "forma": "colunas",
+     "unidade": "em R$ milhões",
+     "eixo": [
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Institucional",
+       "valores": [
+        0.48692,
+        0.88276,
+        0.42086,
+        null
+       ]
+      },
+      {
+       "nome": "Externos",
+       "valores": [
+        1.405275,
+        1.7848,
+        2.5059,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gpesinvo",
+      "t": "pesinv",
+      "n": "Recursos por origem",
+      "un": "em R$ milhões",
+      "d": 1000000,
+      "dc": 2,
+      "lab": 2,
+      "s": [
+       [
+        "kins",
+        "Institucional"
+       ],
+       [
+        "kext",
+        "Externos"
+       ]
+      ],
+      "k": "c",
+      "o": 1
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-iv1",
+     "titulo": "Análise",
+     "relatorio_2024": null,
+     "relatorio_2025": "Entre 2024 e 2025, observa-se crescimento no volume de recursos executados, passando de R$ 2.667.560,00 para R$ 2.926.760,00, o que representa um aumento de aproximadamente 9,7%. Esse avanço, embora mais moderado em comparação ao salto registrado no período anterior, indica a manutenção de uma trajetória positiva de expansão, com consolidação da capacidade de execução orçamentária. O resultado sugere maior maturidade institucional na gestão dos recursos da pós-graduação, evidenciando estabilidade com crescimento sustentável, além de reforçar o fortalecimento das ações e programas desenvolvidos na área.",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "PÓS-GRADUAÇÃO – Bolsas de Pós-graduação Stricto Sensu",
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "id": "pesbol",
+     "titulo": "Detalhamento dos recursos",
+     "referencia_no_relatorio": "PÓS-GRADUAÇÃO – Bolsas de Pós-graduação Stricto Sensu",
+     "unidade": "R$",
+     "fonte": "DEPG/PRPGI",
+     "titulo_da_primeira_coluna": "Origem",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "FAPEMA",
+       "valores": {
+        "2023": 1052575,
+        "2024": 1391900,
+        "2025": 1755600
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "CAPES Amazônia Legal",
+       "valores": {
+        "2023": 207800,
+        "2024": 207800,
+        "2025": 159900
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "CAPES Demanda Social",
+       "valores": {
+        "2023": 144900,
+        "2024": 165900,
+        "2025": 382200
+       }
+      },
+      {
+       "id": "k4",
+       "nome": "CNPq",
+       "valores": {
+        "2023": 0,
+        "2024": 19200,
+        "2025": 88200
+       }
+      },
+      {
+       "id": "k5",
+       "nome": "IFMA",
+       "valores": {
+        "2023": 166920,
+        "2024": 173760,
+        "2025": 63360
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2023": 1572195,
+       "2024": 1958560,
+       "2025": 2449260
+      }
+     },
+     "regras": {
+      "casas_decimais": 2,
+      "acrescentar_linha": "sim",
+      "mostra_participacao_percentual": true
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gpesbol",
+     "titulo": "Bolsas de pós-graduação por origem",
+     "tabela": "pesbol",
+     "forma": "barras",
+     "unidade": "em R$",
+     "eixo": [
+      "FAPEMA",
+      "CAPES Amazônia Legal",
+      "CAPES Demanda Social",
+      "CNPq",
+      "IFMA"
+     ],
+     "series": [
+      {
+       "nome": "2023",
+       "valores": [
+        1052575,
+        207800,
+        144900,
+        0,
+        166920
+       ]
+      },
+      {
+       "nome": "2024",
+       "valores": [
+        1391900,
+        207800,
+        165900,
+        19200,
+        173760
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        1755600,
+        159900,
+        382200,
+        88200,
+        63360
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gpesbol",
+      "t": "pesbol",
+      "cat": 1,
+      "n": "Bolsas de pós-graduação por origem",
+      "d": 1,
+      "dc": 2,
+      "lab": 3,
+      "un": "em R$",
+      "k": "h",
+      "ay": 1
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gpesbolt",
+     "titulo": "Série histórica do total de investimento em bolsas",
+     "tabela": "pesbol",
+     "forma": "colunas",
+     "unidade": "em R$ milhões",
+     "eixo": [
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Total investido",
+       "valores": [
+        1.572195,
+        1.95856,
+        2.44926,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gpesbolt",
+      "t": "pesbol",
+      "n": "Série histórica do total de investimento em bolsas",
+      "un": "em R$ milhões",
+      "d": 1000000,
+      "dc": 2,
+      "lab": 1,
+      "s": [
+       [
+        "tot",
+        "Total investido"
+       ]
+      ],
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "pesnbo",
+     "titulo": "Série Histórica número de bolsas (externas e internas)",
+     "referencia_no_relatorio": "PÓS-GRADUAÇÃO – Bolsas de Pós-graduação Stricto Sensu",
+     "unidade": null,
+     "fonte": "DEPG/PRPGI",
+     "titulo_da_primeira_coluna": "Tipo de bolsa",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kext",
+       "nome": "Bolsas externas",
+       "valores": {
+        "2023": 64,
+        "2024": 74,
+        "2025": 94
+       }
+      },
+      {
+       "id": "kint",
+       "nome": "Bolsas internas (IFMA)",
+       "valores": {
+        "2023": 12,
+        "2024": 15,
+        "2025": 3
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2023": 76,
+       "2024": 89,
+       "2025": 97
+      }
+     },
+     "regras": {
+      "acrescentar_linha": "sim"
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gpesnbo",
+     "titulo": "Bolsas externas e internas",
+     "tabela": "pesnbo",
+     "forma": "colunas",
+     "unidade": null,
+     "eixo": [
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Externas",
+       "valores": [
+        64,
+        74,
+        94,
+        null
+       ]
+      },
+      {
+       "nome": "Internas (IFMA)",
+       "valores": [
+        12,
+        15,
+        3,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gpesnbo",
+      "t": "pesnbo",
+      "n": "Bolsas externas e internas",
+      "d": 1,
+      "dc": 0,
+      "lab": 2,
+      "s": [
+       [
+        "kext",
+        "Externas"
+       ],
+       [
+        "kint",
+        "Internas (IFMA)"
+       ]
+      ],
+      "k": "c",
+      "o": 1
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "pesgbo",
+     "titulo": "Gênero dos bolsistas",
+     "referencia_no_relatorio": "PÓS-GRADUAÇÃO – Bolsas de Pós-graduação Stricto Sensu",
+     "unidade": null,
+     "fonte": "DEPG/PRPGI",
+     "titulo_da_primeira_coluna": "Gênero",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Homens",
+       "valores": {
+        "2024": null,
+        "2025": 55
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Mulheres",
+       "valores": {
+        "2024": null,
+        "2025": 42
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": null,
+       "2025": 97
+      }
+     },
+     "regras": {
+      "acrescentar_linha": "sim",
+      "mostra_participacao_percentual": true,
+      "coluna_2024_fechada_ate_abrir": true
+     },
+     "conferir_no_relatorio_2025": "A figura de gênero tem a legenda “Bolsistas (2023)”, mas a soma é 97, o total de 2025. Confirme o ano."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "PÓS-GRADUAÇÃO – Recurso IFMA investido na Pós-graduação stricto sensu por editais PRPGI",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-pes-es1",
+     "titulo": "Texto",
+     "relatorio_2024": null,
+     "relatorio_2025": "Em 2025, o DEPG operacionalizou ações de apoio direto aos Programas de Pós-graduação (PPGs) e de estímulo à execução de projetos de dissertações e teses, por meio de editais internos com previsão de auxílio financeiro, ampliando a capacidade de custeio de atividades acadêmicas e de pesquisa vinculadas aos programas stricto sensu.",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "tabela",
+     "id": "peseds",
+     "titulo": "Editais Internos",
+     "referencia_no_relatorio": "PÓS-GRADUAÇÃO – Recurso IFMA investido na Pós-graduação stricto sensu por editais PRPGI",
+     "unidade": "R$",
+     "fonte": "DEPG/PRPGI",
+     "titulo_da_primeira_coluna": "Edital",
+     "colunas": [
+      "Disponibilizado",
+      "Aplicado"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Apoio aos Programas de Pós-Graduação stricto sensu",
+       "valores": {
+        "2024": {
+         "Disponibilizado": 350000,
+         "Aplicado": 300000
+        },
+        "2025": {
+         "Disponibilizado": 300000,
+         "Aplicado": 262500
+        }
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Seleção de Projetos de Dissertações e Teses",
+       "valores": {
+        "2024": {
+         "Disponibilizado": 150000,
+         "Aplicado": 179000
+        },
+        "2025": {
+         "Disponibilizado": 150000,
+         "Aplicado": 95000
+        }
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "Intercâmbio Internacional",
+       "valores": {
+        "2024": {
+         "Disponibilizado": 180000,
+         "Aplicado": 120000
+        },
+        "2025": null
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": {
+        "Disponibilizado": 680000,
+        "Aplicado": 599000
+       },
+       "2025": {
+        "Disponibilizado": 450000,
+        "Aplicado": 357500
+       }
+      }
+     },
+     "regras": {
+      "casas_decimais": 2,
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gpeseds",
+     "titulo": "Editais internos: aplicado",
+     "tabela": "peseds",
+     "forma": "colunas",
+     "unidade": "em R$ milhões",
+     "eixo": [
+      "Apoio aos Programas de Pós-Graduação stricto sensu",
+      "Seleção de Projetos de Dissertações e Teses",
+      "Intercâmbio Internacional"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        0.3,
+        0.179,
+        0.12
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        0.2625,
+        0.095,
+        null
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gpeseds",
+      "t": "peseds",
+      "cat": 1,
+      "n": "Editais internos: aplicado",
+      "d": 1000000,
+      "dc": 2,
+      "lab": 3,
+      "m": 1,
+      "un": "em R$ milhões",
+      "k": "c"
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-es2",
+     "titulo": "Apoio aos Programas",
+     "relatorio_2024": null,
+     "relatorio_2025": "Edital PRPGI nº 114/2025 - Apoio aos Programas de Pós-graduação stricto sensu: edital para fortalecer e qualificar os PPGs stricto sensu do IFMA por meio de apoio à aquisição de materiais de consumo, contratação de serviços, passagens/diárias e aquisição de bens permanentes. Com 7 propostas aprovadas com um investimento total de R$ 262.500,00."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-es3",
+     "titulo": "Dissertações e teses",
+     "relatorio_2024": null,
+     "relatorio_2025": "Edital PRPGI nº 196/2025 - Seleção de Projetos de Dissertações e Teses – stricto sensu: edital destinado a conceder auxílio ao discente para custeio de ações destinados à pesquisa vinculada ao Programa. Com 19 aprovados e um investimento total de R$ 95.000,00."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "PÓS-GRADUAÇÃO – Descrição dos editais de admissão de discentes por Programa stricto sensu, lançados pela PRPGI/ DEPG",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-pes-fig154",
+     "titulo": "Figura da admissão nos programas stricto sensu",
+     "arquivo_2025": "imagens/pes-fig154.jpg",
+     "pagina_2025": 154,
+     "opcional": true
+    },
+    {
+     "tipo": "tabela",
+     "id": "pesadm",
+     "titulo": "Status de Seleção e Resumo Estatístico",
+     "referencia_no_relatorio": "PÓS-GRADUAÇÃO – Descrição dos editais de admissão de discentes por Programa stricto sensu, lançados pela PRPGI/ DEPG",
+     "unidade": null,
+     "fonte": "DEPG/PRPGI",
+     "titulo_da_primeira_coluna": "Categoria",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Total de Programas Listados",
+       "valores": {
+        "2024": null,
+        "2025": 7
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Editais Publicados",
+       "valores": {
+        "2024": null,
+        "2025": 6
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "Programas sem Seleção no ano",
+       "valores": {
+        "2024": null,
+        "2025": 1
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "coluna_2024_fechada_ate_abrir": true
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-ad1",
+     "titulo": "Link dos editais de admissão de discentes por Programa stricto sensu",
+     "relatorio_2024": null,
+     "relatorio_2025": "Mestrado em Ciências e Tecnologias de Materiais: https://portal.ifma.edu.br/concursos-e-seletivos/?id-18755\nMestrado em Química: https://portal.ifma.edu.br/concursos-e-seletivos/?id-18903\nMestrado em Ensino de Física: https://portal.ifma.edu.br/concursos-e-seletivos/?id-18675\nMestrado em Produção Animal: —\nMestrado em Engenharia Mecânica: https://portal.ifma.edu.br/concursos-e-seletivos/?id-18506\nDoutorado em Química: https://portal.ifma.edu.br/concursos-e-seletivos/?id-19647\nMestrado Profissional em Educação Profissional e Tecnológica (PROFEPT): https://profept.ifes.edu.br/selecao/16492-ena25",
+     "dica": "A página 154 traz números de edital diferentes dos links da página 155 (18795 e 18755; 18647 e 19647). Troque pelos editais de 2026."
+    },
+    {
+     "tipo": "tabela",
+     "id": "pesmat",
+     "titulo": "Panorama de registros acadêmicos quanto ao número de discentes com matrícula ativa e titulados, por Programa stricto sensu do IFMA",
+     "referencia_no_relatorio": "PÓS-GRADUAÇÃO – Descrição dos editais de admissão de discentes por Programa stricto sensu, lançados pela PRPGI/ DEPG",
+     "unidade": null,
+     "fonte": "DEPG/PRPGI",
+     "titulo_da_primeira_coluna": "Programa",
+     "colunas": [
+      "Matrículas",
+      "Titulados"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Mestrado em Engenharia de Materiais",
+       "valores": {
+        "2024": {
+         "Matrículas": 22,
+         "Titulados": 18
+        },
+        "2025": {
+         "Matrículas": 11,
+         "Titulados": 10
+        }
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Mestrado em Química",
+       "valores": {
+        "2024": {
+         "Matrículas": 16,
+         "Titulados": 12
+        },
+        "2025": {
+         "Matrículas": 14,
+         "Titulados": 14
+        }
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "Mestrado em Ensino de Física",
+       "valores": {
+        "2024": {
+         "Matrículas": 14,
+         "Titulados": 0
+        },
+        "2025": {
+         "Matrículas": 18,
+         "Titulados": 17
+        }
+       }
+      },
+      {
+       "id": "k4",
+       "nome": "Mestrado em Educação Profissional e Tecnológica",
+       "valores": {
+        "2024": {
+         "Matrículas": 22,
+         "Titulados": 19
+        },
+        "2025": {
+         "Matrículas": 18,
+         "Titulados": 13
+        }
+       }
+      },
+      {
+       "id": "k5",
+       "nome": "Mestrado em Engenharia Mecânica",
+       "valores": {
+        "2024": {
+         "Matrículas": 14,
+         "Titulados": 2
+        },
+        "2025": {
+         "Matrículas": 14,
+         "Titulados": 7
+        }
+       }
+      },
+      {
+       "id": "k6",
+       "nome": "Doutorado em Química",
+       "valores": {
+        "2024": {
+         "Matrículas": 2,
+         "Titulados": 0
+        },
+        "2025": {
+         "Matrículas": 10,
+         "Titulados": 0
+        }
+       }
+      },
+      {
+       "id": "k7",
+       "nome": "Mestrado em Produção Animal",
+       "valores": {
+        "2024": {
+         "Matrículas": 5,
+         "Titulados": 0
+        },
+        "2025": {
+         "Matrículas": 5,
+         "Titulados": 0
+        }
+       }
+      },
+      {
+       "id": "k8",
+       "nome": "Doutorado em Biodiversidade e Biotecnologia da Amazônia",
+       "valores": {
+        "2024": null,
+        "2025": {
+         "Matrículas": 5,
+         "Titulados": 0
+        }
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2024": {
+        "Matrículas": 95,
+        "Titulados": 51
+       },
+       "2025": {
+        "Matrículas": 95,
+        "Titulados": 61
+       }
+      }
+     },
+     "regras": {
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true
+     },
+     "nota": "O total não está no relatório: foi somado aqui."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gpesmatm",
+     "titulo": "Matrículas e titulados por programa",
+     "tabela": "pesmat",
+     "forma": "linha",
+     "unidade": null,
+     "eixo": [
+      "Mestrado em Engenharia de Materiais",
+      "Mestrado em Química",
+      "Mestrado em Ensino de Física",
+      "Mestrado em Educação Profissional e Tecnológica",
+      "Mestrado em Engenharia Mecânica",
+      "Doutorado em Química",
+      "Mestrado em Produção Animal",
+      "Doutorado em Biodiversidade e Biotecnologia da Amazônia"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        22,
+        16,
+        14,
+        22,
+        14,
+        2,
+        5,
+        null
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        11,
+        14,
+        18,
+        18,
+        14,
+        10,
+        5,
+        5
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gpesmatm",
+      "t": "pesmat",
+      "cat": 1,
+      "n": "Matrículas e titulados por programa",
+      "d": 1,
+      "dc": 0,
+      "lab": 3,
+      "m": 0,
+      "k": "l",
+      "mc": [
+       0,
+       1
+      ]
+     }
+    },
+    {
+     "tipo": "tabela",
+     "id": "pestit",
+     "titulo": "Quantidade de titulações lato e stricto sensu",
+     "referencia_no_relatorio": "PÓS-GRADUAÇÃO – Descrição dos editais de admissão de discentes por Programa stricto sensu, lançados pela PRPGI/ DEPG",
+     "unidade": null,
+     "fonte": "DEPG/PRPGI",
+     "titulo_da_primeira_coluna": "Tipo",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kstr",
+       "nome": "Diplomas (stricto sensu)",
+       "valores": {
+        "2023": 471,
+        "2024": 610,
+        "2025": 729
+       }
+      },
+      {
+       "id": "klat",
+       "nome": "Certificados (lato sensu)",
+       "valores": {
+        "2023": 51,
+        "2024": 41,
+        "2025": 41
+       }
+      }
+     ],
+     "total": {
+      "nome": "Total",
+      "valores": {
+       "2023": 522,
+       "2024": 651,
+       "2025": 770
+      }
+     },
+     "regras": {
+      "acrescentar_linha": "sim"
+     },
+     "conferir_no_relatorio_2025": "As legendas parecem trocadas: o Relatório 2024 traz 610 certificados lato sensu e 41 diplomas stricto sensu, o contrário deste gráfico. Confirme."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gpestit",
+     "titulo": "Titulações lato e stricto sensu",
+     "tabela": "pestit",
+     "forma": "colunas",
+     "unidade": null,
+     "eixo": [
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Stricto sensu",
+       "valores": [
+        471,
+        610,
+        729,
+        null
+       ]
+      },
+      {
+       "nome": "Lato sensu",
+       "valores": [
+        51,
+        41,
+        41,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gpestit",
+      "t": "pestit",
+      "n": "Titulações lato e stricto sensu",
+      "d": 1,
+      "dc": 0,
+      "lab": 2,
+      "s": [
+       [
+        "kstr",
+        "Stricto sensu"
+       ],
+       [
+        "klat",
+        "Lato sensu"
+       ]
+      ],
+      "k": "c"
+     }
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "PÓS-GRADUAÇÃO – Grupos de pesquisa e entregas",
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "id": "pesgru",
+     "titulo": "Série histórica do nº de Grupos de Pesquisa cadastrados no Diretório de Grupos de Pesquisa/CNPq",
+     "referencia_no_relatorio": "PÓS-GRADUAÇÃO – Grupos de pesquisa e entregas",
+     "unidade": null,
+     "fonte": "Diretório de Grupos de Pesquisa/CNPq",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2023,
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "kgru",
+       "nome": "Grupos de Pesquisa",
+       "valores": {
+        "2023": 156,
+        "2024": 165,
+        "2025": 180
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim"
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gpesgru",
+     "titulo": "Grupos de pesquisa",
+     "tabela": "pesgru",
+     "forma": "linha",
+     "unidade": null,
+     "eixo": [
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "nome": "Grupos",
+       "valores": [
+        156,
+        165,
+        180,
+        null
+       ]
+      }
+     ],
+     "config_original": {
+      "id": "gpesgru",
+      "t": "pesgru",
+      "n": "Grupos de pesquisa",
+      "d": 1,
+      "dc": 0,
+      "lab": 1,
+      "s": [
+       [
+        "kgru",
+        "Grupos"
+       ]
+      ],
+      "k": "l",
+      "o": 1
+     }
+    },
+    {
+     "tipo": "figura",
+     "id": "n-pes-fig156",
+     "titulo": "Cartazes da pós-graduação",
+     "arquivo_2025": "imagens/pes-fig156.jpg",
+     "pagina_2025": 156,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-en1",
+     "titulo": "Entrega 1",
+     "relatorio_2024": null,
+     "relatorio_2025": "Novos pareceres jurídicos quanto às minutas de editais da pós-graduação;",
+     "dica": "Entrega de 2025. Marque Muda e troque pela de 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-en2",
+     "titulo": "Entrega 2",
+     "relatorio_2024": null,
+     "relatorio_2025": "Confecção de Card de orientações para uso dos recursos CAPES;",
+     "dica": "Entrega de 2025. Marque Muda e troque pela de 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-en3",
+     "titulo": "Entrega 3",
+     "relatorio_2024": null,
+     "relatorio_2025": "Reunião com a Câmara da Pós-graduação;",
+     "dica": "Entrega de 2025. Marque Muda e troque pela de 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-en4",
+     "titulo": "Entrega 4",
+     "relatorio_2024": null,
+     "relatorio_2025": "2ª Reunião com o Comitê de Pós-graduação em março de 2025;",
+     "dica": "Entrega de 2025. Marque Muda e troque pela de 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-en5",
+     "titulo": "Entrega 5",
+     "relatorio_2024": null,
+     "relatorio_2025": "Evento - Painel da Pós-graduação stricto sensu do IFMA: Mostra de trabalhos dos discentes, durante o Universo IF 2025, com apresentação de 06 trabalhos, selecionados através de edital interno.",
+     "dica": "Entrega de 2025. Marque Muda e troque pela de 2026."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "EDITORA IFMA",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-pes-fig157",
+     "titulo": "Figura da Editora em números",
+     "arquivo_2025": "imagens/pes-fig157.jpg",
+     "pagina_2025": 157,
+     "opcional": true
+    },
+    {
+     "tipo": "tabela",
+     "id": "pesnum",
+     "titulo": "Editora em números",
+     "referencia_no_relatorio": "EDITORA IFMA",
+     "unidade": null,
+     "fonte": "Editora IFMA",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Participação em eventos",
+       "valores": {
+        "2024": null,
+        "2025": 3
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Eventos de lançamento realizados",
+       "valores": {
+        "2024": null,
+        "2025": 3
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "Obras classificadas no Edital nº 12/2025",
+       "valores": {
+        "2024": null,
+        "2025": 11
+       }
+      },
+      {
+       "id": "k4",
+       "nome": "Obras classificadas no Edital nº 59/2025",
+       "valores": {
+        "2024": null,
+        "2025": 6
+       }
+      },
+      {
+       "id": "k5",
+       "nome": "Obras impressas",
+       "valores": {
+        "2024": null,
+        "2025": 24
+       }
+      },
+      {
+       "id": "k6",
+       "nome": "Obras em formato digital",
+       "valores": {
+        "2024": null,
+        "2025": 19
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true,
+      "coluna_2024_fechada_ate_abrir": true
+     },
+     "conferir_no_relatorio_2025": "A página 157 traz 6 obras classificadas no Edital nº 59/2025 e a página 163, 05. Troque também o número dos editais pelos de 2026, com Acrescentar linha."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-nu1",
+     "titulo": "Criação da Editora",
+     "relatorio_2024": "A Editora IFMA foi criada através da RESOLUÇÃO Nº 114/2016, de 24 de outubro de 2016, com funções e atribuições de natureza técnica, consultiva e deliberativa, tendo competência sobre o mérito, o exercício e a gestão dos projetos de publicação no âmbito do IFMA.",
+     "relatorio_2025": "A Editora IFMA foi criada através da RESOLUÇÃO Nº 114/2016, de 24 de outubro de 2016, com funções e atribuições de natureza técnica, consultiva e deliberativa, tendo competência sobre o mérito, o exercício e a gestão dos projetos de publicação no âmbito do IFMA."
+    },
+    {
+     "tipo": "tabela",
+     "id": "pesimp",
+     "titulo": "Recursos para impressão",
+     "referencia_no_relatorio": "EDITORA IFMA",
+     "unidade": "R$",
+     "fonte": "Editora IFMA",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Recurso para impressão",
+       "valores": {
+        "2024": 33740,
+        "2025": 57800
+       }
+      }
+     ],
+     "regras": {
+      "casas_decimais": 2,
+      "sem_total": true,
+      "acrescentar_linha": "sim"
+     }
+    },
+    {
+     "tipo": "grafico",
+     "id": "gpesimp",
+     "titulo": "Recurso para impressão",
+     "tabela": "pesimp",
+     "forma": "colunas",
+     "unidade": "R$",
+     "eixo": [
+      "Recurso para impressão"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        33740
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        57800
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gpesimp",
+      "t": "pesimp",
+      "cat": 1,
+      "n": "Recurso para impressão",
+      "d": 1,
+      "dc": 0,
+      "lab": 3,
+      "un": "R$",
+      "k": "c",
+      "o": 1
+     }
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "EDITORA IFMA – Métricas de distribuição de obras digitais da EdIFMA, 2026",
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "id": "pesmet",
+     "titulo": "EDITORA IFMA – Métricas de distribuição de obras digitais da EdIFMA, 2026",
+     "unidade": null,
+     "fonte": "Editora IFMA",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Acessos",
+       "valores": {
+        "2024": 1261,
+        "2025": 18238
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Downloads",
+       "valores": {
+        "2024": 7360,
+        "2025": 10012
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim"
+     },
+     "conferir_no_relatorio_2025": "O relatório informa +51% de acessos, mas de 1.261 para 18.238 o aumento seria de 1.346%. Com +51%, 2024 teria cerca de 12.061 acessos: parece faltar um algarismo. As curvas mensais do slide têm números de exemplo, iguais nos dois gráficos, e ficaram de fora."
+    },
+    {
+     "tipo": "grafico",
+     "id": "gpesmet",
+     "titulo": "EDITORA IFMA – Métricas de distribuição de obras digitais da EdIFMA, 2026",
+     "tabela": "pesmet",
+     "forma": "linha",
+     "unidade": null,
+     "eixo": [
+      "Acessos",
+      "Downloads"
+     ],
+     "series": [
+      {
+       "nome": "2024",
+       "valores": [
+        1261,
+        7360
+       ]
+      },
+      {
+       "nome": "2025",
+       "valores": [
+        18238,
+        10012
+       ]
+      },
+      {
+       "nome": "2026",
+       "valores": [
+        null,
+        null
+       ],
+       "ano_2026": true
+      }
+     ],
+     "config_original": {
+      "id": "gpesmet",
+      "t": "pesmet",
+      "cat": 1,
+      "n": "EDITORA IFMA – Métricas de distribuição de obras digitais da EdIFMA, 2026",
+      "d": 1,
+      "dc": 0,
+      "lab": 3,
+      "k": "l"
+     }
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "EDITORA IFMA – Ações estruturantes",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "id": "n-pes-ca1",
+     "titulo": "Capacitações (título, tipo, data, formato e carga horária)",
+     "relatorio_2024": null,
+     "relatorio_2025": "Introdução ao módulo do Suap da Editora; Curso CFS; 01/01/25 a 31/12/25; Virtual; 4\nEditoras acadêmicas e a ciência aberta no Brasil; Palestra; 30/07/2025; Presencial; 2",
+     "dica": "Lista de 2025. Troque pelas de 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-do1",
+     "titulo": "Texto",
+     "relatorio_2024": null,
+     "relatorio_2025": "Se adequando às melhores práticas editoriais vigentes a Editora vem realizando a atribuição de DOI dos livros lançados e atualizando gradativamente as atribuições de DOI para as publicações de anos anteriores."
+    },
+    {
+     "tipo": "tabela",
+     "id": "pesdoi",
+     "titulo": "Emissão de DOI",
+     "referencia_no_relatorio": "EDITORA IFMA – Ações estruturantes",
+     "unidade": "%",
+     "fonte": "Editora IFMA",
+     "titulo_da_primeira_coluna": "Indicador",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Livros publicados que já possuem DOI",
+       "valores": {
+        "2024": null,
+        "2025": 72
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "sem_coluna_de_variacao": true,
+      "coluna_2024_fechada_ate_abrir": true
+     }
+    },
+    {
+     "tipo": "figura",
+     "id": "n-pes-fig159",
+     "titulo": "Imagens do projeto dos 10 anos da Editora",
+     "arquivo_2025": "imagens/pes-fig159.jpg",
+     "pagina_2025": 159,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-me1",
+     "titulo": "Texto",
+     "relatorio_2024": null,
+     "relatorio_2025": "Foi lançado EDITAL PRPGI/EDIFMA N° 123/2025 - Concurso de selo/logomarca comemorativa dos 10 anos da Editora IFMA cuja a proposta selecionada foi a do discente Gabriel Vieira do IFMA Campus Imperatriz. Outra ação foi o lançamento do EDITAL PRPGI/EDIFMA N° 102/2025 - Seleção de capítulos para serem publicados em obra comemorativa aos 10 anos da Editora IFMA, Edital seleciona capítulos que irão compor uma obra que destaque as conexões das políticas institucionais exitosas da tétrade ensino, pesquisa, extensão e inovação."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "EDITORA IFMA",
+   "blocos": [
+    {
+     "tipo": "figura",
+     "id": "n-pes-fig160",
+     "titulo": "Logomarcas dos periódicos",
+     "arquivo_2025": "imagens/pes-fig160.jpg",
+     "pagina_2025": 160,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-po1",
+     "titulo": "Texto",
+     "relatorio_2024": "O Portal de Periódicos reúne as publicações periódicas produzidas no Instituto Federal do Maranhão, aprovadas conforme a Resolução 97/2018 que Institui o Regulamento do Portal de Periódicos Eletrônicos do IFMA e estabelece normas para inclusão e permanência de periódicos. O portal pode ser acessado através do link Periódicos IFMA (https://periodicos.ifma.edu.br/) e, hospeda três revistas institucionais: Re (design)(https://periodicos.ifma.edu.br/index.php/redesign/issue/view/33), Acta Tecnológica (https://periodicos.ifma.edu.br/index.php/actatecnologica) e Polifonia em Foco (https://periodicos.ifma.edu.br/index.php/polifonia).",
+     "relatorio_2025": "O Portal de Periódicos reúne as publicações periódicas produzidas no Instituto Federal do Maranhão, aprovadas conforme a Resolução 97/2018 que Institui o Regulamento do Portal de Periódicos Eletrônicos do IFMA e estabelece normas para inclusão e permanência de periódicos. O portal pode ser acessado através do link Periódicos IFMA (https://periodicos.ifma.edu.br/) e, hospeda três revistas institucionais: Re (design)(https://periodicos.ifma.edu.br/index.php/redesign/issue/view/33), Acta Tecnológica (https://periodicos.ifma.edu.br/index.php/actatecnologica) e Polifonia em Foco (https://periodicos.ifma.edu.br/index.php/polifonia)."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-aj1",
+     "titulo": "Apoio 1",
+     "relatorio_2024": "Custeio e gerenciamento para emissão de DOI (Digital Object Identifier) dos periódicos indexados ao portal",
+     "relatorio_2025": "Custeio e gerenciamento para emissão de DOI (Digital Object Identifier) dos periódicos indexados ao portal"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-aj2",
+     "titulo": "Apoio 2",
+     "relatorio_2024": "Manutenção da Associação ABEC (Associação Brasileira de Editores Científicos)",
+     "relatorio_2025": "Manutenção da Associação ABEC (Associação Brasileira de Editores Científicos)"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-aj3",
+     "titulo": "Apoio 3",
+     "relatorio_2024": "Orientações quanto à operacionalização de OJS (Open Journal Systems Brasil)",
+     "relatorio_2025": "Orientações quanto à operacionalização de OJS (Open Journal Systems Brasil)"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-aj4",
+     "titulo": "Apoio 4",
+     "relatorio_2024": null,
+     "relatorio_2025": "Apoio na divulgação"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-aj5",
+     "titulo": "Apoio 5",
+     "relatorio_2024": "● Inclusão dos periódicos no Catálogo EdIFMA: Obras Publicadas 2016-2024",
+     "relatorio_2025": "Inclusão dos periódicos no Catálogo EdIFMA: Obras Publicadas 2016-2025",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-co1",
+     "titulo": "Atribuições",
+     "relatorio_2024": "O Conselho Editorial da Editora IFMA tem como atribuições estabelecer as diretrizes gerais e definir as linhas específicas da política editorial, em consonância com a política do IFMA; atuando no planejamento editorial, definição de normas, estratégias, emissão de parecer e atividades correlatas ao processo editorial.",
+     "relatorio_2025": "O Conselho Editorial da Editora IFMA tem como atribuições estabelecer as diretrizes gerais e definir as linhas específicas da política editorial, em consonância com a política do IFMA; atuando no planejamento editorial, definição de normas, estratégias, emissão de parecer e atividades correlatas ao processo editorial. Em 2025, o conselho, atuou principalmente na:",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-co2",
+     "titulo": "Atuação 1",
+     "relatorio_2024": null,
+     "relatorio_2025": "Emissão de parecer das obras submetidas aos editais de e-books;"
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-co3",
+     "titulo": "Atuação 2",
+     "relatorio_2024": null,
+     "relatorio_2025": "Análise e aprovação de novos editais."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-co4",
+     "titulo": "Eleição do conselho",
+     "relatorio_2024": null,
+     "relatorio_2025": "Ao final de 2025 foi lançado o EDITAL PRPGI/EDIFMA N° 259/2025 - Normas para eleição do Conselho Editorial da Editora IFMA, os novos conselheiros assumirão em 2026, com mandato de 2 anos"
+    },
+    {
+     "tipo": "figura",
+     "id": "n-pes-fig161a",
+     "titulo": "Fotos da Coleção da Rede Federal",
+     "arquivo_2025": "imagens/pes-fig161a.jpg",
+     "pagina_2025": 161,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-cl1",
+     "titulo": "Texto",
+     "relatorio_2024": "A coleção Rede Federal de Educação Profissional e Tecnológica: quase dois séculos mudando o Brasil consiste em um conjunto de textos sobre a história das instituições que compõem essa rede, cujo marco principal foi a criação das Escolas de Aprendizes Artífices em setembro de 1909. Para a composição dessa publicação, a Editora do Instituto Federal de Goiás realizou um trabalho em parceria com sete editoras dos Institutos Federais, incluindo a Editora do IFMA. A Coleção completa está disponível em: Coleção Rede Federal | Editora IFG. O pré-lançamento da coleção ocorreu no dia 24/10/2024 durante a Reditec 2024 em Caldas Novas - GO, e transmitida no canal EaD IFG Cerimônia de Encerramento da Reditec 2024.",
+     "relatorio_2025": "A coleção Rede Federal de Educação Profissional e Tecnológica: quase dois séculos mudando o Brasil consiste em um conjunto de textos sobre a história das instituições que compõem essa rede, cujo marco principal foi a criação das Escolas de Aprendizes Artífices em setembro de 1909. Para a composição dessa publicação, a Editora do Instituto Federal de Goiás realizou um trabalho em parceria com sete editoras dos Institutos Federais, incluindo a Editora do IFMA. O lançamento oficial ocorreu na 5ª Semana Nacional de EPT em Brasília-DF no dia 09 de outubro de 2025 (MEC apresenta coletânea da história da Rede Federal).",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "figura",
+     "id": "n-pes-fig161b",
+     "titulo": "Imagem da coedição Caminhos para Diversidade",
+     "arquivo_2025": "imagens/pes-fig161b.jpg",
+     "pagina_2025": 161,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-cl2",
+     "titulo": "Texto",
+     "relatorio_2024": null,
+     "relatorio_2025": "Em 2025 foi lançado edital para estabelecer diretrizes para submissão, seleção e publicação de textos que integrarão o livro a ser coeditado pelas Editoras IFPA, IFMA, IFPB, IFBA, IFRR e IFCE sobre o desenvolvimento de atividades de ensino, pesquisa, extensão, inovação e cultura que tenham relação com a diversidade étnico-racial, de gênero, de sexualidade, de necessidades educacionais específicas e povos e comunidades tradicionais do Brasil, nas instituições que fazem parte da Rede Federal de Educação Profissional, Científica e Tecnológica (RFEPCT).",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    },
+    {
+     "tipo": "figura",
+     "id": "n-pes-fig162",
+     "titulo": "Fotos dos eventos da Editora",
+     "arquivo_2025": "imagens/pes-fig162.jpg",
+     "pagina_2025": 162,
+     "opcional": true
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-ft1",
+     "titulo": "Legenda 1",
+     "relatorio_2024": null,
+     "relatorio_2025": "ENEDIF 2025 (IFRO Porto Velho, RO)",
+     "dica": "Evento de 2025. Troque pelo de 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-ft2",
+     "titulo": "Legenda 2",
+     "relatorio_2024": null,
+     "relatorio_2025": "18ª FELIS – Feira do Livro de São Luís - MA",
+     "dica": "Evento de 2025. Troque pelo de 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-ft3",
+     "titulo": "Legenda 3",
+     "relatorio_2024": null,
+     "relatorio_2025": "CONECTA IF 2025 (IFB Brasília, DF)",
+     "dica": "Evento de 2025. Troque pelo de 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-ft4",
+     "titulo": "Legenda 4",
+     "relatorio_2024": null,
+     "relatorio_2025": "Lançamentos EDIFMA 2025 - Universo IF (IFMA São Luís Monte Castelo)",
+     "dica": "Evento de 2025. Troque pelo de 2026."
+    }
+   ]
+  },
+  {
+   "titulo_do_slide": "EDITORA IFMA – Obras publicadas e eventos",
+   "blocos": [
+    {
+     "tipo": "tabela",
+     "id": "pesobr",
+     "titulo": "Obras publicadas",
+     "referencia_no_relatorio": "EDITORA IFMA – Obras publicadas e eventos",
+     "unidade": null,
+     "fonte": "Editora IFMA",
+     "titulo_da_primeira_coluna": "Formato",
+     "colunas": [
+      "Valor"
+     ],
+     "anos_historico": [
+      2024,
+      2025
+     ],
+     "ano_a_preencher": 2026,
+     "anos_opcionais": [
+      2024
+     ],
+     "linhas": [
+      {
+       "id": "k1",
+       "nome": "Obras publicadas em formato digital",
+       "valores": {
+        "2024": null,
+        "2025": 19
+       }
+      },
+      {
+       "id": "k2",
+       "nome": "Obras publicadas em formato impresso",
+       "valores": {
+        "2024": null,
+        "2025": 24
+       }
+      },
+      {
+       "id": "k3",
+       "nome": "Obras classificadas no edital do ano (nº 59/2025)",
+       "valores": {
+        "2024": null,
+        "2025": 5
+       }
+      }
+     ],
+     "regras": {
+      "sem_total": true,
+      "acrescentar_linha": "sim",
+      "em_branco_vale_zero": true,
+      "coluna_2024_fechada_ate_abrir": true
+     }
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-eo1",
+     "titulo": "Eventos (evento, data e local)",
+     "relatorio_2024": null,
+     "relatorio_2025": "Vitrine EdIFMA (Universo IFMA); 11 a 13 de novembro de 2025; Campus Monte Castelo (presencial)\nLançamentos EdIFMA 2025 (Universo IFMA); 12 de novembro de 2025; Campus Monte Castelo (presencial)\nCoffee Talk “Por dentro dos periódicos do IFMA”; 12 de novembro de 2025; Campus Monte Castelo (presencial)",
+     "dica": "Lista de 2025. Troque pelos eventos de 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-eo2",
+     "titulo": "Eventos (evento, data, local, organização e formato)",
+     "relatorio_2024": null,
+     "relatorio_2025": "18ª edição da Feira do Livro de São Luís (FeliS); 26 de setembro a 5 de outubro; Praça Maria Aragão, São Luís - MA; Prefeitura de São Luís/ Secretarias municipais de Educação (Semed) e Cultura (Secult); Presencial (Estande)\nENEDIF IX-2025; 11 a 13 de novembro; Porto Velho - RO; Instituto Federal de Rondônia - IFRO; Presencial\nCONECTA IF - Vitrine dos Saberes; 10 de outubro; Brasília - DF; Instituto Federal de Brasília - IFB; Presencial",
+     "dica": "Lista de 2025. Troque pelos eventos de 2026."
+    },
+    {
+     "tipo": "texto",
+     "id": "n-pes-eo3",
+     "titulo": "Catálogos (título, disponibilidade, distribuição e organização)",
+     "relatorio_2024": null,
+     "relatorio_2025": "Catálogo EdIFMA: Obras Publicadas 2016-2025; Primeiro semestre 2025; Nacional; Editora IFMA\nCatálogo ENEDIF 2025; Ficará disponível no primeiro semestre 2026; Nacional; GT Editores do FORPOG-CONIF",
+     "dica": "Este texto cita 2025. Marque Muda e atualize para 2026."
+    }
+   ]
+  }
+ ]
+}
